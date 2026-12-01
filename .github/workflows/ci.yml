@@ -60,6 +60,9 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Corporate social metadata and brand regression
+        run: npm run test:social:rendered
+
       - name: Rendered foreigners metadata contract
         run: npm run test:related:rendered
 

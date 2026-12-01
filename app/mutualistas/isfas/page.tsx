@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -23,8 +24,8 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical },
-  openGraph: { title, description, url: canonical, type: 'website', siteName: site.name, images: [{ url: '/og-image.png', width: 1200, height: 630, alt: site.name }] },
-  twitter: { card: 'summary_large_image', title, description, images: ['/og-image.png'] },
+  openGraph: { title, description, url: canonical, type: 'website', siteName: site.name, images: [corporateSocialImage] },
+  twitter: { card: 'summary_large_image', title, description, images: [corporateSocialImage.url] },
 };
 
 export const dynamic = 'force-static';

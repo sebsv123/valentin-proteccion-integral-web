@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import { BlueprintReferralProvider, ReferralLink as Link } from '@/components/extranjeros/blueprint-referral';
 import { getBlueprintPartner, withBlueprintReferral, blueprintWhatsAppMessage, type BlueprintPartner } from '@/lib/blueprint-referral';
 import type { Metadata } from 'next';
@@ -35,6 +36,7 @@ export const metadata: Metadata = {
       'x-default': `${site.domain}/extranjeros`,
     },
   },
+  twitter: { card: 'summary_large_image', title: esCopy.metaTitle, description: esCopy.metaDescription, images: [corporateSocialImage.url] },
   robots: { index: true, follow: true },
   openGraph: {
     title: esCopy.metaTitle,
@@ -43,7 +45,7 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: site.name,
     locale: 'es_ES',
-    images: [{ url: '/images/extranjeros/extranjeros-hero.webp', width: 1400, height: 788, alt: esCopy.heroAlt }],
+    images: [corporateSocialImage],
   },
 };
 

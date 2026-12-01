@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import { HomePageView } from '@/components/home-page-view';
 
@@ -15,9 +16,11 @@ export const metadata: Metadata = {
     siteName: "Valentín Protección Integral",
     locale: "es_ES",
     type: "website",
+    images: [corporateSocialImage],
   },
   twitter: {
     card: "summary_large_image",
+    images: [corporateSocialImage.url],
     title: "Asesor de Seguros en Madrid — Salud, Vida y Más | VPI",
     description: "Marca comercial de mediación de seguros cofundada por Rosa y Sebastián. Orientación clara sobre coberturas disponibles en Madrid.",
   },

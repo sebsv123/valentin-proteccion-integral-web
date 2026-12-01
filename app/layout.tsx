@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import { getLocale, getMessages } from 'next-intl/server';
 import { NextIntlClientProvider } from 'next-intl';
@@ -45,9 +46,9 @@ export async function generateMetadata(): Promise<Metadata> {
       description: isEnglish ? 'Clear, personal insurance guidance from Valentín Protección Integral.' : site.description,
       type: 'website', url: site.domain, siteName: site.name,
       locale: isEnglish ? 'en_GB' : 'es_ES',
-      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: site.name }],
+      images: [corporateSocialImage],
     },
-    twitter: { card: 'summary_large_image', images: ['/og-image.png'] },
+    twitter: { card: 'summary_large_image', images: [corporateSocialImage.url] },
     other: { 'facebook-domain-verification': 's7ts2da9rfedyxqu70u6zm5hbkhsj2' },
   };
 }
