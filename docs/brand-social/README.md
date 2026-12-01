@@ -1,6 +1,6 @@
 # Imagen social corporativa VPI · propuesta v1
 
-Estado: pendiente de aprobación visual de Sebastián. Sin merge ni despliegue. Base de auditoría: `91da21a129095f89a69b94b21b25d90ad17379f7` (PR #26 ya publicada).
+Estado: imagen aprobada visualmente por Sebastián; integración y publicación autorizadas. Base de auditoría: `91da21a129095f89a69b94b21b25d90ad17379f7` (PR #26 ya publicada).
 
 ![Comparativa: imagen antigua y propuesta](comparison.png)
 
@@ -55,11 +55,11 @@ La fuente HTML vive en `docs`, no se publica como página del sitio y no modific
 
 La prueba falla con el build anterior al arreglo: la home todavía anuncia la imagen automática antigua. Se ejecuta en CI después del build. Se mantienen las regresiones Blueprint para asegurar atribución, CTA, WhatsApp y destino del formulario exclusivo. Todas las verificaciones utilizan GET locales; no se visitan ni envían formularios externos.
 
-La comparativa es una simulación visual de tarjeta social con el título y la descripción reales del HTML; **no es una captura de WhatsApp**. La imagen propuesta todavía no está publicada y no se ha enviado ningún mensaje. Usar el User-Agent de WhatsApp comprueba la respuesta para ese agente, pero no reproduce su servicio de caché ni certifica una vista previa real de la aplicación.
+La comparativa es una simulación visual de tarjeta social con el título y la descripción reales del HTML; **no es una captura de WhatsApp**. La comparativa se preparó antes de publicar la imagen y no se ha enviado ningún mensaje. Usar el User-Agent de WhatsApp comprueba la respuesta para ese agente, pero no reproduce su servicio de caché ni certifica una vista previa real de la aplicación.
 
-La ruta versionada evita reutilizar la URL antigua de la imagen cuando WhatsApp vuelva a consultar los metadatos. No garantiza que WhatsApp vuelva a consultar inmediatamente un enlace que ya tenga cacheado, ni actualiza mensajes ya enviados. No se afirma un plazo de caducidad ni se ha purgado su caché. Tras aprobar y publicar, se podrá comprobar la tarjeta pegando el mismo referral link en el compositor sin enviarlo; no se cambia `partner=blueprint` ni se añaden parámetros al enlace para forzar caché.
+La ruta versionada evita reutilizar la URL antigua de la imagen cuando WhatsApp vuelva a consultar los metadatos. No garantiza que WhatsApp vuelva a consultar inmediatamente un enlace que ya tenga cacheado, ni actualiza mensajes ya enviados. No se afirma un plazo de caducidad ni se ha purgado su caché. Después de publicar, se podrá comprobar la tarjeta pegando el mismo referral link en el compositor sin enviarlo; no se cambia `partner=blueprint` ni se añaden parámetros al enlace para forzar caché.
 
-La rama lleva un bloqueo de despliegue automático limitado a `codex/current-brand-social-image` en `vercel.json`. Debe retirarse únicamente cuando Sebastián autorice la publicación. No afecta a producción ni a otras ramas.
+El bloqueo temporal de despliegue automático de esta rama se retira con la autorización de publicación de Sebastián. `vercel.json` queda idéntico al original; no se cambian ajustes del proyecto ni de otras ramas.
 
 ## Resultados locales
 
@@ -68,4 +68,4 @@ La rama lleva un bloqueo de despliegue automático limitado a `codex/current-bra
 - Regresiones existentes de CI: PASS, incluidas ISFAS, contrato SEO de extranjeros, copy EN, Blueprint unitario/renderizado/editorial, hardening, formularios en modo test, imágenes y fuentes.
 - Chromium 153: cinco páginas revisadas tras hidratación (`/en/foreigners`, `/extranjeros`, ambas con/sin Blueprint, e ISFAS), cero errores de navegador y cero escrituras.
 - Antes del arreglo: FAIL reproducido por `/opengraph-image.png?...` en la home; después: PASS con el PNG versionado.
-- Comparativa y PNG inspeccionados visualmente; aprobación corporativa final pendiente de Sebastián.
+- Comparativa y PNG inspeccionados visualmente; aprobación visual de Sebastián recibida.
