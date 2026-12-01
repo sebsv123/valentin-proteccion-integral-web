@@ -47,6 +47,12 @@ try {
       const expected = editorial[route] ? 'https://valentinproteccionintegral.com' + editorial[route] : imageUrl;
       assert.deepEqual(meta(html, 'og:image'), [expected], `one correct og:image: ${path} (${userAgent})`);
       assert.deepEqual(meta(html, 'twitter:image'), [expected], `one correct twitter:image: ${path}`);
+      if (userAgent.startsWith('WhatsApp')) {
+        const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1];
+        assert(head, `WhatsApp receives a head: ${path}`);
+        assert.deepEqual(meta(head, 'og:image'), [expected], `WhatsApp OG must be in head, not streamed later: ${path}`);
+        assert.deepEqual(meta(head, 'twitter:image'), [expected], `WhatsApp Twitter image must be in head: ${path}`);
+      }
       assert.deepEqual(meta(html, 'twitter:card'), ['summary_large_image'], path);
       if (!editorial[route]) {
         assert.deepEqual(meta(html, 'og:image:width'), ['1200'], path);
