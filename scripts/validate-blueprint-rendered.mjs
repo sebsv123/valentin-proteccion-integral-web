@@ -3,7 +3,7 @@ import { spawn } from 'node:child_process';
 import { createServer } from 'node:net';
 import { once } from 'node:events';
 import { setTimeout as delay } from 'node:timers/promises';
-import { blueprintQuoteForm } from '../lib/blueprint-referral.ts';
+import { blueprintQuoteForm, blueprintWhatsAppMessage } from '../lib/blueprint-referral.ts';
 import { foreignersIntakeForms } from '../lib/foreigners-intake.ts';
 
 const reservation = createServer();
@@ -18,6 +18,46 @@ async function html(path) {
   assert.equal(response.status, 200, path);
   return (await response.text()).replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '');
 }
+// Read actual rendered hrefs so a single un-attributed secondary link cannot hide
+// behind another correctly attributed CTA elsewhere in the page.
+function hrefs(content) {
+  return [...content.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match => match[1].replaceAll('&amp;', '&'));
+}
+function journeyLinks(content) {
+  const main = content.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+  assert(main, 'rendered main exists');
+  return hrefs(main).filter(href => /^\/(?:en\/)?(?:foreigners|extranjeros|visa-health-insurance|visados\/seguro-medico|start)(?:[/?#]|$)/.test(href));
+}
+function assertJourney(content, referred, path) {
+  const links = journeyLinks(content);
+  assert(links.length, `journey links: ${path}`);
+  for (const href of links) {
+    assert.equal(new URL(href, base).searchParams.get('partner'), referred ? 'blueprint' : null, `${path} → ${href}`);
+  }
+}
+function seo(content) {
+  const head = content.match(/<head>([\s\S]*?)<\/head>/)?.[1];
+  assert(head, 'rendered head exists');
+  return head.match(/<(?:title\b[^>]*>[\s\S]*?<\/title|meta\b[^>]*|link\b[^>]*rel="(?:canonical|alternate)"[^>]*)>/g);
+}
+async function assertQuoteDestination(href, expected) {
+  assert(href.startsWith('/'), 'only local GET requests; never open the external form');
+  const response = await fetch(base + href, { redirect: 'manual' });
+  assert.equal(response.status, 307, href);
+  assert.equal(response.headers.get('location'), expected, href);
+}
+async function followGuide(content, path, referred) {
+  const href = journeyLinks(content).find(href => new URL(href, base).pathname === path);
+  assert(href, `actual guide link to ${path}`);
+  const guide = await html(href);
+  assertJourney(guide, referred, href);
+  const quotes = journeyLinks(guide).filter(href => /^\/(?:en\/)?start(?:[/?#]|$)/.test(href));
+  assert(quotes.length, `quote links on ${href}`);
+  for (const quote of new Set(quotes)) {
+    await assertQuoteDestination(quote, referred ? blueprintQuoteForm : foreignersIntakeForms[path.startsWith('/en/') ? 'en' : 'es']);
+  }
+  return guide;
+}
 try {
   let ready = false;
   for (let attempt = 0; attempt < 120; attempt++) {
@@ -27,6 +67,18 @@ try {
   for (const [landing, lang] of [['/en/foreigners', 'en'], ['/extranjeros', 'es']]) {
     const ordinary = await html(landing);
     const referred = await html(landing + '?partner=blueprint');
+    assertJourney(ordinary, false, landing);
+    assertJourney(referred, true, landing);
+    assert.deepEqual(seo(referred), seo(ordinary), `unchanged SEO: ${landing}`);
+    const hub = lang === 'en' ? '/en/visa-health-insurance' : '/visados/seguro-medico';
+    for (const isReferred of [false, true]) {
+      const content = isReferred ? referred : ordinary;
+      const requirements = await followGuide(content, hub, isReferred);
+      for (const suffix of lang === 'en' ? ['/student-visa', '/non-lucrative-residence'] : ['/estudios', '/residencia-no-lucrativa']) {
+        await followGuide(content, hub + suffix, isReferred);
+        await followGuide(requirements, hub + suffix, isReferred);
+      }
+    }
     assert(!ordinary.includes('data-blueprint-welcome'));
     assert(referred.includes('data-blueprint-welcome'));
     assert.match(referred, new RegExp(`<link rel="canonical" href="https://valentinproteccionintegral.com${landing}"`));
@@ -54,6 +106,18 @@ try {
   const guides = ['/en/visa-health-insurance', '/en/visa-health-insurance/student-visa', '/en/visa-health-insurance/non-lucrative-residence', '/en/visa-health-insurance/digital-nomad', '/en/visa-health-insurance/consulate-requirements', '/visados/seguro-medico', '/visados/seguro-medico/estudios', '/visados/seguro-medico/residencia-no-lucrativa', '/visados/seguro-medico/teletrabajo-internacional', '/visados/seguro-medico/requisitos-consulares'];
   for (const path of guides) {
     const content = await html(path + '?partner=blueprint');
+    const ordinary = await html(path);
+    assertJourney(content, true, path);
+    assertJourney(ordinary, false, path);
+    assert.deepEqual(seo(content), seo(ordinary), `unchanged SEO: ${path}`);
+    const index = guides.indexOf(path);
+    const other = guides[(index + 5) % guides.length];
+    const switchHref = hrefs(content).find(href => href === `${other}?partner=blueprint`);
+    assert(switchHref, `guide ES/EN switch: ${path}`);
+    assertJourney(await html(switchHref), true, switchHref);
+    const whatsapp = hrefs(content).filter(href => href.startsWith('https://wa.me/'));
+    assert(whatsapp.length, `WhatsApp exists: ${path}`);
+    for (const href of whatsapp) assert.equal(new URL(href).searchParams.get('text'), blueprintWhatsAppMessage(path.startsWith('/en/') ? 'en' : 'es'), path);
     assert(content.includes('/start') && content.includes('?partner=blueprint'));
     assert(!content.includes('href="https://blueprint-spain.com/"'));
     assert(!content.includes('href="https://blueprint-spain.com/madrid-fbi-background-fingerprints"'));
@@ -67,6 +131,6 @@ try {
   for (const path of ['/en/foreigners?partner=Blueprint', '/en/foreigners?partner=blueprint&partner=other', '/en/foreigners?partner=someone%40example.test']) {
     assert(!(await html(path)).includes('data-blueprint-welcome'));
   }
-  console.log('PASS Blueprint: ES/EN SSR, canonical, ten guides, editorial separation, all start redirects and unchanged generic destinations. Local GET only; no external form visited or submitted.');
+  console.log('PASS Blueprint: actual ES/EN landing → requirements/studies/residence → quote links, all journey hrefs, language switches on ten guides, unchanged SEO, WhatsApp, all start redirects and generic destinations. Local GET only; no external form visited or submitted.');
 } catch (error) { console.error(log); throw error; }
 finally { if (server.exitCode === null) { const closed = once(server, 'close'); server.kill('SIGTERM'); await closed; } }

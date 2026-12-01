@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import { ReferralLink as Link } from './blueprint-referral';
 import type { ReactNode } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { ForeignersTrackedLink } from './foreigners-tracked-link';
