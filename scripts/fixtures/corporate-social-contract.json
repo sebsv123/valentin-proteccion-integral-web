@@ -1,0 +1,176 @@
+{
+  "referenceCommit": "91da21a129095f89a69b94b21b25d90ad17379f7",
+  "pages": {
+    "/": {
+      "titles": [
+        "Asesor de Seguros en Madrid — Salud, Vida y Más | VPI"
+      ],
+      "descriptions": [
+        "Marca comercial de mediación de seguros en Madrid, cofundada por Rosa y Sebastián. Salud, vida, dental y mascotas con orientación clara y sin presión comercial."
+      ],
+      "canonicals": [
+        "https://valentinproteccionintegral.com"
+      ],
+      "ogTitles": [
+        "Asesor de Seguros en Madrid — Salud, Vida y Más | VPI"
+      ],
+      "ogDescriptions": [
+        "Marca comercial de mediación de seguros en Madrid, cofundada por Rosa y Sebastián. Salud, vida, dental y mascotas con orientación clara y sin presión comercial."
+      ]
+    },
+    "/en": {
+      "titles": [
+        "Insurance advice in Madrid — Health, Life and More | VPI"
+      ],
+      "descriptions": [
+        "DGSFP-registered insurance advice in Madrid. Health, life, dental and pet insurance explained clearly, without sales pressure."
+      ],
+      "canonicals": [
+        "https://valentinproteccionintegral.com/en"
+      ],
+      "ogTitles": [
+        "Insurance advice in Madrid — Health, Life and More | VPI"
+      ],
+      "ogDescriptions": [
+        "Professional insurance guidance in Madrid for health, life, dental and pet cover."
+      ]
+    },
+    "/extranjeros": {
+      "titles": [
+        "Seguro médico para extranjeros en España | Valentín Protección Integral"
+      ],
+      "descriptions": [
+        "Orientación sobre seguro médico en España para estudios, residencia, renovación y familia. Empieza por tu situación y cuéntanos tu caso."
+      ],
+      "canonicals": [
+        "https://valentinproteccionintegral.com/extranjeros"
+      ],
+      "ogTitles": [
+        "Seguro médico para extranjeros en España | Valentín Protección Integral"
+      ],
+      "ogDescriptions": [
+        "Orientación sobre seguro médico en España para estudios, residencia, renovación y familia. Empieza por tu situación y cuéntanos tu caso."
+      ]
+    },
+    "/en/foreigners": {
+      "titles": [
+        "Health insurance for foreigners in Spain | VPI"
+      ],
+      "descriptions": [
+        "Health insurance guidance for studies, visas, residence and renewals in Spain. Some plans may be arranged using a passport before you have an NIE or TIE, depending on the product and insurer."
+      ],
+      "canonicals": [
+        "https://valentinproteccionintegral.com/en/foreigners"
+      ],
+      "ogTitles": [
+        "Health insurance for foreigners in Spain | VPI"
+      ],
+      "ogDescriptions": [
+        "Health insurance guidance for studies, visas, residence and renewals in Spain. Some plans may be arranged using a passport before you have an NIE or TIE, depending on the product and insurer."
+      ]
+    },
+    "/mutualistas/isfas": {
+      "titles": [
+        "ISFAS: ASISA, Adeslas, cuadro médico y ayuda | VPI"
+      ],
+      "descriptions": [
+        "Guía práctica ISFAS: modalidades, cuadro médico, autorizaciones, tarjeta, urgencias y cambio de entidad. Enlaces oficiales y orientación humana de VPI."
+      ],
+      "canonicals": [
+        "https://valentinproteccionintegral.com/mutualistas/isfas"
+      ],
+      "ogTitles": [
+        "ISFAS: ASISA, Adeslas, cuadro médico y ayuda | VPI"
+      ],
+      "ogDescriptions": [
+        "Guía práctica ISFAS: modalidades, cuadro médico, autorizaciones, tarjeta, urgencias y cambio de entidad. Enlaces oficiales y orientación humana de VPI."
+      ]
+    },
+    "/empresas/ciberseguridad": {
+      "titles": [
+        "Ciberseguridad para Empresas | Valentín Protección Integral"
+      ],
+      "descriptions": [
+        "Soluciones de ciberprotección para autónomos y empresas frente a ransomware, phishing, fraude, brechas de datos e interrupciones de actividad."
+      ],
+      "canonicals": [
+        "https://valentinproteccionintegral.com/empresas/ciberseguridad"
+      ],
+      "ogTitles": [
+        "Ciberseguridad para Empresas | Valentín Protección Integral"
+      ],
+      "ogDescriptions": [
+        "Soluciones de ciberprotección para autónomos y empresas frente a ransomware, phishing, fraude, brechas de datos e interrupciones de actividad."
+      ]
+    },
+    "/en/business/cybersecurity": {
+      "titles": [
+        "Business Cybersecurity | Valentín Protección Integral"
+      ],
+      "descriptions": [
+        "Cybersecurity guidance for businesses that depend on technology."
+      ],
+      "canonicals": [
+        "https://valentinproteccionintegral.com/en/business/cybersecurity"
+      ],
+      "ogTitles": [
+        "Business Cybersecurity"
+      ],
+      "ogDescriptions": [
+        "Cybersecurity guidance for businesses."
+      ]
+    },
+    "/en/blog/fbi-background-check-spain": {
+      "titles": [
+        "FBI Check for Spanish Residence: Documents & Insurance | VPI"
+      ],
+      "descriptions": [
+        "Plan an FBI background check from Spain alongside apostille, translation and residence health insurance. A practical document checklist, with official sources."
+      ],
+      "canonicals": [
+        "https://valentinproteccionintegral.com/en/blog/fbi-background-check-spain"
+      ],
+      "ogTitles": [
+        "FBI Check for Spanish Residence: Documents & Insurance | VPI"
+      ],
+      "ogDescriptions": [
+        "Plan an FBI background check from Spain alongside apostille, translation and residence health insurance. A practical document checklist, with official sources."
+      ]
+    },
+    "/en/blog/moving-usa-spain-documents-insurance": {
+      "titles": [
+        "Moving USA to Spain: Documents & Health Insurance | VPI"
+      ],
+      "descriptions": [
+        "Organise your move from the USA to Spain: a practical checklist for residence documents, authentication, translations and health-insurance evidence."
+      ],
+      "canonicals": [
+        "https://valentinproteccionintegral.com/en/blog/moving-usa-spain-documents-insurance"
+      ],
+      "ogTitles": [
+        "Moving USA to Spain: Documents & Health Insurance | VPI"
+      ],
+      "ogDescriptions": [
+        "Organise your move from the USA to Spain: a practical checklist for residence documents, authentication, translations and health-insurance evidence."
+      ]
+    },
+    "/internacional/peru": {
+      "titles": [
+        "Perú, España y movilidad internacional | VIP Global Perú × VPI"
+      ],
+      "descriptions": [
+        "Asesoría para visados, movilidad internacional y procesos entre Perú, España y otros destinos, con VIP Global Perú y Valentín Protección Integral."
+      ],
+      "canonicals": [
+        "https://valentinproteccionintegral.com/internacional/peru"
+      ],
+      "ogTitles": [
+        "Perú, España y movilidad internacional | VIP Global Perú × VPI"
+      ],
+      "ogDescriptions": [
+        "VIP Global Perú acompaña procesos de visado y movilidad internacional desde Perú. VPI refuerza especialmente la parte de España: seguro médico y llegada."
+      ]
+    }
+  },
+  "corporateArtworkSha256": "f8b3980041752cce90a435f6423b8708cf9ea37e3eb9683dc1430ef3cf4acdda"
+}
