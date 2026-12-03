@@ -1,0 +1,86 @@
+{
+  "checked": "2026-12-03",
+  "method": "public GET, no submissions",
+  "links": [
+    {
+      "url": "https://albalicentros.com/",
+      "status": 200,
+      "finalUrl": "https://albalicentros.com/"
+    },
+    {
+      "url": "https://albalicentros.com/contacto/",
+      "status": 200,
+      "finalUrl": "https://albalicentros.com/contacto/"
+    },
+    {
+      "url": "https://albalicentros.com/cursos/master-electricidad/",
+      "status": 200,
+      "finalUrl": "https://albalicentros.com/master-profesional/electricidad/"
+    },
+    {
+      "url": "https://help.pexels.com/hc/en-us/articles/360042295214-Can-I-use-the-photos-and-videos-for-a-commercial-project",
+      "status": "unverified",
+      "reason": "HTTP Error 403: Forbidden",
+      "alternateEvidence": "Read through public web search/open during research on 2026-12-03; direct automated GET was refused, not a confirmed broken URL."
+    },
+    {
+      "url": "https://images.pexels.com/photos/7203788/pexels-photo-7203788.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "status": 200,
+      "finalUrl": "https://images.pexels.com/photos/7203788/pexels-photo-7203788.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "url": "https://inclusion.gob.es/web/migraciones/w/estancia-por-estudios",
+      "status": "unverified",
+      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1085)>",
+      "alternateEvidence": "Read through public web search/open during research on 2026-12-03; direct automated GET was refused, not a confirmed broken URL."
+    },
+    {
+      "url": "https://korsacademy.com/contacto/",
+      "status": 200,
+      "finalUrl": "https://korsacademy.com/contacto/"
+    },
+    {
+      "url": "https://korsacademy.com/landing/",
+      "status": 200,
+      "finalUrl": "https://korsacademy.com/landing/"
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/opiniones",
+      "status": 200,
+      "finalUrl": "https://valentinproteccionintegral.com/opiniones"
+    },
+    {
+      "url": "https://www.boe.es/eli/es/rd/2024/11/19/1155/con",
+      "status": 200,
+      "finalUrl": "https://www.boe.es/eli/es/rd/2024/11/19/1155/con"
+    },
+    {
+      "url": "https://www.pexels.com/license/",
+      "status": "unverified",
+      "reason": "HTTP Error 403: Forbidden",
+      "alternateEvidence": "Read through public web search/open during research on 2026-12-03; direct automated GET was refused, not a confirmed broken URL."
+    },
+    {
+      "url": "https://www.pexels.com/photo/a-man-is-working-on-an-electrical-panel-27928762/",
+      "status": "unverified",
+      "reason": "HTTP Error 403: Forbidden",
+      "alternateEvidence": "Read through public web search/open during research on 2026-12-03; direct automated GET was refused, not a confirmed broken URL."
+    },
+    {
+      "url": "https://www.pexels.com/photo/pile-of-cardboard-boxes-scattered-on-floor-during-relocation-7203788/",
+      "status": "unverified",
+      "reason": "HTTP Error 403: Forbidden",
+      "alternateEvidence": "Read through public web search/open during research on 2026-12-03; direct automated GET was refused, not a confirmed broken URL."
+    },
+    {
+      "url": "https://www.todofp.es/como-cuando-y-donde-estudiar/donde-estudiar/como-buscar-tu-centro.html",
+      "status": 200,
+      "finalUrl": "https://www.todofp.es/como-cuando-y-donde-estudiar/donde-estudiar/como-buscar-tu-centro.html"
+    },
+    {
+      "url": "https://www.todofp.es/comunes/faq.html",
+      "status": 200,
+      "finalUrl": "https://www.todofp.es/comunes/faq.html"
+    }
+  ]
+}

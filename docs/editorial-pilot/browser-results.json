@@ -1,0 +1,150 @@
+{
+  "browser": "153.0.8010.12",
+  "combinations": 120,
+  "pages": [
+    {
+      "device": "desktop",
+      "path": "/blog/experiencias-clientes-internacionales-espana",
+      "languageSwitch": true
+    },
+    {
+      "device": "desktop",
+      "path": "/en/blog/international-client-stories-spain",
+      "languageSwitch": true
+    },
+    {
+      "device": "desktop",
+      "path": "/blog/que-estudiar-en-espana-extranjeros",
+      "languageSwitch": true
+    },
+    {
+      "device": "desktop",
+      "path": "/en/blog/what-to-study-in-spain-international-students",
+      "languageSwitch": true
+    },
+    {
+      "device": "tablet",
+      "path": "/blog/experiencias-clientes-internacionales-espana",
+      "languageSwitch": true
+    },
+    {
+      "device": "tablet",
+      "path": "/en/blog/international-client-stories-spain",
+      "languageSwitch": true
+    },
+    {
+      "device": "tablet",
+      "path": "/blog/que-estudiar-en-espana-extranjeros",
+      "languageSwitch": true
+    },
+    {
+      "device": "tablet",
+      "path": "/en/blog/what-to-study-in-spain-international-students",
+      "languageSwitch": true
+    },
+    {
+      "device": "mobile",
+      "path": "/blog/experiencias-clientes-internacionales-espana",
+      "languageSwitch": true
+    },
+    {
+      "device": "mobile",
+      "path": "/en/blog/international-client-stories-spain",
+      "languageSwitch": true
+    },
+    {
+      "device": "mobile",
+      "path": "/blog/que-estudiar-en-espana-extranjeros",
+      "languageSwitch": true
+    },
+    {
+      "device": "mobile",
+      "path": "/en/blog/what-to-study-in-spain-international-students",
+      "languageSwitch": true
+    }
+  ],
+  "errors": [],
+  "localFailures": [],
+  "downloads": [
+    {
+      "article": "stories",
+      "locale": "es",
+      "bytes": 129800,
+      "pages": 1
+    },
+    {
+      "article": "stories",
+      "locale": "en",
+      "bytes": 132592,
+      "pages": 1
+    },
+    {
+      "article": "study",
+      "locale": "es",
+      "bytes": 135416,
+      "pages": 1
+    },
+    {
+      "article": "study",
+      "locale": "en",
+      "bytes": 132724,
+      "pages": 1
+    }
+  ],
+  "analytics": [
+    {
+      "event": "editorial_tool_start",
+      "article_id": "stories",
+      "language": "es"
+    },
+    {
+      "event": "editorial_tool_complete",
+      "article_id": "stories",
+      "language": "es"
+    },
+    {
+      "event": "editorial_tool_start",
+      "article_id": "stories",
+      "language": "en"
+    },
+    {
+      "event": "editorial_tool_complete",
+      "article_id": "stories",
+      "language": "en"
+    },
+    {
+      "event": "editorial_tool_start",
+      "article_id": "study",
+      "language": "es"
+    },
+    {
+      "event": "editorial_tool_complete",
+      "article_id": "study",
+      "language": "es"
+    },
+    {
+      "event": "editorial_tool_start",
+      "article_id": "study",
+      "language": "en"
+    },
+    {
+      "event": "editorial_tool_complete",
+      "article_id": "study",
+      "language": "en"
+    }
+  ],
+  "writes": [],
+  "externalBlocked": [],
+  "noJs": [
+    "/blog/experiencias-clientes-internacionales-espana",
+    "/en/blog/international-client-stories-spain",
+    "/blog/que-estudiar-en-espana-extranjeros",
+    "/en/blog/what-to-study-in-spain-international-students"
+  ],
+  "keyboard": [
+    "/blog/experiencias-clientes-internacionales-espana",
+    "/en/blog/international-client-stories-spain",
+    "/blog/que-estudiar-en-espana-extranjeros",
+    "/en/blog/what-to-study-in-spain-international-students"
+  ]
+}

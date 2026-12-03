@@ -57,8 +57,14 @@ jobs:
       - name: Blueprint referral contracts
         run: npm run test:blueprint
 
+      - name: Editorial pilot logic (120 combinations)
+        run: npm run test:editorial-pilot
+
       - name: Build
         run: npm run build
+
+      - name: Editorial pilot preview safety and resources
+        run: npm run test:editorial-pilot:rendered
 
       - name: Corporate social metadata and brand regression
         run: npm run test:social:rendered

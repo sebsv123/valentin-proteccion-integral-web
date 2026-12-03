@@ -1,0 +1,409 @@
+import 'server-only';
+import type { Metadata } from 'next';
+import Image from 'next/image';
+import { notFound } from 'next/navigation';
+import { Header } from '@/components/header';
+import { Footer } from '@/components/footer';
+import {
+  BlueprintReferralProvider,
+  ReferralLink as Link,
+} from '@/components/extranjeros/blueprint-referral';
+import {
+  getBlueprintPartner,
+  withBlueprintReferral,
+} from '@/lib/blueprint-referral';
+import { PilotTrackedLink } from '@/components/editorial-pilot/tracked-link';
+import { PracticalTool } from '@/components/editorial-pilot/practical-tool';
+import { PilotChecklist } from '@/components/editorial-pilot/checklist';
+import { EvidenceTable } from '@/components/editorial-pilot/editorial-blocks';
+import { educationPartners } from './partners';
+import { getPilotArticle, pilotSources } from './content';
+import {
+  pilotPath,
+  pilotAsset,
+  pilotReviewed,
+  type PilotId,
+  type PilotLocale,
+} from './registry';
+import { pilotPreviewEnabled } from './preview';
+import styles from '@/components/editorial-pilot/pilot.module.css';
+const domain = 'https://valentinproteccionintegral.com';
+export type PilotRouteProps = {
+  params: Promise<{ locale?: string }>;
+  searchParams: Promise<{ partner?: string | string[] }>;
+};
+function guard() {
+  if (!pilotPreviewEnabled()) notFound();
+}
+export function pilotMetadata(id: PilotId, locale: PilotLocale): Metadata {
+  guard();
+  const p = getPilotArticle(id, locale),
+    url = domain + pilotPath(id, locale);
+  return {
+    title: p.metaTitle,
+    description: p.metaDescription,
+    robots: { index: false, follow: false },
+    alternates: {
+      canonical: url,
+      languages: {
+        es: domain + pilotPath(id, 'es'),
+        en: domain + pilotPath(id, 'en'),
+        'x-default': domain + pilotPath(id, 'es'),
+      },
+    },
+    openGraph: {
+      title: p.metaTitle,
+      description: p.metaDescription,
+      type: 'article',
+      url,
+      locale: locale === 'en' ? 'en_GB' : 'es_ES',
+      modifiedTime: pilotReviewed,
+      images: [
+        {
+          url: domain + pilotAsset(`${id}-${locale}-social.jpg`),
+          width: 1200,
+          height: 630,
+          alt: p.imageAlt,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: p.metaTitle,
+      description: p.metaDescription,
+      images: [domain + pilotAsset(`${id}-${locale}-social.jpg`)],
+    },
+  };
+}
+export async function renderPilot(
+  id: PilotId,
+  locale: PilotLocale,
+  props: PilotRouteProps,
+) {
+  guard();
+  if (locale === 'en' && (await props.params).locale !== 'en') notFound();
+  const partner = getBlueprintPartner((await props.searchParams).partner),
+    p = getPilotArticle(id, locale),
+    en = locale === 'en';
+  const sources = pilotSources.filter((source) =>
+    p.sections.some((section) => section.sources.includes(source.id)),
+  );
+  const date = en ? '3 December 2026' : '3 de diciembre de 2026';
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: p.title,
+    description: p.metaDescription,
+    inLanguage: locale,
+    creativeWorkStatus: 'Draft',
+    dateModified: pilotReviewed,
+    mainEntityOfPage: domain + pilotPath(id, locale),
+    image: domain + pilotAsset(`${id}-${locale}-social.jpg`),
+    author: { '@type': 'Organization', name: 'Valentín Protección Integral' },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Valentín Protección Integral',
+      logo: {
+        '@type': 'ImageObject',
+        url: domain + '/brand/vpi/logo-horizontal.png',
+      },
+    },
+    citation: sources.map((source) => source.url),
+  };
+  return (
+    <BlueprintReferralProvider partner={partner}>
+      <Header />
+      <main>
+        <article className={`${styles.article} ${styles[id]}`}>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify(schema).replace(/</g, '\\u003c'),
+            }}
+          />
+          <aside
+            className={styles.notice}
+            aria-label={
+              en ? 'Editorial review status' : 'Estado de revisión editorial'
+            }
+          >
+            {p.note}
+          </aside>
+          <header className={styles.hero}>
+            <div className={styles.topline}>
+              <Link href={en ? '/en/blog' : '/blog'}>
+                ← {en ? 'VPI journal' : 'Revista VPI'}
+              </Link>
+              <a
+                href={withBlueprintReferral(
+                  pilotPath(id, en ? 'es' : 'en'),
+                  partner,
+                )}
+                hrefLang={en ? 'es' : 'en'}
+              >
+                {en ? 'Leer en español' : 'Read in English'} →
+              </a>
+            </div>
+            <div className={styles.heroGrid}>
+              <div>
+                <p className={styles.eyebrow}>{p.category}</p>
+                <h1>{p.title}</h1>
+                <p className={styles.subtitle}>{p.subtitle}</p>
+                <div className={styles.byline}>
+                  <span>{en ? 'VPI editorial team' : 'Redacción VPI'}</span>
+                  <span>
+                    {en ? 'Sources reviewed' : 'Fuentes revisadas'}{' '}
+                    <time dateTime={pilotReviewed}>{date}</time>
+                  </span>
+                  <span>
+                    {en
+                      ? 'Draft · professional review pending'
+                      : 'Borrador · revisión profesional pendiente'}
+                  </span>
+                </div>
+              </div>
+              <figure>
+                <Image
+                  unoptimized
+                  src={pilotAsset(`${id}-hero.webp`)}
+                  width={1600}
+                  height={1067}
+                  priority
+                  sizes="(max-width:760px) 100vw, 48vw"
+                  alt={p.imageAlt}
+                  className={styles.heroImage}
+                />
+                <figcaption>{p.imageCredit}</figcaption>
+              </figure>
+            </div>
+          </header>
+          <div className={styles.overview}>
+            <span className={styles.eyebrow}>
+              {en ? 'The useful starting point' : 'Por dónde empezar'}
+            </span>
+            <p>{p.quick}</p>
+          </div>
+          <div className={styles.reading}>
+            <aside className={styles.sidebar}>
+              <nav aria-label={en ? 'On this page' : 'En este artículo'}>
+                <p className={styles.eyebrow}>
+                  {en ? 'In this guide' : 'En esta guía'}
+                </p>
+                <ol>
+                  {p.sections.map((section) => (
+                    <li key={section.id}>
+                      <a href={`#${section.id}`}>{section.title}</a>
+                    </li>
+                  ))}
+                  <li>
+                    <a href="#orientador">
+                      {en ? 'Your planning tool' : 'Tu orientador'}
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#checklist">
+                      {en ? 'Free checklist' : 'Checklist gratuita'}
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#sources">
+                      {en ? 'Sources and review' : 'Fuentes y revisión'}
+                    </a>
+                  </li>
+                </ol>
+              </nav>
+            </aside>
+            <div className={styles.body}>
+              {p.sections.map((section, index) => (
+                <section
+                  className={styles.section}
+                  id={section.id}
+                  key={section.id}
+                >
+                  <p className={styles.eyebrow}>0{index + 1}</p>
+                  <h2>{section.title}</h2>
+                  {section.paragraphs.map((text) => (
+                    <p key={text}>{text}</p>
+                  ))}
+                  {section.sources.length > 0 && (
+                    <p className={styles.sourceRefs}>
+                      {en ? 'Evidence' : 'Fuentes'}:{' '}
+                      {section.sources.map((key, i) => (
+                        <span key={key}>
+                          {i > 0 ? ' · ' : ''}
+                          <a href={`#source-${key}`}>
+                            {pilotSources.find((s) => s.id === key)?.[locale]}
+                          </a>
+                        </span>
+                      ))}
+                    </p>
+                  )}
+                  {id === 'study' &&
+                    index === 0 &&
+                    p.tableRows &&
+                    p.tableHeaders &&
+                    p.tableTitle && (
+                      <EvidenceTable
+                        title={p.tableTitle}
+                        headers={p.tableHeaders}
+                        rows={p.tableRows}
+                      />
+                    )}
+                  {id === 'study' && section.id === 'centros' && (
+                    <div className={styles.partnerGrid}>
+                      {educationPartners.map((centre) => (
+                        <section className={styles.partner} key={centre.id}>
+                          <p className={styles.eyebrow}>
+                            {en ? 'VPI collaborator' : 'Colaborador de VPI'}
+                          </p>
+                          <h3>{centre.name}</h3>
+                          <p>{centre.location[locale]}</p>
+                          <p>{centre.description[locale]}</p>
+                          <PilotTrackedLink
+                            id={id}
+                            locale={locale}
+                            event={`partner_${centre.id}`}
+                            href={centre.url}
+                            sponsored
+                          >
+                            {en
+                              ? 'Visit the official website'
+                              : 'Visitar la web oficial'}{' '}
+                            →
+                          </PilotTrackedLink>
+                          <p className={styles.small}>
+                            {en
+                              ? 'You choose whether to contact the centre. VPI does not send your data automatically.'
+                              : 'Tú decides si contactas con el centro. VPI no envía tus datos automáticamente.'}
+                          </p>
+                        </section>
+                      ))}
+                    </div>
+                  )}
+                </section>
+              ))}
+              <PracticalTool id={id} locale={locale} />
+              <PilotChecklist
+                id={id}
+                locale={locale}
+                title={p.checklistTitle}
+                items={p.checklist}
+                download={pilotAsset(`${id}-${locale}.pdf`)}
+              />
+              <section className={styles.faq}>
+                <h2>
+                  {en
+                    ? 'Questions before your next step'
+                    : 'Antes de dar el siguiente paso'}
+                </h2>
+                {p.faq.map((item) => (
+                  <details key={item.q}>
+                    <summary>{item.q}</summary>
+                    <p>{item.a}</p>
+                  </details>
+                ))}
+              </section>
+              <section className={styles.closing}>
+                <h2>{p.closingTitle}</h2>
+                <p>{p.closing}</p>
+                <PilotTrackedLink
+                  id={id}
+                  locale={locale}
+                  event="contact_insurance"
+                  className={styles.primary}
+                  href={en ? '/en/foreigners' : '/extranjeros'}
+                >
+                  {en
+                    ? 'Prepare an insurance enquiry'
+                    : 'Preparar mi consulta de seguro'}{' '}
+                  →
+                </PilotTrackedLink>
+                {id === 'stories' && (
+                  <p>
+                    <Link href={en ? '/en/reviews' : '/opiniones'}>
+                      {en
+                        ? 'Read the original reviews'
+                        : 'Consultar las opiniones originales'}{' '}
+                      →
+                    </Link>
+                  </p>
+                )}
+              </section>
+              <section id="sources" className={styles.sources}>
+                <h2>{en ? 'Sources and review' : 'Fuentes y revisión'}</h2>
+                <p>
+                  {en ? 'Sources checked on' : 'Fuentes consultadas el'} {date}.{' '}
+                  {en
+                    ? 'Provider catalogues may change. Check the current programme and official instructions before acting.'
+                    : 'Los catálogos pueden cambiar. Confirma la ficha actual del programa y las instrucciones oficiales antes de actuar.'}
+                </p>
+                <ul>
+                  {sources.map((source) => (
+                    <li key={source.id} id={`source-${source.id}`}>
+                      <a
+                        href={source.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {source[locale]}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+              <nav
+                className={styles.related}
+                aria-label={en ? 'Related reading' : 'Lecturas relacionadas'}
+              >
+                <h3>
+                  {en ? 'Keep preparing' : 'Sigue preparando tu decisión'}
+                </h3>
+                <Link
+                  href={pilotPath(id === 'study' ? 'stories' : 'study', locale)}
+                >
+                  {
+                    getPilotArticle(
+                      id === 'study' ? 'stories' : 'study',
+                      locale,
+                    ).title
+                  }{' '}
+                  →
+                </Link>
+                <Link
+                  href={
+                    en
+                      ? '/en/visa-health-insurance/student-visa'
+                      : '/visados/seguro-medico/estudios'
+                  }
+                >
+                  {en
+                    ? 'Health insurance requirements for study applications'
+                    : 'Requisitos del seguro para estudios'}{' '}
+                  →
+                </Link>
+                <Link
+                  href={
+                    en
+                      ? '/en/visa-health-insurance/non-lucrative-residence'
+                      : '/visados/seguro-medico/residencia-no-lucrativa'
+                  }
+                >
+                  {en
+                    ? 'Health insurance for non-lucrative residence'
+                    : 'Seguro para residencia no lucrativa'}{' '}
+                  →
+                </Link>
+                {en && (
+                  <Link href="/en/blog/moving-usa-spain-documents-insurance">
+                    Moving from the USA: organising the document sequence →
+                  </Link>
+                )}
+              </nav>
+            </div>
+          </div>
+        </article>
+      </main>
+      <Footer />
+    </BlueprintReferralProvider>
+  );
+}
