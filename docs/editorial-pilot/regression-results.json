@@ -2,7 +2,7 @@
   {
     "command": "npm run typecheck",
     "exitCode": 0,
-    "seconds": 2.7
+    "seconds": 1.2
   },
   {
     "command": "npm run lint",
@@ -22,7 +22,7 @@
   {
     "command": "npm run test:lcp-delivery",
     "exitCode": 0,
-    "seconds": 0.5
+    "seconds": 0.3
   },
   {
     "command": "npm run test:related:contract",
@@ -37,22 +37,22 @@
   {
     "command": "npm run test:hardening",
     "exitCode": 0,
-    "seconds": 0.3
+    "seconds": 0.2
   },
   {
     "command": "npm run test:leads",
     "exitCode": 0,
-    "seconds": 0.4
+    "seconds": 0.3
   },
   {
     "command": "npm run test:leadform",
     "exitCode": 0,
-    "seconds": 0.5
+    "seconds": 0.4
   },
   {
     "command": "npm run test:security-images",
     "exitCode": 0,
-    "seconds": 0.3
+    "seconds": 0.2
   },
   {
     "command": "npm run test:blueprint",
@@ -62,17 +62,17 @@
   {
     "command": "npm run test:editorial-pilot",
     "exitCode": 0,
-    "seconds": 0.3
+    "seconds": 0.2
   },
   {
     "command": "npm run test:editorial-pilot:rendered",
     "exitCode": 0,
-    "seconds": 7.0
+    "seconds": 6.6
   },
   {
     "command": "npm run test:social:rendered",
     "exitCode": 0,
-    "seconds": 1.3
+    "seconds": 1.4
   },
   {
     "command": "npm run test:related:rendered",
@@ -82,16 +82,16 @@
   {
     "command": "npm run test:en-foreigners:rendered",
     "exitCode": 0,
-    "seconds": 0.8
+    "seconds": 0.6
   },
   {
     "command": "npm run test:blueprint:rendered",
     "exitCode": 0,
-    "seconds": 2.9
+    "seconds": 2.1
   },
   {
     "command": "npm run test:blueprint:editorial",
     "exitCode": 0,
-    "seconds": 2.5
+    "seconds": 3.0
   }
 ]

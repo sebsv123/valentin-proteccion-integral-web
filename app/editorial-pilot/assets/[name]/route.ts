@@ -1,23 +1,18 @@
+import {
+  releaseAssetNames,
+  isReleasedAsset,
+} from '@/lib/editorial-pilot/release';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pilotPreviewEnabled } from '@/lib/editorial-pilot/preview';
 export const dynamic = 'force-dynamic';
-const allowed = new Set([
-  'insurance-hero.webp',
-  'study-hero.webp',
-  ...['insurance', 'study'].flatMap((id) =>
-    ['es', 'en'].flatMap((locale) => [
-      `${id}-${locale}-social.jpg`,
-      `${id}-${locale}.pdf`,
-    ]),
-  ),
-]);
+const allowed = new Set(releaseAssetNames);
 export async function GET(
   _request: Request,
   { params }: { params: Promise<{ name: string }> },
 ) {
   const { name } = await params;
-  if (!pilotPreviewEnabled() || !allowed.has(name))
+  if ((!pilotPreviewEnabled() && !isReleasedAsset(name)) || !allowed.has(name))
     return new Response(null, {
       status: 404,
       headers: { 'X-Robots-Tag': 'noindex, nofollow' },
@@ -33,8 +28,10 @@ export async function GET(
           ? 'image/webp'
           : 'image/jpeg',
       'Content-Disposition': `inline; filename="${name}"`,
-      'Cache-Control': 'private, no-store',
-      'X-Robots-Tag': 'noindex, nofollow',
+      'Cache-Control': 'no-store',
+      ...(!isReleasedAsset(name) || name.endsWith('.pdf')
+        ? { 'X-Robots-Tag': 'noindex, nofollow' }
+        : {}),
       'X-Content-Type-Options': 'nosniff',
     },
   });

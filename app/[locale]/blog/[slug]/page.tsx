@@ -17,7 +17,7 @@ import ArticleSchema from '@/components/ArticleSchema';
 
 export const dynamic = 'force-dynamic';
 
-export function generateStaticParams() { return getPublishedEnglishPosts().map((post) => ({ slug: post.slug.en })); }
+export function generateStaticParams() { return getPublishedEnglishPosts().filter(post=>post.renderer!=='practical').map((post) => ({ slug: post.slug.en })); }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string; locale: string }> }): Promise<Metadata> {
   const { slug, locale } = await params;

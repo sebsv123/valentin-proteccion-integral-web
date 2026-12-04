@@ -69,25 +69,25 @@
     {
       "article": "insurance",
       "locale": "es",
-      "bytes": 161655,
+      "bytes": 161320,
       "pages": 2
     },
     {
       "article": "insurance",
       "locale": "en",
-      "bytes": 153127,
+      "bytes": 152783,
       "pages": 2
     },
     {
       "article": "study",
       "locale": "es",
-      "bytes": 183232,
+      "bytes": 182896,
       "pages": 2
     },
     {
       "article": "study",
       "locale": "en",
-      "bytes": 174832,
+      "bytes": 174489,
       "pages": 2
     }
   ],

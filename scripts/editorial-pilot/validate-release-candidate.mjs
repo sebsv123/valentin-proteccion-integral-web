@@ -1,0 +1,368 @@
+/** Test an isolated production candidate and rollback. Never modifies this branch's manifest. */
+import {
+  mkdtempSync,
+  mkdirSync,
+  cpSync,
+  readFileSync,
+  writeFileSync,
+  existsSync,
+  statSync,
+  readdirSync,
+  rmSync,
+} from 'node:fs';
+import { execFileSync, spawn } from 'node:child_process';
+import { tmpdir } from 'node:os';
+import { join, dirname, resolve } from 'node:path';
+import { once } from 'node:events';
+import { createServer } from 'node:net';
+import { setTimeout as delay } from 'node:timers/promises';
+import assert from 'node:assert/strict';
+import sharp from 'sharp';
+const root = process.cwd(),
+  original = readFileSync('lib/editorial-pilot/release.json', 'utf8');
+assert(['review', 'published'].includes(JSON.parse(original).status));
+const dir = mkdtempSync(join(tmpdir(), 'vpi-release-candidate-'));
+let server;
+const report = {
+  candidateBuild: false,
+  pages: 0,
+  assets: 0,
+  catalogues: 0,
+  contextualLinks: 0,
+  negativeRoutes: 0,
+  rollbackBuild: false,
+  rollbackChecks: 0,
+  branchManifestUnchanged: false,
+};
+const routes = [
+  '/blog/seguro-medico-antes-de-mudarse-a-espana',
+  '/en/blog/health-insurance-before-moving-to-spain',
+  '/blog/que-estudiar-en-espana-extranjeros',
+  '/en/blog/what-to-study-in-spain-international-students',
+];
+const env = {
+  ...process.env,
+  VPI_EDITORIAL_PILOT_PREVIEW: '1',
+  LEAD_DELIVERY_CONTEXT: 'test',
+  VERCEL: '1',
+  VERCEL_ENV: 'production',
+  PEXELS_API_KEY: '',
+};
+function build(label) {
+  try {
+    execFileSync(
+      process.execPath,
+      ['node_modules/next/dist/bin/next', 'build'],
+      { cwd: dir, env, stdio: 'pipe', maxBuffer: 30_000_000 },
+    );
+  } catch (e) {
+    throw Error(label + ' build failed\n' + e.stdout + '\n' + e.stderr);
+  }
+  console.log(label + ' build PASS');
+}
+async function start() {
+  const reservation = createServer();
+  reservation.listen(0, '127.0.0.1');
+  await once(reservation, 'listening');
+  const port = reservation.address().port;
+  await new Promise((r) => reservation.close(r));
+  const child = spawn(
+    process.execPath,
+    [
+      'node_modules/next/dist/bin/next',
+      'start',
+      '--hostname',
+      '127.0.0.1',
+      '--port',
+      String(port),
+    ],
+    { cwd: dir, env, stdio: ['ignore', 'pipe', 'pipe'] },
+  );
+  let log = '';
+  for (const s of [child.stdout, child.stderr])
+    s.on('data', (d) => (log = (log + d).slice(-6000)));
+  const base = `http://127.0.0.1:${port}`;
+  for (let i = 0; ; i++) {
+    try {
+      await fetch(base + '/robots.txt');
+      break;
+    } catch {
+      assert(i < 100, log);
+      await delay(200);
+    }
+  }
+  return {
+    base,
+    async close() {
+      if (child.exitCode === null) {
+        const p = once(child, 'close');
+        child.kill('SIGTERM');
+        await p;
+      }
+    },
+  };
+}
+function metas(html, name) {
+  return [...html.matchAll(/<meta\b[^>]+>/g)].flatMap(([tag]) => {
+    const a = Object.fromEntries(
+      [...tag.matchAll(/([\w:]+)="([^"]*)"/g)].map((m) => [
+        m[1],
+        m[2].replaceAll('&amp;', '&'),
+      ]),
+    );
+    return (a.name ?? a.property) === name ? [a.content] : [];
+  });
+}
+try {
+  const paths = execFileSync(
+    'git',
+    ['ls-files', '-z', '--cached', '--others', '--exclude-standard'],
+    { encoding: 'utf8' },
+  )
+    .split('\0')
+    .filter(Boolean);
+  for (const path of new Set(paths)) {
+    if (
+      !existsSync(path) ||
+      path.startsWith('.env') ||
+      path.startsWith('.vercel/')
+    )
+      continue;
+    const dest = join(dir, path);
+    mkdirSync(dirname(dest), { recursive: true });
+    cpSync(path, dest);
+  }
+  // Turbopack requires packages inside its isolated root. Hardlink read-only dependencies.
+  try {
+    if (statSync(resolve('node_modules')).dev !== statSync(dir).dev)
+      throw new Error('Different filesystems; use a private copy');
+    execFileSync(
+      'cp',
+      ['-al', resolve('node_modules'), join(dir, 'node_modules')],
+      { stdio: 'pipe' },
+    );
+  } catch {
+    rmSync(join(dir, 'node_modules'), { recursive: true, force: true });
+    cpSync(resolve('node_modules'), join(dir, 'node_modules'), {
+      recursive: true,
+    });
+  }
+  const stamp =
+    JSON.parse(original).publishedAt ??
+    new Date(Date.now() - 1000).toISOString();
+  execFileSync(
+    process.execPath,
+    ['scripts/editorial-pilot/prepare-publication.mjs', '--publish-at', stamp],
+    { cwd: dir, env, stdio: 'pipe' },
+  );
+  const articleFile = join(dir, 'lib/editorial-pilot/articles.json');
+  const draft = JSON.parse(readFileSync(articleFile, 'utf8'));
+  const canary = 'VPI_UNAPPROVED_FUTURE_DRAFT_CANARY_2026';
+  draft.articles.future = {
+    es: { title: canary, body: canary },
+    en: { title: canary, body: canary },
+  };
+  writeFileSync(articleFile, JSON.stringify(draft));
+  writeFileSync(
+    join(dir, 'content/editorial-pilot/assets/future-es.pdf'),
+    canary,
+  );
+  build('candidate');
+  function scan(path) {
+    for (const entry of readdirSync(path, { withFileTypes: true })) {
+      const file = join(path, entry.name);
+      if (entry.isDirectory()) scan(file);
+      else if (entry.name.endsWith('.js'))
+        assert(
+          !readFileSync(file, 'utf8').includes(canary),
+          'Unapproved draft leaked into client JavaScript',
+        );
+    }
+  }
+  scan(join(dir, '.next/static'));
+  report.futureDraftAbsentFromClientBundles = true;
+  report.candidateBuild = true;
+  server = await start();
+  for (const path of routes)
+    for (const ua of ['VPI-browser-QA', 'WhatsApp/2.24.0']) {
+      const r = await fetch(server.base + path + '?partner=blueprint', {
+        headers: { 'user-agent': ua },
+      });
+      assert.equal(r.status, 200, path);
+      const html = await r.text();
+      const markup = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '');
+      const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1];
+      assert(head);
+      assert(
+        metas(head, 'robots').some(
+          (v) => v.includes('index') && !v.includes('noindex'),
+        ),
+      );
+      assert(
+        !markup.includes('professional review pending') &&
+          !markup.includes('revisión profesional pendiente'),
+      );
+      assert(!html.includes('/og-image.png'));
+      const schema = [
+        ...html.matchAll(
+          /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,
+        ),
+      ]
+        .map((m) => JSON.parse(m[1]))
+        .find((s) => s['@type'] === 'Article');
+      assert(schema);
+      assert.equal(schema.creativeWorkStatus, 'Published');
+      assert.equal(schema.datePublished, stamp);
+      assert.equal(schema.author['@type'], 'Organization');
+      assert.equal(schema.author.name, 'Valentín Protección Integral');
+      assert(!schema.reviewedBy);
+      const canonical = 'https://valentinproteccionintegral.com' + path;
+      assert(markup.includes(`rel="canonical" href="${canonical}"`));
+      for (const l of ['es', 'en']) assert(markup.includes(`hrefLang="${l}"`));
+      const images = metas(head, 'og:image');
+      assert.equal(images.length, 1);
+      assert.deepEqual(metas(head, 'twitter:image'), images);
+      assert(images[0].startsWith('https://'));
+      assert.deepEqual(metas(head, 'og:image:width'), ['1200']);
+      assert.deepEqual(metas(head, 'og:image:height'), ['630']);
+      assert(markup.includes('partner=blueprint'));
+      report.pages++;
+    }
+  for (const id of ['insurance', 'study'])
+    for (const name of [
+      `${id}-hero.webp`,
+      ...['es', 'en'].flatMap((l) => [
+        `${id}-${l}-social.jpg`,
+        `${id}-${l}.pdf`,
+      ]),
+    ]) {
+      const r = await fetch(server.base + '/editorial-pilot/assets/' + name);
+      assert.equal(r.status, 200, name);
+      const bytes = Buffer.from(await r.arrayBuffer());
+      if (name.endsWith('.pdf'))
+        assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
+      else {
+        const size = await sharp(bytes).metadata();
+        if (name.endsWith('.jpg')) {
+          assert.equal(size.width, 1200);
+          assert.equal(size.height, 630);
+        }
+      }
+      report.assets++;
+    }
+  const sitemap = await (await fetch(server.base + '/sitemap.xml')).text();
+  for (const path of routes)
+    assert.equal(
+      sitemap.split('https://valentinproteccionintegral.com' + path + '</loc>')
+        .length - 1,
+      1,
+      path,
+    );
+  for (const locale of ['es', 'en']) {
+    const listing = await (
+      await fetch(server.base + (locale === 'es' ? '/blog' : '/en/blog'))
+    ).text();
+    for (const path of routes.filter((p) =>
+      locale === 'en' ? p.startsWith('/en/') : !p.startsWith('/en/'),
+    ))
+      assert(listing.includes(path));
+    assert(
+      !listing.includes(
+        '"@type":"Person","name":"Valentín Protección Integral"',
+      ),
+    );
+    const blogSchema = [
+      ...listing.matchAll(
+        /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,
+      ),
+    ]
+      .map((m) => JSON.parse(m[1]))
+      .find((s) => s['@type'] === 'Blog');
+    assert(blogSchema);
+    for (const path of routes.filter((p) =>
+      locale === 'en' ? p.startsWith('/en/') : !p.startsWith('/en/'),
+    )) {
+      const post = blogSchema.blogPost.find(
+        (p) => p.url === 'https://valentinproteccionintegral.com' + path,
+      );
+      assert(post);
+      assert.equal(post.author['@type'], 'Organization');
+      assert.equal(post.author.name, 'Valentín Protección Integral');
+      assert.equal(post.datePublished, stamp);
+    }
+    report.catalogues++;
+  }
+  for (const [path, locale] of [
+    ['/blog/guia-seguro-salud-espana-2026', 'es'],
+    ['/en/blog/health-insurance-guide-spain-2026', 'en'],
+    ['/en/blog/moving-usa-spain-documents-insurance?partner=blueprint', 'en'],
+  ]) {
+    const r = await fetch(server.base + path);
+    assert.equal(r.status, 200);
+    const html = await r.text();
+    assert(html.includes(routes[locale === 'es' ? 0 : 1]));
+    if (path.includes('partner='))
+      assert(html.includes(routes[1] + '?partner=blueprint'));
+    report.contextualLinks++;
+  }
+  for (const path of [
+    '/blog/experiencias-clientes-internacionales-espana',
+    '/en/blog/international-client-stories-spain',
+    '/blog/future-editorial-draft',
+    '/en/blog/future-editorial-draft',
+    '/editorial-pilot/assets/future-es.pdf',
+    '/editorial-pilot/assets/study-private.pdf',
+  ]) {
+    assert.equal((await fetch(server.base + path)).status, 404, path);
+    report.negativeRoutes++;
+  }
+  await server.close();
+  server = null;
+  // A rebuilt rollback also clears statically generated listing/sitemap discoveries.
+  execFileSync(
+    process.execPath,
+    ['scripts/editorial-pilot/prepare-publication.mjs', '--review'],
+    { cwd: dir, env, stdio: 'pipe' },
+  );
+  build('rollback');
+  report.rollbackBuild = true;
+  server = await start();
+  for (const path of [
+    ...routes,
+    '/editorial-pilot/assets/insurance-es.pdf',
+    '/editorial-pilot/assets/study-en-social.jpg',
+  ]) {
+    assert.equal((await fetch(server.base + path)).status, 404, path);
+    report.rollbackChecks++;
+  }
+  for (const path of [
+    '/sitemap.xml',
+    '/blog',
+    '/en/blog',
+    '/en/blog/moving-usa-spain-documents-insurance',
+  ]) {
+    const html = await (await fetch(server.base + path)).text();
+    for (const route of routes)
+      assert(!html.includes(route), `${path} rollback discovery`);
+    report.rollbackChecks++;
+  }
+  report.branchManifestUnchanged =
+    readFileSync(join(root, 'lib/editorial-pilot/release.json'), 'utf8') ===
+    original;
+  assert(report.branchManifestUnchanged);
+  writeFileSync(
+    join(root, 'docs/editorial-pilot/release-candidate-results.json'),
+    JSON.stringify(report, null, 2) + '\n',
+  );
+  console.log(
+    'PASS isolated production candidate and rebuilt rollback',
+    JSON.stringify(report),
+  );
+} finally {
+  await server?.close();
+  assert.equal(
+    readFileSync(join(root, 'lib/editorial-pilot/release.json'), 'utf8'),
+    original,
+  );
+  rmSync(dir, { recursive: true, force: true });
+}

@@ -64,8 +64,8 @@ export function ProgrammeList({
           </dl>
           <p className={styles.small}>
             {en
-              ? 'Specification checked 3 December 2026 · 2027 intake not confirmed.'
-              : 'Ficha comprobada el 3 de diciembre de 2026 · convocatoria de 2027 no confirmada.'}
+              ? 'Specification checked 4 December 2026 · 2027 intake not confirmed.'
+              : 'Ficha comprobada el 4 de diciembre de 2026 · convocatoria de 2027 no confirmada.'}
           </p>
           <PilotTrackedLink
             id="study"

@@ -1,3 +1,4 @@
+import 'server-only';
 import data from './articles.json';
 import type { PilotId, PilotLocale } from './registry';
 export type PilotArticle = {

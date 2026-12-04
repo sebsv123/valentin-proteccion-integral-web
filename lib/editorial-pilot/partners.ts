@@ -18,7 +18,7 @@ export const educationPartners: readonly EducationPartner[] = [
     name: 'KORS Academy',
     url: 'https://korsacademy.com/',
     source: 'https://korsacademy.com/landing/',
-    verified: '2026-12-03',
+    verified: '2026-12-04',
     areas: ['beauty', 'business', 'hospitality'],
     location: {
       es: 'Madrid · confirmar sede del programa',
@@ -34,7 +34,7 @@ export const educationPartners: readonly EducationPartner[] = [
     name: 'Albali Centros',
     url: 'https://albalicentros.com/',
     source: 'https://albalicentros.com/cursos/master-electricidad/',
-    verified: '2026-12-03',
+    verified: '2026-12-04',
     areas: ['technical', 'hospitality', 'health'],
     location: {
       es: 'Sant Vicent del Raspeig, Alicante · confirmar lugar de impartición',

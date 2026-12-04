@@ -56,3 +56,9 @@ Los informes de analítica externa dependerán del contenedor existente y de sus
 - `resources.ts` / `CopyQuestions`: preguntas y cronología localizadas. El texto y las fichas siguen presentes en SSR; los desplegables de programa son HTML nativo.
 - `print-result.ts`: marca temporal del resultado elegido para imprimir; evita mezclar presupuesto y orientador en la misma impresión. Se retira la marca al terminar.
 - `insurance` sustituye al ID de historias en analítica, mensajes, rutas y assets. La documentación privada de casos no se carga en páginas ni bundles.
+
+## Preparación final de publicación
+
+`release.json` es un manifiesto desactivado, no una autorización. `release.ts` valida serie, IDs explícitos y fecha; `catalog.ts` adapta las dos piezas al catálogo compartido solo cuando la publicación esté activada. ES/EN, sitemap y bloques contextuales reciben el mismo estado compilado que la página y recursos. No hay un flag que publique todos los borradores. La fecha se registra mediante un script local tras aprobación y requiere reconstrucción; no se modifica con el reloj de cada visita. [Procedimiento y reversión](PUBLICATION_CANDIDATE.md).
+
+El contenido completo del piloto permanece en `content.ts` marcado `server-only`. `catalog-content.json` contiene solo los resúmenes de las dos piezas previstas, con una prueba de coherencia frente al original. El catálogo y los enlaces cliente no importan textos completos ni futuros borradores. La validación aislada inyecta un texto de control futuro y escanea los bundles públicos para detectar una filtración.

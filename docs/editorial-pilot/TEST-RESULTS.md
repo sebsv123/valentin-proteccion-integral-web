@@ -1,3 +1,5 @@
+> Candidata final: 179 pruebas unitarias, build y regresiones repetidos; [simulación de producción y reversión reconstruida](release-candidate-results.json), [procedimiento](PUBLICATION_CANDIDATE.md). El manifiesto de revisión sigue desactivado.
+
 # Pruebas y revisión técnica
 
 Revisión local: Segunda iteración (fuentes 03/12/2026), build de producción Next 16.4.5, Chromium 153. No se envían mensajes, formularios ni datos a terceros durante QA. Las nuevas páginas permanecen en local.
@@ -7,7 +9,7 @@ Revisión local: Segunda iteración (fuentes 03/12/2026), build de producción N
 | Comprobación | Resultado y evidencia |
 | --- | --- |
 | TypeScript, lint, build | PASS. Build de producción con las cuatro rutas dinámicas y endpoint privado de assets. |
-| Motor de recomendaciones | PASS: 164 pruebas: 120 combinaciones ES/EN, seis pruebas de contratos y 38 de cálculo/programas, incluidos casos de vacío, parcial, manipulación, configuración sin encaje e idioma. `npm run test:editorial-pilot`. |
+| Motor de recomendaciones | PASS: 179 pruebas: 120 combinaciones ES/EN, seis de contratos, 38 de cálculo/programas y 15 del manifiesto y separación de contenido de publicación; incluidos casos de vacío, parcial, manipulación, configuración sin encaje e idioma. `npm run test:editorial-pilot`. |
 | Estado inicial / cambio / reset | PASS en navegador, sin resultado hasta completar tres selecciones; reset borra las tres y el resultado. |
 | Navegador real | PASS: 120 combinaciones, cuatro idiomas/piezas; cuatro downloads abiertos con Poppler; 12 revisiones de página en escritorio/tablet/móvil; cuatro lecturas sin JS. [Reporte](browser-results.json). |
 | Copia | PASS de escritura local del texto seleccionado y fallback por denegación. Sin petición de red para copiar. |

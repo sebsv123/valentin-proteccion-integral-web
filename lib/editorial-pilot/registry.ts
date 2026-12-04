@@ -1,6 +1,6 @@
 export type PilotLocale = 'es' | 'en';
 export type PilotId = 'insurance' | 'study';
-export const pilotReviewed = '2026-12-03';
+export const pilotReviewed = '2026-12-04';
 export const pilotRegistry = {
   insurance: {
     es: 'seguro-medico-antes-de-mudarse-a-espana',

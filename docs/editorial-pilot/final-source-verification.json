@@ -1,0 +1,173 @@
+{
+  "checked": "2026-12-04",
+  "method": "Public GET only; no submissions, no independent accreditation or 2027 confirmation inferred.",
+  "links": [
+    {
+      "url": "https://albalicentros.com/cursos/curso-de-aire-acondicionado-y-climatizacion/",
+      "status": 200,
+      "finalUrl": "https://albalicentros.com/cursos/curso-de-aire-acondicionado-y-climatizacion/",
+      "sha256": "b576730f4fca78a21e786d26ad037a1a291ca85ccda533febe84f0371af1ef2a",
+      "bytes": 382959
+    },
+    {
+      "url": "https://albalicentros.com/cursos/curso-de-auxiliar-de-farmacia-y-parafarmacia/",
+      "status": 200,
+      "finalUrl": "https://albalicentros.com/cursos/curso-de-auxiliar-de-farmacia-y-parafarmacia/",
+      "sha256": "cc5d4be800f2dab675c5ffb331affe1aa90ffecaadd856feb1c48d1702679256",
+      "bytes": 392401
+    },
+    {
+      "url": "https://albalicentros.com/cursos/master-electricidad/",
+      "status": 200,
+      "finalUrl": "https://albalicentros.com/master-profesional/electricidad/",
+      "sha256": "b3a1426913f857c5857a117e7f3ad3d8170f3a0485dea52da30c52dc87ccc61a",
+      "bytes": 436115
+    },
+    {
+      "url": "https://albalicentros.com/master-profesional/electricidad/",
+      "status": 200,
+      "finalUrl": "https://albalicentros.com/master-profesional/electricidad/",
+      "sha256": "b3a1426913f857c5857a117e7f3ad3d8170f3a0485dea52da30c52dc87ccc61a",
+      "bytes": 436115
+    },
+    {
+      "url": "https://albalicentros.com/master-profesional/en-cuidados-de-la-salud/",
+      "status": 200,
+      "finalUrl": "https://albalicentros.com/master-profesional/en-cuidados-de-la-salud/",
+      "sha256": "3c6602916abd43e6ab5d2f3f777f8ca97b14e0ef0ddfe5b63104b767d78ce9a3",
+      "bytes": 417388
+    },
+    {
+      "url": "https://albalicentros.com/master-profesional/hosteleria/",
+      "status": 200,
+      "finalUrl": "https://albalicentros.com/master-profesional/hosteleria/",
+      "sha256": "62080f2d1254a81f3270fcaee8ae82e76de03c57d217b33772657c048d559173",
+      "bytes": 430117
+    },
+    {
+      "url": "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_es.htm",
+      "status": 200,
+      "finalUrl": "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_es.htm",
+      "sha256": "3805f6a0eb6cc5b7d2087696d5810d81728e2c498a7dbc818b94bcfa362d4a34",
+      "bytes": 174587
+    },
+    {
+      "url": "https://inclusion.gob.es/web/migraciones/w/estancia-por-estudios",
+      "status": null,
+      "error": "SSLError",
+      "alternateVerification": "Official content successfully read with the web reader on 2026-12-04; direct GET timed out."
+    },
+    {
+      "url": "https://korsacademy.com/carrito/cursos-visado-estancia-estudios/logistica-comercial/",
+      "status": 200,
+      "finalUrl": "https://korsacademy.com/carrito/cursos-visado-estancia-estudios/logistica-comercial/",
+      "sha256": "bff417c75f2e15ca6ee55325078bffd06b9849e0f829f238bd30f8bd5b177df8",
+      "bytes": 333900
+    },
+    {
+      "url": "https://korsacademy.com/carrito/empresa-y-marketing/curso-de-marketing-digital/",
+      "status": 200,
+      "finalUrl": "https://korsacademy.com/carrito/empresa-y-marketing/curso-de-marketing-digital/",
+      "sha256": "a7bf02c7ce169f1fc3c9ddf8e9f6455f732bd2fe499a3311e8fce155d74a8d17",
+      "bytes": 333768
+    },
+    {
+      "url": "https://korsacademy.com/carrito/empresa-y-marketing/marketing-y-ventas/",
+      "status": 200,
+      "finalUrl": "https://korsacademy.com/carrito/empresa-y-marketing/marketing-y-ventas/",
+      "sha256": "450d6d2262816e66c5194422f55c16437d5d3b5424c3a806371452ab5731f5a2",
+      "bytes": 334009
+    },
+    {
+      "url": "https://korsacademy.com/carrito/hosteleria-y-turismo/curso-en-operaciones-de-restaurante-y-bar/",
+      "status": 200,
+      "finalUrl": "https://korsacademy.com/carrito/hosteleria-y-turismo/curso-en-operaciones-de-restaurante-y-bar/",
+      "sha256": "71ec1fd72a3f438dea194d16773cb0464522f2dda2e53d15723ef7e62d35e40d",
+      "bytes": 332723
+    },
+    {
+      "url": "https://korsacademy.com/carrito/masteres-y-cursos-oficiales/curso-europeo-en-estetica-integral/",
+      "status": 200,
+      "finalUrl": "https://korsacademy.com/carrito/masteres-y-cursos-oficiales/curso-europeo-en-estetica-integral/",
+      "sha256": "ca619f35bca19dc724381a5f1baf344ff979dd6e1bffa3ab050e80baec0e3275",
+      "bytes": 358229
+    },
+    {
+      "url": "https://korsacademy.com/landing/",
+      "status": 200,
+      "finalUrl": "https://korsacademy.com/landing/",
+      "sha256": "ed225e649d29a67d496a5a9bc3f04edc72e0384b958282d7bd104f5c4f8ed756",
+      "bytes": 342456
+    },
+    {
+      "url": "https://universidades.sede.gob.es/pagina/index/directorio/Ruct",
+      "status": 403,
+      "finalUrl": "https://universidades.sede.gob.es/pagina/index/directorio/Ruct",
+      "sha256": "ab768623070128ccef048c88def86155dbe776c3d8db423cc8fa89432673d8a8",
+      "bytes": 239
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/opiniones",
+      "status": 200,
+      "finalUrl": "https://valentinproteccionintegral.com/opiniones",
+      "sha256": "ed97566766991430925c0031c988ca42a725ad791d9a374740ff2960487d25cf",
+      "bytes": 129356
+    },
+    {
+      "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-health-insurance/2026/DIP_ASISA_HEALTH_RESIDENTS_2026_AFR01S0127.pdf",
+      "status": 200,
+      "finalUrl": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-health-insurance/2026/DIP_ASISA_HEALTH_RESIDENTS_2026_AFR01S0127.pdf",
+      "sha256": "73bf3768403a5ea13044f0f83a245c45283c058e5398c4360622ef02b3602f63",
+      "bytes": 44749
+    },
+    {
+      "url": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+      "status": 200,
+      "finalUrl": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+      "sha256": "cdd8c7b1961a64aef1424bd227346c0ef32f0552819f47b36f16a439c4db97e2",
+      "bytes": 214427
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+      "status": 200,
+      "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+      "sha256": "4b8def161cde54f0a6de44880c389fdd7a845de15f3b2fcd0dd29b47904932c1",
+      "bytes": 382017
+    },
+    {
+      "url": "https://www.boe.es/eli/es/rd/2024/11/19/1155/con",
+      "status": 200,
+      "finalUrl": "https://www.boe.es/eli/es/rd/2024/11/19/1155/con",
+      "sha256": "c865044b2ce9342b7781a01aa069fa7c71473205ec0c1c5e962ff254299d1151",
+      "bytes": 920300
+    },
+    {
+      "url": "https://www.todofp.es/como-cuando-y-donde-estudiar/donde-estudiar/como-buscar-tu-centro.html",
+      "status": 200,
+      "finalUrl": "https://www.todofp.es/como-cuando-y-donde-estudiar/donde-estudiar/como-buscar-tu-centro.html",
+      "sha256": "0167a37011bf860573c6d69dff4c06003091a07bff90aee3b7e7b5667f8e6666",
+      "bytes": 22318
+    },
+    {
+      "url": "https://korsacademy.com/",
+      "status": 200,
+      "finalUrl": "https://korsacademy.com/",
+      "sha256": "bfcdfbe0c8413406cbcb6c6ada35b0a595ac6ccf4f09998c93be3a88bab3d0cd",
+      "bytes": 359282
+    },
+    {
+      "url": "https://albalicentros.com/",
+      "status": 200,
+      "finalUrl": "https://albalicentros.com/",
+      "sha256": "dc53ec2fc6ad1917eca610d02a4d07f2489f264f329aac386b161a72ac200812",
+      "bytes": 434550
+    },
+    {
+      "url": "https://www.asisa.es/seguros-de-viaje/espana",
+      "status": 200,
+      "finalUrl": "https://www.asisa.es/seguros-de-viaje/espana",
+      "sha256": "122778715d36a42dda05d9cd8027261e8bc77506d376d21426e3f213ae3ff33e",
+      "bytes": 175806
+    }
+  ]
+}

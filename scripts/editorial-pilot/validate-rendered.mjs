@@ -1,3 +1,4 @@
+import { publicationDate } from '../../lib/editorial-pilot/release.ts';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { readFileSync } from 'node:fs';
@@ -6,6 +7,12 @@ import { createServer } from 'node:net';
 import { setTimeout as delay } from 'node:timers/promises';
 import sharp from 'sharp';
 import { pilotPath, pilotAsset } from '../../lib/editorial-pilot/registry.ts';
+if (publicationDate()) {
+  console.log(
+    'Published manifest: publication HTML, production assets, discovery and rollback are validated by the mandatory test:editorial-release suite.',
+  );
+  process.exit(0);
+}
 const { articles } = JSON.parse(
   readFileSync('lib/editorial-pilot/articles.json'),
 );

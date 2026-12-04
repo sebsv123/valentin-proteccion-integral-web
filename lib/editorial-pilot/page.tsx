@@ -1,3 +1,4 @@
+import { isPilotPublished, publicationDate, editorialAuthor } from './release';
 import 'server-only';
 import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -38,17 +39,17 @@ export type PilotRouteProps = {
   params: Promise<{ locale?: string }>;
   searchParams: Promise<{ partner?: string | string[] }>;
 };
-function guard() {
-  if (!pilotPreviewEnabled()) notFound();
+function guard(id: PilotId) {
+  if (!isPilotPublished(id) && !pilotPreviewEnabled()) notFound();
 }
 export function pilotMetadata(id: PilotId, locale: PilotLocale): Metadata {
-  guard();
+  guard(id);
   const p = getPilotArticle(id, locale),
     url = domain + pilotPath(id, locale);
   return {
     title: p.metaTitle,
     description: p.metaDescription,
-    robots: { index: false, follow: false },
+    robots: { index: isPilotPublished(id), follow: isPilotPublished(id) },
     alternates: {
       canonical: url,
       languages: {
@@ -61,9 +62,10 @@ export function pilotMetadata(id: PilotId, locale: PilotLocale): Metadata {
       title: p.metaTitle,
       description: p.metaDescription,
       type: 'article',
+      ...(isPilotPublished(id) ? { publishedTime: publicationDate()! } : {}),
       url,
       locale: locale === 'en' ? 'en_GB' : 'es_ES',
-      modifiedTime: pilotReviewed,
+      modifiedTime: publicationDate() ?? pilotReviewed,
       images: [
         {
           url: domain + pilotAsset(`${id}-${locale}-social.jpg`),
@@ -86,7 +88,7 @@ export async function renderPilot(
   locale: PilotLocale,
   props: PilotRouteProps,
 ) {
-  guard();
+  guard(id);
   if (locale === 'en' && (await props.params).locale !== 'en') notFound();
   const partner = getBlueprintPartner((await props.searchParams).partner),
     p = getPilotArticle(id, locale),
@@ -94,18 +96,23 @@ export async function renderPilot(
   const sources = pilotSources.filter((source) =>
     p.sections.some((section) => section.sources.includes(source.id)),
   );
-  const date = en ? '3 December 2026' : '3 de diciembre de 2026';
+  const date = new Intl.DateTimeFormat(en ? 'en-GB' : 'es-ES', {
+    dateStyle: 'long',
+    timeZone: 'Europe/Madrid',
+  }).format(new Date(pilotReviewed));
+  const published = isPilotPublished(id) ? publicationDate() : null;
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: p.title,
     description: p.metaDescription,
     inLanguage: locale,
-    creativeWorkStatus: 'Draft',
-    dateModified: pilotReviewed,
+    creativeWorkStatus: published ? 'Published' : 'Draft',
+    ...(published ? { datePublished: published } : {}),
+    dateModified: publicationDate() ?? pilotReviewed,
     mainEntityOfPage: domain + pilotPath(id, locale),
     image: domain + pilotAsset(`${id}-${locale}-social.jpg`),
-    author: { '@type': 'Organization', name: 'Valentín Protección Integral' },
+    author: { '@type': 'Organization', ...editorialAuthor },
     publisher: {
       '@type': 'Organization',
       name: 'Valentín Protección Integral',
@@ -153,11 +160,23 @@ export async function renderPilot(
                     {en ? 'Sources reviewed' : 'Fuentes revisadas'}{' '}
                     <time dateTime={pilotReviewed}>{date}</time>
                   </span>
-                  <span>
-                    {en
-                      ? 'Draft · professional review pending'
-                      : 'Borrador · revisión profesional pendiente'}
-                  </span>
+                  {published ? (
+                    <span>
+                      {en ? 'Published' : 'Publicado'}{' '}
+                      <time dateTime={published}>
+                        {new Intl.DateTimeFormat(en ? 'en-GB' : 'es-ES', {
+                          dateStyle: 'long',
+                          timeZone: 'Europe/Madrid',
+                        }).format(new Date(published))}
+                      </time>
+                    </span>
+                  ) : (
+                    <span>
+                      {en
+                        ? 'Draft · professional review pending'
+                        : 'Borrador · revisión profesional pendiente'}
+                    </span>
+                  )}
                 </div>
                 <p className={styles.currencyNote}>{p.note}</p>
               </div>

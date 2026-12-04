@@ -1,3 +1,5 @@
+> Preparación final: [candidata, comprobaciones, activación y reversión](PUBLICATION_CANDIDATE.md). El manifiesto de publicación permanece desactivado; la fecha real se asignará después de la aprobación.
+
 # Piloto editorial VPI · segunda iteración
 
 PR #28, rama `codex/bilingual-editorial-pilot`. Cuatro publicaciones completas para revisión; sin autorización de publicación, merge ni despliegue. Se conserva la infraestructura aprobada. La guía práctica sustituye el enfoque testimonial por decisión expresa de VPI.

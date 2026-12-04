@@ -109,7 +109,7 @@ test('five evidenced programmes per collaborator, no inferred 2027 dates', () =>
   for (const p of educationProgrammes) {
     assert(new URL(p.url).protocol === 'https:');
     assert.equal(p.confirmed2027, false);
-    assert.equal(p.verified, '2026-12-03');
+    assert.equal(p.verified, '2026-12-04');
     assert(p.skills.es && p.skills.en && p.question.es && p.question.en);
   }
   assert.equal(programmesForArea('undecided').length, 0);

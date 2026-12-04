@@ -1,3 +1,5 @@
+> Reconsulta final del 04/12/2026: [registro](final-source-verification.json) y [revisión de candidata](PUBLICATION_CANDIDATE.md). Se mantienen las limitaciones de reconocimiento y convocatorias; la investigación inicial siguiente se conserva como antecedente.
+
 # Fuentes y verificación factual · segunda iteración
 
 Comprobación de contenido y programas: 03/12/2026. Oferta publicada a esa fecha, sin confirmar convocatorias de 2027. Se conservan el [inventario](blog-inventory.json), la [auditoría de intención](AUDIT.md) y el [registro individual de programas](programme-verification.json). No se utilizan documentos privados de clientes.
