@@ -1,4 +1,7 @@
 'use client';
+import { ProgrammeList } from './programme-list';
+import { printPilotResult } from '@/lib/editorial-pilot/print-result';
+
 import { useRef, useState } from 'react';
 import {
   recommend,
@@ -50,12 +53,7 @@ export function PracticalTool({
     }
   }
   function printResult() {
-    document.body.classList.add(styles.printRoot);
-    try {
-      window.print();
-    } finally {
-      document.body.classList.remove(styles.printRoot);
-    }
+    printPilotResult(document.querySelector('[data-pilot-result]'));
   }
   return (
     <section
@@ -148,6 +146,13 @@ export function PracticalTool({
                   <p>{copy.noMatch}</p>
                 )}
               </div>
+            )}
+            {result.programmes.length > 0 && (
+              <ProgrammeList
+                programmes={result.programmes}
+                locale={locale}
+                compact
+              />
             )}
             <p className={styles.small}>{copy.caveat}</p>
             <div className={styles.actions}>

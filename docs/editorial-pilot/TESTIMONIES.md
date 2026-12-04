@@ -1,3 +1,5 @@
+> Segunda iteración: investigación reservada para la futura serie Historias VPI, por decisión editorial. No es requisito pendiente de la guía práctica de seguros; no se publica ningún caso con esta entrega.
+
 # Evidencia testimonial y permisos · sin datos de clientes
 
 03/12/2026. Fuentes revisadas: `/opiniones`, `lib/google-reviews.ts` y arquitectura del proveedor Google. Las cinco entradas estáticas incluyen una sin texto y cuatro opiniones generales; ninguna acredita nacionalidad, traslado, procedimiento migratorio o resultado administrativo. La web muestra un subconjunto. Ni estrellas ni nombres permiten atribuir un contexto internacional.

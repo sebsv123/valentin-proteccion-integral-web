@@ -1,50 +1,41 @@
-# Evaluación editorial crítica · 03/12/2026
+# Revisión crítica · segunda iteración
 
-Autoevaluación de revisión, no aprobación independiente de VPI ni pronóstico SEO. Escala exigida por el encargo. Se puntúa lo que existe, no las historias o autorizaciones futuras. Un umbral alcanzado no levanta bloqueos de evidencia, revisión humana o publicación.
+Autoevaluación para revisión de VPI, no aprobación profesional ni medición SEO. Se aplica `docs/VPI_EDITORIAL_STANDARD.md`. La serie testimonial se reserva; las guías ya no incluyen testimonios pendientes ni puntúan experiencias inexistentes.
 
-| Criterio | Máximo | Historias ES | Historias EN | Formación ES | Formación EN |
+| Criterio | Máximo | Seguro ES | Insurance EN | Estudios ES | Study EN |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Utilidad práctica | 25 | 22 | 21 | 24 | 24 |
-| Rigor y verificabilidad | 20 | 17 | 17 | 18 | 18 |
-| Originalidad y aportación | 20 | 13 | 13 | 17 | 17 |
-| Experiencia profesional | 10 | 1 | 1 | 2 | 2 |
-| Redacción y claridad | 10 | 8 | 8 | 9 | 9 |
-| Diseño y experiencia visual | 5 | 4 | 4 | 5 | 5 |
-| SEO y accesibilidad | 5 | 4 | 4 | 5 | 5 |
-| Integración comercial | 5 | 4 | 4 | 5 | 5 |
-| Total | 100 | **73** | **72** | **85** | **85** |
+| Utilidad práctica | 25 | 23 | 23 | 23 | 23 |
+| Rigor y verificabilidad | 20 | 18 | 18 | 18 | 18 |
+| Originalidad y aportación | 20 | 18 | 18 | 19 | 19 |
+| Experiencia profesional | 10 | 5 | 5 | 5 | 5 |
+| Redacción y claridad | 10 | 9 | 8 | 9 | 8 |
+| Diseño y experiencia | 5 | 5 | 5 | 5 | 5 |
+| SEO y accesibilidad | 5 | 5 | 5 | 5 | 5 |
+| Integración comercial | 5 | 5 | 5 | 5 | 5 |
+| Total | 100 | **88** | **87** | **89** | **88** |
 
-## Evidencia y límites de las puntuaciones
+## Evidencias y descuentos
 
-**Utilidad.** Historias: orientador 36 perfiles por idioma, calendario de acciones y checklist/PDF utilizables; se descuenta por no poder leer aún experiencias individuales. EN pierde otro punto porque puede requerir más explicación de las diferencias entre vías de residencia, deliberadamente remitidas a las guías existentes. Formación: 24 perfiles por idioma, vías educativas comparadas, preguntas antes de pagar, partners por área y worksheet descargable. No se asigna el punto máximo: no incluye buscador exhaustivo, presupuesto calculado ni verificación individual de programas.
+**Seguro ES (88).** La respuesta ya explica copago/carencia/exclusión, cuadro/reembolso, documentos desde el extranjero, certificado y cambios de fechas. El lector puede usar una cronología, comparación, ocho preguntas copiables, tres ejemplos hipotéticos, orientador de 36 combinaciones y hoja por miembro de familia. Se descuentan dos puntos de utilidad porque no puede resolver la aceptación ni una cláusula de un producto particular; dos de rigor por no disponer de la oferta/condiciones de cada lector y mantener revisión profesional pendiente. La aportación es una combinación original de herramientas y orden de decisión, no investigación clínica o jurídica original. No se atribuye experiencia de casos: 5/10 profesional, sin entrevistas o observaciones nuevas documentadas.
 
-**Rigor.** `SOURCES.md`, fuentes enlazadas, fechas, `link-check.json`, no garantías de visado ni equivalencia automática de títulos. Se separa catálogo actual de oferta 2027. Historias carece de evidencia individual, por lo que el rigor del género sigue incompleto pese a avisarlo. Formación no certifica el reconocimiento de cada programa ni sustituye revisión contractual/profesional. Los 403 de lectura automatizada se documentan y contrastan con lectura pública; no se presentan como éxitos HTTP.
+**Insurance EN (87).** Conserva las mismas pruebas y límites, explica NIE, network y effective date sin suponer conocimiento administrativo español. Mensajes y recursos íntegramente EN, salvo nombres propios cuando procede. 8/10 en redacción hasta que VPI cierre una revisión humana de terminología y tono para sus lectores. No se presenta la adaptación como traducción profesional certificada.
 
-**Originalidad.** Los motores y sus resultados son trabajo propio y no un resumen de una única SERP. La comparación se centra en evidencias a pedir antes de comprometer dinero. No se afirma exclusividad mundial de estas herramientas. Historias pierde siete puntos por faltar el núcleo humano narrativo; formación pierde tres porque no hay entrevistas ni comparación de programas verificados uno a uno.
+**Estudios ES (89).** Diez programas reales con competencias y límites por campo; universidad/FP/privada no se mezclan. El explorador ofrece ejemplos pertinentes y enlaces; la calculadora evita duplicar seguro y matrícula/materiales; la hoja PDF compara dos programas. Se mantienen los descuentos por datos de acceso/precio/horas no publicados y convocatorias no confirmadas: son límites transparentes, no una ficha completa de admisión. La aportación gana un punto frente a seguros por combinar investigación individual, comparador de preguntas y presupuesto calculable. 5/10 profesional porque no hay entrevistas nuevas a centros ni resultados de alumnos acreditados.
 
-**Experiencia.** Puntuación deliberadamente baja. No se ha recibido validación personal de un profesional VPI ni permiso para narrar casos. La integración con los canales operativos existentes aporta contexto, pero no se presenta como experiencia testimonial acreditada. No se asignan puntos por nombres de clientes, estrellas o inferencias de nacionalidad.
+**Study EN (88).** Misma oferta y lógica, con FP, título propio y award explicados para lectores internacionales. Nombres de programa españoles etiquetados con `lang=es` para encontrar su fuente exacta. La revisión de naturalidad EN permanece pendiente de VPI; no se infiere que una etiqueta «professional master» sea un máster universitario oficial.
 
-**Redacción.** Revisión ES/EN de términos, sin introducción vacía ni conclusiones repetidas. EN explica FP/NIE y adapta mensajes completos. Las recomendaciones son acciones concretas, no «elige lo mejor». Se mantiene un aviso de borrador honesto que no pertenecería a una historia final publicada; por eso historias recibe 8 y no 10. En formación se conserva cierta repetición intencionada de comprobaciones en la guía, el resultado y la checklist; requiere una lectura humana final.
+Diseño y accesibilidad reciben puntuación por evidencia de navegador, capturas responsivas, teclado, axe sobre `main`, HTML sin JS, contraste/foco y PDFs renderizados. No equivalen a certificación de todo el sitio. SEO puntúa implementación correcta del borrador (noindex y fuera del catálogo), no tráfico o posiciones. Integración comercial: colaboración transparente, acceso directo al centro, CTA VPI voluntario, origen localizado y Blueprint conservado; sin envío de datos a socios.
 
-**Visual.** Capturas completas en tres tamaños, dos tratamientos de papel y fotografías distintas, tabla navegable, columna de lectura, hero acreditado, controles integrados y PDFs A4. Las historias todavía no pueden mostrar un tratamiento narrativo de citas reales: no se rellenan con tarjetas falsas. Formación tiene una composición completa para su género. El 5 describe la ejecución solicitada en los tamaños revisados, no una valoración de diseño universal.
+## Cambios realizados tras la revisión crítica
 
-**SEO/accesibilidad.** OG/Twitter específicos y en head para WhatsApp, hreflang, canonical propio, schema Draft sin fecha de publicación ni estrellas, alt e idioma, teclado/no-JS y axe sobre `main`. Historias pierde un punto por la intención prometida en el título todavía bloqueada. El noindex y la exclusión de sitemap son deliberados mientras se revisa. Axe no certifica WCAG completa ni revisa todas las funciones históricas del sitio.
+- Sustituida la narrativa de historias por preparación del seguro; no es un cambio superficial de título. Se eliminan avisos de evidencia pendiente de la guía y se conserva la investigación aparte.
+- Se explican conceptos antes de pedir consultar. Los ejemplos muestran cómo separar llegada, clases y cobertura, sin convertirse en una regla de fechas legal.
+- Recomendaciones ampliadas con una tarea concreta por motivo, momento y personas; el resultado copiable incorpora los programas y enlaces que correspondan.
+- La guía educativa deja de ser una lista de preguntas: describe vías, competencias y programas reales. Se distingue cada dato publicado de lo desconocido y de las promesas comerciales.
+- Se retira el aviso anterior al H1, se elimina el espacio superior sobrante y se ajustan título y espaciado móvil. Las notas de vigencia quedan junto a la autoría; los interactivos se colocan tras la decisión que ayudan a tomar.
+- Programas en desplegables HTML nativos para evitar una sucesión de diez tarjetas. KORS y Albali tienen fichas diferenciadas, CTA VPI visible y acceso oficial directo.
+- PDFs pasan a dos hojas A4 con espacio de trabajo real. La impresión de resultados aísla el recurso solicitado y evita imprimir el resto del artículo.
 
-**Comercial.** CTA separados, números oficiales, datos configurables de centros, colaboración transparente, enlaces externos voluntarios, consentimiento y payload mínimo. Sin envíos automáticos. Historias pierde un punto por no poder sustentar todavía confianza mediante sus casos reales. La puntuación no presupone futuras consultas, matrículas o pólizas.
+## Qué falta para autorizar publicación
 
-## Revisión crítica aplicada
-
-- Retiradas inferencias sobre nacionalidades y situaciones a partir de reseñas genéricas. Cero testimonios inventados o compuestos.
-- Consejos presentados como planificación general; no se atribuyen a observaciones recurrentes de VPI sin evidencia.
-- Fechas del seguro remitidas al caso/documento, sin regla universal para todos los procedimientos.
-- «Máster», «privado» y «profesional» no se usan como prueba de oficialidad. No se copian garantías migratorias de centros.
-- Las recomendaciones no pueden verse sin las tres selecciones; no se recomiendan centros para indecisión, oferta no acreditada o formación ya elegida.
-- Idioma cambiado con recarga completa y atribución conservada: se corrigió un contexto `next-intl` que seguía en ES al navegar internamente a EN.
-- Impresión del resultado separada del resto del artículo; se revisó el paginado para evitar páginas vacías.
-- Las capturas de herramienta ocultan el header fijo solo durante la captura, para que no tape el estado largo. La UI real y el header no se modifican por ello.
-
-## Decisión por publicación
-
-- Historias ES/EN: **bloqueadas para publicación**, pese a que diseño, orientador y PDF son funcionales. VPI debe aportar 3–5 casos documentados y permisos con el detalle de `TESTIMONIES.md`. Redactar las historias y revisar el género después; no publicar el titular como promesa incumplida.
-- Formación ES/EN: **desarrolladas y listas para revisión profesional/editorial de VPI**, no autorizadas para publicar. El 85 alcanza el umbral propuesto con la oferta actual claramente fechada, pero cualquier afirmación nueva sobre 2027 debe confirmarse. Revisar catálogos y normativa otra vez cerca de publicación.
-- No se solicita ni se realiza merge o despliegue. Los bloqueos de evidencia no impiden revisar herramientas y PDFs en local.
+Revisión profesional ES/EN y aprobación editorial/visual de Sebastián. No faltan testimonios para estas guías. Cualquier afirmación adicional de 2027, reconocimiento académico, habilitación o precio completo requiere confirmación documental antes de añadirse. Las limitaciones no se ocultan para elevar la puntuación y los errores bloqueantes siguen impidiendo publicar independientemente del total.

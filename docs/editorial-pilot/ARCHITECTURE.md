@@ -25,8 +25,8 @@ Servidor exclusivamente `127.0.0.1:3173`. Requiere `VPI_EDITORIAL_PILOT_PREVIEW=
 
 Rutas:
 
-- `/blog/experiencias-clientes-internacionales-espana`
-- `/en/blog/international-client-stories-spain`
+- `/blog/seguro-medico-antes-de-mudarse-a-espana`
+- `/en/blog/health-insurance-before-moving-to-spain`
 - `/blog/que-estudiar-en-espana-extranjeros`
 - `/en/blog/what-to-study-in-spain-international-students`
 
@@ -34,9 +34,9 @@ Los links de idioma del artículo hacen navegación completa para renovar el con
 
 ## Publicación futura: no ejecutada
 
-1. Completar evidencia y permisos de las historias; revisar texto, traducciones y límites de cada experiencia.
+1. Revisar profesionalmente las cuatro guías; las historias se reservan para otra serie.
 2. Revisión profesional de recomendaciones y condiciones educativas; confirmar datos de las convocatorias de 2027 que se quieran afirmar.
-3. Aprobar textos, imagen, PDFs, fuentes y puntuación por idioma. No convertir el título «experiencias reales» en una publicación sin historias.
+3. Aprobar textos, imagen, PDFs, fuentes y evaluación por idioma.
 4. En una publicación autorizada, registrar las piezas aprobadas en el catálogo común, permitir el acceso público a las rutas/assets aprobados, asignar fechas reales de publicación, cambiar robots y CreativeWorkStatus, y habilitar descubrimiento en blog/sitemap. Esa transición necesita una PR verificable: la bandera local nunca habilita Vercel.
 5. Comprobar hreflang, canonicals, metadatos en head, descargas y Blueprint; retirar el bloqueo temporal de despliegue solo cuando se autorice publicar.
 
@@ -44,6 +44,15 @@ Los links de idioma del artículo hacen navegación completa para renovar el con
 
 ## Analítica propuesta y entregada
 
-`editorial_tool_start` / `editorial_tool_complete` se diferencian por `article_id` (`stories` o `study`) e idioma; una finalización por ciclo hasta reset. También se instrumentan `editorial_checklist_download`, `editorial_contact_training`, `editorial_contact_insurance`, `editorial_partner_kors`, `editorial_partner_albali`. Los enlaces a fuentes oficiales no se tratan como derivaciones comerciales. El navegador de QA verifica rechazo de consentimiento y la forma exacta del payload con un dataLayer local simulado; no se envían eventos a Google en las pruebas.
+`editorial_tool_start` / `editorial_tool_complete` se diferencian por `article_id` (`insurance` o `study`) e idioma; una finalización por ciclo hasta reset. También se instrumentan `editorial_checklist_download`, `editorial_contact_training`, `editorial_contact_insurance`, `editorial_partner_kors`, `editorial_partner_albali`. Los enlaces a fuentes oficiales no se tratan como derivaciones comerciales. El navegador de QA verifica rechazo de consentimiento y la forma exacta del payload con un dataLayer local simulado; no se envían eventos a Google en las pruebas.
 
 Los informes de analítica externa dependerán del contenedor existente y de sus configuraciones. No se crean conversiones, plataformas ni automatizaciones. Si el usuario no acepta, la herramienta sigue funcionando sin eventos.
+
+## Extensiones de la segunda iteración
+
+- `programmes.json` / `programmes.ts`: diez programas con campos localizados, fuente, fecha y estado de convocatoria. `ProgrammeList` se reutiliza en fichas y resultados. Las áreas provienen de configuración y no de asociaciones dispersas en componentes.
+- `budget.ts`: parser y cálculo puro. Importes en céntimos, duración en centésimas de mes; se valida precisión antes de multiplicar. Vacío de coste = cero; duración debe ser positiva. Seguro único o mensual, nunca ambos. Sin almacenamiento, API ni evento de cantidades.
+- `BudgetCalculator`: etiquetas, validación visible y accesible, estado derivado, reset, copia e impresión local de su propio resultado. No interfiere con el orientador existente.
+- `resources.ts` / `CopyQuestions`: preguntas y cronología localizadas. El texto y las fichas siguen presentes en SSR; los desplegables de programa son HTML nativo.
+- `print-result.ts`: marca temporal del resultado elegido para imprimir; evita mezclar presupuesto y orientador en la misma impresión. Se retira la marca al terminar.
+- `insurance` sustituye al ID de historias en analítica, mensajes, rutas y assets. La documentación privada de casos no se carga en páginas ni bundles.

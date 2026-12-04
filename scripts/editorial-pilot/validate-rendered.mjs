@@ -9,7 +9,7 @@ import { pilotPath, pilotAsset } from '../../lib/editorial-pilot/registry.ts';
 const { articles } = JSON.parse(
   readFileSync('lib/editorial-pilot/articles.json'),
 );
-const routes = ['stories', 'study'].flatMap((id) =>
+const routes = ['insurance', 'study'].flatMap((id) =>
   ['es', 'en'].map((locale) => ({ id, locale, path: pilotPath(id, locale) })),
 );
 async function start(env) {
@@ -63,6 +63,9 @@ async function start(env) {
     },
   };
 }
+function bodyContent(markup) {
+  return markup.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)?.[1] || '';
+}
 function meta(html, key) {
   return [
     ...html
@@ -93,7 +96,7 @@ for (const [mode, env] of [
         r.path,
         r.path + '?preview=1&partner=blueprint',
       ]),
-      pilotAsset('stories-es.pdf'),
+      pilotAsset('insurance-es.pdf'),
       pilotAsset('study-hero.webp'),
     ]) {
       const r = await fetch(s.base + path, { redirect: 'manual' });
@@ -108,6 +111,15 @@ for (const [mode, env] of [
 }
 const s = await start({ VPI_EDITORIAL_PILOT_PREVIEW: '1' });
 try {
+  for (const old of [
+    '/blog/experiencias-clientes-internacionales-espana',
+    '/en/blog/international-client-stories-spain',
+  ])
+    assert.equal(
+      (await fetch(s.base + old, { redirect: 'manual' })).status,
+      404,
+      old,
+    );
   for (const row of routes)
     for (const ua of ['WhatsApp/2.24.0', 'VPI-browser-test']) {
       const response = await fetch(s.base + row.path + '?partner=blueprint', {
@@ -155,6 +167,23 @@ try {
       assert.equal(article.inLanguage, row.locale);
       assert(!schemas.some((x) => x['@type'] === 'Review'));
       assert(!markup.includes('/og-image.png'));
+      assert.deepEqual(meta(html, 'og:title'), [
+        articles[row.id][row.locale].metaTitle,
+      ]);
+      assert.deepEqual(meta(html, 'og:description'), [
+        articles[row.id][row.locale].metaDescription,
+      ]);
+      if (row.id === 'insurance') {
+        assert(
+          !/testimonio|testimonial|client stories|experiencias internacionales/i.test(
+            bodyContent(markup),
+          ),
+        );
+        assert(markup.includes('data-pilot-result'));
+      } else {
+        assert(markup.includes('data-budget'));
+        assert.equal((markup.match(/data-programme=/g) || []).length, 10);
+      }
       assert(markup.includes('partner=blueprint'));
       assert(
         markup.includes('name="reason"') || markup.includes('name="area"'),
@@ -177,7 +206,7 @@ try {
       }
       report.pages++;
     }
-  for (const id of ['stories', 'study'])
+  for (const id of ['insurance', 'study'])
     for (const locale of ['es', 'en']) {
       const pdf = await fetch(s.base + pilotAsset(`${id}-${locale}.pdf`));
       assert.equal(pdf.status, 200);

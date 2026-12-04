@@ -4,6 +4,7 @@ import { execFileSync } from 'node:child_process';
 import assert from 'node:assert/strict';
 import sharp from 'sharp';
 import { pilotPath, pilotAsset } from '../../lib/editorial-pilot/registry.ts';
+import { programmesForArea } from '../../lib/editorial-pilot/programmes.ts';
 import { toolCopy } from '../../lib/editorial-pilot/tool-copy.ts';
 const require = createRequire(`${process.env.VPI_QA_MODULES}/package.json`);
 const { chromium } = require('playwright');
@@ -26,7 +27,7 @@ const report = {
 };
 const browser = await chromium.launch({ headless: true });
 report.browser = browser.version();
-const routes = ['stories', 'study'].flatMap((id) =>
+const routes = ['insurance', 'study'].flatMap((id) =>
   ['es', 'en'].map((locale) => ({ id, locale, path: pilotPath(id, locale) })),
 );
 async function context(options = {}) {
@@ -113,6 +114,14 @@ try {
                   ? 2
                   : 1;
             assert.equal(names.length, expected);
+            const programmes =
+              c[0] === 'searching' ? programmesForArea(a[0]) : [];
+            assert.equal(
+              await result.locator('[data-programme]').count(),
+              programmes.length,
+            );
+            for (const p of programmes)
+              assert(await result.locator(`a[href="${p.url}"]`).count());
             if (c[0] === 'chosen')
               assert(
                 await result
@@ -200,6 +209,15 @@ try {
     assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
     const pdfInfo = execFileSync('pdfinfo', [file], { encoding: 'utf8' });
     assert.match(pdfInfo, /\(A4\)/);
+    assert.match(pdfInfo, /Pages:\s+2/);
+    for (const pageNum of [1, 2])
+      assert(
+        execFileSync(
+          'pdftotext',
+          ['-f', String(pageNum), '-l', String(pageNum), file, '-'],
+          { encoding: 'utf8' },
+        ).trim().length > 300,
+      );
     const pdfText = execFileSync('pdftotext', ['-layout', file, '-'], {
       encoding: 'utf8',
     });
@@ -264,10 +282,12 @@ try {
         animations: 'disabled',
       });
       await sharp(full)
-        .webp({ quality: 82 })
-        .toFile(`${output}/${device}-${row.id}-${row.locale}-full.webp`);
+        .png({ compressionLevel: 9 })
+        .toFile(`${output}/${device}-${row.id}-${row.locale}-full.png`);
       if (
-        (device === 'desktop' && row.id === 'stories' && row.locale === 'es') ||
+        (device === 'desktop' &&
+          row.id === 'insurance' &&
+          row.locale === 'es') ||
         (device === 'mobile' && row.id === 'study' && row.locale === 'es')
       )
         await page.screenshot({
@@ -296,7 +316,7 @@ try {
     assert.equal(await staticPage.locator('main h1').count(), 1);
     assert(await staticPage.locator('#checklist input').count());
     assert(await staticPage.locator('a[download]').count());
-    assert(await staticPage.locator('main noscript').isVisible());
+    assert(await staticPage.locator('main noscript').first().isVisible());
     report.noJs.push(row.path);
   }
   await noJs.close();

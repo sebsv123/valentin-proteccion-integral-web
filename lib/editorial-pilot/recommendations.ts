@@ -1,3 +1,4 @@
+import { programmesForArea } from './programmes.ts';
 import { toolCopy } from './tool-copy.ts';
 import {
   partnersForArea,
@@ -9,23 +10,23 @@ export type PilotAnswers = Record<string, string>;
 const nextSteps = {
   es: {
     studies:
-      'Pide al centro las fechas y duración del programa. Contrasta el periodo de cobertura y el certificado con las instrucciones de la autoridad que tramitará tu solicitud.',
+      'Pide al centro las fechas y duración del programa. Contrasta el periodo de cobertura y el certificado con las instrucciones de la autoridad que tramitará tu solicitud. Prepara una tabla con inicio y final de clase, prácticas, llegada y periodo de seguro solicitado; no los des por idénticos.',
     residence:
-      'Identifica la vía de residencia y la oficina competente. Pregunta qué opciones se pueden contratar desde el extranjero y cuándo entrarían en vigor, sin dar por supuesta la aceptación.',
+      'Identifica la vía de residencia y la oficina competente. Pregunta qué opciones se pueden contratar desde el extranjero y cuándo entrarían en vigor, sin dar por supuesta la aceptación. Solicita oferta, condiciones y un modelo de certificado para contrastarlo con las instrucciones de tu oficina antes de pagar.',
     renewal:
-      'Anota el vencimiento de tu póliza y autorización. Comprueba continuidad, próxima renovación y qué certificado actualizado necesitas; no canceles antes de confirmar la alternativa.',
+      'Anota el vencimiento de tu póliza y autorización. Comprueba continuidad, próxima renovación y qué certificado actualizado necesitas; no canceles antes de confirmar la alternativa. Guarda el último recibo, certificado vigente y confirmación de próxima renovación; agenda la revisión antes del vencimiento.',
     retirement:
-      'No existe un trámite único por estar jubilado. Identifica tu vía de residencia y consulta edades de contratación, admisión y condiciones de cada producto sin compartir datos médicos por este orientador.',
+      'No existe un trámite único por estar jubilado. Identifica tu vía de residencia y consulta edades de contratación, admisión y condiciones de cada producto sin compartir datos médicos por este orientador. Compara primero cualquier derecho de asistencia pública o exportable; si necesitas póliza privada, solicita aceptación individual antes de fijar el traslado.',
     planning:
-      'Prepara un calendario con llegada, cita y fechas de cobertura. Añade margen para obtener y revisar documentos antes de asumir compromisos de pago.',
+      'Prepara un calendario con llegada, cita y fechas de cobertura. Añade margen para obtener y revisar documentos antes de asumir compromisos de pago. Tu siguiente tarea es reunir una oferta escrita y las instrucciones del trámite en una misma carpeta, marcando qué fechas son provisionales.',
     application:
-      'Coteja los nombres del expediente, la vigencia requerida y el documento de seguro solicitado. Si una fecha cambia, pregunta por escrito cómo se actualiza la documentación.',
-    here: 'Comprueba tu situación administrativa con la autoridad o un profesional competente y revisa cómo evitar interrupciones asistenciales. Estar en España no determina por sí solo el procedimiento disponible.',
-    self: 'Revisa tus propios datos identificativos, domicilio previsto y acceso a la asistencia en la zona donde vivirás.',
+      'Coteja los nombres del expediente, la vigencia requerida y el documento de seguro solicitado. Si una fecha cambia, pregunta por escrito cómo se actualiza la documentación. Revisa hoy pasaporte, nombre, personas cubiertas, inicio, final y menciones exigidas en el certificado; pide corregir cualquier discrepancia antes de presentar.',
+    here: 'Comprueba tu situación administrativa con la autoridad o un profesional competente y revisa cómo evitar interrupciones asistenciales. Estar en España no determina por sí solo el procedimiento disponible. Localiza urgencias y centros del cuadro concreto de tu póliza cerca de tu domicilio; pregunta por las autorizaciones para atención programada.',
+    self: 'Revisa tus propios datos identificativos, domicilio previsto y acceso a la asistencia en la zona donde vivirás. Guarda póliza, certificado y teléfono de asistencia también fuera del correo electrónico.',
     couple:
-      'Haz una fila para cada miembro de la pareja: procedimiento, identidad y fechas. No presupongas que una misma póliza o certificado cubre ambos expedientes.',
+      'Haz una fila para cada miembro de la pareja: procedimiento, identidad y fechas. No presupongas que una misma póliza o certificado cubre ambos expedientes. Si llegáis en meses distintos, pide por escrito las fechas de efecto y el coste de cada incorporación.',
     family:
-      'Prepara una relación por miembro de la familia con fechas y documentación. Comprueba admisión y condiciones por persona y qué justificante requiere cada expediente.',
+      'Prepara una relación por miembro de la familia con fechas y documentación. Comprueba admisión y condiciones por persona y qué justificante requiere cada expediente. Incluye pediatría y accesibilidad de centros en la comparación, y confirma cómo se incorporaría un familiar que viaje después.',
     beauty:
       'Compara técnicas, horas prácticas y titulación en estética. Pregunta qué actividades habilita realmente el programa y qué acreditación se entrega.',
     technical:
@@ -49,23 +50,23 @@ const nextSteps = {
   },
   en: {
     studies:
-      'Ask the provider for programme dates and duration. Check the coverage period and insurance certificate against the instructions of the authority handling your application.',
+      'Ask the provider for programme dates and duration. Check the coverage period and insurance certificate against the instructions of the authority handling your application. Make a table of teaching dates, placements, arrival and requested insurance dates; do not assume they coincide.',
     residence:
-      'Identify your residence route and responsible office. Ask which insurance options can be arranged from abroad and when cover would start; do not assume acceptance.',
+      'Identify your residence route and responsible office. Ask which insurance options can be arranged from abroad and when cover would start; do not assume acceptance. Request a written offer, terms and sample certificate to compare with your office’s instructions before paying.',
     renewal:
-      'Record your policy and permission expiry dates. Check continuity, the next renewal and any updated certificate you need; confirm replacement cover before cancelling.',
+      'Record your policy and permission expiry dates. Check continuity, the next renewal and any updated certificate you need; confirm replacement cover before cancelling. Save your latest payment receipt, current certificate and renewal confirmation; schedule a review before expiry.',
     retirement:
-      'Retirement does not identify a single immigration procedure. Establish your residence route and ask about each product’s entry ages, acceptance and terms, without entering medical details in this tool.',
+      'Retirement does not identify a single immigration procedure. Establish your residence route and ask about each product’s entry ages, acceptance and terms, without entering medical details in this tool. First compare any public or exportable healthcare entitlement; if private cover is needed, obtain individual acceptance before fixing the move.',
     planning:
-      'Build a timeline for arrival, appointments and cover. Leave time to obtain and check documents before making payment commitments.',
+      'Build a timeline for arrival, appointments and cover. Leave time to obtain and check documents before making payment commitments. Next, put a written offer and the application instructions in one folder, marking which dates are provisional.',
     application:
-      'Compare the names in your application, the required validity and the insurance document requested. If dates change, ask in writing how the paperwork will be updated.',
-    here: 'Check your administrative position with the authority or a qualified adviser and review continuity of healthcare. Being in Spain does not, by itself, determine which application route is available.',
-    self: 'Check your identification details, intended address and access to healthcare in the area where you plan to live.',
+      'Compare the names in your application, the required validity and the insurance document requested. If dates change, ask in writing how the paperwork will be updated. Check passport details, names, covered people, start, end and required certificate statements now; request corrections before submission.',
+    here: 'Check your administrative position with the authority or a qualified adviser and review continuity of healthcare. Being in Spain does not, by itself, determine which application route is available. Locate emergency care and facilities in your specific policy network near home; ask about authorisations for planned treatment.',
+    self: 'Check your identification details, intended address and access to healthcare in the area where you plan to live. Keep your policy, certificate and assistance number somewhere accessible outside your email.',
     couple:
-      'Create a separate line for each partner: procedure, identification and dates. Do not assume one policy or certificate meets both applications’ requirements.',
+      'Create a separate line for each partner: procedure, identification and dates. Do not assume one policy or certificate meets both applications’ requirements. If you arrive in different months, request each person’s effective date and joining cost in writing.',
     family:
-      'Record dates and documentation for each family member. Check acceptance and terms individually and establish what evidence each application needs.',
+      'Record dates and documentation for each family member. Check acceptance and terms individually and establish what evidence each application needs. Compare paediatric and local provider access, and confirm how a family member arriving later would join.',
     beauty:
       'Compare techniques, practical hours and the qualification awarded. Ask which activities the programme actually prepares or authorises you to carry out.',
     technical:
@@ -109,30 +110,43 @@ export function recommend(
   const steps = keys.map((key) => nextSteps[locale][key]);
   const origin =
     locale === 'es'
-      ? id === 'stories'
-        ? 'Origen editorial: experiencias internacionales VPI'
+      ? id === 'insurance'
+        ? 'Origen editorial: guía de seguro médico antes de mudarse a España de VPI'
         : 'Origen editorial: guía de formación en España 2027 de VPI'
-      : id === 'stories'
-        ? 'Editorial source: VPI international client stories'
+      : id === 'insurance'
+        ? 'Editorial source: VPI health insurance before moving to Spain guide'
         : 'Editorial source: VPI study choices in Spain 2027';
   const searching = id === 'study' && answers.choice === 'searching';
   const message =
     locale === 'es'
-      ? `Hola, he utilizado ${id === 'stories' ? 'vuestro orientador de seguro médico' : 'vuestro explorador de formación'}. ${selected.join('. ')}. ${searching ? 'Me gustaría conocer las opciones de vuestros colaboradores educativos.' : 'Me gustaría recibir orientación sobre mi seguro médico.'} ${origin}.`
-      : `Hello, I used your ${id === 'stories' ? 'health insurance planning tool' : 'study explorer'}. ${selected.join('. ')}. ${searching ? 'I would like to learn about options from your education collaborators.' : 'I would like guidance on my health insurance.'} ${origin}.`;
+      ? `Hola, he utilizado ${id === 'insurance' ? 'vuestro orientador de seguro médico' : 'vuestro explorador de formación'}. ${selected.join('. ')}. ${searching ? 'Me gustaría conocer las opciones de vuestros colaboradores educativos.' : 'Me gustaría recibir orientación sobre mi seguro médico.'} ${origin}.`
+      : `Hello, I used your ${id === 'insurance' ? 'health insurance planning tool' : 'study explorer'}. ${selected.join('. ')}. ${searching ? 'I would like to learn about options from your education collaborators.' : 'I would like guidance on my health insurance.'} ${origin}.`;
+  const matchedPartners = searching
+    ? partnersForArea(answers.area as StudyArea, partners)
+    : [];
+  const programmes = searching
+    ? programmesForArea(answers.area as StudyArea).filter((p) =>
+        matchedPartners.some((partner) => partner.id === p.partner),
+      )
+    : [];
   return {
     selected,
+    programmes,
     steps,
     message,
     searching,
-    partners: searching
-      ? partnersForArea(answers.area as StudyArea, partners)
-      : [],
+    partners: matchedPartners,
     copyText: [
       ...selected,
       '',
       ...steps.map((step, index) => `${index + 1}. ${step}`),
       '',
+      ...programmes.flatMap((p) => [
+        p.name,
+        p.skills[locale],
+        p.question[locale],
+        p.url,
+      ]),
       toolCopy[locale].caveat,
     ].join('\n'),
   };

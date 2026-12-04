@@ -1,6 +1,6 @@
 export const toolCopy = {
   es: {
-    stories: {
+    insurance: {
       title: 'Prepara tu seguro médico en España',
       intro:
         'Tres respuestas para preparar tu próxima conversación. No evaluamos admisión al seguro ni elegibilidad migratoria.',
@@ -94,7 +94,7 @@ export const toolCopy = {
     noJs: 'El interactivo necesita JavaScript. Puedes leer la guía y utilizar la checklist y el PDF sin activarlo.',
   },
   en: {
-    stories: {
+    insurance: {
       title: 'Prepare Your Health Insurance in Spain',
       intro:
         'Three answers to prepare your next conversation. This does not assess insurance acceptance or immigration eligibility.',

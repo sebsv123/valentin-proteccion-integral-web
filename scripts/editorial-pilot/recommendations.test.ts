@@ -11,7 +11,7 @@ import {
 } from '../../lib/editorial-pilot/registry.ts';
 import { toolCopy } from '../../lib/editorial-pilot/tool-copy.ts';
 for (const locale of ['es', 'en'] as const)
-  for (const id of ['stories', 'study'] as const) {
+  for (const id of ['insurance', 'study'] as const) {
     const questions = toolCopy[locale][id].questions;
     for (const a of questions[0].options)
       for (const b of questions[1].options)
@@ -102,7 +102,7 @@ test('no forced matches; collaborator changes flow through configuration', () =>
   assert.deepEqual(result.partners, []);
 });
 test('language pair maps only the pilot routes; ordinary navigation is unchanged', () => {
-  for (const id of ['stories', 'study'] as const) {
+  for (const id of ['insurance', 'study'] as const) {
     assert.equal(
       pilotLanguageTarget(pilotPath(id, 'es'), 'es'),
       pilotPath(id, 'en'),
@@ -118,7 +118,7 @@ test('language pair maps only the pilot routes; ordinary navigation is unchanged
   );
   assert.equal(
     pilotLanguageTarget(
-      '/insurance/experiencias-clientes-internacionales-espana',
+      '/insurance/seguro-medico-antes-de-mudarse-a-espana',
       'es',
     ),
     undefined,

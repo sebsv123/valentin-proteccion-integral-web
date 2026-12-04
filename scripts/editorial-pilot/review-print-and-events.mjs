@@ -35,7 +35,12 @@ const { execFileSync } = require('node:child_process');
       .split(' ')
       .find((c) => c.includes('printRoot'));
     assert(printClass);
-    await page.evaluate((c) => document.body.classList.add(c), printClass);
+    await page.evaluate((c) => {
+      document.body.classList.add(c);
+      document
+        .querySelector('[data-pilot-result]')
+        .setAttribute('data-pilot-print', '');
+    }, printClass);
     await page.emulateMedia({ media: 'print' });
     await page.pdf({
       path: '/tmp/vpi-pilot-printed-result.pdf',
@@ -63,6 +68,9 @@ const { execFileSync } = require('node:child_process');
     await page.emulateMedia({ media: 'screen' });
     await page.evaluate((c) => {
       document.body.classList.remove(c);
+      document
+        .querySelector('[data-pilot-result]')
+        .removeAttribute('data-pilot-print');
       localStorage.setItem('cookie-consent', 'accepted');
       window.dataLayer = [];
       document.addEventListener(

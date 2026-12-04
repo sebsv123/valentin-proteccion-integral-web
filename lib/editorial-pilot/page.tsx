@@ -16,6 +16,12 @@ import { PilotTrackedLink } from '@/components/editorial-pilot/tracked-link';
 import { PracticalTool } from '@/components/editorial-pilot/practical-tool';
 import { PilotChecklist } from '@/components/editorial-pilot/checklist';
 import { EvidenceTable } from '@/components/editorial-pilot/editorial-blocks';
+import { buildWhatsAppHref } from '@/lib/products';
+import { educationProgrammes } from './programmes';
+import { practicalResources } from './resources';
+import { ProgrammeList } from '@/components/editorial-pilot/programme-list';
+import { BudgetCalculator } from '@/components/editorial-pilot/budget-calculator';
+import { CopyQuestions } from '@/components/editorial-pilot/copy-questions';
 import { educationPartners } from './partners';
 import { getPilotArticle, pilotSources } from './content';
 import {
@@ -121,14 +127,6 @@ export async function renderPilot(
               __html: JSON.stringify(schema).replace(/</g, '\\u003c'),
             }}
           />
-          <aside
-            className={styles.notice}
-            aria-label={
-              en ? 'Editorial review status' : 'Estado de revisión editorial'
-            }
-          >
-            {p.note}
-          </aside>
           <header className={styles.hero}>
             <div className={styles.topline}>
               <Link href={en ? '/en/blog' : '/blog'}>
@@ -161,6 +159,7 @@ export async function renderPilot(
                       : 'Borrador · revisión profesional pendiente'}
                   </span>
                 </div>
+                <p className={styles.currencyNote}>{p.note}</p>
               </div>
               <figure>
                 <Image
@@ -238,8 +237,8 @@ export async function renderPilot(
                       ))}
                     </p>
                   )}
-                  {id === 'study' &&
-                    index === 0 &&
+                  {((id === 'study' && index === 0) ||
+                    (id === 'insurance' && section.id === 'viaje-o-salud')) &&
                     p.tableRows &&
                     p.tableHeaders &&
                     p.tableTitle && (
@@ -252,7 +251,11 @@ export async function renderPilot(
                   {id === 'study' && section.id === 'centros' && (
                     <div className={styles.partnerGrid}>
                       {educationPartners.map((centre) => (
-                        <section className={styles.partner} key={centre.id}>
+                        <section
+                          className={styles.partner}
+                          key={centre.id}
+                          data-centre={centre.id}
+                        >
                           <p className={styles.eyebrow}>
                             {en ? 'VPI collaborator' : 'Colaborador de VPI'}
                           </p>
@@ -271,6 +274,29 @@ export async function renderPilot(
                               : 'Visitar la web oficial'}{' '}
                             →
                           </PilotTrackedLink>
+                          <PilotTrackedLink
+                            id="study"
+                            locale={locale}
+                            event="contact_training"
+                            className={styles.partnerCta}
+                            href={buildWhatsAppHref(
+                              (en
+                                ? `Hello, I am reading VPI’s study choices in Spain guide. I would like guidance on ${centre.name} programmes and help contacting the provider.`
+                                : `Hola, estoy leyendo la guía de formación en España de VPI. Me gustaría recibir orientación sobre programas de ${centre.name} y que me ayudéis a contactar con el centro.`) +
+                                (partner ? ' Blueprint Spain.' : ''),
+                            )}
+                          >
+                            {en
+                              ? 'Ask VPI about this collaborator'
+                              : 'Consultar este colaborador con VPI'}{' '}
+                            →
+                          </PilotTrackedLink>
+                          <ProgrammeList
+                            programmes={educationProgrammes.filter(
+                              (p) => p.partner === centre.id,
+                            )}
+                            locale={locale}
+                          />
                           <p className={styles.small}>
                             {en
                               ? 'You choose whether to contact the centre. VPI does not send your data automatically.'
@@ -280,9 +306,49 @@ export async function renderPilot(
                       ))}
                     </div>
                   )}
+                  {id === 'insurance' && section.id === 'antes-de-viajar' && (
+                    <section
+                      className={styles.timeline}
+                      aria-label={practicalResources[locale].timelineTitle}
+                    >
+                      <h3>{practicalResources[locale].timelineTitle}</h3>
+                      <ol>
+                        {practicalResources[locale].timeline.map(
+                          ([title, text]) => (
+                            <li key={title}>
+                              <strong>{title}</strong>
+                              <p>{text}</p>
+                            </li>
+                          ),
+                        )}
+                      </ol>
+                    </section>
+                  )}
+                  {((id === 'insurance' && section.id === 'perfiles') ||
+                    (id === 'study' && section.id === 'elegir')) && (
+                    <PracticalTool id={id} locale={locale} />
+                  )}
+                  {id === 'study' && section.id === 'presupuesto' && (
+                    <BudgetCalculator locale={locale} />
+                  )}
+                  {((id === 'insurance' && section.id === 'fechas') ||
+                    (id === 'study' && section.id === 'antes-de-pagar')) && (
+                    <CopyQuestions
+                      locale={locale}
+                      title={
+                        id === 'insurance'
+                          ? practicalResources[locale].insuranceTitle
+                          : practicalResources[locale].studyTitle
+                      }
+                      items={[
+                        ...(id === 'insurance'
+                          ? practicalResources[locale].insuranceQuestions
+                          : practicalResources[locale].studyQuestions),
+                      ]}
+                    />
+                  )}
                 </section>
               ))}
-              <PracticalTool id={id} locale={locale} />
               <PilotChecklist
                 id={id}
                 locale={locale}
@@ -318,16 +384,6 @@ export async function renderPilot(
                     : 'Preparar mi consulta de seguro'}{' '}
                   →
                 </PilotTrackedLink>
-                {id === 'stories' && (
-                  <p>
-                    <Link href={en ? '/en/reviews' : '/opiniones'}>
-                      {en
-                        ? 'Read the original reviews'
-                        : 'Consultar las opiniones originales'}{' '}
-                      →
-                    </Link>
-                  </p>
-                )}
               </section>
               <section id="sources" className={styles.sources}>
                 <h2>{en ? 'Sources and review' : 'Fuentes y revisión'}</h2>
@@ -359,11 +415,14 @@ export async function renderPilot(
                   {en ? 'Keep preparing' : 'Sigue preparando tu decisión'}
                 </h3>
                 <Link
-                  href={pilotPath(id === 'study' ? 'stories' : 'study', locale)}
+                  href={pilotPath(
+                    id === 'study' ? 'insurance' : 'study',
+                    locale,
+                  )}
                 >
                   {
                     getPilotArticle(
-                      id === 'study' ? 'stories' : 'study',
+                      id === 'study' ? 'insurance' : 'study',
                       locale,
                     ).title
                   }{' '}

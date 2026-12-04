@@ -57,7 +57,7 @@ jobs:
       - name: Blueprint referral contracts
         run: npm run test:blueprint
 
-      - name: Editorial pilot logic (120 combinations)
+      - name: Editorial pilot logic (120 combinations, budget and programmes)
         run: npm run test:editorial-pilot
 
       - name: Build

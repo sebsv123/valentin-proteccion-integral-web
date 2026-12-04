@@ -3,9 +3,9 @@ import { join } from 'node:path';
 import { pilotPreviewEnabled } from '@/lib/editorial-pilot/preview';
 export const dynamic = 'force-dynamic';
 const allowed = new Set([
-  'stories-hero.webp',
+  'insurance-hero.webp',
   'study-hero.webp',
-  ...['stories', 'study'].flatMap((id) =>
+  ...['insurance', 'study'].flatMap((id) =>
     ['es', 'en'].flatMap((locale) => [
       `${id}-${locale}-social.jpg`,
       `${id}-${locale}.pdf`,

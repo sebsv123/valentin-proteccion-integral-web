@@ -1,65 +1,58 @@
-# Piloto editorial bilingüe VPI
+# Piloto editorial VPI · segunda iteración
 
-Rama independiente desde `main` (`c7f4350`). Implementación navegable para revisión; **sin merge ni publicación**. El contenido narrativo no se presenta como final mientras falten historias acreditadas.
+PR #28, rama `codex/bilingual-editorial-pilot`. Cuatro publicaciones completas para revisión; sin autorización de publicación, merge ni despliegue. Se conserva la infraestructura aprobada. La guía práctica sustituye el enfoque testimonial por decisión expresa de VPI.
 
-## Preview local segura
-
-Con el build preparado:
+## Preview segura
 
 ```sh
+npm run build
 npm run preview:editorial-pilot
 ```
 
-La revisión activa en esta máquina escucha únicamente en `http://127.0.0.1:3173`. No es una URL pública ni una preview remota protegida. El conector del equipo Vercel devuelve 403; se utiliza la alternativa local segura existente y no se modifica la protección del proyecto.
+Acceso solo en esta máquina, `127.0.0.1:3173`. No es una preview remota. Se mantiene la alternativa local existente: el conector Vercel disponible devolvió 403 para el equipo y no se cambia su protección. Ni `noindex` ni un parámetro de URL se usan como autenticación. La bandera local nunca habilita páginas o assets en Vercel.
 
-| Pieza | ES | EN | Estado editorial |
-| --- | --- | --- | --- |
-| Experiencias internacionales | [Abrir ES](http://127.0.0.1:3173/blog/experiencias-clientes-internacionales-espana) | [Open EN](http://127.0.0.1:3173/en/blog/international-client-stories-spain) | Parte práctica y diseño implementados; historias reales bloqueadas por evidencia/permisos. 73 / 72. |
-| Elección de formación 2027 | [Abrir ES](http://127.0.0.1:3173/blog/que-estudiar-en-espana-extranjeros) | [Open EN](http://127.0.0.1:3173/en/blog/what-to-study-in-spain-international-students) | Guías desarrolladas, listas para revisión profesional de VPI. 85 / 85, sin autorización de publicación. |
+| Publicación | ES | EN |
+| --- | --- | --- |
+| Seguro antes del traslado | [Abrir](http://127.0.0.1:3173/blog/seguro-medico-antes-de-mudarse-a-espana) | [Open](http://127.0.0.1:3173/en/blog/health-insurance-before-moving-to-spain) |
+| Elección de formación 2027 | [Abrir](http://127.0.0.1:3173/blog/que-estudiar-en-espana-extranjeros) | [Open](http://127.0.0.1:3173/en/blog/what-to-study-in-spain-international-students) |
 
-Se pueden añadir los parámetros originales de Blueprint para revisar la conservación de atribución. No se modifican el referral link, los formularios o el recorrido publicado.
+Se puede añadir `?partner=blueprint` sin modificar el enlace publicado ni su atribución. Las antiguas rutas testimoniales devolvieron 404 en producción al comprobarlas el 03/12/2026 y siguen siendo 404 en el build nuevo. No se crean redirecciones ni se altera el catálogo/sitemap público.
 
-## Entregables
+## Entregables y evidencia
 
-| Entregable solicitado | Resultado |
+| Entregable | Estado |
 | --- | --- |
-| Cuatro publicaciones web | Cuatro rutas y contenidos localizados, maquetados sobre el mismo renderer. Dos versiones de historias aún no son publicables por falta de casos. |
-| Estándar permanente | [VPI_EDITORIAL_STANDARD.md](../VPI_EDITORIAL_STANDARD.md), obligatorio mediante referencia en `AGENTS.md`. |
-| Dos interactivos | Orientador 4×3×3 y explorador 6×2×2 por idioma; 120 combinaciones comprobadas. Lógica/datos/localización separados. |
-| Cuatro PDFs | [Residente ES](../../content/editorial-pilot/assets/stories-es.pdf), [resident EN](../../content/editorial-pilot/assets/stories-en.pdf), [estudiante ES](../../content/editorial-pilot/assets/study-es.pdf), [student EN](../../content/editorial-pilot/assets/study-en.pdf). A4, una página, fuentes y revisión, sin registro. |
-| Componentes reutilizables | Cabecera/composición, tabla, testimonio permissionado, herramienta, resultado, checklist, CTA con evento y fuentes. [Arquitectura](ARCHITECTURE.md). |
-| Inventario completo | [34 entradas, 32 ES y 31 EN](blog-inventory.json), con IDs, slugs, títulos y renderer. |
-| Fichas e investigación | [AUDIT.md](AUDIT.md): públicos, intenciones, preguntas, fuentes, diferencias, enlaces y riesgos. |
-| Verificación factual | [SOURCES.md](SOURCES.md) y [estado de URLs](link-check.json). |
-| Testimonios y permisos | [TESTIMONIES.md](TESTIMONIES.md). Cero casos publicados sin evidencia, cero datos privados añadidos. |
-| Procedencia de imágenes | [ASSETS.md](ASSETS.md). Stock acreditado e ilustrativo, sin clientes o instalaciones fingidos; cuatro sociales específicas ES/EN. |
-| Enlazado | Estrategia abajo y mapa de intención en AUDIT. Navegación bilingüe y Blueprint conservados. |
-| SEO/social | Canonical propio, hreflang, Article Draft sin fecha de publicación ni estrellas; OG/Twitter únicos, HTTPS y 1200×630 en head para WhatsApp. Noindex, fuera del blog/sitemap público. |
-| Capturas | [Galería](#capturas-de-revisión): cuatro páginas completas en desktop/tablet/móvil y cuatro estados de herramienta. |
-| Pruebas | [TEST-RESULTS.md](TEST-RESULTS.md), scripts reproducibles y reportes JSON. |
-| Evaluaciones | [EDITORIAL-REVIEW.md](EDITORIAL-REVIEW.md), criterio por criterio y límites, sin puntos por historias futuras. |
-| Decisiones/bloqueos | Debajo; no hay landing ni compromisos nuevos con VIP Global Perú. |
+| Cuatro artículos ES/EN | Desarrollados, maquetados y disponibles en preview. Seguro: conceptos, contratación, certificado, fechas, continuidad y ejemplos hipotéticos. Formación: vías, elección, diez programas y presupuesto. |
+| Dos orientadores | 36 + 24 combinaciones por idioma, resultados ampliados y programas relacionados configurables, copia/impresión y mensajes localizados. |
+| Presupuesto educativo | Cálculo local en céntimos, gastos únicos y mensuales, duración y seguro con periodicidad explícita. Sin importes ficticios, almacenamiento o analítica de cantidades. |
+| Cuatro PDFs | A4 de dos páginas: checklist y hoja de trabajo. [Seguro ES](../../content/editorial-pilot/assets/insurance-es.pdf), [insurance EN](../../content/editorial-pilot/assets/insurance-en.pdf), [estudios ES](../../content/editorial-pilot/assets/study-es.pdf), [study EN](../../content/editorial-pilot/assets/study-en.pdf). |
+| Investigación | [Auditoría e intenciones](AUDIT.md), [inventario completo](blog-inventory.json), [fuentes](SOURCES.md), [diez fichas verificadas](programme-verification.json). |
+| Recursos prácticos | Cronología relativa sin plazos legales inventados, comparación viaje/salud, ejemplos hipotéticos, preguntas copiables, checklists y presupuesto. |
+| Sistema permanente | [Estándar editorial](../VPI_EDITORIAL_STANDARD.md), [arquitectura](ARCHITECTURE.md), componentes compartidos y lógica separada. |
+| Revisión y pruebas | [Evaluación crítica por idioma](EDITORIAL-REVIEW.md), [resultados y reproducción](TEST-RESULTS.md), reportes JSON de navegador, presupuesto e impresión. |
+| Marca e imágenes | G2 vigente; dos fotografías ilustrativas distintas, sin atribuirlas a clientes o centros. [Licencias y generación](ASSETS.md). |
+| Historias futuras | [Investigación y permisos](TESTIMONIES.md) conservados; no bloquean la guía independiente ni se muestran avisos de testimonios en ella. |
 
-## Enlazado interno y comercial
+## Capturas completas
 
-La pieza de traslado se apoya en extranjeros para presupuesto, guías concretas para requisitos y opiniones para consultar la fuente original; no compite por ser una segunda landing. La guía de formación investiga antes de elegir centro; cuando el lector ya eligió, su herramienta ofrece el `/start` de estudiantes y conserva Blueprint. Ambas piezas se relacionan entre sí sin añadir todavía enlaces desde el blog público. El artículo EN de traslado documental desde EEUU es un relacionado específico, no el modelo que se copia.
-
-KORS y Albali se presentan como colaboradores, con enlaces a sus webs oficiales y `sponsored` en derivaciones comerciales, sin logotipos no autorizados ni transmisión de respuestas. Fuentes oficiales separadas, sin afiliación. Los mensajes de WhatsApp se generan íntegramente en el idioma seleccionado, con el origen editorial y las tres selecciones; no se abren ni envían automáticamente.
-
-## Capturas de revisión
-
-| Artículo | Escritorio | Tablet | Móvil | Herramienta |
+| Publicación | Escritorio | Tablet | Móvil | Orientador |
 | --- | --- | --- | --- | --- |
-| Historias ES | [Completa](screenshots/desktop-stories-es-full.webp) | [Completa](screenshots/tablet-stories-es-full.webp) | [Completa](screenshots/mobile-stories-es-full.webp) | [Resultado](screenshots/tool-stories-es.png) |
-| Historias EN | [Full](screenshots/desktop-stories-en-full.webp) | [Full](screenshots/tablet-stories-en-full.webp) | [Full](screenshots/mobile-stories-en-full.webp) | [Result](screenshots/tool-stories-en.png) |
-| Formación ES | [Completa](screenshots/desktop-study-es-full.webp) | [Completa](screenshots/tablet-study-es-full.webp) | [Completa](screenshots/mobile-study-es-full.webp) | [Resultado](screenshots/tool-study-es.png) |
-| Formación EN | [Full](screenshots/desktop-study-en-full.webp) | [Full](screenshots/tablet-study-en-full.webp) | [Full](screenshots/mobile-study-en-full.webp) | [Result](screenshots/tool-study-en.png) |
+| Seguro ES | [Completa](screenshots/desktop-insurance-es-full.png) | [Completa](screenshots/tablet-insurance-es-full.png) | [Completa](screenshots/mobile-insurance-es-full.png) | [Resultado](screenshots/tool-insurance-es.png) |
+| Insurance EN | [Full](screenshots/desktop-insurance-en-full.png) | [Full](screenshots/tablet-insurance-en-full.png) | [Full](screenshots/mobile-insurance-en-full.png) | [Result](screenshots/tool-insurance-en.png) |
+| Formación ES | [Completa](screenshots/desktop-study-es-full.png) | [Completa](screenshots/tablet-study-es-full.png) | [Completa](screenshots/mobile-study-es-full.png) | [Resultado](screenshots/tool-study-es.png) |
+| Study EN | [Full](screenshots/desktop-study-en-full.png) | [Full](screenshots/tablet-study-en-full.png) | [Full](screenshots/mobile-study-en-full.png) | [Result](screenshots/tool-study-en.png) |
 
-## Lo que necesitamos de VPI
+[Entrada móvil de la guía de seguro](screenshots/mobile-insurance-es-top.png).
 
-1. Tres a cinco historias con contexto internacional acreditado, intervención, resultado y permisos, siguiendo el protocolo privado de TESTIMONIES. No enviar al repositorio documentación médica ni identificadores personales.
-2. Revisión profesional de los consejos y de las traducciones. No se ha atribuido una revisión a Rosa o Sebastián que no hayan realizado.
-3. Si se quieren afirmar plazas, horarios, precios, duración, titulación o admisión de una convocatoria de 2027, confirmación documental de cada programa/centro. El piloto no los inventa.
-4. Aprobación editorial/visual y una autorización independiente para publicación cuando se levanten los bloqueos.
+Calculadora: [ES escritorio](screenshots/study-es-budget.png), [ES móvil](screenshots/study-es-budget-mobile.png), [EN escritorio](screenshots/study-en-budget.png), [EN móvil](screenshots/study-en-budget-mobile.png). Colaboradores y programa desplegado: [ES](screenshots/study-es-programmes.png), [EN](screenshots/study-en-programmes.png). [PDF seguro](screenshots/pdf-insurance-es-page1.png), [hoja de presupuesto](screenshots/pdf-study-es-page2.png).
 
-Las historias no superan el umbral editorial y no deben publicarse con su título actual sin experiencias reales. Las guías educativas alcanzan provisionalmente 85 en la autoevaluación documentada, pero siguen siendo borradores sujetos a revisión y aprobación. Ninguna puntuación equivale a aprobación de VPI.
+Las capturas completas usan PNG para conservar toda la altura del artículo; la longitud supera el límite de altura de WebP en algunas vistas. Son documentos de QA, no recursos enviados en producción.
+
+## Decisiones, límites y aprobación
+
+- La intención de la guía de seguros es preparar la contratación antes del traslado, no sustituir las páginas de requisitos o presupuesto. Se enlazan las guías de estudios/residencia y la landing existente. La guía educativa conserva su intención anterior a elegir formación, con CTA diferente para quien ya eligió.
+- Los diez programas son oferta publicada comprobada el 03/12/2026, no diez convocatorias de 2027. Los campos ausentes y la ambigüedad de un importe de matrícula se indican; no se completan mediante inferencias.
+- La atribución comercial de diplomas se distingue del reconocimiento oficial, habilitación profesional y elegibilidad migratoria. No se garantiza ninguno de esos resultados.
+- No se añaden datos privados, testimonios, logos ajenos, nuevas plataformas o transmisiones automáticas a colaboradores. No se desarrolla VIP Global Perú.
+- Pendiente de VPI: revisión profesional final ES/EN, aprobación visual y autorización expresa antes de publicar. Si se quieren afirmar plazas, calendario, precio total o reconocimiento adicional, hace falta documentación específica del centro. No se necesita aportar testimonios para finalizar esta guía.
+- La comprobación de WhatsApp es técnica sobre HTML y recursos. No se han enviado mensajes ni se afirma haber visto una preview real dentro de WhatsApp o purgado su caché.

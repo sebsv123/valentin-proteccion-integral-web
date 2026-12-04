@@ -1,0 +1,45 @@
+{
+  "locales": [
+    {
+      "locale": "es",
+      "initialEmpty": true,
+      "zero": true,
+      "invalidInputs": 5,
+      "decimals": true,
+      "fractionalMonths": true,
+      "insurancePeriods": 2,
+      "copy": true,
+      "printPages": 1,
+      "reset": true,
+      "noAmountAnalytics": true
+    },
+    {
+      "locale": "en",
+      "initialEmpty": true,
+      "zero": true,
+      "invalidInputs": 5,
+      "decimals": true,
+      "fractionalMonths": true,
+      "insurancePeriods": 2,
+      "copy": true,
+      "printPages": 1,
+      "reset": true,
+      "noAmountAnalytics": true
+    }
+  ],
+  "errors": [],
+  "writes": [],
+  "a11y": [
+    {
+      "locale": "es",
+      "state": "budget result",
+      "violations": 0
+    },
+    {
+      "locale": "en",
+      "state": "budget result",
+      "violations": 0
+    }
+  ],
+  "normalReferral": true
+}

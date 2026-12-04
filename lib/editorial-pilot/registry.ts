@@ -1,10 +1,10 @@
 export type PilotLocale = 'es' | 'en';
-export type PilotId = 'stories' | 'study';
+export type PilotId = 'insurance' | 'study';
 export const pilotReviewed = '2026-12-03';
 export const pilotRegistry = {
-  stories: {
-    es: 'experiencias-clientes-internacionales-espana',
-    en: 'international-client-stories-spain',
+  insurance: {
+    es: 'seguro-medico-antes-de-mudarse-a-espana',
+    en: 'health-insurance-before-moving-to-spain',
   },
   study: {
     es: 'que-estudiar-en-espana-extranjeros',
