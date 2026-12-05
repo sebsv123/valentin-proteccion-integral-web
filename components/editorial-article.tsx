@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { EditorialDiscoveryLinks } from '@/components/editorial-pilot/discovery-links';
 import { ArrowRight, Check, Clock, FileCheck2, Lightbulb, TriangleAlert } from 'lucide-react';
 import { ReferralLink as Link } from '@/components/extranjeros/blueprint-referral';
 import { FAQAccordion } from '@/components/faq-accordion';
@@ -17,7 +18,8 @@ function Inline({ text }: { text: string }) {
 export function EditorialArticle({ post, referred = false }: { post: EditorialArticleContent; referred?: boolean }) {
   return <article className={styles.article}>
     <header className={styles.hero}>
-      <div className="container-shell">
+      <EditorialDiscoveryLinks slug={post.slug} locale="en" />
+    <div className="container-shell">
         <div className={styles.heroGrid}>
           <div className={styles.heroCopy}>
             <p className="kicker">{post.eyebrow}</p>

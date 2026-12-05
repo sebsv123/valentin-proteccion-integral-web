@@ -1,3 +1,4 @@
+import { getPilotCatalogEntries } from '@/lib/editorial-pilot/catalog';
 import { blueprintEditorialArticles } from '@/lib/blueprint-editorial-content';
 import type { BlogPost } from '@/lib/blog';
 import { blogPosts } from '@/lib/blog';
@@ -28,7 +29,7 @@ export type BlogCatalogEntry = {
     googleWriteReviewUrl?: string;
   };
   content: { es: BlogContent | null; en?: BlogContent };
-  renderer: 'shared' | 'explicit' | 'editorial';
+  renderer: 'shared' | 'explicit' | 'editorial' | 'practical';
   internalLinks?: BlogInternalLink[];
   sitemap: { indexableEs: boolean; priority: number };
 };
@@ -175,7 +176,9 @@ const explicitEntries: BlogCatalogEntry[] = [
   },
 ];
 
+const pilotEntries = getPilotCatalogEntries();
 export const blogCatalog: BlogCatalogEntry[] = [
+  ...pilotEntries,
   ...blogPosts.filter((post) => !explicitEntries.some((entry) => entry.slug.es === post.slug)).map(fromBlogPost),
   ...explicitEntries,
   ...blueprintEditorialArticles.map((post): BlogCatalogEntry => ({
@@ -278,8 +281,8 @@ export function validateBlogCatalog() {
   }
   const englishSlugEntries = blogCatalog.filter((post) => post.slug.en);
   const publishedEnglish = getPublishedEnglishPosts();
-  if (blogCatalog.length !== 34) throw new Error('Expected 34 blog catalog entries, found ' + blogCatalog.length);
-  if (englishSlugEntries.length !== 31 || publishedEnglish.length !== 31) {
+  if (blogCatalog.length !== 34 + pilotEntries.length) throw new Error('Unexpected blog catalog entry count: ' + blogCatalog.length);
+  if (englishSlugEntries.length !== 31 + pilotEntries.length || publishedEnglish.length !== 31 + pilotEntries.length) {
     throw new Error('Expected exactly 31 complete EN blog entries, found ' + englishSlugEntries.length + ' slugs and ' + publishedEnglish.length + ' published');
   }
   if (blogCatalog.length - publishedEnglish.length !== 3) {
