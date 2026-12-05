@@ -32,6 +32,15 @@ const protectedBatchAssets = protectedBatchIds.flatMap((id) => [
 ]);
 const root = process.cwd(),
   original = readFileSync('lib/editorial-pilot/release.json', 'utf8');
+const originalBatch = readFileSync(
+  'lib/editorial-pilot/batch-release.json',
+  'utf8',
+);
+assert.equal(
+  JSON.parse(originalBatch).status,
+  'review',
+  'Unapproved second batch must stay in review in this branch',
+);
 assert(['review', 'published'].includes(JSON.parse(original).status));
 const dir = mkdtempSync(join(tmpdir(), 'vpi-release-candidate-'));
 let server;
@@ -336,6 +345,169 @@ try {
   }
   await server.close();
   server = null;
+  // Stage both batches in the isolated copy. The first publication date must never change.
+  const batchStamp = new Date(Date.now() - 1000).toISOString();
+  execFileSync(
+    process.execPath,
+    [
+      'scripts/editorial-pilot/prepare-batch-publication.mjs',
+      '--publish-at',
+      batchStamp,
+    ],
+    { cwd: dir, env, stdio: 'pipe' },
+  );
+  build('both batches');
+  scan(join(dir, '.next/static'));
+  server = await start();
+  report.batchPublishedPages = 0;
+  report.batchPublishedAssets = 0;
+  for (const id of protectedBatchIds)
+    for (const locale of ['es', 'en']) {
+      const path = pilotPath(id, locale);
+      for (const ua of ['VPI-browser-QA', 'WhatsApp/2.24.0']) {
+        const response = await fetch(
+          server.base + path + '?partner=blueprint',
+          { headers: { 'user-agent': ua } },
+        );
+        assert.equal(response.status, 200, path);
+        const html = await response.text(),
+          head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1];
+        assert(head);
+        assert(
+          metas(head, 'robots').some(
+            (v) => v.includes('index') && !v.includes('noindex'),
+          ),
+        );
+        assert(
+          html.includes(
+            `rel="canonical" href="https://valentinproteccionintegral.com${path}"`,
+          ),
+        );
+        for (const l of ['es', 'en'])
+          assert(
+            html.includes(
+              `hrefLang="${l}" href="https://valentinproteccionintegral.com${pilotPath(id, l)}"`,
+            ),
+          );
+        assert.deepEqual(metas(head, 'og:image'), [
+          'https://valentinproteccionintegral.com' +
+            pilotAsset(`${id}-${locale}-social.jpg`),
+        ]);
+        assert.deepEqual(metas(head, 'twitter:image'), metas(head, 'og:image'));
+        assert.deepEqual(metas(head, 'og:image:width'), ['1200']);
+        assert.deepEqual(metas(head, 'og:image:height'), ['630']);
+        assert(!html.includes('/og-image.png'));
+        const schema = [
+          ...html.matchAll(
+            /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,
+          ),
+        ]
+          .map((m) => JSON.parse(m[1]))
+          .find((x) => x['@type'] === 'Article');
+        assert(schema);
+        assert.equal(schema.datePublished, batchStamp);
+        assert.equal(schema.creativeWorkStatus, 'Published');
+        assert(!schema.reviewedBy);
+        report.batchPublishedPages++;
+      }
+    }
+  for (const path of protectedBatchAssets) {
+    const response = await fetch(server.base + path);
+    assert.equal(response.status, 200, path);
+    const bytes = Buffer.from(await response.arrayBuffer());
+    if (path.endsWith('.pdf'))
+      assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
+    else {
+      const size = await sharp(bytes).metadata();
+      if (path.endsWith('.jpg')) {
+        assert.equal(size.width, 1200);
+        assert.equal(size.height, 630);
+      }
+    }
+    report.batchPublishedAssets++;
+  }
+  async function checkFirstBatchRetained() {
+    for (const path of routes) {
+      const response = await fetch(server.base + path);
+      assert.equal(response.status, 200, path);
+      const html = await response.text();
+      assert(
+        html.includes(`"datePublished":"${stamp}"`),
+        'Original publication date changed',
+      );
+    }
+    for (const path of [
+      '/editorial-pilot/assets/insurance-es.pdf',
+      '/editorial-pilot/assets/study-en.pdf',
+    ])
+      assert.equal((await fetch(server.base + path)).status, 200, path);
+    assert.equal(
+      JSON.parse(readFileSync(join(dir, 'lib/editorial-pilot/release.json')))
+        .publishedAt,
+      stamp,
+    );
+  }
+  await checkFirstBatchRetained();
+  for (const path of ['/sitemap.xml', '/blog', '/en/blog']) {
+    const html = await (await fetch(server.base + path)).text();
+    for (const route of [...routes, ...protectedBatchPaths].filter(
+      (r) =>
+        path === '/sitemap.xml' ||
+        (path === '/en/blog' ? r.startsWith('/en/') : !r.startsWith('/en/')),
+    ))
+      assert(html.includes(route), `${path}: ${route}`);
+    assert(!html.includes(canary));
+  }
+  for (const path of [
+    '/blog/guia-seguro-salud-espana-2026',
+    '/en/blog/health-insurance-guide-spain-2026',
+    '/en/blog/moving-usa-spain-documents-insurance?partner=blueprint',
+  ]) {
+    const html = await (await fetch(server.base + path)).text();
+    assert(
+      html.includes(
+        pilotPath(
+          path.includes('moving-usa') ? 'property' : 'senior',
+          path.startsWith('/en/') ? 'en' : 'es',
+        ),
+      ),
+      'Contextual batch link missing',
+    );
+    if (path.includes('partner='))
+      assert(html.includes(pilotPath('property', 'en') + '?partner=blueprint'));
+  }
+  for (const path of [
+    '/blog/future-editorial-draft',
+    '/editorial-pilot/assets/future-es.pdf',
+  ])
+    assert.equal((await fetch(server.base + path)).status, 404);
+  await server.close();
+  server = null;
+  // Rebuild a second-batch-only rollback; first-batch routes, assets, discovery and dates remain live.
+  execFileSync(
+    process.execPath,
+    ['scripts/editorial-pilot/prepare-batch-publication.mjs', '--review'],
+    { cwd: dir, env, stdio: 'pipe' },
+  );
+  build('second batch rollback');
+  server = await start();
+  await checkFirstBatchRetained();
+  for (const path of [...protectedBatchPaths, ...protectedBatchAssets])
+    assert.equal((await fetch(server.base + path)).status, 404, path);
+  for (const path of ['/sitemap.xml', '/blog', '/en/blog']) {
+    const html = await (await fetch(server.base + path)).text();
+    for (const route of protectedBatchPaths)
+      assert(!html.includes(route), 'Second batch rollback discovery');
+    for (const route of routes.filter(
+      (r) =>
+        path === '/sitemap.xml' ||
+        (path === '/en/blog' ? r.startsWith('/en/') : !r.startsWith('/en/')),
+    ))
+      assert(html.includes(route), 'First batch discovery lost');
+  }
+  report.batchRollbackPreservesFirst = true;
+  await server.close();
+  server = null;
   // A rebuilt rollback also clears statically generated listing/sitemap discoveries.
   execFileSync(
     process.execPath,
@@ -364,6 +536,11 @@ try {
       assert(!html.includes(route), `${path} rollback discovery`);
     report.rollbackChecks++;
   }
+  assert.equal(
+    readFileSync(join(root, 'lib/editorial-pilot/batch-release.json'), 'utf8'),
+    originalBatch,
+  );
+  report.batchManifestUnchanged = true;
   report.branchManifestUnchanged =
     readFileSync(join(root, 'lib/editorial-pilot/release.json'), 'utf8') ===
     original;
@@ -378,6 +555,10 @@ try {
   );
 } finally {
   await server?.close();
+  assert.equal(
+    readFileSync(join(root, 'lib/editorial-pilot/batch-release.json'), 'utf8'),
+    originalBatch,
+  );
   assert.equal(
     readFileSync(join(root, 'lib/editorial-pilot/release.json'), 'utf8'),
     original,

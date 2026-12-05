@@ -131,6 +131,36 @@
       "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c03-rendimientos-trabajo/rendimientos-trabajo-especie/rendimientos-trabajo-especie-exentos/gastos-seguros-enfermedad.html",
       "es": "AEAT · seguro de enfermedad y retribución en especie",
       "en": "Spanish tax agency · health insurance benefits in kind"
+    },
+    {
+      "id": "senior-ambulatory",
+      "url": "https://www.asisa.es/seguros-medicos/seguros-sin-hospitalizacion",
+      "es": "ASISA · modalidades sin hospitalización",
+      "en": "ASISA · outpatient policies without hospital cover"
+    },
+    {
+      "id": "senior-terms",
+      "url": "https://www.segurcaixaadeslas.es/sites/default/files/2025-12/ccgg-seniors-26.pdf",
+      "es": "Adeslas Seniors · condiciones generales 2026",
+      "en": "Adeslas Seniors · 2026 general terms"
+    },
+    {
+      "id": "asisa-pyme-complete",
+      "url": "https://www.asisa.es/autonomos-pymes/seguros-medicos/salud-pymes-plus",
+      "es": "ASISA Completa Pymes · ficha oficial",
+      "en": "ASISA Completa Pymes · official specification"
+    },
+    {
+      "id": "asisa-pyme-reimbursement",
+      "url": "https://www.asisa.es/autonomos-pymes/seguros-medicos/reembolso-pymes",
+      "es": "ASISA Reembolso Pymes · ficha oficial",
+      "en": "ASISA Reembolso Pymes · official specification"
+    },
+    {
+      "id": "adeslas-company-product",
+      "url": "https://www.segurcaixaadeslas.es/empresas/seguros-medicos/adeslas-empresas",
+      "es": "Adeslas Empresas · ficha oficial",
+      "en": "Adeslas Empresas · official specification"
     }
   ],
   "articles": {
@@ -939,12 +969,17 @@
             "title": "Edad de entrada y permanencia no significan lo mismo",
             "paragraphs": [
               "La edad máxima de entrada se aplica a una contratación nueva. La permanencia describe las condiciones para continuar asegurado, sujetas al contrato y renovación. Que una persona mantenga una póliza a los 82 años no demuestra que otro solicitante pueda entrar a esa edad en la misma modalidad.",
-              "Hay ejemplos públicos que muestran por qué no conviene hablar de un único límite. La ficha de ASISA Esencial consultada publica contratación hasta los 85 años y ausencia de edad máxima de permanencia. Adeslas Seniors publica entrada de 55 a 84 años y cuestionario de salud. Son ejemplos de productos concretos, no aceptación garantizada ni un ranking.",
-              "La comparación útil debe continuar con hospitalización, copagos, carencias, red asistencial y exclusiones. Una garantía de indemnización por hospitalización paga una cantidad en los términos acordados; no equivale a pagar todos los gastos de un ingreso. No traslades la edad de un producto a ASISA Health Residents ni presupongas que una póliza senior sirve para residencia."
+              "ASISA Esencial es una modalidad ambulatoria: consultas, pruebas y tratamientos según contrato, sin cubrir el ingreso hospitalario. Su ficha publica contratación hasta los 85 años y sin edad máxima de permanencia. La garantía opcional de indemnización por hospitalización es un pago económico, no asistencia hospitalaria; además, la ficha la limita a menores de 70. No debe contarse como solución de ingreso para este perfil.",
+              "Adeslas Seniors, en cambio, publica asistencia médica, quirúrgica y hospitalización en su cuadro Seniors, con entrada de 55 a 84 años y cuestionario de salud. La hospitalización requiere las prescripciones y autorizaciones de sus condiciones. Los copagos, carencias, exclusiones y la decisión individual de admisión siguen importando: esta diferencia de alcance no constituye un ranking.",
+              "ASISA Health Residents es un producto distinto, orientado a residencia: no hereda la edad de entrada de Esencial. Una póliza senior con hospitalización tampoco acredita automáticamente un requisito migratorio. Puedes consultar estas alternativas por los canales publicados de VPI —Sebastián para ASISA y Rosa para Adeslas—; la disponibilidad de la modalidad y tu oferta se confirman individualmente antes de contratar."
             ],
             "sources": [
               "senior-asisa",
-              "senior-adeslas"
+              "senior-ambulatory",
+              "senior-adeslas",
+              "senior-terms",
+              "asisa",
+              "dip"
             ]
           },
           {
@@ -1100,12 +1135,17 @@
             "title": "Entry age and continued membership are different",
             "paragraphs": [
               "An entry-age limit applies to a new application. Continued membership concerns remaining insured under the contract and renewal terms. Someone retaining a policy at 82 does not establish that another person can join the same product at that age.",
-              "Public examples show why there is no useful single market-wide cut-off. The ASISA Esencial page reviewed publishes entry up to 85 and no maximum age for continued membership. Adeslas Seniors publishes entry from 55 to 84 and a health questionnaire. These are product examples, not guaranteed acceptance or a ranking.",
-              "Continue the comparison with hospital care, copayments, waiting periods, networks and exclusions. A hospital cash benefit pays an agreed amount under its terms; it is not the same as paying all inpatient expenses. Do not transfer one product’s entry age to ASISA Health Residents or assume a senior policy meets residence requirements."
+              "ASISA Esencial is an outpatient policy: consultations, tests and treatments under its terms, without inpatient hospital cover. Its page publishes entry up to 85 and no maximum age for continued membership. Optional hospital cash is a payment rather than hospital care; the page also restricts that option to people under 70. It should not be counted as an inpatient solution for this age group.",
+              "Adeslas Seniors instead publishes medical, surgical and hospital care through its Seniors network, entry from 55 to 84 and a health questionnaire. Hospital care requires the prescriptions and authorisations specified in its terms. Copayments, waiting periods, exclusions and individual acceptance still matter. This comparison of scope is not a ranking.",
+              "ASISA Health Residents is a separate product intended for residence applications; it does not inherit Esencial’s entry age. Hospital cover in a senior policy does not automatically meet immigration requirements either. Enquiries can go through VPI’s published channels —Sebastián for ASISA and Rosa for Adeslas— with the available product and individual offer confirmed before purchase."
             ],
             "sources": [
               "senior-asisa",
-              "senior-adeslas"
+              "senior-ambulatory",
+              "senior-adeslas",
+              "senior-terms",
+              "asisa",
+              "dip"
             ]
           },
           {
@@ -1297,6 +1337,20 @@
             ]
           },
           {
+            "id": "garantias-asisa",
+            "title": "Ejemplos concretos de ASISA Hogar",
+            "sources": [
+              "home-asisa",
+              "home-contract"
+            ],
+            "paragraphs": [
+              "El condicionado público Propietario v2 distingue Lo Necesario y Con Todo. Las garantías y límites de tu oferta deben constar en las condiciones particulares: un servicio anunciado no se incorpora automáticamente a cualquier póliza.",
+              "Ocupación: la defensa y reclamación requieren contratación expresa. Para la vivienda habitual, contempla alojamiento alternativo bajo requisitos y límites. No equivale a cubrir cualquier alquiler impagado, recuperar la vivienda en un plazo fijo o pagar daños sin condiciones.",
+              "Asistencia y bricolaje: por ejemplo, pequeñas tareas domésticas; confirma desplazamiento, trabajo incluido y materiales. Tu Hogar Digital orienta sobre conexiones y dispositivos: resolver un problema de WiFi no significa sustituir gratuitamente un ordenador averiado.",
+              "Equipamiento y Tecnología del Hogar pertenece al pack Con Todo según ese condicionado y exige contratación expresa del pack. La página también publica joyas y Pack Energía Solar y Punto de Recarga como opcionales: deben figurar contratados. Si tienes placas o domótica, pide el alcance aplicable, sin presumir reparación universal."
+            ]
+          },
+          {
             "id": "hipoteca",
             "title": "Hipoteca y comunidad: coordina, no presupongas",
             "paragraphs": [
@@ -1468,6 +1522,20 @@
             ]
           },
           {
+            "id": "garantias-asisa",
+            "title": "Specific examples from ASISA Home",
+            "sources": [
+              "home-asisa",
+              "home-contract"
+            ],
+            "paragraphs": [
+              "The public Owner v2 terms distinguish Lo Necesario and Con Todo. Your particular conditions must identify benefits and limits; an advertised service does not automatically belong to every policy.",
+              "Unlawful occupation: legal defence and recovery claims require express purchase. Alternative accommodation for the main home has conditions and limits. It does not cover every unpaid tenancy, guarantee a recovery date or pay damage without conditions.",
+              "Home assistance and DIY can help with small domestic tasks; establish call-out, included work and materials. Tu Hogar Digital assists with connections and devices: resolving WiFi trouble does not mean replacing a broken computer free of charge.",
+              "Under these terms, Home Equipment and Technology belongs to the Con Todo pack and requires that pack to be expressly purchased. The page also lists jewellery and the Solar Energy and Charging Point Pack as optional; they must be included in the contract. For solar panels or smart-home equipment, obtain the applicable scope rather than assuming every repair is covered."
+            ]
+          },
+          {
             "id": "hipoteca",
             "title": "Mortgage and building community: coordinate rather than assume",
             "paragraphs": [
@@ -1608,11 +1676,16 @@
             "paragraphs": [
               "Con copago, una parte del coste se abona al utilizar servicios cubiertos según la tabla aplicable. Sin copagos no significa sin exclusiones, límites o autorizaciones. Para comparar ofertas, usa la misma definición de prestaciones, red, hospitalización y grupo; una prima inferior con un alcance distinto no es una comparación completa.",
               "Cobertura nacional, reembolso internacional y asistencia en viaje resuelven necesidades diferentes. Una garantía para incidencias durante desplazamientos no confirma cobertura médica habitual en otro país. Si hay empleados que viajan o alternan residencia, pide territorio, duración, autorizaciones y cómo se liquidan los gastos.",
-              "ASISA y Adeslas publican soluciones para empresas, pero la oferta concreta del colectivo es la que debe acreditar límites, admisión, carencias y condiciones de incorporación. No se trasladan condiciones promocionales de una página o de una póliza particular a toda la plantilla."
+              "ASISA y Adeslas publican soluciones para empresas, pero la oferta concreta del colectivo es la que debe acreditar límites, admisión, carencias y condiciones de incorporación. No se trasladan condiciones promocionales de una página o de una póliza particular a toda la plantilla.",
+              "Ejemplos publicados para preparar una propuesta: ASISA Completa Pymes incorpora asistencia hospitalaria; ASISA Reembolso Pymes combina cuadro médico y elección fuera de él mediante reembolso sujeto a límites y documentación. La ficha de Adeslas Empresas describe asistencia de cuadro con hospitalización y sin copagos. No son ofertas intercambiables ni prueban disponibilidad para cualquier tamaño de colectivo.",
+              "Reembolso significa abonar y recuperar gastos en las condiciones pactadas; una prestación de reembolso limitada a fisioterapia no convierte toda la póliza en reembolso mundial. La asistencia en viajes atiende contingencias durante desplazamientos, no sustituye cobertura médica habitual internacional. Para empleados que viven fuera, confirma territorio y residencia, sublímites, autorizaciones y modalidad concreta con Sebastián/ASISA o Rosa/Adeslas. No se presupone aceptación o una tarifa empresarial."
             ],
             "sources": [
               "asisa-business",
-              "adeslas-business"
+              "adeslas-business",
+              "asisa-pyme-complete",
+              "asisa-pyme-reimbursement",
+              "adeslas-company-product"
             ]
           },
           {
@@ -1785,11 +1858,16 @@
             "paragraphs": [
               "With copayments, specified covered services involve user charges under the applicable schedule. No copayments does not mean no exclusions, limits or authorisations. Compare offers using the same benefits, network, hospital cover and group definition; a lower premium for a different scope is not a complete comparison.",
               "National cover, international reimbursement and travel assistance address different needs. Benefits for incidents during business trips do not establish routine medical cover abroad. For travelling staff or people splitting residence, request territory, duration, authorisations and claims/payment arrangements.",
-              "ASISA and Adeslas publish company solutions, but the group’s actual offer must establish limits, acceptance, waiting periods and joining terms. Do not transfer a web promotion or individual policy’s conditions to the whole workforce."
+              "ASISA and Adeslas publish company solutions, but the group’s actual offer must establish limits, acceptance, waiting periods and joining terms. Do not transfer a web promotion or individual policy’s conditions to the whole workforce.",
+              "Published examples help frame a proposal: ASISA Completa Pymes includes hospital care; ASISA Reembolso Pymes combines its network with out-of-network choice through reimbursement, subject to limits and evidence. The Adeslas Empresas specification describes network care with hospitalisation and no copayments. These are not interchangeable offers or evidence of availability for every group size.",
+              "Reimbursement means paying and recovering costs under agreed terms; a limited physiotherapy reimbursement benefit does not turn the whole policy into worldwide reimbursement. Travel assistance addresses incidents during trips rather than ongoing international healthcare. For staff living abroad, confirm territory, residence, sublimits, authorisations and the exact option through Sebastián/ASISA or Rosa/Adeslas. Acceptance and company pricing are not assumed."
             ],
             "sources": [
               "asisa-business",
-              "adeslas-business"
+              "adeslas-business",
+              "asisa-pyme-complete",
+              "asisa-pyme-reimbursement",
+              "adeslas-company-product"
             ]
           },
           {

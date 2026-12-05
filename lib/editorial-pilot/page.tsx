@@ -1,7 +1,11 @@
 import { batchQuestions } from './batch-questions';
 import { BusinessBudgetCalculator } from '@/components/editorial-pilot/business-budget-calculator';
 import { EmailContact } from '@/components/email-contact';
-import { isPilotPublished, publicationDate, editorialAuthor } from './release';
+import {
+  isPilotPublished,
+  articlePublicationDate,
+  editorialAuthor,
+} from './release';
 import 'server-only';
 import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -66,10 +70,14 @@ export function pilotMetadata(id: PilotId, locale: PilotLocale): Metadata {
       title: p.metaTitle,
       description: p.metaDescription,
       type: 'article',
-      ...(isPilotPublished(id) ? { publishedTime: publicationDate()! } : {}),
+      ...(isPilotPublished(id)
+        ? { publishedTime: articlePublicationDate(id)! }
+        : {}),
       url,
       locale: locale === 'en' ? 'en_GB' : 'es_ES',
-      modifiedTime: isPilotPublished(id) ? publicationDate()! : reviewed,
+      modifiedTime: isPilotPublished(id)
+        ? articlePublicationDate(id)!
+        : reviewed,
       images: [
         {
           url: domain + pilotAsset(`${id}-${locale}-social.jpg`),
@@ -105,7 +113,7 @@ export async function renderPilot(
     dateStyle: 'long',
     timeZone: 'Europe/Madrid',
   }).format(new Date(reviewed));
-  const published = isPilotPublished(id) ? publicationDate() : null;
+  const published = isPilotPublished(id) ? articlePublicationDate(id) : null;
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -114,7 +122,7 @@ export async function renderPilot(
     inLanguage: locale,
     creativeWorkStatus: published ? 'Published' : 'Draft',
     ...(published ? { datePublished: published } : {}),
-    dateModified: isPilotPublished(id) ? publicationDate()! : reviewed,
+    dateModified: isPilotPublished(id) ? articlePublicationDate(id)! : reviewed,
     mainEntityOfPage: domain + pilotPath(id, locale),
     image: domain + pilotAsset(`${id}-${locale}-social.jpg`),
     author: { '@type': 'Organization', ...editorialAuthor },
