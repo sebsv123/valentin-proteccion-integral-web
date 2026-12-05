@@ -1,6 +1,9 @@
 {
   "releaseId": "vpi-editorial-pilot-2026",
-  "status": "review",
-  "publishedAt": null,
-  "articles": ["insurance", "study"]
+  "status": "published",
+  "publishedAt": "2026-12-05T17:34:32.199Z",
+  "articles": [
+    "insurance",
+    "study"
+  ]
 }
