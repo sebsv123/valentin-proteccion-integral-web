@@ -15,3 +15,9 @@ Validación completada: 36 contratos de destinatario/asunto/idioma/procedencia; 
 El despliegue automático de esta rama se bloquea en vercel.json; no se ha enviado ninguna versión a producción. La configuración de publicación del piloto no se incorpora en esta PR. Al integrar ambas PR se conservarán las entradas de protección de las dos ramas.
 
 Revisión adicional de accesibilidad ES/EN: axe WCAG 2 A/AA y 2.1 A/AA sobre todos los bloques de correo, sin violaciones; tabulación del enlace al botón y fallback cuando el portapapeles se deniega, correctos. [Resultados](accessibility-results.json). Reproducir con `VPI_QA_MODULES=/ruta/qa-con-playwright VPI_QA_AXE=/ruta/axe.min.js node scripts/review-email-contact.mjs`. CI: [run validado](https://github.com/sebsv123/valentin-proteccion-integral-web/actions/runs/47544328594); el commit posterior añade esta evidencia y el mismo caso al script manual, sin cambios de aplicación.
+
+## Consolidación y cabeceras 1280/1440
+
+Actualizada sobre main tras publicar el piloto. Se conservan su manifiesto publicado y los bloqueos de ambas ramas. El icono de correo aparece desde1280px: en cabecera compacta antes del cambio de navegación y, desde1440px, junto a las acciones de escritorio. No se fuerza la navegación completa a1280. Por debajo permanece en menú móvil y footer. El texto extenso del acceso continúa reservado a pantallas amplias.
+
+Doce vistas ES/EN de inicio, extranjeros y empresa, en1280/1440, verifican visibilidad, ausencia de overflow y solapamientos: [resultados](header-width-results.json), capturas header-* en screenshots. Reproducir con VPI_QA_MODULES y scripts/review-email-header.mjs. TypeScript, lint, build y contratos de email repetidos; CI integra también las regresiones editoriales y el piloto publicado. No hay envío de mensajes.
