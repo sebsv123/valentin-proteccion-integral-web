@@ -1,0 +1,117 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "finalPath": "/",
+      "partnerPresent": true
+    },
+    {
+      "path": "/en",
+      "finalPath": "/en",
+      "partnerPresent": true
+    },
+    {
+      "path": "/blog/seguro-medico-antes-de-mudarse-a-espana",
+      "finalPath": "/blog/seguro-medico-antes-de-mudarse-a-espana",
+      "partnerPresent": true
+    },
+    {
+      "path": "/en/blog/health-insurance-before-moving-to-spain",
+      "finalPath": "/en/blog/health-insurance-before-moving-to-spain",
+      "partnerPresent": true
+    },
+    {
+      "path": "/blog/que-estudiar-en-espana-extranjeros",
+      "finalPath": "/blog/que-estudiar-en-espana-extranjeros",
+      "partnerPresent": true
+    },
+    {
+      "path": "/en/blog/what-to-study-in-spain-international-students",
+      "finalPath": "/en/blog/what-to-study-in-spain-international-students",
+      "partnerPresent": true
+    },
+    {
+      "path": "/contacto",
+      "finalPath": "/contacto",
+      "partnerPresent": true
+    },
+    {
+      "path": "/en/contact",
+      "finalPath": "/en/contact",
+      "partnerPresent": true
+    },
+    {
+      "path": "/extranjeros",
+      "finalPath": "/extranjeros",
+      "partnerPresent": true
+    },
+    {
+      "path": "/en/foreigners",
+      "finalPath": "/en/foreigners",
+      "partnerPresent": true
+    },
+    {
+      "path": "/empresas/salud",
+      "finalPath": "/empresas/salud",
+      "partnerPresent": true
+    },
+    {
+      "path": "/en/business/health-insurance",
+      "finalPath": "/en/business/health-insurance",
+      "partnerPresent": true
+    },
+    {
+      "path": "/seguros/salud",
+      "finalPath": "/seguros/salud",
+      "partnerPresent": true
+    },
+    {
+      "path": "/en/insurance/health",
+      "finalPath": "/en/insurance/health",
+      "partnerPresent": true
+    },
+    {
+      "path": "/blog",
+      "finalPath": "/blog",
+      "partnerPresent": true
+    },
+    {
+      "path": "/en/blog",
+      "finalPath": "/en/blog",
+      "partnerPresent": true
+    },
+    {
+      "path": "/visados/seguro-medico/estudios",
+      "finalPath": "/visados/seguro-medico/estudios",
+      "partnerPresent": true
+    },
+    {
+      "path": "/en/visa-health-insurance/student-visa",
+      "finalPath": "/en/visa-health-insurance/student-visa",
+      "partnerPresent": true
+    },
+    {
+      "path": "/mutualistas/isfas",
+      "finalPath": "/mutualistas/isfas",
+      "partnerPresent": false
+    },
+    {
+      "path": "/landing/asesoria-gratuita",
+      "finalPath": "/landing/asesoria-gratuita",
+      "partnerPresent": true
+    },
+    {
+      "path": "/seguros/salud-individual",
+      "finalPath": "/seguros/salud",
+      "partnerPresent": true
+    },
+    {
+      "path": "/seguros/salud-extranjeros",
+      "finalPath": "/seguros/salud-extranjeros",
+      "partnerPresent": true
+    }
+  ],
+  "errors": [],
+  "writes": [],
+  "copy": 2
+}

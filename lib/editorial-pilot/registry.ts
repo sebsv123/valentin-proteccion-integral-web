@@ -1,7 +1,20 @@
 export type PilotLocale = 'es' | 'en';
-export type PilotId = 'insurance' | 'study';
+export type PilotId =
+  'insurance' | 'study' | 'senior' | 'property' | 'corporate';
 export const pilotReviewed = '2026-12-04';
 export const pilotRegistry = {
+  senior: {
+    es: 'seguro-medico-extranjeros-mayores-70-espana',
+    en: 'health-insurance-expats-over-70-spain',
+  },
+  property: {
+    es: 'comprar-vivienda-espana-extranjero-proteger-propiedad',
+    en: 'buying-property-spain-foreigner-protect-home',
+  },
+  corporate: {
+    es: 'seguro-medico-empresas-internacionales-empleados-espana',
+    en: 'health-insurance-international-companies-employees-spain',
+  },
   insurance: {
     es: 'seguro-medico-antes-de-mudarse-a-espana',
     en: 'health-insurance-before-moving-to-spain',
@@ -23,3 +36,8 @@ export function pilotLanguageTarget(pathname: string, locale: PilotLocale) {
   return id ? pilotPath(id, locale === 'es' ? 'en' : 'es') : undefined;
 }
 export const pilotAsset = (name: string) => `/editorial-pilot/assets/${name}`;
+
+export const pilotReviewedFor = (id: PilotId) =>
+  ['senior', 'property', 'corporate'].includes(id)
+    ? '2026-12-05'
+    : pilotReviewed;

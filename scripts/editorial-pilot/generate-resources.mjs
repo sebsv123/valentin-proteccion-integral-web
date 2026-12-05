@@ -1,3 +1,5 @@
+import { siteConfig } from '../../lib/site-config.ts';
+import { batchQuestions } from '../../lib/editorial-pilot/batch-questions.ts';
 /** Reproducible A4 PDFs and social cards. Playwright is a QA-only external installation. */
 import { createRequire } from 'node:module';
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -29,13 +31,30 @@ try {
   await page.route('**/*', (r) =>
     /^(data:|about:)/.test(r.request().url()) ? r.continue() : r.abort(),
   );
-  for (const id of ['insurance', 'study'])
+  for (const id of process.env.VPI_EDITORIAL_RESOURCE_IDS?.split(',') ?? [
+    'insurance',
+    'study',
+  ])
     for (const locale of ['es', 'en']) {
       const post = articles[id][locale],
         en = locale === 'en';
       const photo = `data:image/webp;base64,${readFileSync(asset(`${id}-hero.webp`)).toString('base64')}`;
-      const headline =
-        id === 'insurance'
+      const reviewDay = ['senior', 'property', 'corporate'].includes(id)
+        ? '5'
+        : '4';
+      const headline = ['senior', 'property', 'corporate'].includes(id)
+        ? {
+            senior: en
+              ? 'Health insurance in Spain after 70'
+              : 'Seguro médico en España después de los 70',
+            property: en
+              ? 'Protect your new home in Spain'
+              : 'Protege tu nueva vivienda en España',
+            corporate: en
+              ? 'Health insurance for your team in Spain'
+              : 'Seguro médico para tu equipo en España',
+          }[id]
+        : id === 'insurance'
           ? en
             ? 'Health insurance before moving to Spain'
             : 'Tu seguro médico antes de mudarte a España'
@@ -51,16 +70,89 @@ try {
         .jpeg({ quality: 87 })
         .toFile(asset(`${id}-${locale}-social.jpg`));
       const selectedSources = sources.filter((s) =>
-        id === 'insurance'
-          ? ['contract', 'dip', 'migration'].includes(s.id)
-          : ['boe', 'migration', 'fp', 'kors', 'albali'].includes(s.id),
+        ['senior', 'property', 'corporate'].includes(id)
+          ? post.sections.some((section) => section.sources.includes(s.id))
+          : id === 'insurance'
+            ? ['contract', 'dip', 'migration'].includes(s.id)
+            : ['boe', 'migration', 'fp', 'kors', 'albali'].includes(s.id),
       );
-      const worksheet =
+      let worksheet =
         id === 'insurance'
           ? `<h2>${en ? 'Your dates, person by person' : 'Tus fechas, persona por persona'}</h2><table><tr>${(en ? ['Person / procedure', 'Arrival', 'Cover starts', 'Cover ends'] : ['Persona / procedimiento', 'Llegada', 'Inicio seguro', 'Final seguro']).map((v) => `<th>${v}</th>`).join('')}</tr>${Array.from({ length: 4 }, () => '<tr><td>&nbsp;</td><td></td><td></td><td></td></tr>').join('')}</table><p>${en ? 'Mark provisional dates. Compare arrival, application and course dates with policy dates; identify any uncovered gap.' : 'Marca las fechas provisionales. Compara llegada, trámite y formación con las fechas de póliza; identifica cualquier intervalo sin cubrir.'}</p><h2>${en ? 'Ask before paying' : 'Pregunta antes de pagar'}</h2><ul>${(en ? ['Which copayments, waiting periods, exclusions and limits apply?', 'Which hospitals and clinicians are in this product’s network?', 'Can I purchase from my country and with my documents?', 'When does each person’s cover start and end?', 'What does the certificate show and when is it issued?', 'What changes or refunds are possible if my dates change?', 'How will I renew without a gap?'] : ['¿Qué copagos, carencias, exclusiones y límites se aplican?', '¿Qué hospitales y profesionales incluye el cuadro de este producto?', '¿Puedo contratar desde mi país y con mi documentación?', '¿Cuándo empieza y termina la cobertura de cada persona?', '¿Qué incluye el certificado y cuándo se entrega?', '¿Qué cambios o devoluciones se permiten si cambian mis fechas?', '¿Cómo renuevo sin dejar un intervalo descubierto?']).map((v) => `<li>${v}</li>`).join('')}</ul><h2>${en ? 'Decision to confirm in writing' : 'Decisión que debo confirmar por escrito'}</h2><div class="writing"></div>`
           : `<h2>${en ? 'Compare two programmes' : 'Compara dos programas'}</h2><table><tr><th>${en ? 'Check' : 'Comprobación'}</th><th>${en ? 'Option A' : 'Opción A'}</th><th>${en ? 'Option B' : 'Opción B'}</th></tr>${(en ? ['Provider / programme', 'Award and issuer', 'Teaching / placement hours', 'Venue and dates', 'Entry requirements', 'Full cost / refund terms'] : ['Centro / programa', 'Diploma y emisor', 'Horas lectivas / prácticas', 'Sede y fechas', 'Requisitos de acceso', 'Coste total / devoluciones']).map((v) => `<tr><td>${v}</td><td></td><td></td></tr>`).join('')}</table><h2>${en ? 'Your budget in euros' : 'Tu presupuesto en euros'}</h2><p>${en ? 'One-time costs: tuition + additional materials/fees + travel + other initial costs + insurance if paid for the whole stay.' : 'Gastos únicos: matrícula + materiales/tasas adicionales + viaje + otros gastos iniciales + seguro si su importe corresponde a toda la estancia.'}</p><p>${en ? 'Monthly costs: housing + food + transport + insurance if budgeted monthly. Do not count the same insurance twice.' : 'Gastos mensuales: alojamiento + alimentación + transporte + seguro si lo presupuestas mensualmente. No cuentes el mismo seguro dos veces.'}</p><div class="writing">${en ? 'One-time: __________  Monthly: __________  Months: __________' : 'Únicos: __________  Mensuales: __________  Meses: __________'}<br><br>${en ? 'Estimated total = one-time + monthly × months: __________________' : 'Total estimado = únicos + mensuales × meses: __________________'}</div><p>${en ? 'Use your own quotes. This worksheet does not establish financial means for immigration. Confirm 2027 dates and places with each provider in writing.' : 'Utiliza presupuestos propios. Esta hoja no acredita medios económicos para extranjería. Confirma por escrito fechas y plazas de 2027 con cada centro.'}</p>`;
+      if (['senior', 'property', 'corporate'].includes(id)) {
+        const rows =
+          id === 'senior'
+            ? en
+              ? [
+                  'Current entitlement / insurer',
+                  'Current cover expiry',
+                  'Required next start',
+                  'Registration / certificate',
+                  'Next action and deadline',
+                ]
+              : [
+                  'Derecho actual / aseguradora',
+                  'Fin de cobertura actual',
+                  'Inicio necesario siguiente',
+                  'Registro / certificado',
+                  'Siguiente acción y fecha',
+                ]
+            : id === 'property'
+              ? en
+                ? [
+                    'Buildings and outbuildings',
+                    'Contents and valuables',
+                    'Use and longest absence',
+                    'Community / mortgage evidence',
+                    'Local contact / assistance',
+                  ]
+                : [
+                    'Continente y anexos',
+                    'Contenido y objetos especiales',
+                    'Uso y ausencia máxima',
+                    'Comunidad / requisitos hipoteca',
+                    'Contacto local / asistencia',
+                  ]
+              : en
+                ? [
+                    'Employees / premium / employer %',
+                    'Dependants / premium / employer %',
+                    'Monthly employer cost',
+                    'Employee contribution total',
+                    'Months / employer period cost',
+                    'Annualised cost / monthly average',
+                  ]
+                : [
+                    'Empleados / prima / % empresarial',
+                    'Familiares / prima / % empresarial',
+                    'Coste mensual empresarial',
+                    'Aportación total empleados',
+                    'Meses / coste empresarial periodo',
+                    'Coste anualizado / media mensual',
+                  ];
+        worksheet = `<h2>${en ? 'Your working sheet' : 'Tu hoja de trabajo'}</h2><table>${rows.map((r) => `<tr><td>${r}</td><td style="width:45%">&nbsp;</td></tr>`).join('')}</table><h2>${en ? 'Questions to take to your enquiry' : 'Preguntas para llevar a la consulta'}</h2><ul>${batchQuestions[
+          id
+        ][locale]
+          .slice(0, 6)
+          .map((q) => `<li>${esc(q)}</li>`)
+          .join(
+            '',
+          )}</ul><p>${en ? 'Use only fields relevant to your circumstances. This sheet does not confirm insurance acceptance, immigration eligibility or tax savings.' : 'Completa solo los campos que correspondan a tu situación. Esta hoja no acredita admisión al seguro, elegibilidad migratoria ni ahorro fiscal.'}</p>`;
+      }
+      const fieldLabel =
+        {
+          senior: en
+            ? 'Current cover / next step'
+            : 'Cobertura actual / siguiente paso',
+          property: en ? 'Property / intended use' : 'Vivienda / uso previsto',
+          corporate: en ? 'Company / group' : 'Empresa / colectivo',
+        }[id] ||
+        (en
+          ? 'Procedure / provider / programme'
+          : 'Procedimiento / centro / programa');
       await page.setContent(`<html lang="${locale}"><meta charset="utf-8"><title>${esc(post.pdfTitle)}</title><style>${font}
-   @page{size:A4;margin:16mm 17mm}*{box-sizing:border-box}body{margin:0;font:12px/1.45 Montserrat;color:#173451}header{display:flex;align-items:center;gap:15px;border-bottom:2px solid #0b2e6b;padding-bottom:10px}header img{width:70px;height:44px}header p{font-weight:700;letter-spacing:1px}h1{font:700 27px/1.15 Playfair;margin:14px 0 12px}.intro{font-size:12px;color:#425870}.fields{padding:10px 0;border-bottom:1px solid #ccd7e4;margin-bottom:12px}.item{display:flex;gap:12px;padding:5px 0;border-bottom:1px solid #dfe6ee;break-inside:avoid}.box{height:13px;width:13px;flex-shrink:0;border:1px solid #0b2e6b;margin-top:3px}h2{font-size:13px;margin:0 0 3px}.item p{margin:0;font-size:12px}.sources{font-size:10px;margin-top:15px}a{color:#0b2e6b}footer{margin-top:13px;padding-top:10px;border-top:2px solid #0b2e6b;font-size:10px}.note{font-size:10px}.worksheet{break-before:page}table{width:100%;border-collapse:collapse;font-size:11px;margin:12px 0 18px}td,th{border:1px solid #aebccd;padding:10px;text-align:left;height:34px}th{background:#edf2f7}.worksheet h2{margin:18px 0 10px}.worksheet p,.worksheet li{font-size:12px;line-height:1.55}.worksheet li{margin-bottom:9px}.writing{min-height:80px;border:1px solid #aebccd;padding:15px;margin-top:12px}</style><header><img src="${symbol}" alt=""><p>Valentín Protección Integral</p></header><h1>${esc(post.pdfTitle)}</h1><p class="intro">${esc(en ? 'A practical working sheet. Check the rules and terms that apply to your circumstances; this is not legal advice or an admission assessment.' : 'Una hoja de trabajo práctica. Comprueba los requisitos y condiciones de tu situación; no es asesoramiento jurídico ni una evaluación de admisión.')}</p><div class="fields">${en ? 'Procedure / provider / programme' : 'Procedimiento / centro / programa'}: __________________________________________________<br>${en ? 'Planned dates / next action' : 'Fechas previstas / siguiente acción'}: __________________________________________________</div>${post.checklist.map((item) => `<div class="item"><span class="box"></span><div><h2>${esc(item.title)}</h2><p>${esc(item.text)}</p></div></div>`).join('')}<div class="sources"><strong>${en ? 'Sources · reviewed 4 December 2026' : 'Fuentes · revisión 4 de diciembre de 2026'}</strong><p>${selectedSources.map((s) => `<a href="${s.url}">${esc(s[locale])}</a>`).join(' · ')}</p></div><footer>VPI · valentinproteccionintegral.com · +34 603 448 765 · contacto@valentinproteccionintegral.com<br>${en ? 'Free download. No registration required. Complete each applicable check; a tick is not proof of eligibility.' : 'Descarga gratuita, sin registro. Marca las comprobaciones aplicables; una marca no acredita elegibilidad.'}</footer><section class="worksheet"><header><img src="${symbol}" alt=""><p>Valentín Protección Integral</p></header><h1>${en ? 'Your planning worksheet' : 'Tu hoja de planificación'}</h1>${worksheet}<footer>${en ? 'Reviewed 4 December 2026 · Use with the checklist and sources on page 1.' : 'Revisión: 4 de diciembre de 2026 · Utiliza esta hoja con la checklist y fuentes de la página 1.'}<br>valentinproteccionintegral.com · +34 603 448 765</footer></section></html>`);
+   @page{size:A4;margin:16mm 17mm}*{box-sizing:border-box}body{margin:0;font:12px/1.45 Montserrat;color:#173451}header{display:flex;align-items:center;gap:15px;border-bottom:2px solid #0b2e6b;padding-bottom:10px}header img{width:70px;height:44px}header p{font-weight:700;letter-spacing:1px}h1{font:700 27px/1.15 Playfair;margin:14px 0 12px}.intro{font-size:12px;color:#425870}.fields{padding:10px 0;border-bottom:1px solid #ccd7e4;margin-bottom:12px}.item{display:flex;gap:12px;padding:5px 0;border-bottom:1px solid #dfe6ee;break-inside:avoid}.box{height:13px;width:13px;flex-shrink:0;border:1px solid #0b2e6b;margin-top:3px}h2{font-size:13px;margin:0 0 3px}.item p{margin:0;font-size:12px}.sources{font-size:10px;margin-top:15px}a{color:#0b2e6b}footer{margin-top:13px;padding-top:10px;border-top:2px solid #0b2e6b;font-size:10px}.note{font-size:10px}.worksheet{break-before:page}table{width:100%;border-collapse:collapse;font-size:11px;margin:12px 0 18px}td,th{border:1px solid #aebccd;padding:10px;text-align:left;height:34px}th{background:#edf2f7}.worksheet h2{margin:18px 0 10px}.worksheet p,.worksheet li{font-size:12px;line-height:1.55}.worksheet li{margin-bottom:9px}.writing{min-height:80px;border:1px solid #aebccd;padding:15px;margin-top:12px}</style><header><img src="${symbol}" alt=""><p>Valentín Protección Integral</p></header><h1>${esc(post.pdfTitle)}</h1><p class="intro">${esc(en ? 'A practical working sheet. Check the rules and terms that apply to your circumstances; this is not legal advice or an admission assessment.' : 'Una hoja de trabajo práctica. Comprueba los requisitos y condiciones de tu situación; no es asesoramiento jurídico ni una evaluación de admisión.')}</p><div class="fields">${fieldLabel}: __________________________________________________<br>${en ? 'Planned dates / next action' : 'Fechas previstas / siguiente acción'}: __________________________________________________</div>${post.checklist.map((item) => `<div class="item"><span class="box"></span><div><h2>${esc(item.title)}</h2><p>${esc(item.text)}</p></div></div>`).join('')}<div class="sources"><strong>${en ? 'Sources · reviewed ' + reviewDay + ' December 2026' : 'Fuentes · revisión ' + reviewDay + ' de diciembre de 2026'}</strong><p>${selectedSources.map((s) => `<a href="${s.url}">${esc(s[locale])}</a>`).join(' · ')}</p></div><footer>VPI · valentinproteccionintegral.com · +34 603 448 765 · ${siteConfig.contact.email}<br>${en ? 'Free download. No registration required. Complete each applicable check; a tick is not proof of eligibility.' : 'Descarga gratuita, sin registro. Marca las comprobaciones aplicables; una marca no acredita elegibilidad.'}</footer><section class="worksheet"><header><img src="${symbol}" alt=""><p>Valentín Protección Integral</p></header><h1>${en ? 'Your planning worksheet' : 'Tu hoja de planificación'}</h1>${worksheet}<footer>${en ? 'Reviewed ' + reviewDay + ' December 2026 · Use with the checklist and sources on page 1.' : 'Revisión: ' + reviewDay + ' de diciembre de 2026 · Utiliza esta hoja con la checklist y fuentes de la página 1.'}<br>valentinproteccionintegral.com · +34 603 448 765</footer></section></html>`);
       await page.evaluate(() => document.fonts.ready);
       await page.pdf({
         path: asset(`${id}-${locale}.pdf`),
@@ -74,6 +166,13 @@ try {
   await browser.close();
 }
 writeFileSync(
-  new URL('docs/editorial-pilot/RESOURCE-BUILD.txt', root),
-  'Generated from shared localized checklist content, official G2 and existing fonts. Browser-print A4 PDFs; four image-specific 1200×630 social cards. Review 2026-12-04. No external API or runtime dependency.\n',
+  new URL(
+    process.env.VPI_EDITORIAL_RESOURCE_IDS
+      ? 'docs/editorial-batch-two/RESOURCE-BUILD.txt'
+      : 'docs/editorial-pilot/RESOURCE-BUILD.txt',
+    root,
+  ),
+  process.env.VPI_EDITORIAL_RESOURCE_IDS
+    ? 'Generated six A4 checklists and six 1200x630 social cards from shared ES/EN content, current G2 and existing fonts. Sources checked 2026-12-05. Stock image provenance: ASSETS.md. No API or runtime dependency.\n'
+    : 'Generated from shared localized checklist content, official G2 and existing fonts. Browser-print A4 PDFs; four image-specific 1200×630 social cards. Review 2026-12-04. No external API or runtime dependency.\n',
 );

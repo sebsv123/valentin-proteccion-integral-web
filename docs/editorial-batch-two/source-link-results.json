@@ -1,0 +1,158 @@
+[
+  {
+    "id": "contract",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+    "status": 200,
+    "bytes": 382017,
+    "sha256": "369415a67bc3295a2e1d23c9d49f0596b5f135df745a1dfbee79978c7759b488",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "asisa",
+    "url": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+    "status": 200,
+    "bytes": 214428,
+    "sha256": "7b51c968f939069c1f9c55ed51b43aab0ecc9aead01b544d9a0cd9c1a9b38887",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "dip",
+    "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-health-insurance/2026/DIP_ASISA_HEALTH_RESIDENTS_2026_AFR01S0127.pdf",
+    "status": 200,
+    "bytes": 44749,
+    "sha256": "73bf3768403a5ea13044f0f83a245c45283c058e5398c4360622ef02b3602f63",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "euhealth",
+    "url": "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_es.htm",
+    "status": 200,
+    "bytes": 174587,
+    "sha256": "3805f6a0eb6cc5b7d2087696d5810d81728e2c498a7dbc818b94bcfa362d4a34",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "senior-asisa",
+    "url": "https://www.asisa.es/seguros-medicos/esencial",
+    "status": 200,
+    "bytes": 212930,
+    "sha256": "eb82892314dc2f8542915e4ddcb1c83b3f21e55205ba4e260caf97acc8141bd7",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "senior-adeslas",
+    "url": "https://www.segurcaixaadeslas.es/particulares/seguros-medicos/seguros-para-mayores/adeslas-seniors",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "public-health",
+    "url": "https://www.sanidad.gob.es/servCiudadanos/internacional/convenioEspecial.htm",
+    "status": 200,
+    "bytes": 50312,
+    "sha256": "03b1f8622180fb21466ad6eb7e5e527bdfdc981b52603f5f31aba289b4c751a8",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "public-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-8190",
+    "status": 200,
+    "bytes": 78070,
+    "sha256": "a152a8d808bd108a3b685ba729004f196cb1cdafc496c991af915ce1a24eb89a",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "home-asisa",
+    "url": "https://www.asisa.es/seguros-de-hogar/propietarios",
+    "status": 200,
+    "bytes": 249424,
+    "sha256": "90a422a053de34bcaaabf7de6388ba43d4a38d5d9f4e572a3eb46d708ae86709",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "home-contract",
+    "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/propietarios/CCGG-WAFR01G0001-Hogar-Propietario-v2.pdf",
+    "status": 200,
+    "bytes": 1706261,
+    "sha256": "2f83a096a397caf3b73d27eeceaecd1f368cd7b5f19333bf0b74d816f796d909",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "mortgage-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814",
+    "status": 200,
+    "bytes": 453754,
+    "sha256": "acbca36f2fe17de00dbe4997849633206f668bd517c85fdbbb8f73e947afc16b",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "asisa-business",
+    "url": "https://colectivos.asisa.es/seguros-medicos-empresas",
+    "status": 200,
+    "bytes": 94899,
+    "sha256": "37f204f7871c5a97ae48196463fcc876af72e5acff7752bdead3cd4554390b7b",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "adeslas-business",
+    "url": "https://www.segurcaixaadeslas.es/empresas/seguros-medicos",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "tax-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+    "status": 200,
+    "bytes": 2053012,
+    "sha256": "049bae435273aa6ad66943be4e1ebf25326b49a39ed517fcbd8755280c6bdbe6",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "tax-employee",
+    "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c03-rendimientos-trabajo/rendimientos-trabajo-especie/rendimientos-trabajo-especie-exentos/gastos-seguros-enfermedad.html",
+    "status": 200,
+    "bytes": 9583,
+    "sha256": "65a5a84f8fb62aba8b076210b700ce1f1d85c54262510b11441fd0d2267150b4",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "senior-ambulatory",
+    "url": "https://www.asisa.es/seguros-medicos/seguros-sin-hospitalizacion",
+    "status": 200,
+    "bytes": 211919,
+    "sha256": "7c8a5091cddcd965a12cf63d9ef6fbf48bba041b2d1729f0cf8fdf51ea40a4dd",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "senior-terms",
+    "url": "https://www.segurcaixaadeslas.es/sites/default/files/2025-12/ccgg-seniors-26.pdf",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "asisa-pyme-complete",
+    "url": "https://www.asisa.es/autonomos-pymes/seguros-medicos/salud-pymes-plus",
+    "status": 200,
+    "bytes": 155043,
+    "sha256": "751e4e68c4767f61aa2f6b0842a6064ccd3765e485f2ef6ebdb0ebff705ebe8c",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "asisa-pyme-reimbursement",
+    "url": "https://www.asisa.es/autonomos-pymes/seguros-medicos/reembolso-pymes",
+    "status": 200,
+    "bytes": 176734,
+    "sha256": "dcf2718389c5c4fc1962b764c9128d5def80efc76b6c2f8d1da8b0339c453f7e",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "adeslas-company-product",
+    "url": "https://www.segurcaixaadeslas.es/empresas/seguros-medicos/adeslas-empresas",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "checkedAt": "2026-12-05"
+  }
+]

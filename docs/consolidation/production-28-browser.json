@@ -1,0 +1,150 @@
+{
+  "browser": "153.0.8010.12",
+  "combinations": 120,
+  "pages": [
+    {
+      "device": "desktop",
+      "path": "/blog/seguro-medico-antes-de-mudarse-a-espana",
+      "languageSwitch": true
+    },
+    {
+      "device": "desktop",
+      "path": "/en/blog/health-insurance-before-moving-to-spain",
+      "languageSwitch": true
+    },
+    {
+      "device": "desktop",
+      "path": "/blog/que-estudiar-en-espana-extranjeros",
+      "languageSwitch": true
+    },
+    {
+      "device": "desktop",
+      "path": "/en/blog/what-to-study-in-spain-international-students",
+      "languageSwitch": true
+    },
+    {
+      "device": "tablet",
+      "path": "/blog/seguro-medico-antes-de-mudarse-a-espana",
+      "languageSwitch": true
+    },
+    {
+      "device": "tablet",
+      "path": "/en/blog/health-insurance-before-moving-to-spain",
+      "languageSwitch": true
+    },
+    {
+      "device": "tablet",
+      "path": "/blog/que-estudiar-en-espana-extranjeros",
+      "languageSwitch": true
+    },
+    {
+      "device": "tablet",
+      "path": "/en/blog/what-to-study-in-spain-international-students",
+      "languageSwitch": true
+    },
+    {
+      "device": "mobile",
+      "path": "/blog/seguro-medico-antes-de-mudarse-a-espana",
+      "languageSwitch": true
+    },
+    {
+      "device": "mobile",
+      "path": "/en/blog/health-insurance-before-moving-to-spain",
+      "languageSwitch": true
+    },
+    {
+      "device": "mobile",
+      "path": "/blog/que-estudiar-en-espana-extranjeros",
+      "languageSwitch": true
+    },
+    {
+      "device": "mobile",
+      "path": "/en/blog/what-to-study-in-spain-international-students",
+      "languageSwitch": true
+    }
+  ],
+  "errors": [],
+  "localFailures": [],
+  "downloads": [
+    {
+      "article": "insurance",
+      "locale": "es",
+      "bytes": 161320,
+      "pages": 2
+    },
+    {
+      "article": "insurance",
+      "locale": "en",
+      "bytes": 152783,
+      "pages": 2
+    },
+    {
+      "article": "study",
+      "locale": "es",
+      "bytes": 182896,
+      "pages": 2
+    },
+    {
+      "article": "study",
+      "locale": "en",
+      "bytes": 174489,
+      "pages": 2
+    }
+  ],
+  "analytics": [
+    {
+      "event": "editorial_tool_start",
+      "article_id": "insurance",
+      "language": "es"
+    },
+    {
+      "event": "editorial_tool_complete",
+      "article_id": "insurance",
+      "language": "es"
+    },
+    {
+      "event": "editorial_tool_start",
+      "article_id": "insurance",
+      "language": "en"
+    },
+    {
+      "event": "editorial_tool_complete",
+      "article_id": "insurance",
+      "language": "en"
+    },
+    {
+      "event": "editorial_tool_start",
+      "article_id": "study",
+      "language": "es"
+    },
+    {
+      "event": "editorial_tool_complete",
+      "article_id": "study",
+      "language": "es"
+    },
+    {
+      "event": "editorial_tool_start",
+      "article_id": "study",
+      "language": "en"
+    },
+    {
+      "event": "editorial_tool_complete",
+      "article_id": "study",
+      "language": "en"
+    }
+  ],
+  "writes": [],
+  "externalBlocked": [],
+  "noJs": [
+    "/blog/seguro-medico-antes-de-mudarse-a-espana",
+    "/en/blog/health-insurance-before-moving-to-spain",
+    "/blog/que-estudiar-en-espana-extranjeros",
+    "/en/blog/what-to-study-in-spain-international-students"
+  ],
+  "keyboard": [
+    "/blog/seguro-medico-antes-de-mudarse-a-espana",
+    "/en/blog/health-insurance-before-moving-to-spain",
+    "/blog/que-estudiar-en-espana-extranjeros",
+    "/en/blog/what-to-study-in-spain-international-students"
+  ]
+}

@@ -65,6 +65,102 @@
       "url": "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_es.htm",
       "es": "Your Europe · cobertura sanitaria al vivir en otro país",
       "en": "Your Europe · health cover when living abroad"
+    },
+    {
+      "id": "senior-asisa",
+      "url": "https://www.asisa.es/seguros-medicos/esencial",
+      "es": "ASISA Esencial · ficha oficial",
+      "en": "ASISA Esencial · provider specification"
+    },
+    {
+      "id": "senior-adeslas",
+      "url": "https://www.segurcaixaadeslas.es/particulares/seguros-medicos/seguros-para-mayores/adeslas-seniors",
+      "es": "Adeslas Seniors · ficha oficial",
+      "en": "Adeslas Seniors · provider specification"
+    },
+    {
+      "id": "public-health",
+      "url": "https://www.sanidad.gob.es/servCiudadanos/internacional/convenioEspecial.htm",
+      "es": "Sanidad · convenio especial de asistencia sanitaria",
+      "en": "Spanish health ministry · special healthcare agreement"
+    },
+    {
+      "id": "public-law",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-8190",
+      "es": "BOE · RD 576/2013, convenio sanitario",
+      "en": "BOE · Royal Decree 576/2013, healthcare agreement"
+    },
+    {
+      "id": "home-asisa",
+      "url": "https://www.asisa.es/seguros-de-hogar/propietarios",
+      "es": "ASISA Hogar · propietarios",
+      "en": "ASISA Home · owners"
+    },
+    {
+      "id": "home-contract",
+      "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/propietarios/CCGG-WAFR01G0001-Hogar-Propietario-v2.pdf",
+      "es": "ASISA Hogar · condiciones generales publicadas",
+      "en": "ASISA Home · published general conditions"
+    },
+    {
+      "id": "mortgage-law",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814",
+      "es": "BOE · Ley 5/2019, artículo 17",
+      "en": "BOE · Law 5/2019, article 17"
+    },
+    {
+      "id": "asisa-business",
+      "url": "https://colectivos.asisa.es/seguros-medicos-empresas",
+      "es": "ASISA · seguros médicos de empresa",
+      "en": "ASISA · company health insurance"
+    },
+    {
+      "id": "adeslas-business",
+      "url": "https://www.segurcaixaadeslas.es/empresas/seguros-medicos",
+      "es": "Adeslas · seguros médicos para empresas",
+      "en": "Adeslas · company health insurance"
+    },
+    {
+      "id": "tax-law",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "es": "BOE · Ley IRPF, artículos 30 y 42",
+      "en": "BOE · Personal Income Tax Act, articles 30 and 42"
+    },
+    {
+      "id": "tax-employee",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c03-rendimientos-trabajo/rendimientos-trabajo-especie/rendimientos-trabajo-especie-exentos/gastos-seguros-enfermedad.html",
+      "es": "AEAT · seguro de enfermedad y retribución en especie",
+      "en": "Spanish tax agency · health insurance benefits in kind"
+    },
+    {
+      "id": "senior-ambulatory",
+      "url": "https://www.asisa.es/seguros-medicos/seguros-sin-hospitalizacion",
+      "es": "ASISA · modalidades sin hospitalización",
+      "en": "ASISA · outpatient policies without hospital cover"
+    },
+    {
+      "id": "senior-terms",
+      "url": "https://www.segurcaixaadeslas.es/sites/default/files/2025-12/ccgg-seniors-26.pdf",
+      "es": "Adeslas Seniors · condiciones generales 2026",
+      "en": "Adeslas Seniors · 2026 general terms"
+    },
+    {
+      "id": "asisa-pyme-complete",
+      "url": "https://www.asisa.es/autonomos-pymes/seguros-medicos/salud-pymes-plus",
+      "es": "ASISA Completa Pymes · ficha oficial",
+      "en": "ASISA Completa Pymes · official specification"
+    },
+    {
+      "id": "asisa-pyme-reimbursement",
+      "url": "https://www.asisa.es/autonomos-pymes/seguros-medicos/reembolso-pymes",
+      "es": "ASISA Reembolso Pymes · ficha oficial",
+      "en": "ASISA Reembolso Pymes · official specification"
+    },
+    {
+      "id": "adeslas-company-product",
+      "url": "https://www.segurcaixaadeslas.es/empresas/seguros-medicos/adeslas-empresas",
+      "es": "Adeslas Empresas · ficha oficial",
+      "en": "Adeslas Empresas · official specification"
     }
   ],
   "articles": {
@@ -89,7 +185,10 @@
               "Anota en una sola hoja la llegada prevista, el inicio de los estudios o actividad, la cita o presentación del expediente y el final de la cobertura actual. Todavía no necesitas una fecha definitiva para pedir información; sí necesitas distinguir una estimación de una fecha confirmada antes de contratar.",
               "Para localizar los requisitos, escribe el nombre completo del procedimiento, dónde vas a presentar la solicitud y si es inicial o renovación. En la web del Ministerio de Migraciones busca la hoja de esa autorización y, si interviene un consulado, contrasta sus instrucciones. Comprueba el apartado de seguro y documentos, su fecha y el periodo exigido. Guarda la URL o el PDF y subraya lo que deberá constar en el certificado; no utilices una lista de visado turístico para una residencia."
             ],
-            "sources": ["boe", "migration"]
+            "sources": [
+              "boe",
+              "migration"
+            ]
           },
           {
             "id": "viaje-o-salud",
@@ -99,7 +198,9 @@
               "Un seguro médico para una estancia prolongada puede organizar la asistencia cotidiana y hospitalaria en España. Revisa si utiliza un cuadro médico concreto, reembolso o una combinación. En cuadro médico se utilizan profesionales concertados; con reembolso puedes tener que adelantar el pago y recuperar solo el porcentaje y hasta los límites pactados.",
               "La denominación «internacional», «completo» o «para visado» no sustituye la lectura del contrato. Algunas pólizas de salud incorporan asistencia en viaje, pero esa garantía adicional tiene sus propios límites. Compara prestación por prestación y verifica el requisito administrativo por separado."
             ],
-            "sources": ["dip"]
+            "sources": [
+              "dip"
+            ]
           },
           {
             "id": "condiciones",
@@ -110,7 +211,10 @@
               "Comprueba también límites por servicio, franquicias, hospitalización, urgencias, pruebas, territorio y red asistencial. Una franquicia es una parte del coste que asumes en los términos pactados. Una póliza puede anunciar ausencia de copagos en asistencia sanitaria y establecer importes para garantías adicionales; conviene leer cada bloque.",
               "Como ejemplo documental, el DIP público de ASISA Health Residents de 2026 describe asistencia mediante su cuadro específico sin copagos ni carencias y enumera exclusiones y garantías opcionales. Es información de ese producto, no una regla aplicable a todo seguro médico. El DIP es un resumen: solicita además las condiciones generales, particulares y la documentación precontractual de la oferta concreta."
             ],
-            "sources": ["dip", "contract"]
+            "sources": [
+              "dip",
+              "contract"
+            ]
           },
           {
             "id": "perfiles",
@@ -121,7 +225,11 @@
               "Jubilación: comprueba primero si existe una vía de cobertura pública o un derecho exportable aplicable a tu caso. Si valoras seguro privado, revisa edad máxima de entrada, evaluación de admisión, continuidad y renovación. No hay un único seguro ni un trámite universal por estar jubilado.",
               "Parejas y familias: prepara una fila por persona con identidad, procedimiento, llegada y fecha de cobertura. Una prima conjunta no implica que todos tengan idénticas condiciones o que un único certificado sirva para todos. Comprueba pediatría y centros cercanos, y confirma cómo se incorporaría un miembro que viaje más tarde."
             ],
-            "sources": ["boe", "migration", "euhealth"]
+            "sources": [
+              "boe",
+              "migration",
+              "euhealth"
+            ]
           },
           {
             "id": "contratar-desde-fuera",
@@ -131,7 +239,10 @@
               "Cuando exista cuestionario de salud, debe contestarlo la persona a la que corresponde, con veracidad y conforme a las preguntas y normas aplicables. No omitas respuestas por miedo a perder una oferta ni publiques datos médicos en WhatsApp, en este orientador o en una consulta abierta. Solicita el canal seguro de la aseguradora para información sanitaria.",
               "Pide una oferta escrita que identifique aseguradora, producto, asegurados, vigencia, prima, forma de pago y condiciones de aceptación. Un presupuesto o una solicitud no son por sí solos confirmación de cobertura. Conserva la aceptación, la póliza y el justificante de pago, junto al certificado que necesites."
             ],
-            "sources": ["contract", "asisa"]
+            "sources": [
+              "contract",
+              "asisa"
+            ]
           },
           {
             "id": "fechas",
@@ -141,7 +252,10 @@
               "En el certificado comprueba nombres y pasaportes, aseguradora, número de póliza, personas incluidas, territorio, inicio y final. Contrasta las menciones sobre cobertura, hospitalización, copagos y carencias con las instrucciones de la oficina y con la póliza. Revisa idioma, firma o mecanismo de verificación cuando se soliciten. Una errata en el pasaporte merece corregirse antes de presentar el expediente.",
               "Si el curso o el vuelo se aplazan, solicita por escrito qué cambios admite la póliza: nueva fecha, coste, devolución, nueva aceptación o imposibilidad de modificarla. No des por hecho que mover el vuelo mueve el seguro. Cuando se apruebe un cambio, guarda la confirmación y un certificado actualizado; verifica que no quede un intervalo sin cobertura."
             ],
-            "sources": ["contract", "migration"]
+            "sources": [
+              "contract",
+              "migration"
+            ]
           },
           {
             "id": "ejemplos",
@@ -161,7 +275,10 @@
               "Antes del vencimiento, revisa renovación, prima y forma de pago. Si cambias de aseguradora, comprueba admisión y condiciones de la nueva póliza antes de dar de baja la anterior: pueden cambiar carencias, exclusiones o acceso a profesionales. Mantén separados el calendario de renovación administrativa y el del seguro.",
               "Cuando ya tengas tus fechas y el procedimiento identificado, VPI puede ayudarte a revisar las opciones que tramita y su documentación. La aceptación del seguro corresponde a la aseguradora; la resolución administrativa, a la autoridad. Puedes utilizar el orientador y la checklist sin facilitar datos personales."
             ],
-            "sources": ["contract", "dip"]
+            "sources": [
+              "contract",
+              "dip"
+            ]
           }
         ],
         "checklistTitle": "Tu checklist de seguro antes del traslado",
@@ -265,7 +382,10 @@
               "Put your expected arrival, course or work start, application appointment and current cover expiry on one sheet. You can ask for information before dates are final. Before purchasing, distinguish a provisional plan from the dates that the insurer will actually put in the contract.",
               "To locate the requirements, write down the full procedure name, where you will apply and whether this is an initial application or renewal. Find that permission’s information sheet on the Spanish migration ministry’s website and, if a consulate handles your application, compare its instructions. Check the insurance and documents sections, review date and coverage period. Save the URL or PDF and highlight the certificate statements required; do not use a tourist-visa checklist for a residence application."
             ],
-            "sources": ["boe", "migration"]
+            "sources": [
+              "boe",
+              "migration"
+            ]
           },
           {
             "id": "viaje-o-salud",
@@ -275,7 +395,9 @@
               "Health insurance for a longer stay may provide routine and hospital care in Spain. Establish whether it uses a provider network, reimbursement or both. A network policy uses contracted clinicians and facilities. Reimbursement may require you to pay first and recover only the agreed percentage, subject to limits.",
               "Labels such as “international”, “comprehensive” or “visa insurance” do not replace the contract. Health insurance may include additional travel assistance with separate limits. Compare the benefits themselves and check the administrative requirement separately."
             ],
-            "sources": ["dip"]
+            "sources": [
+              "dip"
+            ]
           },
           {
             "id": "condiciones",
@@ -286,7 +408,10 @@
               "Check benefit limits, deductibles, hospital care, emergencies, diagnostic tests, territory and provider access. A deductible is a share of the cost you bear under the agreed terms. A policy may have no medical copayments while charging for additional benefits; read each section separately.",
               "For a concrete documentary example, the public 2026 ASISA Health Residents product information document describes care through its specific network without copayments or waiting periods, alongside exclusions and optional benefits. These are product-specific terms. The document is a summary: request the general and individual conditions and precontractual documents for your actual offer."
             ],
-            "sources": ["dip", "contract"]
+            "sources": [
+              "dip",
+              "contract"
+            ]
           },
           {
             "id": "perfiles",
@@ -297,7 +422,11 @@
               "Retirement: first establish whether public healthcare or an exportable entitlement applies to you. If considering private insurance, review entry age, acceptance, continuity and renewal. Retirement does not create one universal insurance product or immigration procedure.",
               "Couples and families: create a separate row for each person’s identity, procedure, arrival and coverage dates. A combined premium does not establish identical terms or one certificate for every application. Check local paediatric services and how someone arriving later would join."
             ],
-            "sources": ["boe", "migration", "euhealth"]
+            "sources": [
+              "boe",
+              "migration",
+              "euhealth"
+            ]
           },
           {
             "id": "contratar-desde-fuera",
@@ -307,7 +436,10 @@
               "If a health questionnaire is required, the relevant person should complete it accurately under the applicable questions and rules. Do not omit answers to secure an offer, or post medical information in WhatsApp, this tool or an open enquiry. Request the insurer’s secure channel for health information.",
               "Request a written offer naming the insurer, product, insured people, dates, premium, payment method and acceptance conditions. A quote or application alone does not confirm cover. Retain the acceptance, policy, payment receipt and any certificate needed for your application."
             ],
-            "sources": ["contract", "asisa"]
+            "sources": [
+              "contract",
+              "asisa"
+            ]
           },
           {
             "id": "fechas",
@@ -317,7 +449,10 @@
               "Check names and passport numbers, insurer, policy number, included people, territory and start and end dates on the certificate. Compare statements about benefits, hospital care, copayments and waiting periods with both the office’s instructions and the policy. Check language, signature or verification requirements where requested. Correct identification errors before submitting.",
               "If your course or flight is delayed, obtain written confirmation of permitted changes: a new start, charge, refund, fresh acceptance or restrictions. Changing a flight does not automatically change insurance. Keep the approved amendment and updated certificate, and check that no uncovered interval remains."
             ],
-            "sources": ["contract", "migration"]
+            "sources": [
+              "contract",
+              "migration"
+            ]
           },
           {
             "id": "ejemplos",
@@ -337,7 +472,10 @@
               "Before expiry, review renewal, premium and payment arrangements. If changing insurers, confirm acceptance and the new terms before cancelling: waiting periods, exclusions and provider access may differ. Keep immigration renewal and insurance renewal calendars separate.",
               "Once your dates and procedure are identified, VPI can help review the options it arranges and their documents. The insurer decides acceptance; the authority decides the application. You can use the planning tool and checklist without providing personal details."
             ],
-            "sources": ["contract", "dip"]
+            "sources": [
+              "contract",
+              "dip"
+            ]
           }
         ],
         "checklistTitle": "Your pre-move insurance checklist",
@@ -444,7 +582,12 @@
               "En una universidad, diferencia un grado o máster universitario oficial de la formación permanente o título propio. El primero debe poder localizarse en el registro oficial correspondiente; el segundo no se transforma en oficial porque lo imparta una universidad. La utilidad profesional puede existir en ambos, pero no son intercambiables para acceso académico, profesiones reguladas o trámites.",
               "En FP, busca el ciclo y el centro autorizado, no solo el nombre de una familia profesional. Un curso privado de «auxiliar» puede enseñar tareas útiles sin entregar el título de Técnico correspondiente. En idiomas, comprueba nivel de entrada, objetivo de salida, horas y tipo de acreditación: asistir a clases y obtener un certificado de examen son cosas distintas."
             ],
-            "sources": ["boe", "migration", "fp", "ruct"]
+            "sources": [
+              "boe",
+              "migration",
+              "fp",
+              "ruct"
+            ]
           },
           {
             "id": "elegir",
@@ -467,7 +610,10 @@
               "Las fichas de KORS combinan estética con empresa, logística y hostelería en Madrid. Albali ofrece oficios técnicos y especialización profesional, además de hostelería y cuidados de salud. Son perfiles diferentes: compara los requisitos de acceso además de tu interés por la materia.",
               "Abre cada programa para ver los datos publicados y qué sigue sin estar especificado. Las denominaciones de diplomas se atribuyen al centro; no acreditan por sí solas elegibilidad migratoria ni habilitación profesional."
             ],
-            "sources": ["kors", "albali"]
+            "sources": [
+              "kors",
+              "albali"
+            ]
           },
           {
             "id": "antes-de-pagar",
@@ -480,7 +626,10 @@
               "Para comprobar una titulación, guarda la denominación exacta y el nombre de quien la expide. Contrasta los títulos universitarios oficiales en RUCT y la oferta de FP y sus centros en los canales oficiales de educación. Un suplemento Europass o una certificación de calidad aporta información distinta: no sustituye por sí solo el reconocimiento académico o la autorización exigida por un trámite.",
               "Para una previsión de 2027, pide una convocatoria fechada: comienzo, final, sede, plazas y condiciones. El catálogo consultado el 4 de diciembre de 2026 permite conocer opciones actuales, pero no acredita que estén convocadas para tus fechas. La disponibilidad continua anunciada por un centro también necesita confirmación individual."
             ],
-            "sources": ["ruct", "kors"]
+            "sources": [
+              "ruct",
+              "kors"
+            ]
           },
           {
             "id": "presupuesto",
@@ -500,11 +649,17 @@
               "El alojamiento, transporte y manutención merecen un presupuesto separado. Comprueba qué pagos son recuperables antes de reservar. Si el programa exige prácticas presenciales, averigua si tendrás que desplazarte o cambiar de ciudad.",
               "En el seguro médico, la pregunta útil es qué cobertura y periodo exige tu procedimiento y qué puede tramitarse para tu situación. Una matrícula no confirma aceptación del seguro. Si ya elegiste formación, utiliza el enlace específico para estudiantes y lleva las fechas documentadas del programa."
             ],
-            "sources": ["migration"]
+            "sources": [
+              "migration"
+            ]
           }
         ],
         "tableTitle": "Distingue la formación antes de comparar centros",
-        "tableHeaders": ["Vía", "Qué comprobar", "No dar por supuesto"],
+        "tableHeaders": [
+          "Vía",
+          "Qué comprobar",
+          "No dar por supuesto"
+        ],
         "tableRows": [
           [
             "Universidad",
@@ -609,7 +764,12 @@
               "At a university, distinguish an official grado or máster universitario from continuing education or a university-specific award (título propio). An official degree should be identifiable in the relevant official register; university delivery alone does not make another award official. Both can have professional value, but they are not interchangeable for further study, regulated professions or administrative procedures.",
               "For Formación Profesional (FP, vocational education), identify the qualification and authorised centre rather than a subject heading alone. A private “assistant” course may teach useful skills without awarding the corresponding Técnico qualification. For languages, check entry level, target level, hours and certification: attending classes is different from earning an examination certificate."
             ],
-            "sources": ["boe", "migration", "fp", "ruct"]
+            "sources": [
+              "boe",
+              "migration",
+              "fp",
+              "ruct"
+            ]
           },
           {
             "id": "elegir",
@@ -632,7 +792,10 @@
               "KORS’s published specifications combine beauty training with business, logistics and hospitality options in Madrid. Albali offers technical trades and professional specialisation alongside hospitality and healthcare-related courses. These are different student profiles: compare entry requirements as well as subject interests.",
               "Programme names remain in their original Spanish form so you can find the exact official specification. Open each example for the published details and the information still missing. Provider descriptions of awards are attributed; they do not establish immigration eligibility or professional licensing."
             ],
-            "sources": ["kors", "albali"]
+            "sources": [
+              "kors",
+              "albali"
+            ]
           },
           {
             "id": "antes-de-pagar",
@@ -645,7 +808,10 @@
               "To verify an award, save its exact title and awarding institution. Check official university degrees through RUCT and vocational qualifications and centres through official education channels. A Europass supplement or quality certification serves a different purpose: it does not itself establish academic recognition or the authorisation needed for an application.",
               "For 2027 planning, request a dated intake specification covering start, finish, venue, places and terms. A catalogue reviewed on 4 December 2026 identifies current options, not confirmed availability for your dates. Even advertised rolling enrolment needs individual confirmation."
             ],
-            "sources": ["ruct", "kors"]
+            "sources": [
+              "ruct",
+              "kors"
+            ]
           },
           {
             "id": "presupuesto",
@@ -665,11 +831,17 @@
               "Give accommodation, transport and living expenses their own budget. Check which payments are recoverable before booking. If a programme includes in-person placements, find out whether you will need to travel or move to another city.",
               "For health insurance, establish the benefits and coverage period required by your procedure and what can be arranged for your circumstances. Enrolment does not establish insurance acceptance. If you have chosen a course, use the student insurance route and bring its documented dates."
             ],
-            "sources": ["migration"]
+            "sources": [
+              "migration"
+            ]
           }
         ],
         "tableTitle": "Compare education routes before comparing providers",
-        "tableHeaders": ["Route", "What to verify", "Do not assume"],
+        "tableHeaders": [
+          "Route",
+          "What to verify",
+          "Do not assume"
+        ],
         "tableRows": [
           [
             "University study",
@@ -752,6 +924,1078 @@
         ],
         "closingTitle": "Turn uncertainty into specific questions",
         "closing": "If you are still searching, VPI can help you prepare enquiries about its collaborators’ options. If you have chosen a course, prepare your insurance conversation around the relevant dates and procedure. Asking a question does not commit you to enrolment or insurance."
+      }
+    },
+    "senior": {
+      "es": {
+        "category": "Salud y movilidad internacional",
+        "title": "Seguro médico para extranjeros mayores de 70 años en España: opciones y aspectos que debes conocer",
+        "subtitle": "Empieza por tus derechos de asistencia y por lo que necesitas cubrir. La edad de entrada de una póliza, su permanencia y su utilidad para un trámite son preguntas diferentes.",
+        "metaTitle": "Seguro médico para extranjeros mayores de 70 | VPI",
+        "metaDescription": "Vías públicas, derechos exportables y seguro privado después de los 70: admisión, continuidad, orientador y checklist para preparar tu consulta.",
+        "imageAlt": "Pareja mayor paseando por una calle, fotografía ilustrativa de vida cotidiana",
+        "imageCredit": "Altamart / Pexels. Fotografía ilustrativa; no representa clientes de VPI.",
+        "quick": "Cumplir 70 años no descarta todas las vías de cobertura. Revisa primero derechos públicos o exportables y después compara productos concretos, admisión y continuidad, sin cancelar lo que ya tienes antes de confirmar la alternativa.",
+        "note": "Fuentes consultadas el 5 de diciembre de 2026. La oferta individual y las condiciones aplicables deben confirmarse antes de contratar.",
+        "sections": [
+          {
+            "id": "derechos",
+            "title": "Antes de comparar pólizas, identifica tu cobertura",
+            "paragraphs": [
+              "Una pensión, una nacionalidad o el empadronamiento no explican por sí solos toda la cobertura de una persona. Reúne dónde resides, qué organismo reconoce tus derechos y qué documentación tienes. El reconocimiento de asistencia pública y el requisito sanitario de una autorización de residencia son decisiones distintas.",
+              "Si puedes exportar un derecho sanitario desde otro país, pregunta al organismo competente por el documento y el registro en España. El formulario S1 puede ser relevante en situaciones cubiertas por coordinación internacional, pero no se obtiene únicamente por ser europeo o jubilado. La Tarjeta Sanitaria Europea responde a estancias temporales y no sustituye sin más la organización de una residencia habitual.",
+              "Cuando ya resides en España, el INSS y el servicio autonómico de salud son los puntos para comprobar el derecho y su acreditación según tu situación. Lleva la documentación del país competente si existe; evita pagar una póliza privada solo porque no has localizado todavía el certificado de una cobertura que ya podría corresponderte."
+            ],
+            "sources": [
+              "euhealth",
+              "public-health"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "Cuatro vías que conviene distinguir",
+            "paragraphs": [
+              "La cobertura pública reconocida, un derecho exportable registrado, el convenio especial sanitario y el seguro privado tienen fundamentos distintos. Un servicio médico privado de pago por consulta es otra forma de acceder a un acto asistencial, pero no equivale por ello a un seguro ni a una garantía de cobertura futura.",
+              "El convenio especial es una opción regulada para personas que cumplen sus requisitos, no un seguro privado inmediato para cualquier recién llegado. La información de Sanidad exige comprobar residencia previa computable, empadronamiento y ausencia de acceso público por otro título. La administración competente confirma si se puede suscribir y desde cuándo surte efecto.",
+              "No lo presupuestes como una cuota que incluya automáticamente toda prestación complementaria o medicamentos. Lee su alcance, aportación y condiciones con el servicio autonómico. Para un expediente migratorio, comprueba por separado qué justificante admite la autoridad; contratar un convenio o servicio sanitario no resuelve automáticamente cualquier procedimiento."
+            ],
+            "sources": [
+              "public-health",
+              "public-law"
+            ]
+          },
+          {
+            "id": "edad",
+            "title": "Edad de entrada y permanencia no significan lo mismo",
+            "paragraphs": [
+              "La edad máxima de entrada se aplica a una contratación nueva. La permanencia describe las condiciones para continuar asegurado, sujetas al contrato y renovación. Que una persona mantenga una póliza a los 82 años no demuestra que otro solicitante pueda entrar a esa edad en la misma modalidad.",
+              "ASISA Esencial es una modalidad ambulatoria: consultas, pruebas y tratamientos según contrato, sin cubrir el ingreso hospitalario. Su ficha publica contratación hasta los 85 años y sin edad máxima de permanencia. La garantía opcional de indemnización por hospitalización es un pago económico, no asistencia hospitalaria; además, la ficha la limita a menores de 70. No debe contarse como solución de ingreso para este perfil.",
+              "Adeslas Seniors, en cambio, publica asistencia médica, quirúrgica y hospitalización en su cuadro Seniors, con entrada de 55 a 84 años y cuestionario de salud. La hospitalización requiere las prescripciones y autorizaciones de sus condiciones. Los copagos, carencias, exclusiones y la decisión individual de admisión siguen importando: esta diferencia de alcance no constituye un ranking.",
+              "ASISA Health Residents es un producto distinto, orientado a residencia: no hereda la edad de entrada de Esencial. Una póliza senior con hospitalización tampoco acredita automáticamente un requisito migratorio. Puedes consultar estas alternativas por los canales publicados de VPI —Sebastián para ASISA y Rosa para Adeslas—; la disponibilidad de la modalidad y tu oferta se confirman individualmente antes de contratar."
+            ],
+            "sources": [
+              "senior-asisa",
+              "senior-ambulatory",
+              "senior-adeslas",
+              "senior-terms",
+              "asisa",
+              "dip"
+            ]
+          },
+          {
+            "id": "admision",
+            "title": "Cómo leer la admisión sin compartir datos médicos aquí",
+            "paragraphs": [
+              "Cuando exista cuestionario, responde conforme a sus preguntas y a las normas aplicables. Una recomendación comercial previa no sustituye la decisión de la aseguradora. Solicita el canal seguro para cualquier información sanitaria y no la escribas en el orientador, en un mensaje inicial de WhatsApp o en una consulta abierta.",
+              "Carencia, preexistencia y exclusión no son sinónimos. Una carencia retrasa una prestación; una exclusión puede dejar un riesgo fuera; una situación previa puede influir en la evaluación conforme al producto. Pregunta qué consta en tu oferta individual. «Sin carencias» o «cobertura completa» no elimina por sí solo todos los límites.",
+              "Antes de pagar pide condiciones generales, particulares o propuesta individual, red local y confirmación de efecto. Si necesitas contratar desde el extranjero, pregunta qué identificación y dirección admiten y cómo se acredita la aceptación. Un presupuesto no confirma que ya puedas utilizar la asistencia."
+            ],
+            "sources": [
+              "contract"
+            ]
+          },
+          {
+            "id": "casos",
+            "title": "Tres situaciones hipotéticas para ordenar los pasos",
+            "paragraphs": [
+              "Ejemplo hipotético: una persona de 73 años prepara su traslado y podría tener derecho exportable. Primero pide confirmación al organismo competente y comprueba el registro en España; después decide si necesita cobertura privada complementaria o para otra finalidad. No empieza comparando exclusivamente primas.",
+              "Ejemplo hipotético: una residente de 78 años ya tiene una póliza y valora cambiar por precio. Compara aceptación de la alternativa, efecto, exclusiones y profesionales antes de cancelar. La edad de permanencia de la póliza antigua no obliga a la nueva compañía a admitirla.",
+              "Ejemplo hipotético: una persona de 82 años busca documentación para residencia. Separa el requisito de su vía administrativa de la oferta senior que ha visto. Pide por escrito alcance y certificado, sin dar por válida una cobertura solo de consultas o un servicio de pago por uso."
+            ],
+            "sources": []
+          },
+          {
+            "id": "continuidad",
+            "title": "Prepara la continuidad antes de contratar o renovar",
+            "paragraphs": [
+              "Haz una cronología con fin de cobertura actual, entrada en vigor de la siguiente y cualquier registro público pendiente. Si cambian las fechas del viaje, pide qué modificación admite el contrato y si debes solicitar un nuevo certificado. No asumas retroactividad.",
+              "Pregunta también por la red de la zona donde vivirás, urgencias, autorizaciones y gestión en el idioma que necesites. La utilidad cotidiana de una póliza depende de poder utilizarla, no solo de tener el documento. Guarda el teléfono de asistencia y una copia de la documentación accesible durante el traslado."
+            ],
+            "sources": [
+              "contract"
+            ]
+          }
+        ],
+        "tableTitle": "Comparación de vías, no de aseguradoras",
+        "tableHeaders": [
+          "Vía",
+          "Qué comprobar",
+          "Qué no demuestra"
+        ],
+        "tableRows": [
+          [
+            "Derecho público reconocido",
+            "Organismo, alcance y acreditación",
+            "Cobertura por cualquier motivo y fecha"
+          ],
+          [
+            "Derecho exportable",
+            "País competente, documento y registro",
+            "S1 automático por jubilarse"
+          ],
+          [
+            "Convenio especial",
+            "Requisitos, alcance y efecto regional",
+            "Acceso inmediato para todo recién llegado"
+          ],
+          [
+            "Seguro privado",
+            "Producto, admisión, red y condiciones",
+            "Validez automática para residencia"
+          ]
+        ],
+        "pdfTitle": "Checklist de cobertura sanitaria después de los 70 en España",
+        "checklistTitle": "Tu checklist para preparar la consulta",
+        "checklist": [
+          {
+            "title": "Derecho actual",
+            "text": "Identifica organismo, alcance y documento, sin presumir por edad o nacionalidad."
+          },
+          {
+            "title": "Procedimiento",
+            "text": "Anota si buscas asistencia, traslado o un justificante administrativo concreto."
+          },
+          {
+            "title": "Edad de entrada y continuidad",
+            "text": "Comprueba ambas reglas en la modalidad individual, no en otra póliza."
+          },
+          {
+            "title": "Cobertura real",
+            "text": "Separa consultas, pruebas, urgencias, hospitalización y reembolso o indemnización."
+          },
+          {
+            "title": "Condiciones",
+            "text": "Revisa copagos, carencias, exclusiones y oferta; cuestionario solo por canal seguro."
+          },
+          {
+            "title": "Fechas",
+            "text": "Aceptación y efecto confirmados antes de cancelar una cobertura existente."
+          },
+          {
+            "title": "Asistencia cotidiana",
+            "text": "Localiza red cercana, autorizaciones y teléfono de ayuda."
+          },
+          {
+            "title": "Documentación",
+            "text": "Guarda póliza/certificado o acreditación del derecho y agenda la revisión."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Cumplir 70 años impide una nueva contratación?",
+            "a": "No de forma universal. Las reglas dependen del producto y de la evaluación individual. Distingue entrada de permanencia."
+          },
+          {
+            "q": "¿El orientador decide qué póliza me admitirá?",
+            "a": "No. Ordena próximos pasos y no solicita información médica ni evalúa suscripción."
+          }
+        ],
+        "closingTitle": "Consulta tu situación con VPI",
+        "closing": "Comparte el motivo de la consulta y las fechas previstas. VPI puede explicar las opciones que tramita y qué documentación debe revisarse, respetando la decisión de admisión de la aseguradora y la competencia de la administración."
+      },
+      "en": {
+        "category": "Health and international living",
+        "title": "Health Insurance for Expats Over 70 in Spain: A Practical Guide",
+        "subtitle": "Start with your healthcare entitlements and the care you need. Entry age, continued membership and suitability for an immigration application are separate questions.",
+        "metaTitle": "Health Insurance for Expats Over 70 in Spain | VPI",
+        "metaDescription": "Compare public entitlement and private health insurance after 70 in Spain. Includes a planning tool, policy checks and a free checklist.",
+        "imageAlt": "Older couple walking along a street, illustrating everyday life",
+        "imageCredit": "Altamart / Pexels. Illustrative stock photograph; not VPI clients.",
+        "quick": "Turning 70 does not rule out every route to healthcare. First check public or exportable entitlements, then compare specific products, acceptance and continuity. Confirm any replacement before cancelling existing cover.",
+        "note": "Sources checked on 5 December 2026. Confirm the individual offer and applicable terms before purchasing.",
+        "sections": [
+          {
+            "id": "derechos",
+            "title": "Before comparing policies, identify your existing cover",
+            "paragraphs": [
+              "A pension, nationality or address registration does not by itself establish the full picture. Gather where you live, which institution recognises your entitlement and the documents you hold. Public healthcare entitlement and the healthcare evidence required for a residence application are separate decisions.",
+              "If healthcare rights can be exported from another country, ask the competent institution about the document and registration in Spain. An S1 form may be relevant under international coordination arrangements, but being European or retired does not automatically produce one. The European Health Insurance Card concerns temporary stays and is not a general substitute for arranging healthcare where you normally live.",
+              "If already resident in Spain, check entitlement and evidence with INSS, Spain’s social security institution, and the regional health service as applicable. Bring documents from the competent country where relevant. Avoid buying private cover solely because you have not yet located proof of an entitlement you may already have."
+            ],
+            "sources": [
+              "euhealth",
+              "public-health"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "Four routes worth distinguishing",
+            "paragraphs": [
+              "Recognised public cover, a registered exportable entitlement, the special public healthcare agreement and private insurance rest on different rules. Paying a private clinician per visit is another way to access a service, but it does not become insurance or a guarantee of future cover.",
+              "The convenio especial is a regulated healthcare agreement for people meeting its conditions, not instant private insurance for every newcomer. The health ministry’s guidance requires checking qualifying prior residence, address registration and access to public protection through other grounds. The responsible administration confirms availability and the effective date.",
+              "Do not budget it as a fee automatically including every supplementary benefit or medicine. Review its scope, contribution and conditions with the regional service. For immigration, separately establish the evidence accepted by the authority; arranging an agreement or medical service does not automatically resolve every procedure."
+            ],
+            "sources": [
+              "public-health",
+              "public-law"
+            ]
+          },
+          {
+            "id": "edad",
+            "title": "Entry age and continued membership are different",
+            "paragraphs": [
+              "An entry-age limit applies to a new application. Continued membership concerns remaining insured under the contract and renewal terms. Someone retaining a policy at 82 does not establish that another person can join the same product at that age.",
+              "ASISA Esencial is an outpatient policy: consultations, tests and treatments under its terms, without inpatient hospital cover. Its page publishes entry up to 85 and no maximum age for continued membership. Optional hospital cash is a payment rather than hospital care; the page also restricts that option to people under 70. It should not be counted as an inpatient solution for this age group.",
+              "Adeslas Seniors instead publishes medical, surgical and hospital care through its Seniors network, entry from 55 to 84 and a health questionnaire. Hospital care requires the prescriptions and authorisations specified in its terms. Copayments, waiting periods, exclusions and individual acceptance still matter. This comparison of scope is not a ranking.",
+              "ASISA Health Residents is a separate product intended for residence applications; it does not inherit Esencial’s entry age. Hospital cover in a senior policy does not automatically meet immigration requirements either. Enquiries can go through VPI’s published channels —Sebastián for ASISA and Rosa for Adeslas— with the available product and individual offer confirmed before purchase."
+            ],
+            "sources": [
+              "senior-asisa",
+              "senior-ambulatory",
+              "senior-adeslas",
+              "senior-terms",
+              "asisa",
+              "dip"
+            ]
+          },
+          {
+            "id": "admision",
+            "title": "How to approach acceptance without sharing medical details here",
+            "paragraphs": [
+              "Where a questionnaire is required, answer under its questions and applicable rules. Initial commercial guidance does not replace the insurer’s decision. Request the secure channel for medical information rather than entering it in this tool, an initial WhatsApp message or an open enquiry.",
+              "A waiting period, a pre-existing condition and an exclusion are not synonyms. A waiting period delays a benefit; an exclusion may remove a risk; a prior condition may affect assessment under the product. Establish what your own offer says. “No waiting periods” or “comprehensive” does not remove every limit.",
+              "Before paying, request general terms, individual terms or proposal, the local network and effective-date confirmation. If purchasing from abroad, ask which identification and address are accepted and how acceptance is evidenced. A quote does not confirm that care is already available."
+            ],
+            "sources": [
+              "contract"
+            ]
+          },
+          {
+            "id": "casos",
+            "title": "Three hypothetical situations to organise the next steps",
+            "paragraphs": [
+              "Hypothetical example: a 73-year-old planning a move may have an exportable entitlement. First obtain confirmation from the competent institution and establish registration in Spain; then decide whether private cover is needed as a supplement or for another purpose. Premium comparisons are not the first step.",
+              "Hypothetical example: a resident aged 78 is considering changing an existing policy because of price. Compare replacement acceptance, effective dates, exclusions and clinicians before cancelling. The old policy’s continued-membership rules do not compel a new insurer to accept her.",
+              "Hypothetical example: someone aged 82 needs evidence for residence. Separate that administrative requirement from an advertised senior product. Obtain scope and certificate details in writing rather than assuming outpatient-only cover or pay-per-use services are sufficient."
+            ],
+            "sources": []
+          },
+          {
+            "id": "continuidad",
+            "title": "Plan continuity before purchasing or renewing",
+            "paragraphs": [
+              "Map the end of current cover, the start of the next arrangement and any outstanding public registration. If travel dates change, establish permitted amendments and whether a replacement certificate is needed. Do not assume retrospective cover.",
+              "Ask about local provider access, emergencies, authorisations and support in a language you can use. A policy’s everyday value depends on accessing care, not just possessing a document. Keep assistance contacts and a copy of the paperwork accessible during the move."
+            ],
+            "sources": [
+              "contract"
+            ]
+          }
+        ],
+        "tableTitle": "Compare coverage routes, not insurer rankings",
+        "tableHeaders": [
+          "Route",
+          "What to verify",
+          "What it does not establish"
+        ],
+        "tableRows": [
+          [
+            "Recognised public entitlement",
+            "Institution, scope and evidence",
+            "Cover for every purpose and date"
+          ],
+          [
+            "Exportable entitlement",
+            "Competent country, document and registration",
+            "Automatic S1 on retirement"
+          ],
+          [
+            "Special healthcare agreement",
+            "Conditions, scope and regional start date",
+            "Immediate access for every newcomer"
+          ],
+          [
+            "Private insurance",
+            "Product, acceptance, network and terms",
+            "Automatic residence suitability"
+          ]
+        ],
+        "pdfTitle": "Your Healthcare Planning Checklist After 70 in Spain",
+        "checklistTitle": "Your enquiry preparation checklist",
+        "checklist": [
+          {
+            "title": "Existing entitlement",
+            "text": "Identify institution, scope and evidence rather than assuming rights from age or nationality."
+          },
+          {
+            "title": "Purpose",
+            "text": "Record whether the need is healthcare, relocation or specific administrative evidence."
+          },
+          {
+            "title": "Entry and continuity",
+            "text": "Check both rules for the specific product, not another policy."
+          },
+          {
+            "title": "Actual benefits",
+            "text": "Separate consultations, tests, emergencies, hospital treatment, reimbursement and cash benefits."
+          },
+          {
+            "title": "Terms",
+            "text": "Review copayments, waiting periods, exclusions and the offer; questionnaires only through a secure channel."
+          },
+          {
+            "title": "Dates",
+            "text": "Confirm acceptance and effective dates before cancelling existing cover."
+          },
+          {
+            "title": "Everyday access",
+            "text": "Locate nearby providers, authorisation requirements and assistance contacts."
+          },
+          {
+            "title": "Documents",
+            "text": "Keep the policy/certificate or entitlement evidence and schedule a review."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Does turning 70 rule out a new policy?",
+            "a": "Not universally. Rules depend on the product and individual assessment. Distinguish entry from continued membership."
+          },
+          {
+            "q": "Does the tool decide which insurer will accept me?",
+            "a": "No. It organises next steps without requesting medical details or assessing underwriting."
+          }
+        ],
+        "closingTitle": "Discuss your circumstances with VPI",
+        "closing": "Share the purpose of the enquiry and planned dates. VPI can explain the options it arranges and the documents to review, while acceptance remains with the insurer and administrative decisions with the authority."
+      }
+    },
+    "property": {
+      "es": {
+        "category": "Vivienda y patrimonio",
+        "title": "Comprar una vivienda en España siendo extranjero: cómo proteger tu nueva propiedad",
+        "subtitle": "La firma de la compra no termina la preparación. Decide qué bienes aseguras, cómo se usa la vivienda y quién puede ayudarte cuando no estás en España.",
+        "metaTitle": "Proteger tu vivienda en España siendo extranjero | VPI",
+        "metaDescription": "Protege tu vivienda según su uso: reconstrucción, contenido, responsabilidad, ausencias e hipoteca. Orientador y checklist para propietarios.",
+        "imageAlt": "Mano con llaves junto a una maqueta de vivienda.",
+        "imageCredit": "Atlantic Ambience / Pexels. Fotografía ilustrativa; no representa una operación inmobiliaria de VPI.",
+        "quick": "El seguro de hogar se prepara con el uso real, el coste de reconstrucción, los bienes y la responsabilidad que asumes. El precio de compraventa y el seguro de la comunidad no sustituyen esa revisión.",
+        "note": "Fuentes consultadas el 5 de diciembre de 2026. La oferta individual y las condiciones aplicables deben confirmarse antes de contratar.",
+        "sections": [
+          {
+            "id": "antes",
+            "title": "Antes de recibir las llaves: fija el inicio y el uso",
+            "paragraphs": [
+              "Coordina la fecha en que asumes el riesgo y puedes disponer de la vivienda con la fecha de efecto del seguro. Conserva la dirección exacta, superficie, anexos, características constructivas y uso previsto. Si compras desde el extranjero, confirma identificación, forma de pago y canal de asistencia antes de contar con cobertura.",
+              "Declara si será vivienda habitual, segunda residencia o alquiler. La nacionalidad del propietario no describe el riesgo; sí importan ocupación, ausencias, actividad y bienes. Si más adelante pasas de uso propio a alquiler, comunica el cambio y solicita confirmación de las condiciones aplicables.",
+              "No te conformes con «seguro incluido» en una operación inmobiliaria. Pide aseguradora, tomador, asegurados, inmueble, capitales, garantías, exclusiones y duración. Un presupuesto o una propuesta del banco no es una póliza confirmada."
+            ],
+            "sources": [
+              "contract",
+              "home-contract"
+            ]
+          },
+          {
+            "id": "capitales",
+            "title": "Continente y contenido: asegura valores que tengan sentido",
+            "paragraphs": [
+              "El continente se refiere a la parte constructiva e instalaciones en el alcance del contrato; el contenido, a los bienes que incluyes, como muebles o equipos. Pregunta cómo se clasifican cocina instalada, mejoras, terrazas, trastero, garaje, piscina o placas solares: las definiciones y declaraciones concretas importan.",
+              "El valor de reconstrucción no es el precio pagado por la vivienda. El precio puede incluir suelo, ubicación o condiciones de mercado que no son el coste de reconstruir. Por otro lado, un capital insuficiente puede afectar a la indemnización conforme al contrato. Pide el criterio de valoración y qué superficies, anexos y gastos incorpora.",
+              "Para el contenido prepara un inventario razonable por habitaciones con fotografías, facturas disponibles y valores. Consulta el tratamiento de joyas, arte u objetos especiales y si necesitan declaración separada. No confundas el capital global con el límite por objeto ni el coste de reposición con cualquier depreciación prevista."
+            ],
+            "sources": [
+              "home-contract",
+              "contract"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "Tu uso de la vivienda cambia las preguntas",
+            "paragraphs": [
+              "En una vivienda habitual, piensa en la vida cotidiana: daños por agua, incendio, bienes y responsabilidad frente a terceros. En segunda residencia, añade periodos sin presencia, acceso a llaves y detección de incidencias. Si alquilas, separa tu responsabilidad como propietario, los bienes propios y las obligaciones del ocupante.",
+              "El alquiler turístico, de temporada y residencial no deben tratarse como etiquetas intercambiables. Declara la actividad real y comprueba si el producto la admite, qué requisitos aplica y qué no cubre. Una cobertura de impago o protección jurídica, cuando se contrate, tiene su propio alcance y no se presume incluida en cualquier multirriesgo.",
+              "La tabla siguiente sirve para preparar la conversación, no para asignar automáticamente un producto. Si coinciden varios usos, describe cada periodo y pide cómo debe reflejarse en la póliza."
+            ],
+            "sources": [
+              "home-asisa",
+              "home-contract"
+            ]
+          },
+          {
+            "id": "danos",
+            "title": "Agua, incendio y robo: distingue el daño de su causa",
+            "paragraphs": [
+              "Un escape puede dañar tu suelo y el techo de un vecino. Revisa por separado daños propios, localización de la avería, reparación de su causa y responsabilidad frente a terceros. No todos los problemas de humedad son un escape accidental cubierto: mantenimiento, filtraciones y exclusiones deben leerse.",
+              "En incendio, además de la reparación, pregunta por gastos asociados y alojamiento temporal cuando exista garantía de inhabitabilidad. Un límite o una duración puede condicionar la ayuda. Guarda cómo comunicar el siniestro y qué medidas inmediatas puedes adoptar sin perder la prueba del daño.",
+              "Robo y hurto pueden tener definiciones y límites diferentes. Declara correctamente puertas, cerraduras y medidas de seguridad, y revisa bienes especiales y ausencia de ocupación. Una promesa general de «protección total» no explica qué se indemniza en un caso concreto."
+            ],
+            "sources": [
+              "home-contract"
+            ]
+          },
+          {
+            "id": "distancia",
+            "title": "Ausencias, asistencia y protección jurídica",
+            "paragraphs": [
+              "Si vives fuera, anota el máximo periodo sin visitas y compáralo con la definición de desocupación. Pregunta qué medidas exige el contrato y si debes cerrar el agua, mantener vigilancia o comunicar una ausencia. No inventes un límite universal de días: puede variar por garantía y producto.",
+              "Distingue tener un teléfono de asistencia de que cualquier reparación esté pagada. Revisa desplazamiento, mano de obra, materiales, urgencias y servicios opcionales. Un contacto local autorizado puede facilitar el acceso, pero conviene concretar qué puede gestionar y cómo se confirma una intervención.",
+              "Algunas ofertas publican protección frente a ocupación ilegal, como la página de ASISA Hogar consultada. Comprueba en la oferta y condiciones la defensa, gastos, exclusiones y alcance real. No implica desalojo automático, plazo garantizado ni cobertura de cualquier conflicto con un inquilino. No confundas ocupación, impago y un procedimiento de recuperación del inmueble."
+            ],
+            "sources": [
+              "home-asisa",
+              "home-contract"
+            ]
+          },
+          {
+            "id": "garantias-asisa",
+            "title": "Ejemplos concretos de ASISA Hogar",
+            "sources": [
+              "home-asisa",
+              "home-contract"
+            ],
+            "paragraphs": [
+              "El condicionado público Propietario v2 distingue Lo Necesario y Con Todo. Las garantías y límites de tu oferta deben constar en las condiciones particulares: un servicio anunciado no se incorpora automáticamente a cualquier póliza.",
+              "Ocupación: la defensa y reclamación requieren contratación expresa. Para la vivienda habitual, contempla alojamiento alternativo bajo requisitos y límites. No equivale a cubrir cualquier alquiler impagado, recuperar la vivienda en un plazo fijo o pagar daños sin condiciones.",
+              "Asistencia y bricolaje: por ejemplo, pequeñas tareas domésticas; confirma desplazamiento, trabajo incluido y materiales. Tu Hogar Digital orienta sobre conexiones y dispositivos: resolver un problema de WiFi no significa sustituir gratuitamente un ordenador averiado.",
+              "Equipamiento y Tecnología del Hogar pertenece al pack Con Todo según ese condicionado y exige contratación expresa del pack. La página también publica joyas y Pack Energía Solar y Punto de Recarga como opcionales: deben figurar contratados. Si tienes placas o domótica, pide el alcance aplicable, sin presumir reparación universal."
+            ]
+          },
+          {
+            "id": "hipoteca",
+            "title": "Hipoteca y comunidad: coordina, no presupongas",
+            "paragraphs": [
+              "La póliza de la comunidad puede cubrir elementos comunes y determinadas responsabilidades, pero no sustituye automáticamente tu contenido, mejoras o responsabilidad privativa. Pide un certificado o resumen y comprueba cómo se coordinan ambas pólizas. Evita concluir que una garantía ya existe sin leer a quién y a qué bienes protege.",
+              "En los supuestos del artículo 17 de la Ley 5/2019, el prestamista puede exigir determinados seguros y debe aceptar alternativas con condiciones y prestaciones equivalentes en los términos legales. Solicita los requisitos y compara la póliza alternativa; no des por hecho que cualquier seguro vale ni que debes contratar siempre con la entidad bancaria.",
+              "Separa seguro de daños del inmueble y seguro de vida asociado al préstamo. Antes de cambiar, revisa obligaciones, documentación y condiciones económicas de la oferta, especialmente si hay bonificaciones. No canceles sin confirmar la nueva cobertura y el procedimiento aplicable."
+            ],
+            "sources": [
+              "mortgage-law",
+              "contract"
+            ]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Tres situaciones hipotéticas de propietario internacional",
+            "paragraphs": [
+              "Ejemplo hipotético: compras un piso para vivir y crees que la comunidad asegura todo. La revisión identifica qué corresponde a elementos comunes, qué capital necesita tu vivienda y qué bienes personales debes declarar.",
+              "Ejemplo hipotético: usas una casa solo en verano. Además de agua e incendio, acuerdas cómo se declaran ausencias, quién guarda las llaves y qué asistencia puedes activar desde otro país.",
+              "Ejemplo hipotético: conviertes tu segunda residencia en alquiler. Antes de alojar a un tercero comunicas el nuevo uso, revisas RC y bienes de cada parte y compruebas cualquier garantía jurídica específica. Ninguno de estos ejemplos describe un cliente o siniestro real de VPI."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Necesidades según el uso de la vivienda",
+        "tableHeaders": [
+          "Uso",
+          "Prioridad práctica",
+          "Condición a comprobar"
+        ],
+        "tableRows": [
+          [
+            "Habitual",
+            "Bienes, agua/incendio y RC",
+            "Ocupantes y capitales"
+          ],
+          [
+            "Vacacional propia",
+            "Detección, asistencia y ausencias",
+            "Definición de desocupación"
+          ],
+          [
+            "Alquiler",
+            "RC propietario y bienes propios",
+            "Uso admitido y garantías específicas"
+          ]
+        ],
+        "pdfTitle": "Checklist de hogar para propietarios internacionales",
+        "checklistTitle": "Tu checklist para preparar la consulta",
+        "checklist": [
+          {
+            "title": "Inmueble y uso",
+            "text": "Dirección, superficies, anexos y uso real declarados."
+          },
+          {
+            "title": "Continente",
+            "text": "Criterio y capital de reconstrucción, sin confundir con precio de compra."
+          },
+          {
+            "title": "Contenido",
+            "text": "Inventario, valores y bienes especiales con su tratamiento."
+          },
+          {
+            "title": "Daños y RC",
+            "text": "Agua, incendio, robo, responsabilidad y límites revisados."
+          },
+          {
+            "title": "Ocupación",
+            "text": "Ausencias, cambios de uso y medidas de seguridad contrastados con el contrato."
+          },
+          {
+            "title": "Asistencia",
+            "text": "Teléfonos, servicios y contacto local autorizado preparados."
+          },
+          {
+            "title": "Comunidad e hipoteca",
+            "text": "Comprueba pólizas, exigencias y coordinación sin asumir duplicidades."
+          },
+          {
+            "title": "Efecto y documentos",
+            "text": "Aceptación, fecha, condiciones y recibo confirmados antes de contar con cobertura."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Debo asegurar por lo que pagué la casa?",
+            "a": "No lo presupongas. Pide el criterio de reconstrucción y separa suelo, edificación y contenido conforme al contrato."
+          },
+          {
+            "q": "¿El orientador valora el riesgo o emite una oferta?",
+            "a": "No. Genera puntos de revisión a partir del uso indicado. La propuesta requiere evaluar y aceptar el riesgo real."
+          }
+        ],
+        "closingTitle": "Prepara tu consulta de hogar",
+        "closing": "VPI puede ayudarte a ordenar uso, capitales y condiciones de las opciones que tramita. Lleva la documentación del inmueble y las preguntas de esta guía; la cobertura dependerá de la oferta y aceptación de la aseguradora."
+      },
+      "en": {
+        "category": "Property and protection",
+        "title": "Buying Property in Spain as a Foreigner: How to Protect Your New Home",
+        "subtitle": "Signing the purchase is not the end of preparation. Decide which assets to insure, how the property is used and who can help when you are outside Spain.",
+        "metaTitle": "Protect Your Property in Spain | International Owners | VPI",
+        "metaDescription": "Protect your Spanish property according to its use: rebuilding value, contents, liability, absences and mortgage. Planning tool and checklist.",
+        "imageAlt": "Hand holding keys beside a model house.",
+        "imageCredit": "Atlantic Ambience / Pexels. Illustrative stock photograph; not a VPI property transaction.",
+        "quick": "Plan home insurance around actual use, rebuilding cost, belongings and liability. The purchase price and the building community’s policy are not substitutes for that review.",
+        "note": "Sources checked on 5 December 2026. Confirm the individual offer and applicable terms before purchasing.",
+        "sections": [
+          {
+            "id": "antes",
+            "title": "Before taking the keys: establish the start and use",
+            "paragraphs": [
+              "Coordinate when you take on risk and can access the property with the insurance effective date. Keep the precise address, floor area, outbuildings, construction details and intended use. If purchasing from abroad, confirm identification, payment and assistance arrangements before relying on cover.",
+              "Declare whether it will be your main home, a second home or a rental. Nationality does not describe the risk; occupancy, absences, activities and belongings do. If you later switch from personal use to letting, report the change and obtain confirmation of applicable terms.",
+              "Do not stop at “insurance included” in a property transaction. Request the insurer, policyholder, insured people, property, insured amounts, benefits, exclusions and duration. A quote or bank proposal is not a confirmed policy."
+            ],
+            "sources": [
+              "contract",
+              "home-contract"
+            ]
+          },
+          {
+            "id": "capitales",
+            "title": "Buildings and contents: choose meaningful insured values",
+            "paragraphs": [
+              "Buildings cover concerns construction and installations within the contract’s definition; contents concern insured belongings such as furniture and equipment. Ask how fitted kitchens, improvements, terraces, storage, garages, pools or solar panels are classified. Definitions and individual declarations matter.",
+              "Rebuilding value is not the purchase price. The price may include land, location and market factors that are not rebuilding costs. Conversely, inadequate insured amounts can affect a settlement under the contract. Request the valuation basis and the areas, outbuildings and expenses included.",
+              "For contents, prepare a practical room-by-room inventory with photographs, available receipts and values. Establish how jewellery, art and other special items are treated and whether separate declaration is needed. A total contents limit is not necessarily the limit per item, and replacement cost is different from any depreciation rule."
+            ],
+            "sources": [
+              "home-contract",
+              "contract"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "How you use the property changes the questions",
+            "paragraphs": [
+              "For a main home, start with everyday exposure: water damage, fire, belongings and liability to others. For a second home, add periods away, key access and discovering incidents promptly. When letting, separate landlord liability, your own belongings and occupier responsibilities.",
+              "Holiday letting, seasonal letting and residential tenancy are not interchangeable labels. Declare the actual activity and check whether the product accepts it, its conditions and exclusions. Rent-default or legal protection, where purchased, has a separate scope and is not assumed to be part of every home policy.",
+              "The table prepares a conversation rather than assigning a product automatically. If uses change through the year, describe each period and ask how the policy should record it."
+            ],
+            "sources": [
+              "home-asisa",
+              "home-contract"
+            ]
+          },
+          {
+            "id": "danos",
+            "title": "Water, fire and theft: distinguish damage from its cause",
+            "paragraphs": [
+              "A leak may damage your floor and a neighbour’s ceiling. Review own-property damage, tracing the leak, repairing its cause and liability separately. Not every damp problem is an insured accidental escape: maintenance, seepage and exclusions need reading.",
+              "For fire, ask about associated expenses and temporary accommodation where loss-of-use cover exists, alongside repair. Limits and duration may restrict assistance. Keep claim instructions and establish which immediate actions you can take while retaining evidence of damage.",
+              "Theft categories can have different definitions and limits. Declare doors, locks and security accurately, and review valuables and unoccupied periods. A general promise of “full protection” does not establish a settlement for a specific event."
+            ],
+            "sources": [
+              "home-contract"
+            ]
+          },
+          {
+            "id": "distancia",
+            "title": "Absences, assistance and legal protection",
+            "paragraphs": [
+              "If you live abroad, record the longest interval without visits and compare it with the definition of unoccupancy. Ask about required precautions, such as shutting off water, supervision or reporting an absence. There is no single number of days that should be applied to every benefit and product.",
+              "An assistance phone number is different from having every repair paid for. Review call-out, labour, materials, emergency work and optional services. An authorised local contact may help with access; agree what that person can manage and how an intervention is approved.",
+              "Some offers advertise protection relating to unlawful occupation, including the ASISA Home page reviewed. Check the actual defence, expenses, exclusions and scope in the offer and terms. It does not imply automatic eviction, a guaranteed timescale or cover for every tenant dispute. Distinguish unlawful occupation, unpaid rent and legal recovery of possession."
+            ],
+            "sources": [
+              "home-asisa",
+              "home-contract"
+            ]
+          },
+          {
+            "id": "garantias-asisa",
+            "title": "Specific examples from ASISA Home",
+            "sources": [
+              "home-asisa",
+              "home-contract"
+            ],
+            "paragraphs": [
+              "The public Owner v2 terms distinguish Lo Necesario and Con Todo. Your particular conditions must identify benefits and limits; an advertised service does not automatically belong to every policy.",
+              "Unlawful occupation: legal defence and recovery claims require express purchase. Alternative accommodation for the main home has conditions and limits. It does not cover every unpaid tenancy, guarantee a recovery date or pay damage without conditions.",
+              "Home assistance and DIY can help with small domestic tasks; establish call-out, included work and materials. Tu Hogar Digital assists with connections and devices: resolving WiFi trouble does not mean replacing a broken computer free of charge.",
+              "Under these terms, Home Equipment and Technology belongs to the Con Todo pack and requires that pack to be expressly purchased. The page also lists jewellery and the Solar Energy and Charging Point Pack as optional; they must be included in the contract. For solar panels or smart-home equipment, obtain the applicable scope rather than assuming every repair is covered."
+            ]
+          },
+          {
+            "id": "hipoteca",
+            "title": "Mortgage and building community: coordinate rather than assume",
+            "paragraphs": [
+              "The building community’s policy may cover shared elements and specified liabilities, but it does not automatically replace your contents, improvements or private-owner liability. Obtain evidence or a summary and establish how the two policies interact. Do not assume a benefit exists without checking whose interests and assets it protects.",
+              "Where article 17 of Law 5/2019 applies, a lender may require specified insurance and must accept alternatives with equivalent conditions and benefits under the law. Request its requirements and compare the alternative. Do not assume any policy qualifies or that the bank must always supply it.",
+              "Separate property damage insurance from life insurance associated with the loan. Before changing, review obligations, documents and financial terms, particularly any discounts. Confirm replacement cover and the applicable process before cancelling."
+            ],
+            "sources": [
+              "mortgage-law",
+              "contract"
+            ]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Three hypothetical international-owner situations",
+            "paragraphs": [
+              "Hypothetical example: you buy an apartment to live in and assume the community insures everything. A review identifies shared elements, the insured amount for your own property and personal belongings to declare.",
+              "Hypothetical example: you use a house only in summer. Alongside water damage and fire, establish how absences are declared, who holds keys and which assistance can be arranged from abroad.",
+              "Hypothetical example: you start letting your second home. Before a tenant moves in, report the new use, review liability and each party’s belongings and establish any specific legal cover. These examples do not describe actual VPI clients or claims."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Needs according to property use",
+        "tableHeaders": [
+          "Use",
+          "Practical priority",
+          "Condition to check"
+        ],
+        "tableRows": [
+          [
+            "Main home",
+            "Belongings, water/fire and liability",
+            "Occupiers and insured amounts"
+          ],
+          [
+            "Personal holiday home",
+            "Detection, assistance and absences",
+            "Unoccupancy definition"
+          ],
+          [
+            "Rental",
+            "Landlord liability and own belongings",
+            "Accepted use and specific benefits"
+          ]
+        ],
+        "pdfTitle": "Home Insurance Checklist for International Owners",
+        "checklistTitle": "Your enquiry preparation checklist",
+        "checklist": [
+          {
+            "title": "Property and use",
+            "text": "Declare address, areas, outbuildings and actual use."
+          },
+          {
+            "title": "Buildings",
+            "text": "Rebuilding basis and insured amount, rather than purchase price."
+          },
+          {
+            "title": "Contents",
+            "text": "Inventory, values and treatment of special items."
+          },
+          {
+            "title": "Damage and liability",
+            "text": "Review water, fire, theft, liability and limits."
+          },
+          {
+            "title": "Occupancy",
+            "text": "Check absences, changed use and security against the contract."
+          },
+          {
+            "title": "Assistance",
+            "text": "Prepare contacts, services and authorised local access."
+          },
+          {
+            "title": "Community and mortgage",
+            "text": "Check policies, requirements and coordination rather than assuming duplication."
+          },
+          {
+            "title": "Start and documents",
+            "text": "Confirm acceptance, effective date, terms and payment before relying on cover."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Should I insure the purchase price?",
+            "a": "Do not assume so. Establish the rebuilding basis and distinguish land, buildings and contents under the contract."
+          },
+          {
+            "q": "Does the tool value the risk or issue a quote?",
+            "a": "No. It generates review points from the stated use. A proposal requires assessment and acceptance of the actual risk."
+          }
+        ],
+        "closingTitle": "Prepare your home insurance enquiry",
+        "closing": "VPI can help organise use, insured values and terms for the options it arranges. Bring property documents and the questions in this guide; cover depends on the insurer’s offer and acceptance."
+      }
+    },
+    "corporate": {
+      "es": {
+        "category": "Salud y equipos internacionales",
+        "title": "Seguro médico para empresas internacionales con empleados en España",
+        "subtitle": "Diseña un beneficio que RRHH pueda gestionar y finanzas pueda presupuestar: personas incluidas, aportaciones, red médica, incorporaciones y renovación.",
+        "metaTitle": "Seguro médico para empresas internacionales en España | VPI",
+        "metaDescription": "Diseña y presupuesta salud colectiva para equipos internacionales en España. Calculadora local, fiscalidad y checklist para responsables de RRHH.",
+        "imageAlt": "Equipo reunido alrededor de una mesa de trabajo",
+        "imageCredit": "fauxels / Pexels. Fotografía ilustrativa; no muestra una empresa cliente de VPI.",
+        "quick": "Una propuesta colectiva comparable debe definir quién entra, qué cobertura recibe, cuánto aporta cada parte y cómo se gestionan altas, bajas y renovación. La calculadora organiza tu presupuesto con importes propios y no calcula ventajas fiscales.",
+        "note": "Fuentes consultadas el 5 de diciembre de 2026. La oferta individual y las condiciones aplicables deben confirmarse antes de contratar.",
+        "sections": [
+          {
+            "id": "diseno",
+            "title": "Empieza por el equipo y el objetivo del beneficio",
+            "paragraphs": [
+              "Una empresa internacional puede tener empleados locales, personas trasladadas y equipos distribuidos entre provincias. Antes de pedir precio, define quién será tomador, qué entidad emplea al equipo en España, quién puede incorporarse y qué necesidad quieres cubrir. Un seguro médico como beneficio no sustituye las obligaciones laborales ni la protección que corresponda por otras vías.",
+              "La decisión no es solo elegir marca. Hay que separar consultas y pruebas, hospitalización, cuadro médico o reembolso, copagos y cualquier cobertura fuera de España. Para una plantilla internacional, importa además poder entender autorizaciones, documentos y canales de atención.",
+              "Pide una propuesta agregada inicial con tamaño del colectivo y distribución general, sin enviar a RRHH ni a VPI historias clínicas por correo abierto. Si la aseguradora exige cuestionarios o documentación personal, establece el canal seguro y quién debe facilitarlos. No incluyas esa información en esta calculadora."
+            ],
+            "sources": [
+              "asisa-business",
+              "adeslas-business"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "Individual, colectivo y aportación empresarial",
+            "paragraphs": [
+              "En una póliza individual, la relación contractual y gestión se organizan por la persona contratante. En un colectivo, pueden existir condiciones de acceso y una gestión conjunta por la empresa o por adhesión, según la modalidad. No presupongas que juntar varias pólizas individuales produce automáticamente un colectivo con las mismas reglas.",
+              "La empresa puede financiar toda la prima, aportar una parte o articular un esquema voluntario compatible con su política laboral y de nómina. La página pública de ASISA empresas contempla financiación empresarial o descuento en nómina; eso no demuestra por sí solo el régimen fiscal de cada acuerdo. Solicita cómo se contrata y documenta.",
+              "Para familiares, define quién puede incorporarse, si la adhesión es voluntaria, qué prima corresponde y qué parte paga la empresa. El presupuesto debe contar empleados y familiares por separado. Un número de familiares del grupo no significa que cada trabajador tenga ese mismo número de dependientes."
+            ],
+            "sources": [
+              "asisa-business",
+              "adeslas-business"
+            ]
+          },
+          {
+            "id": "cobertura",
+            "title": "Qué comparar antes de hablar de precio",
+            "paragraphs": [
+              "Con copago, una parte del coste se abona al utilizar servicios cubiertos según la tabla aplicable. Sin copagos no significa sin exclusiones, límites o autorizaciones. Para comparar ofertas, usa la misma definición de prestaciones, red, hospitalización y grupo; una prima inferior con un alcance distinto no es una comparación completa.",
+              "Cobertura nacional, reembolso internacional y asistencia en viaje resuelven necesidades diferentes. Una garantía para incidencias durante desplazamientos no confirma cobertura médica habitual en otro país. Si hay empleados que viajan o alternan residencia, pide territorio, duración, autorizaciones y cómo se liquidan los gastos.",
+              "ASISA y Adeslas publican soluciones para empresas, pero la oferta concreta del colectivo es la que debe acreditar límites, admisión, carencias y condiciones de incorporación. No se trasladan condiciones promocionales de una página o de una póliza particular a toda la plantilla.",
+              "Ejemplos publicados para preparar una propuesta: ASISA Completa Pymes incorpora asistencia hospitalaria; ASISA Reembolso Pymes combina cuadro médico y elección fuera de él mediante reembolso sujeto a límites y documentación. La ficha de Adeslas Empresas describe asistencia de cuadro con hospitalización y sin copagos. No son ofertas intercambiables ni prueban disponibilidad para cualquier tamaño de colectivo.",
+              "Reembolso significa abonar y recuperar gastos en las condiciones pactadas; una prestación de reembolso limitada a fisioterapia no convierte toda la póliza en reembolso mundial. La asistencia en viajes atiende contingencias durante desplazamientos, no sustituye cobertura médica habitual internacional. Para empleados que viven fuera, confirma territorio y residencia, sublímites, autorizaciones y modalidad concreta con Sebastián/ASISA o Rosa/Adeslas. No se presupone aceptación o una tarifa empresarial."
+            ],
+            "sources": [
+              "asisa-business",
+              "adeslas-business",
+              "asisa-pyme-complete",
+              "asisa-pyme-reimbursement",
+              "adeslas-company-product"
+            ]
+          },
+          {
+            "id": "gestion",
+            "title": "Altas, bajas y renovación: define el proceso antes de empezar",
+            "paragraphs": [
+              "Acuerda con la aseguradora o el canal de gestión quién solicita un alta, qué fecha puede tener efecto y qué documentación se necesita. Pregunta por incorporaciones posteriores a la contratación inicial y por la situación de familiares. Una fecha de entrada laboral no activa por sí sola el seguro.",
+              "Para las bajas, distingue fin de relación laboral, comunicación al seguro y final de cobertura. Evita prometer continuidad automática a una persona que sale: pide si existe una alternativa individual, plazo y condiciones. Reúne también el procedimiento para corregir datos o resolver incidencias de facturación.",
+              "En renovación, separa presupuesto de tarifa garantizada. Establece cuándo recibirás la nueva oferta, cómo se comunican cambios y qué datos agregados utilizarás para revisar el beneficio. No inventes un incremento anual ni una estabilidad de prima que no figure en contrato."
+            ],
+            "sources": [
+              "contract",
+              "asisa-business"
+            ]
+          },
+          {
+            "id": "fiscalidad",
+            "title": "Fiscalidad: separa tres preguntas diferentes",
+            "paragraphs": [
+              "Para el trabajador, la Ley del IRPF contempla bajo sus requisitos una exención de retribución en especie por primas pagadas por la empresa a la aseguradora: hasta 500 euros anuales por persona incluida en el supuesto y 1.500 euros cuando sea persona con discapacidad. La cobertura debe alcanzar al trabajador y puede extenderse a cónyuge y descendientes; el exceso tributa como retribución en especie. No es una exención universal de cualquier póliza pagada o reembolsada.",
+              "Para la empresa, la contabilización y deducibilidad del gasto requieren analizar el régimen, justificación y condiciones aplicables. El límite de exención del trabajador no es automáticamente el límite deducible de la sociedad. Tampoco una exención en IRPF demuestra el tratamiento de cotizaciones sociales.",
+              "Para un autónomo en estimación directa hay una regla distinta: primas de su propia cobertura, cónyuge e hijos menores de 25 años que convivan, con los límites y requisitos del artículo 30 del IRPF (500 euros por persona, o 1.500 cuando tenga discapacidad). No debe confundirse con un colectivo de empleados. En estructuras internacionales, revisa entidad empleadora, nómina, residencia fiscal y régimen aplicable con el responsable fiscal. La calculadora no decide estas cuestiones ni estima ahorros."
+            ],
+            "sources": [
+              "tax-law",
+              "tax-employee"
+            ]
+          },
+          {
+            "id": "presupuesto",
+            "title": "Presupuesta aportaciones sin duplicar familiares",
+            "paragraphs": [
+              "La fórmula mensual empresarial suma empleados × prima por empleado × porcentaje empresarial y familiares × prima por familiar × porcentaje empresarial para familiares. La aportación de empleados es la diferencia entre la prima total del grupo y el importe empresarial. El coste medio empresarial divide por trabajadores, no por total de asegurados.",
+              "Ejemplo matemático hipotético, no tarifa: 10 empleados, prima de 60 euros y aportación empresarial del 75%; cuatro familiares en total, prima de 50 euros y aportación empresarial del 25%. El coste empresarial sería 500 euros mensuales; empleados aportarían 300 euros al mes en conjunto. La anualización sería 6.000 euros si se mantiene el mismo escenario 12 meses.",
+              "Para un periodo de seis meses del mismo ejemplo, el coste empresarial sería 3.000 euros y el coste medio empresarial mensual por trabajador, 50 euros. Son cantidades ilustrativas para entender el cálculo; introduce ofertas propias y no las uses como presupuesto de VPI ni como resultado fiscal. Los campos empiezan vacíos."
+            ],
+            "sources": []
+          },
+          {
+            "id": "propuesta",
+            "title": "Prepara una propuesta que RRHH pueda comparar",
+            "paragraphs": [
+              "Lleva un resumen agregado de plantilla, provincias, familiares potenciales, coberturas prioritarias, aportaciones y fecha deseada. Pide que todas las alternativas respondan a ese mismo escenario. Así podrás identificar si la diferencia de precio procede de cobertura, composición del grupo o reparto del coste.",
+              "Antes de comunicar el beneficio al equipo, confirma la aceptación y las condiciones por escrito y prepara una explicación de acceso, copagos y canales de asistencia. La información sanitaria individual debe quedar fuera de hojas de RRHH o mensajes generales de contratación salvo los canales y bases que correspondan.",
+              "VPI puede ayudarte a preparar la consulta y las opciones de sus canales profesionales: Sebastián en ASISA y Rosa en SegurCaixa Adeslas, conforme a sus relaciones individuales publicadas. No se presenta la marca como aseguradora ni como comparador neutral de todo el mercado."
+            ],
+            "sources": [
+              "asisa-business",
+              "adeslas-business"
+            ]
+          }
+        ],
+        "tableTitle": "Diseño del beneficio: decisiones que deben constar",
+        "tableHeaders": [
+          "Decisión",
+          "Qué definir",
+          "Qué no presumir"
+        ],
+        "tableRows": [
+          [
+            "Aportación",
+            "Empresa y empleado por grupo",
+            "Tratamiento fiscal automático"
+          ],
+          [
+            "Familiares",
+            "Acceso, primas y reparto",
+            "Mismas condiciones de alta para todos"
+          ],
+          [
+            "Viajes",
+            "Territorio y alcance",
+            "Asistencia en viaje = seguro internacional"
+          ],
+          [
+            "Renovación",
+            "Proceso, oferta y comunicación",
+            "Prima estable sin pacto"
+          ]
+        ],
+        "pdfTitle": "Checklist de salud colectiva para RRHH",
+        "checklistTitle": "Tu checklist para preparar la consulta",
+        "checklist": [
+          {
+            "title": "Entidad y objetivo",
+            "text": "Identifica empleador, tomador, población elegible y necesidad."
+          },
+          {
+            "title": "Grupo",
+            "text": "Cuenta empleados y familiares adicionales sin datos clínicos."
+          },
+          {
+            "title": "Prestaciones",
+            "text": "Compara hospitalización, red, reembolso, copagos, carencias y exclusiones."
+          },
+          {
+            "title": "Ámbito",
+            "text": "Separa cobertura nacional, internacional y asistencia en viaje."
+          },
+          {
+            "title": "Coste y aportaciones",
+            "text": "Prima, porcentajes y periodo por escrito, sin ahorro fiscal supuesto."
+          },
+          {
+            "title": "Gestión",
+            "text": "Documenta altas, bajas, familiares y fechas de efecto."
+          },
+          {
+            "title": "Renovación",
+            "text": "Calendario de revisión, nueva oferta y comunicación de cambios."
+          },
+          {
+            "title": "Privacidad y nómina",
+            "text": "Canales seguros y revisión fiscal/laboral separada de la calculadora."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿La calculadora calcula la deducción o el ahorro fiscal?",
+            "a": "No. Calcula aportaciones y costes con importes propios, sin aplicar IRPF, impuestos de sociedades ni cotizaciones."
+          },
+          {
+            "q": "¿Se envían los importes o datos del equipo?",
+            "a": "No. Los cálculos son locales y no piden nombres ni información médica. El contacto con VPI es voluntario."
+          }
+        ],
+        "closingTitle": "Solicita una propuesta empresarial personalizada",
+        "closing": "Utiliza el recorrido de salud para empresas o contacta con VPI por correo o WhatsApp. Un resumen agregado permite empezar sin enviar documentación personal o médica de empleados."
+      },
+      "en": {
+        "category": "Health and international teams",
+        "title": "Health Insurance for International Companies with Employees in Spain",
+        "subtitle": "Design a benefit that HR can administer and finance can budget: insured people, contributions, provider access, enrolment and renewal.",
+        "metaTitle": "Health Insurance for International Companies in Spain | VPI",
+        "metaDescription": "Plan and budget group health cover for international teams in Spain. Local contribution calculator, tax distinctions and an HR checklist.",
+        "imageAlt": "Team meeting around an office table",
+        "imageCredit": "fauxels / Pexels. Illustrative stock photograph; not a VPI client company.",
+        "quick": "A comparable group proposal defines who can join, their cover, each party’s contribution and how enrolment, departures and renewal work. The calculator uses your own figures and does not calculate tax benefits.",
+        "note": "Sources checked on 5 December 2026. Confirm the individual offer and applicable terms before purchasing.",
+        "sections": [
+          {
+            "id": "diseno",
+            "title": "Start with the team and the purpose of the benefit",
+            "paragraphs": [
+              "An international company may employ local staff, relocating workers and people spread across Spanish provinces. Before requesting prices, identify the policyholder, the entity employing the Spanish team, eligibility and the need being addressed. Health insurance as a benefit does not replace employment obligations or protection available through other arrangements.",
+              "The choice is more than a brand. Separate consultations and tests, hospital care, network or reimbursement, copayments and any benefits outside Spain. An international workforce also needs understandable authorisations, documents and assistance channels.",
+              "Request an initial aggregate proposal using group size and general distribution rather than sending medical histories to HR or VPI through open email. If questionnaires or personal documents are required, establish the secure channel and who should supply them. Do not enter that information in this calculator."
+            ],
+            "sources": [
+              "asisa-business",
+              "adeslas-business"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "Individual cover, group arrangements and contributions",
+            "paragraphs": [
+              "An individual policy is organised around its policyholder. A group arrangement may have shared eligibility and administration through the employer or individual membership, depending on the structure. Combining several individual policies does not automatically create a group with identical terms.",
+              "The employer may fund the premium, contribute a share or organise a voluntary arrangement consistent with employment and payroll policies. ASISA’s public company page describes employer funding or payroll deduction; that alone does not establish the tax treatment of a particular arrangement. Request how it is contracted and documented.",
+              "For dependants, define who can join, whether membership is optional, their premium and the employer’s share. Budget employees and dependants separately. A total dependant count for the group is not the number attached to every employee."
+            ],
+            "sources": [
+              "asisa-business",
+              "adeslas-business"
+            ]
+          },
+          {
+            "id": "cobertura",
+            "title": "What to compare before discussing price",
+            "paragraphs": [
+              "With copayments, specified covered services involve user charges under the applicable schedule. No copayments does not mean no exclusions, limits or authorisations. Compare offers using the same benefits, network, hospital cover and group definition; a lower premium for a different scope is not a complete comparison.",
+              "National cover, international reimbursement and travel assistance address different needs. Benefits for incidents during business trips do not establish routine medical cover abroad. For travelling staff or people splitting residence, request territory, duration, authorisations and claims/payment arrangements.",
+              "ASISA and Adeslas publish company solutions, but the group’s actual offer must establish limits, acceptance, waiting periods and joining terms. Do not transfer a web promotion or individual policy’s conditions to the whole workforce.",
+              "Published examples help frame a proposal: ASISA Completa Pymes includes hospital care; ASISA Reembolso Pymes combines its network with out-of-network choice through reimbursement, subject to limits and evidence. The Adeslas Empresas specification describes network care with hospitalisation and no copayments. These are not interchangeable offers or evidence of availability for every group size.",
+              "Reimbursement means paying and recovering costs under agreed terms; a limited physiotherapy reimbursement benefit does not turn the whole policy into worldwide reimbursement. Travel assistance addresses incidents during trips rather than ongoing international healthcare. For staff living abroad, confirm territory, residence, sublimits, authorisations and the exact option through Sebastián/ASISA or Rosa/Adeslas. Acceptance and company pricing are not assumed."
+            ],
+            "sources": [
+              "asisa-business",
+              "adeslas-business",
+              "asisa-pyme-complete",
+              "asisa-pyme-reimbursement",
+              "adeslas-company-product"
+            ]
+          },
+          {
+            "id": "gestion",
+            "title": "Enrolment, departures and renewal: define the process first",
+            "paragraphs": [
+              "Agree who requests enrolment, the permitted effective date and required documents with the insurer or administration channel. Ask about staff joining after inception and dependant arrangements. An employment start date does not itself activate insurance.",
+              "For departures, distinguish employment termination, notification to the insurer and the end of cover. Avoid promising automatic continuation to departing staff: establish any individual alternative, deadline and terms. Record how data corrections and billing issues are handled too.",
+              "At renewal, distinguish a budget from a guaranteed rate. Establish when the next offer arrives, how changes are communicated and which aggregate information supports review. Do not assume an annual increase or premium stability absent from the contract."
+            ],
+            "sources": [
+              "contract",
+              "asisa-business"
+            ]
+          },
+          {
+            "id": "fiscalidad",
+            "title": "Tax: separate three different questions",
+            "paragraphs": [
+              "For employees, Spain’s personal income tax law provides a conditional benefit-in-kind exemption for premiums paid by the employer to the insurer: up to €500 annually per person within the provision, or €1,500 where the insured person has a disability. Cover must include the employee and may extend to their spouse and descendants; the excess is taxable as a benefit in kind. This is not a universal exemption for every paid or reimbursed policy.",
+              "For the company, accounting and deductibility require the applicable regime, evidence and conditions to be assessed. The employee exemption limit is not automatically the company’s deductible-expense limit. An income-tax exemption does not establish social-security contribution treatment either.",
+              "Self-employed people under direct assessment have a separate rule for their own premiums and those of a spouse and cohabiting children under 25, subject to article 30 requirements and limits (€500 per person, or €1,500 where the person has a disability). This is different from an employee group. For international structures, review employing entity, payroll, tax residence and regime with the tax specialist. The calculator determines none of these matters and estimates no savings."
+            ],
+            "sources": [
+              "tax-law",
+              "tax-employee"
+            ]
+          },
+          {
+            "id": "presupuesto",
+            "title": "Budget contributions without double-counting dependants",
+            "paragraphs": [
+              "Monthly employer cost equals employees × employee premium × employer share, plus dependants × dependant premium × their employer share. Employee contributions are the difference between the group’s total premium and employer cost. Average employer cost is divided by workers, not by all insured people.",
+              "Hypothetical arithmetic example, not a quoted rate: 10 employees, a €60 premium and a 75% employer share; four dependants in total, a €50 premium and a 25% employer share. Employer cost would be €500 monthly and employees would contribute €300 monthly in total. Annualised cost would be €6,000 if the same scenario held for 12 months.",
+              "For six months in that example, employer cost would be €3,000 and average monthly employer cost per worker €50. These figures explain the calculation; enter your own offers rather than treating them as VPI prices or tax results. All fields start empty."
+            ],
+            "sources": []
+          },
+          {
+            "id": "propuesta",
+            "title": "Prepare a proposal HR can compare",
+            "paragraphs": [
+              "Bring an aggregate brief covering staff, provinces, potential dependants, priority benefits, contributions and the intended start. Ask each alternative to use the same scenario. This makes it possible to distinguish price differences caused by benefits, group composition or cost sharing.",
+              "Before announcing the benefit, obtain written acceptance and terms and prepare an explanation of access, copayments and assistance. Individual medical information should stay out of general HR spreadsheets or open contracting messages, using the appropriate channels and legal basis where needed.",
+              "VPI can help prepare the enquiry and options through its published professional channels: Sebastián with ASISA and Rosa with SegurCaixa Adeslas. The brand is not presented as an insurer or a neutral comparison service for the entire market."
+            ],
+            "sources": [
+              "asisa-business",
+              "adeslas-business"
+            ]
+          }
+        ],
+        "tableTitle": "Benefit design: decisions to record",
+        "tableHeaders": [
+          "Decision",
+          "What to define",
+          "What not to assume"
+        ],
+        "tableRows": [
+          [
+            "Contribution",
+            "Employer and employee shares",
+            "Automatic tax treatment"
+          ],
+          [
+            "Dependants",
+            "Eligibility, premiums and contributions",
+            "Identical joining terms for everyone"
+          ],
+          [
+            "Travel",
+            "Territory and scope",
+            "Travel assistance = international insurance"
+          ],
+          [
+            "Renewal",
+            "Process, offer and communication",
+            "An unchanged rate without agreement"
+          ]
+        ],
+        "pdfTitle": "Company Health Insurance Checklist for HR",
+        "checklistTitle": "Your enquiry preparation checklist",
+        "checklist": [
+          {
+            "title": "Entity and purpose",
+            "text": "Identify employer, policyholder, eligibility and need."
+          },
+          {
+            "title": "Group",
+            "text": "Count employees and additional dependants without clinical information."
+          },
+          {
+            "title": "Benefits",
+            "text": "Compare hospital care, network, reimbursement, copayments, waiting periods and exclusions."
+          },
+          {
+            "title": "Territory",
+            "text": "Separate national cover, international benefits and travel assistance."
+          },
+          {
+            "title": "Cost and contributions",
+            "text": "Record premiums, shares and period without assumed tax savings."
+          },
+          {
+            "title": "Administration",
+            "text": "Document joining, departures, dependants and effective dates."
+          },
+          {
+            "title": "Renewal",
+            "text": "Review timetable, next offer and change communications."
+          },
+          {
+            "title": "Privacy and payroll",
+            "text": "Secure channels and tax/employment review separate from the calculator."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Does the calculator calculate deductions or tax savings?",
+            "a": "No. It calculates contributions and costs from your own figures without applying income tax, corporation tax or social-security rules."
+          },
+          {
+            "q": "Are figures or team details transmitted?",
+            "a": "No. Calculations are local and request no names or medical information. Contacting VPI is voluntary."
+          }
+        ],
+        "closingTitle": "Request a tailored company proposal",
+        "closing": "Use the company health insurance enquiry route or contact VPI by email or WhatsApp. An aggregate brief lets the conversation start without sending personal or medical employee documents."
       }
     }
   }

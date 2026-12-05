@@ -21,7 +21,7 @@ export function PracticalTool({
   id,
   locale,
 }: {
-  id: PilotId;
+  id: Exclude<PilotId, 'corporate'>;
   locale: PilotLocale;
 }) {
   const [answers, setAnswers] = useState<PilotAnswers>({});
@@ -181,9 +181,22 @@ export function PracticalTool({
               </button>
             </div>
             <ReferralLink
-              href={locale === 'es' ? '/extranjeros' : '/en/foreigners'}
+              href={
+                id === 'property'
+                  ? locale === 'es'
+                    ? '/contacto'
+                    : '/en/contact'
+                  : locale === 'es'
+                    ? '/extranjeros'
+                    : '/en/foreigners'
+              }
             >
-              {copy.insuranceLink} →
+              {id === 'property'
+                ? locale === 'es'
+                  ? 'Consultar seguro de hogar'
+                  : 'Ask about home insurance'
+                : copy.insuranceLink}{' '}
+              →
             </ReferralLink>
             {id === 'study' && !result.searching && (
               <p>
