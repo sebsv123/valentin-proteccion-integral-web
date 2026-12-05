@@ -31,7 +31,8 @@
     "test:social:rendered": "node scripts/validate-corporate-social-rendered.mjs",
     "test:blueprint": "node --test scripts/blueprint-referral.test.ts",
     "test:blueprint:rendered": "node scripts/validate-blueprint-rendered.mjs",
-    "test:blueprint:editorial": "node scripts/validate-blueprint-editorial.mjs"
+    "test:blueprint:editorial": "node scripts/validate-blueprint-editorial.mjs",
+    "test:email-contact": "node --test scripts/email-contact.test.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",

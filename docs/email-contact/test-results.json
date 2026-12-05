@@ -1,0 +1,92 @@
+[
+  {
+    "command": "typecheck",
+    "exitCode": 0,
+    "seconds": 4.2
+  },
+  {
+    "command": "lint",
+    "exitCode": 0,
+    "seconds": 0.3
+  },
+  {
+    "command": "test:isfas",
+    "exitCode": 0,
+    "seconds": 0.3
+  },
+  {
+    "command": "test:health-money",
+    "exitCode": 0,
+    "seconds": 0.4
+  },
+  {
+    "command": "test:lcp-delivery",
+    "exitCode": 0,
+    "seconds": 0.8
+  },
+  {
+    "command": "test:related:contract",
+    "exitCode": 0,
+    "seconds": 0.4
+  },
+  {
+    "command": "test:related",
+    "exitCode": 0,
+    "seconds": 0.2
+  },
+  {
+    "command": "test:hardening",
+    "exitCode": 0,
+    "seconds": 0.5
+  },
+  {
+    "command": "test:leads",
+    "exitCode": 0,
+    "seconds": 0.8
+  },
+  {
+    "command": "test:leadform",
+    "exitCode": 0,
+    "seconds": 1.0
+  },
+  {
+    "command": "test:security-images",
+    "exitCode": 0,
+    "seconds": 0.6
+  },
+  {
+    "command": "test:blueprint",
+    "exitCode": 0,
+    "seconds": 0.5
+  },
+  {
+    "command": "test:email-contact",
+    "exitCode": 0,
+    "seconds": 0.5
+  },
+  {
+    "command": "test:social:rendered",
+    "exitCode": 0,
+    "seconds": 3.6
+  },
+  {
+    "command": "test:related:rendered",
+    "exitCode": 0,
+    "seconds": 1.3
+  },
+  {
+    "command": "test:en-foreigners:rendered",
+    "exitCode": 0,
+    "seconds": 1.5
+  },
+  {
+    "command": "test:blueprint:rendered",
+    "exitCode": 0,
+    "seconds": 4.6
+  },
+  {
+    "command": "test:blueprint:editorial",
+    "exitCode": 0,
+    "seconds": 3.7
+  }
+]

@@ -1,0 +1,15 @@
+# Contacto por email · revisión independiente
+
+Componente reutilizable ES/EN, dirección de `siteConfig.contact.email`, asuntos por familia pública y procedencia Blueprint allowlisted. No incluye respuestas, importes, salud, identificadores ni query completa. No envía correo, no introduce almacenamiento ni eventos analíticos. WhatsApp y formularios se conservan.
+
+Disponible en footer global, menú móvil, cabecera a partir de 1600 px con etiqueta accesible (texto visible a partir de 1920 px), y página de contacto. Dirección visible y copia con fallback en las versiones completas. El componente se puede reutilizar en artículos y bloques comerciales sin duplicar la dirección. No hay un nuevo botón flotante.
+
+Buzón: el perfil autenticado autorizado de Gmail corresponde a la dirección corporativa y la lista de remitentes la identifica como dirección primaria/predeterminada. Se comprobó únicamente metadato de cuenta; no se leyeron mensajes ni se enviaron correos. Esto acredita acceso a esa cuenta, no una prueba de recepción o entrega SMTP. No se publican identificadores de cuenta ni metadatos privados.
+
+La PR parte de main y no depende de la PR #28. No se hace merge ni despliegue. TypeScript, lint, build, pruebas de mailto y navegador se registran en esta carpeta. No se modifican Forms/Sheets o el consentimiento.
+
+La ruta ISFAS conserva su normalización previa, que elimina parámetros ajenos a su recorrido. El componente conserva Blueprint cuando está presente en URL o contexto; no inventa una procedencia después de una redirección que ya la ha retirado. No se modifica esa redirección ni se introduce persistencia.
+
+Validación completada: 36 contratos de destinatario/asunto/idioma/procedencia; 18 familias de rutas en navegador, copia ES/EN, capturas escritorio/móvil, cero errores de página y cero escrituras de red. TypeScript, lint, build y todas las regresiones comerciales/Blueprint existentes pasan. [Resultados](test-results.json), [navegador](browser-results.json), [capturas](screenshots/).
+
+El despliegue automático de esta rama se bloquea en vercel.json; no se ha enviado ninguna versión a producción. La configuración de publicación del piloto no se incorpora en esta PR. Al integrar ambas PR se conservarán las entradas de protección de las dos ramas.
