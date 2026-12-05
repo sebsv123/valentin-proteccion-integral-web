@@ -60,7 +60,7 @@ export function VpiHeaderActions({ locale, trackingLocation }: { locale: 'es' | 
   const whatsappHref = buildWhatsAppHref(partner ? blueprintWhatsAppMessage(locale) : isEnglish ? 'Hello, I would like help choosing insurance.' : WHATSAPP_MESSAGE_DEFAULT);
   return <div className="flex items-center justify-end gap-1 whitespace-nowrap">
     <LanguageSwitcher tone="dark" appearance="plain" />
-    <EmailContact locale={locale} compact className="hidden min-[1600px]:block text-[11px]" />
+    <EmailContact locale={locale} compact className="hidden xl:block text-[11px]" />
     <a href={whatsappHref} target="_blank" rel="noreferrer" onClick={() => trackWhatsAppClick(trackingLocation)} className="inline-flex min-h-10 items-center gap-1 rounded-full px-2 text-[11px] font-bold text-current hover:bg-white/55" aria-label="WhatsApp"><WhatsAppIcon className="h-4 w-4 text-[#128c7e]" />WhatsApp</a>
     <Link href={partner ? getForeignersIntakePath(locale) : getVpiRoute(locale, 'contact')} className="inline-flex min-h-10 items-center justify-center rounded-full bg-[#1268c4] px-3 text-center text-[11px] font-bold text-white shadow-[0_8px_22px_rgba(18,104,196,0.2)] transition hover:bg-[#0e58a7] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1268c4] focus-visible:ring-offset-2">{isEnglish ? 'Tell us what you need' : 'Cuéntanos qué necesitas'}</Link>
   </div>;
