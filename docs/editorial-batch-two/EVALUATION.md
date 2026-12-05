@@ -25,6 +25,6 @@ Diseño: direcciones fotográficas y acentos diferenciados, lectura HTML, compar
 
 Se retiró el DIP de Health Residents de las nuevas secciones genéricas de salud/colectivos para evitar trasladar condiciones entre productos. Se aclaró la regla del autónomo frente al trabajador. Se ajustaron títulos sociales y campos PDF al tema; se evitaron tarjetas con separadores de metadatos. CTA de empresa y hogar nombran su acción real. Las fuentes nuevas no muestran el aviso de catálogo educativo de las guías previas.
 
-Las recomendaciones no asumen renovación si el usuario indica falta de cobertura; no se infiere alquiler de un uso vacacional. Ningún orientador promete admisión, prima o resultado migratorio. No se incluyen respuestas ni importes en analítica; WhatsApp solo prepara texto tras acción voluntaria.
+Las recomendaciones no asumen renovación si el usuario indica falta de cobertura; no se infiere alquiler de un uso vacacional. Ningún orientador promete admisión, prima o resultado migratorio. No se incluyen respuestas ni importes en analítica; el navegador lo verificó también con consentimiento aceptado. Los resultados se imprimieron a PDF real, con aislamiento del artículo. WhatsApp solo prepara texto tras acción voluntaria.
 
 El umbral orientativo se alcanza en la revisión interna, pero no sustituye aprobación editorial/profesional ni publicación. Cualquier error material que detecte VPI bloquea la activación independientemente de estos puntos.

@@ -1,0 +1,1 @@
+Generated six A4 checklists and six 1200x630 social cards from shared ES/EN content, current G2 and existing fonts. Sources checked 2026-12-05. Stock image provenance: ASSETS.md. No API or runtime dependency.

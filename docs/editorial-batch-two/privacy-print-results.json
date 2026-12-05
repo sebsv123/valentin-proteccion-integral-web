@@ -1,0 +1,65 @@
+{
+  "tools": [
+    {
+      "id": "senior",
+      "locale": "es",
+      "eventNames": [
+        "editorial_tool_start",
+        "editorial_tool_complete",
+        "editorial_contact_insurance",
+        "editorial_checklist_download"
+      ],
+      "onlyArticleAndLanguage": true,
+      "actualPrint": true
+    },
+    {
+      "id": "senior",
+      "locale": "en",
+      "eventNames": [
+        "editorial_tool_start",
+        "editorial_tool_complete",
+        "editorial_contact_insurance",
+        "editorial_checklist_download"
+      ],
+      "onlyArticleAndLanguage": true,
+      "actualPrint": true
+    },
+    {
+      "id": "property",
+      "locale": "es",
+      "eventNames": [
+        "editorial_tool_start",
+        "editorial_tool_complete",
+        "editorial_contact_insurance",
+        "editorial_checklist_download"
+      ],
+      "onlyArticleAndLanguage": true,
+      "actualPrint": true
+    },
+    {
+      "id": "property",
+      "locale": "en",
+      "eventNames": [
+        "editorial_tool_start",
+        "editorial_tool_complete",
+        "editorial_contact_insurance",
+        "editorial_checklist_download"
+      ],
+      "onlyArticleAndLanguage": true,
+      "actualPrint": true
+    }
+  ],
+  "budgets": [
+    {
+      "locale": "es",
+      "noEventsWithConsent": true,
+      "actualPrint": true
+    },
+    {
+      "locale": "en",
+      "noEventsWithConsent": true,
+      "actualPrint": true
+    }
+  ],
+  "writes": []
+}

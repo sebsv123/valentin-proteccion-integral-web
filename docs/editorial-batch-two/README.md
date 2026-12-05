@@ -37,9 +37,12 @@ No hay envío, almacenamiento de respuestas ni importes en eventos. Inicio/final
 - [Imágenes/licencias y PDFs](ASSETS.md), [tamaños y hashes](asset-manifest.json).
 - [Evaluación crítica por idioma](EVALUATION.md).
 - [Navegador:504 combinaciones y18 vistas](browser-results.json), [120 combinaciones originales](original-tools-browser-results.json).
+- [Privacidad con consentimiento aceptado e impresión real](privacy-print-results.json). Los eventos solo incluyen artículo/idioma; la calculadora no emite eventos incluso con consentimiento. Se imprimieron y abrieron los resultados ES/EN de las tres herramientas.
 - [HTML, metadatos y protección](rendered-results.json), [regresiones](regression-results.json), [prueba de publicación aislada](release-candidate-results.json).
 - [Capturas completas y herramientas](screenshots/), [galería](VISUAL_REVIEW.md).
 
 Para QA manual, Playwright/axe viven fuera del runtime y no se añaden dependencias de producción. Scripts aceptan VPI_QA_MODULES y VPI_AXE_PATH. El navegador permite únicamente GET/HEAD en loopback y bloquea escrituras/red externa. No se envían formularios, correos o WhatsApp. La validación HTML no acredita una tarjeta real de WhatsApp ni limpieza de su caché.
 
 Pendiente de VPI: aprobación editorial/profesional y visual; contraste de oferta individual si se desea mencionar una condición comercial adicional; autorización de publicación futura mediante una allowlist específica. No se inventan documentos internos o experiencia propia. Historias VPI y VIP Global Perú permanecen fuera del desarrollo. No hay autorización de merge/despliegue de esta tanda.
+
+Reproducir esa revisión adicional: `VPI_QA_MODULES=/ruta/qa-con-playwright node scripts/editorial-pilot/review-batch-privacy-print.mjs`. La versión con aplicación completa fue validada en [CI](https://github.com/sebsv123/valentin-proteccion-integral-web/actions/runs/47545166041); los commits posteriores solo incorporan este caso y sus evidencias. La CI vuelve a comprobar el HEAD de la PR.
