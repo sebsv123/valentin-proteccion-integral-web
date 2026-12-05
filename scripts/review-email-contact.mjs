@@ -2,7 +2,7 @@ import { createRequire } from 'node:module';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
 const require = createRequire(
-  '/home/_sebastian/vpi-canonical-development-20260917/package.json',
+  `${process.env.VPI_QA_MODULES || process.cwd()}/package.json`,
 );
 const { chromium } = require('playwright');
 const base = process.env.VPI_QA_BASE || 'http://127.0.0.1:3174';
