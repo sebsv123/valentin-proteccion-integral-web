@@ -1,0 +1,758 @@
+{
+  "sources": [
+    {
+      "id": "boe",
+      "url": "https://www.boe.es/eli/es/rd/2024/11/19/1155/con",
+      "es": "BOE · Reglamento de Extranjería consolidado, arts. 35 y 52–58",
+      "en": "BOE · consolidated immigration regulation, articles 35 and 52–58"
+    },
+    {
+      "id": "migration",
+      "url": "https://inclusion.gob.es/web/migraciones/w/estancia-por-estudios",
+      "es": "Migraciones · Hoja 1, estudios y familiares",
+      "en": "Spanish Ministry of Migration · study permission and family members"
+    },
+    {
+      "id": "fp",
+      "url": "https://www.todofp.es/como-cuando-y-donde-estudiar/donde-estudiar/como-buscar-tu-centro.html",
+      "es": "TodoFP · comprobar centros y enseñanzas de FP",
+      "en": "TodoFP · check authorised vocational providers and programmes"
+    },
+    {
+      "id": "kors",
+      "url": "https://korsacademy.com/landing/",
+      "es": "KORS Academy · catálogo profesional consultado",
+      "en": "KORS Academy · professional training catalogue reviewed"
+    },
+    {
+      "id": "albali",
+      "url": "https://albalicentros.com/cursos/master-electricidad/",
+      "es": "Albali Centros · ficha de electricidad consultada",
+      "en": "Albali Centros · electrical training specification reviewed"
+    },
+    {
+      "id": "reviews",
+      "url": "https://valentinproteccionintegral.com/opiniones",
+      "es": "VPI · opiniones originales y acceso a Google",
+      "en": "VPI · original reviews and link to Google"
+    },
+    {
+      "id": "contract",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+      "es": "Ley de Contrato de Seguro · información y contratación",
+      "en": "Insurance Contract Act · information and purchase"
+    },
+    {
+      "id": "asisa",
+      "url": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+      "es": "ASISA · documentación pública de Health Residents",
+      "en": "ASISA · public Health Residents documentation"
+    },
+    {
+      "id": "dip",
+      "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-health-insurance/2026/DIP_ASISA_HEALTH_RESIDENTS_2026_AFR01S0127.pdf",
+      "es": "ASISA · documento de información del producto (2026)",
+      "en": "ASISA · insurance product information document (2026)"
+    },
+    {
+      "id": "ruct",
+      "url": "https://universidades.sede.gob.es/pagina/index/directorio/Ruct",
+      "es": "RUCT · registro de universidades, centros y títulos",
+      "en": "RUCT · official universities, centres and degrees register"
+    },
+    {
+      "id": "euhealth",
+      "url": "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_es.htm",
+      "es": "Your Europe · cobertura sanitaria al vivir en otro país",
+      "en": "Your Europe · health cover when living abroad"
+    }
+  ],
+  "articles": {
+    "insurance": {
+      "es": {
+        "category": "Preparar tu llegada",
+        "title": "Cómo preparar tu seguro médico antes de mudarte a España: guía práctica",
+        "subtitle": "Entiende las coberturas, ordena las fechas y revisa los documentos antes de contratar. Para estudiantes, futuros residentes, jubilados y familias.",
+        "metaTitle": "Seguro médico antes de mudarte a España | VPI",
+        "metaDescription": "Compara seguro de viaje y salud, entiende las condiciones y organiza fechas y certificados antes del traslado. Orientador y checklist gratuita.",
+        "imageAlt": "Cajas de mudanza preparadas en una habitación luminosa, como escena ilustrativa de un traslado",
+        "imageCredit": "SHVETS production / Pexels. Fotografía ilustrativa; no representa un domicilio ni clientes de VPI.",
+        "quick": "Identifica tu procedimiento, ordena las fechas y después compara las condiciones reales. Confirma la aceptación y revisa el certificado antes de contar con la cobertura. Elegir solo por la prima no resuelve esas decisiones.",
+        "note": "Revisado con las fuentes indicadas el 4 de diciembre de 2026. Los requisitos dependen del procedimiento y de cada póliza.",
+        "sections": [
+          {
+            "id": "antes-de-viajar",
+            "title": "Antes de viajar: resuelve tres decisiones",
+            "paragraphs": [
+              "Empieza por el motivo de la estancia, la cobertura sanitaria de la que ya dispones y las fechas que necesitas cubrir. Una persona que llega con un contrato de trabajo, un estudiante y una persona que solicita residencia no lucrativa no tienen necesariamente el mismo procedimiento ni deben comprar el mismo seguro. Tener pasaporte de un país determinado tampoco basta para identificar la solución.",
+              "Separa dos preguntas: qué asistencia tendrás si necesitas un médico y qué documento tendrás que aportar a tu trámite. Un certificado puede describir la póliza, pero no amplía sus coberturas. Y una póliza que te resulta útil para viajar puede no responder a lo que pide una autorización de estancia.",
+              "Anota en una sola hoja la llegada prevista, el inicio de los estudios o actividad, la cita o presentación del expediente y el final de la cobertura actual. Todavía no necesitas una fecha definitiva para pedir información; sí necesitas distinguir una estimación de una fecha confirmada antes de contratar.",
+              "Para localizar los requisitos, escribe el nombre completo del procedimiento, dónde vas a presentar la solicitud y si es inicial o renovación. En la web del Ministerio de Migraciones busca la hoja de esa autorización y, si interviene un consulado, contrasta sus instrucciones. Comprueba el apartado de seguro y documentos, su fecha y el periodo exigido. Guarda la URL o el PDF y subraya lo que deberá constar en el certificado; no utilices una lista de visado turístico para una residencia."
+            ],
+            "sources": ["boe", "migration"]
+          },
+          {
+            "id": "viaje-o-salud",
+            "title": "Seguro de viaje o seguro médico: compara la finalidad",
+            "paragraphs": [
+              "Un seguro de viaje suele organizarse alrededor de un desplazamiento: asistencia ante incidentes, urgencias, repatriación u otras garantías según el contrato. Importan el límite económico, el territorio, la duración máxima del viaje y si exige mantener residencia habitual en el país de origen. No presupongas que permite instalarte en España o continuar un tratamiento habitual.",
+              "Un seguro médico para una estancia prolongada puede organizar la asistencia cotidiana y hospitalaria en España. Revisa si utiliza un cuadro médico concreto, reembolso o una combinación. En cuadro médico se utilizan profesionales concertados; con reembolso puedes tener que adelantar el pago y recuperar solo el porcentaje y hasta los límites pactados.",
+              "La denominación «internacional», «completo» o «para visado» no sustituye la lectura del contrato. Algunas pólizas de salud incorporan asistencia en viaje, pero esa garantía adicional tiene sus propios límites. Compara prestación por prestación y verifica el requisito administrativo por separado."
+            ],
+            "sources": ["dip"]
+          },
+          {
+            "id": "condiciones",
+            "title": "Copagos, carencias y exclusiones, en lenguaje cotidiano",
+            "paragraphs": [
+              "El copago es la cantidad que abonas al utilizar determinados servicios cubiertos, además de la prima del seguro. Pide la tabla de importes y comprueba si existe un máximo. Una prima mensual más baja puede ir acompañada de pagos por uso. Si tu procedimiento exige ausencia de copagos, esa diferencia es relevante para el expediente, además de para tu bolsillo.",
+              "La carencia es el tiempo desde el inicio de la cobertura durante el que una prestación concreta todavía no está disponible. No equivale a una exclusión: esta deja fuera un riesgo o servicio conforme al contrato. «Sin carencias» no significa que se cubra cualquier enfermedad, técnica o tratamiento, ni elimina autorizaciones previas.",
+              "Comprueba también límites por servicio, franquicias, hospitalización, urgencias, pruebas, territorio y red asistencial. Una franquicia es una parte del coste que asumes en los términos pactados. Una póliza puede anunciar ausencia de copagos en asistencia sanitaria y establecer importes para garantías adicionales; conviene leer cada bloque.",
+              "Como ejemplo documental, el DIP público de ASISA Health Residents de 2026 describe asistencia mediante su cuadro específico sin copagos ni carencias y enumera exclusiones y garantías opcionales. Es información de ese producto, no una regla aplicable a todo seguro médico. El DIP es un resumen: solicita además las condiciones generales, particulares y la documentación precontractual de la oferta concreta."
+            ],
+            "sources": ["dip", "contract"]
+          },
+          {
+            "id": "perfiles",
+            "title": "Qué cambia si estudias, te jubilas o viajas en familia",
+            "paragraphs": [
+              "Estudiantes: relaciona el calendario de cobertura con la matrícula y con el periodo exigido por tu procedimiento, que no siempre coincide exactamente con los meses de clase. Una academia que anuncia un curso «para visado» no determina por sí sola el seguro necesario ni la admisión del expediente. Comprueba también qué ocurre durante prácticas, vacaciones o viajes fuera de España.",
+              "Primera residencia: identifica la autorización concreta antes de comparar pólizas. Si tienes o tendrás derecho a asistencia pública, comprueba cómo se acredita y si responde a tu procedimiento. No canceles un seguro existente únicamente por pensar que trabajar, empadronarte o llegar a España te dará cobertura inmediata.",
+              "Jubilación: comprueba primero si existe una vía de cobertura pública o un derecho exportable aplicable a tu caso. Si valoras seguro privado, revisa edad máxima de entrada, evaluación de admisión, continuidad y renovación. No hay un único seguro ni un trámite universal por estar jubilado.",
+              "Parejas y familias: prepara una fila por persona con identidad, procedimiento, llegada y fecha de cobertura. Una prima conjunta no implica que todos tengan idénticas condiciones o que un único certificado sirva para todos. Comprueba pediatría y centros cercanos, y confirma cómo se incorporaría un miembro que viaje más tarde."
+            ],
+            "sources": ["boe", "migration", "euhealth"]
+          },
+          {
+            "id": "contratar-desde-fuera",
+            "title": "Qué preparar para contratar desde el extranjero",
+            "paragraphs": [
+              "Prepara identificación vigente de cada asegurado, fechas solicitadas, domicilio previsto y datos de contacto. La documentación y los medios de pago admitidos dependen del producto: pregunta si acepta pasaporte antes de disponer de NIE, si permite contratar desde tu país y qué dirección o cuenta exige. No envíes documentos por un canal que no hayas confirmado como oficial.",
+              "Cuando exista cuestionario de salud, debe contestarlo la persona a la que corresponde, con veracidad y conforme a las preguntas y normas aplicables. No omitas respuestas por miedo a perder una oferta ni publiques datos médicos en WhatsApp, en este orientador o en una consulta abierta. Solicita el canal seguro de la aseguradora para información sanitaria.",
+              "Pide una oferta escrita que identifique aseguradora, producto, asegurados, vigencia, prima, forma de pago y condiciones de aceptación. Un presupuesto o una solicitud no son por sí solos confirmación de cobertura. Conserva la aceptación, la póliza y el justificante de pago, junto al certificado que necesites."
+            ],
+            "sources": ["contract", "asisa"]
+          },
+          {
+            "id": "fechas",
+            "title": "Coordina las fechas y revisa el certificado",
+            "paragraphs": [
+              "Distingue fecha de contratación, fecha de efecto y fecha final. Puedes pagar o recibir documentos antes de que empiece la asistencia; comprueba el momento exacto en que entra en vigor y las condiciones de pago. Si llegas antes, identifica cómo estarás cubierto durante ese intervalo, sin asumir que una póliza futura protege retroactivamente.",
+              "En el certificado comprueba nombres y pasaportes, aseguradora, número de póliza, personas incluidas, territorio, inicio y final. Contrasta las menciones sobre cobertura, hospitalización, copagos y carencias con las instrucciones de la oficina y con la póliza. Revisa idioma, firma o mecanismo de verificación cuando se soliciten. Una errata en el pasaporte merece corregirse antes de presentar el expediente.",
+              "Si el curso o el vuelo se aplazan, solicita por escrito qué cambios admite la póliza: nueva fecha, coste, devolución, nueva aceptación o imposibilidad de modificarla. No des por hecho que mover el vuelo mueve el seguro. Cuando se apruebe un cambio, guarda la confirmación y un certificado actualizado; verifica que no quede un intervalo sin cobertura."
+            ],
+            "sources": ["contract", "migration"]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Tres situaciones hipotéticas para ordenar tu decisión",
+            "paragraphs": [
+              "Ejemplo hipotético · estudios: una persona prevé llegar el 1 de septiembre y empezar clase el 15. Marca ambas fechas y el periodo administrativo exigido antes de pedir el seguro. Después comprueba la cobertura de las dos primeras semanas y pide al centro su calendario por escrito. Estas fechas ilustran el método; no fijan una regla legal.",
+              "Ejemplo hipotético · jubilación: una pareja quiere trasladarse en meses distintos. Compara primero sus posibles derechos de asistencia y, si necesita seguro privado, solicita evaluación y fechas por persona. No compra dos productos idénticos únicamente por compartir domicilio.",
+              "Ejemplo hipotético · renovación con familia: la póliza actual termina antes de la fecha de renovación prevista. Revisa la continuidad con antelación y confirma por escrito la alternativa antes de cancelarla. Un certificado recién emitido con una fecha futura no cubre automáticamente los días anteriores."
+            ],
+            "sources": []
+          },
+          {
+            "id": "continuidad",
+            "title": "Después de llegar: evita interrupciones de cobertura",
+            "paragraphs": [
+              "Guarda la póliza, el certificado y el canal de asistencia en un lugar accesible sin depender de un único correo. Localiza un centro de urgencias y el cuadro médico de tu producto en la zona donde vivirás. Para pruebas o tratamientos programados, revisa si necesitas prescripción o autorización.",
+              "Antes del vencimiento, revisa renovación, prima y forma de pago. Si cambias de aseguradora, comprueba admisión y condiciones de la nueva póliza antes de dar de baja la anterior: pueden cambiar carencias, exclusiones o acceso a profesionales. Mantén separados el calendario de renovación administrativa y el del seguro.",
+              "Cuando ya tengas tus fechas y el procedimiento identificado, VPI puede ayudarte a revisar las opciones que tramita y su documentación. La aceptación del seguro corresponde a la aseguradora; la resolución administrativa, a la autoridad. Puedes utilizar el orientador y la checklist sin facilitar datos personales."
+            ],
+            "sources": ["contract", "dip"]
+          }
+        ],
+        "checklistTitle": "Tu checklist de seguro antes del traslado",
+        "pdfTitle": "Checklist: tu seguro médico antes de mudarte a España",
+        "checklist": [
+          {
+            "title": "Procedimiento y fuente",
+            "text": "Anota la vía y guarda las instrucciones de la oficina competente."
+          },
+          {
+            "title": "Identidad y contratación",
+            "text": "Pasaportes y condiciones para contratar desde tu país; canal seguro confirmado."
+          },
+          {
+            "title": "Calendario por persona",
+            "text": "Llegada, trámite, efecto y vencimiento; identifica cualquier intervalo descubierto."
+          },
+          {
+            "title": "Condiciones comparadas",
+            "text": "Copagos, carencias, exclusiones, límites, red y hospitalización; guarda la oferta."
+          },
+          {
+            "title": "Aceptación y certificado",
+            "text": "Confirma aceptación, pago y datos del certificado frente a la póliza y al trámite."
+          },
+          {
+            "title": "Cambios de planes",
+            "text": "Pide condiciones escritas para aplazamiento, modificación y devolución."
+          },
+          {
+            "title": "Pareja o familia",
+            "text": "Revisa documentos, cobertura, admisión y fechas de cada miembro."
+          },
+          {
+            "title": "Continuidad y asistencia",
+            "text": "Programa la revisión antes del vencimiento y guarda teléfonos y centros."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Sirve el presupuesto como justificante de seguro?",
+            "a": "El presupuesto describe una oferta. Comprueba aceptación, póliza y documento exigido por tu oficina; no lo confundas con confirmación de que ya estás asegurado."
+          },
+          {
+            "q": "¿Sin carencias significa que cubre todo?",
+            "a": "No. Describe cuándo están disponibles determinadas prestaciones. Debes revisar también exclusiones, límites, red médica y autorizaciones."
+          },
+          {
+            "q": "¿Doy de baja el seguro actual antes de contratar otro?",
+            "a": "Primero confirma aceptación, fecha de efecto y condiciones de la alternativa. Después revisa los requisitos de baja y organiza la transición sin huecos."
+          }
+        ],
+        "closingTitle": "Convierte tu plan en una consulta concreta",
+        "closing": "Comparte con VPI tu procedimiento, fechas y preguntas. Te explicamos las opciones que tramitamos y te ayudamos a revisar su documentación antes de decidir.",
+        "tableTitle": "Compara la finalidad: no son productos intercambiables",
+        "tableHeaders": [
+          "Qué comparar",
+          "Viaje · finalidad habitual",
+          "Salud para estancia prolongada · revisar contrato"
+        ],
+        "tableRows": [
+          [
+            "Uso",
+            "Incidentes del desplazamiento; duración y residencia exigidas",
+            "Asistencia cotidiana y hospitalaria; cuadro o reembolso"
+          ],
+          [
+            "Costes",
+            "Capitales, franquicias y canal de asistencia",
+            "Prima, copagos, límites y autorizaciones"
+          ],
+          [
+            "Trámite",
+            "No presumir validez para larga estancia",
+            "Contrastar procedimiento y certificado concreto"
+          ],
+          [
+            "Fechas",
+            "Viaje y duración máxima cubierta",
+            "Efecto, vencimiento y renovación"
+          ]
+        ]
+      },
+      "en": {
+        "category": "Planning your move",
+        "title": "How to Arrange Health Insurance Before Moving to Spain: A Practical Guide",
+        "subtitle": "Understand cover, dates and documents before committing to a policy. A working guide for students, residents, retirees and families.",
+        "metaTitle": "Health insurance before moving to Spain | VPI",
+        "metaDescription": "Compare travel and long-stay health insurance, understand policy terms and plan dates and certificates. Includes a planning tool and free checklist.",
+        "imageAlt": "Moving boxes in a bright room, illustrating the practical preparation for a move",
+        "imageCredit": "SHVETS production / Pexels. Illustrative stock photograph; not a VPI client or property.",
+        "quick": "Identify your procedure, map your dates, then compare actual policy terms. Confirm acceptance and check the certificate before relying on cover. The lowest premium alone will not answer those questions.",
+        "note": "Reviewed against the sources below on 4 December 2026. Requirements depend on the procedure and the terms of each policy.",
+        "sections": [
+          {
+            "id": "antes-de-viajar",
+            "title": "Before travelling: settle three decisions",
+            "paragraphs": [
+              "Start with your reason for moving, any healthcare entitlement you already have and the dates you need covered. Someone arriving for a job, an international student and a non-lucrative residence applicant may follow different procedures and need different arrangements. Nationality alone does not establish the right solution.",
+              "Separate access to medical care from the evidence needed for your application. A certificate describes an insurance policy; it does not extend its benefits. Cover that is useful for travelling may not meet the requirements of a long-stay application.",
+              "Put your expected arrival, course or work start, application appointment and current cover expiry on one sheet. You can ask for information before dates are final. Before purchasing, distinguish a provisional plan from the dates that the insurer will actually put in the contract.",
+              "To locate the requirements, write down the full procedure name, where you will apply and whether this is an initial application or renewal. Find that permission’s information sheet on the Spanish migration ministry’s website and, if a consulate handles your application, compare its instructions. Check the insurance and documents sections, review date and coverage period. Save the URL or PDF and highlight the certificate statements required; do not use a tourist-visa checklist for a residence application."
+            ],
+            "sources": ["boe", "migration"]
+          },
+          {
+            "id": "viaje-o-salud",
+            "title": "Travel insurance or health insurance: compare their purpose",
+            "paragraphs": [
+              "Travel insurance is usually built around a trip: assistance with incidents, emergencies, repatriation or other insured events. Check financial limits, territory, maximum trip length and any requirement to remain ordinarily resident in your home country. Do not assume it permits relocation or covers ongoing routine treatment.",
+              "Health insurance for a longer stay may provide routine and hospital care in Spain. Establish whether it uses a provider network, reimbursement or both. A network policy uses contracted clinicians and facilities. Reimbursement may require you to pay first and recover only the agreed percentage, subject to limits.",
+              "Labels such as “international”, “comprehensive” or “visa insurance” do not replace the contract. Health insurance may include additional travel assistance with separate limits. Compare the benefits themselves and check the administrative requirement separately."
+            ],
+            "sources": ["dip"]
+          },
+          {
+            "id": "condiciones",
+            "title": "Copayments, waiting periods and exclusions in plain language",
+            "paragraphs": [
+              "A copayment is an amount you pay when using specified covered services, in addition to the insurance premium. Ask for the schedule and any cap. A lower monthly premium may come with charges each time you receive care. Where your procedure requires no copayments, this affects the application as well as your budget.",
+              "A waiting period runs from the start of cover before a particular benefit becomes available. An exclusion is different: it removes a risk or service under the contract. “No waiting periods” does not mean every condition, technique or treatment is covered, or that prior authorisation is unnecessary.",
+              "Check benefit limits, deductibles, hospital care, emergencies, diagnostic tests, territory and provider access. A deductible is a share of the cost you bear under the agreed terms. A policy may have no medical copayments while charging for additional benefits; read each section separately.",
+              "For a concrete documentary example, the public 2026 ASISA Health Residents product information document describes care through its specific network without copayments or waiting periods, alongside exclusions and optional benefits. These are product-specific terms. The document is a summary: request the general and individual conditions and precontractual documents for your actual offer."
+            ],
+            "sources": ["dip", "contract"]
+          },
+          {
+            "id": "perfiles",
+            "title": "What changes for students, retirees and families",
+            "paragraphs": [
+              "Students: align insurance with enrolment and the period required by your particular procedure, which may extend beyond teaching months. A provider advertising a “visa course” does not establish the insurance requirement or guarantee application acceptance. Check placements, holidays and trips outside Spain too.",
+              "First residence application: identify the specific permission before comparing policies. If you have or expect public healthcare entitlement, establish how to document it and whether it meets your route’s requirements. Do not cancel existing insurance simply because you expect work, address registration or arrival to give immediate cover.",
+              "Retirement: first establish whether public healthcare or an exportable entitlement applies to you. If considering private insurance, review entry age, acceptance, continuity and renewal. Retirement does not create one universal insurance product or immigration procedure.",
+              "Couples and families: create a separate row for each person’s identity, procedure, arrival and coverage dates. A combined premium does not establish identical terms or one certificate for every application. Check local paediatric services and how someone arriving later would join."
+            ],
+            "sources": ["boe", "migration", "euhealth"]
+          },
+          {
+            "id": "contratar-desde-fuera",
+            "title": "What to prepare when arranging cover from abroad",
+            "paragraphs": [
+              "Prepare valid identification for each person, requested dates, intended address and contact details. Documents and payment methods depend on the product: ask whether a passport is accepted before you obtain a NIE (Spanish foreigner identification number), whether you can purchase from your country and which address or account is required. Verify the official channel before sending documents.",
+              "If a health questionnaire is required, the relevant person should complete it accurately under the applicable questions and rules. Do not omit answers to secure an offer, or post medical information in WhatsApp, this tool or an open enquiry. Request the insurer’s secure channel for health information.",
+              "Request a written offer naming the insurer, product, insured people, dates, premium, payment method and acceptance conditions. A quote or application alone does not confirm cover. Retain the acceptance, policy, payment receipt and any certificate needed for your application."
+            ],
+            "sources": ["contract", "asisa"]
+          },
+          {
+            "id": "fechas",
+            "title": "Coordinate dates and check the certificate",
+            "paragraphs": [
+              "Distinguish purchase date, effective date and expiry. Payment or documents may precede access to care; establish the precise start and payment conditions. If you arrive earlier, arrange cover for the gap rather than assuming a future policy applies retrospectively.",
+              "Check names and passport numbers, insurer, policy number, included people, territory and start and end dates on the certificate. Compare statements about benefits, hospital care, copayments and waiting periods with both the office’s instructions and the policy. Check language, signature or verification requirements where requested. Correct identification errors before submitting.",
+              "If your course or flight is delayed, obtain written confirmation of permitted changes: a new start, charge, refund, fresh acceptance or restrictions. Changing a flight does not automatically change insurance. Keep the approved amendment and updated certificate, and check that no uncovered interval remains."
+            ],
+            "sources": ["contract", "migration"]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Three hypothetical situations to organise your decision",
+            "paragraphs": [
+              "Hypothetical example · study: someone expects to arrive on 1 September and start classes on the 15th. Record both dates and the required administrative coverage period before requesting insurance. Check those first two weeks and obtain the course calendar in writing. These dates demonstrate a planning method, not a legal rule.",
+              "Hypothetical example · retirement: a couple intends to move in different months. First compare their possible healthcare entitlements and, if private insurance is needed, request acceptance and dates individually. Sharing a home is not a reason to buy identical products automatically.",
+              "Hypothetical example · family renewal: existing insurance expires before the planned permission renewal. Review continuity early and obtain written confirmation of replacement arrangements before cancelling. A newly issued certificate with a future start does not automatically cover earlier days."
+            ],
+            "sources": []
+          },
+          {
+            "id": "continuidad",
+            "title": "After arrival: avoid gaps in cover",
+            "paragraphs": [
+              "Keep the policy, certificate and assistance contact accessible without relying on one email. Locate an emergency facility and your product’s provider network near your intended home. For planned tests or treatment, establish whether a referral or prior authorisation is needed.",
+              "Before expiry, review renewal, premium and payment arrangements. If changing insurers, confirm acceptance and the new terms before cancelling: waiting periods, exclusions and provider access may differ. Keep immigration renewal and insurance renewal calendars separate.",
+              "Once your dates and procedure are identified, VPI can help review the options it arranges and their documents. The insurer decides acceptance; the authority decides the application. You can use the planning tool and checklist without providing personal details."
+            ],
+            "sources": ["contract", "dip"]
+          }
+        ],
+        "checklistTitle": "Your pre-move insurance checklist",
+        "pdfTitle": "Your Health Insurance Checklist Before Moving to Spain",
+        "checklist": [
+          {
+            "title": "Procedure and source",
+            "text": "Record your route and save the responsible office’s instructions."
+          },
+          {
+            "title": "Identity and purchase",
+            "text": "Passports and purchase conditions from your country; verify the secure channel."
+          },
+          {
+            "title": "Individual timeline",
+            "text": "Arrival, application, effective date and expiry; identify any uncovered interval."
+          },
+          {
+            "title": "Terms compared",
+            "text": "Copayments, waiting periods, exclusions, limits, network and hospital cover; save the offer."
+          },
+          {
+            "title": "Acceptance and certificate",
+            "text": "Confirm acceptance, payment and certificate details against the policy and application."
+          },
+          {
+            "title": "Changed plans",
+            "text": "Obtain written postponement, amendment and refund conditions."
+          },
+          {
+            "title": "Partner or family",
+            "text": "Check each person’s documents, cover, acceptance and dates."
+          },
+          {
+            "title": "Continuity and assistance",
+            "text": "Schedule a review before expiry and save assistance contacts and facilities."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I use a quote as proof of insurance?",
+            "a": "A quote describes an offer. Check acceptance, the policy and the document your office requires; do not treat a quote as confirmation that you are insured."
+          },
+          {
+            "q": "Does no waiting period mean everything is covered?",
+            "a": "No. It concerns when specified benefits become available. Exclusions, limits, provider rules and prior authorisations still need reviewing."
+          },
+          {
+            "q": "Should I cancel my current policy before buying another?",
+            "a": "First confirm acceptance, effective dates and terms of the replacement. Then check cancellation requirements and plan the transition to avoid a gap."
+          }
+        ],
+        "closingTitle": "Turn your plan into a specific enquiry",
+        "closing": "Bring your procedure, dates and questions to VPI. We can explain the insurance options we arrange and help you review their documents before you decide.",
+        "tableTitle": "A comparison of purpose, not interchangeable products",
+        "tableHeaders": [
+          "Check",
+          "Travel insurance · usual focus",
+          "Long-stay health insurance · check the policy"
+        ],
+        "tableRows": [
+          [
+            "Use",
+            "Incidents during a trip; duration and residence restrictions",
+            "Routine and hospital care; network or reimbursement"
+          ],
+          [
+            "Costs",
+            "Benefit caps, deductibles and assistance procedures",
+            "Premium, copayments, limits and authorisations"
+          ],
+          [
+            "Application",
+            "Do not assume it meets long-stay requirements",
+            "Check the specific procedure and certificate"
+          ],
+          [
+            "Dates",
+            "Trip and maximum covered duration",
+            "Effective date, expiry and renewal"
+          ]
+        ]
+      }
+    },
+    "study": {
+      "es": {
+        "category": "Formación y estudios en España",
+        "title": "Qué estudiar en España siendo extranjero: guía para elegir tu formación en 2027",
+        "subtitle": "Antes de escoger un centro, decide qué quieres aprender y qué documentación necesitas comprobar. Vías educativas, colaboradores y una checklist para comparar sin prisas.",
+        "metaTitle": "Qué estudiar en España siendo extranjero en 2027 | VPI",
+        "metaDescription": "Compara vías formativas y preguntas para elegir centro en España. Explora áreas, consulta KORS y Albali y descarga una checklist antes de matricularte.",
+        "imageAlt": "Trabajo práctico sobre cableado y un cuadro eléctrico en un entorno técnico",
+        "imageCredit": "ranjeet. / Pexels. Fotografía ilustrativa de trabajo técnico; no muestra instalaciones ni alumnado de KORS o Albali.",
+        "quick": "Elige primero el objetivo y la naturaleza de la formación; después contrasta centro, programa, modalidad, reconocimiento y condiciones de matrícula. Si necesitas una autorización para estudiar en España, comprueba por separado la compatibilidad del programa y tu situación.",
+        "note": "Planificación para 2027 · programas comprobados el 4 de diciembre de 2026. Esta revisión no confirma convocatorias individuales de 2027.",
+        "sections": [
+          {
+            "id": "vias",
+            "title": "Qué opciones tienes para estudiar en España",
+            "paragraphs": [
+              "Una misma palabra puede describir programas muy distintos. «Máster» no demuestra por sí solo que un título sea universitario oficial, y «profesional» no significa automáticamente que se trate de FP oficial. Pide la denominación exacta, quién expide el título y el registro en el que puedes comprobar lo que te ofrecen.",
+              "La formación universitaria, la FP, la formación privada, la especialización profesional y los idiomas pueden responder a objetivos distintos. Decide si buscas una titulación concreta, una competencia laboral, actualizarte en un oficio o mejorar el idioma. Esas metas no exigen siempre la misma vía.",
+              "La compatibilidad migratoria es una pregunta adicional. No todas las actividades formativas encajan en los mismos supuestos de autorización, ni estar ya en España permite necesariamente iniciar el mismo trámite que desde el exterior. Revisa las fuentes oficiales vigentes y tu situación antes de comprometer dinero.",
+              "En una universidad, diferencia un grado o máster universitario oficial de la formación permanente o título propio. El primero debe poder localizarse en el registro oficial correspondiente; el segundo no se transforma en oficial porque lo imparta una universidad. La utilidad profesional puede existir en ambos, pero no son intercambiables para acceso académico, profesiones reguladas o trámites.",
+              "En FP, busca el ciclo y el centro autorizado, no solo el nombre de una familia profesional. Un curso privado de «auxiliar» puede enseñar tareas útiles sin entregar el título de Técnico correspondiente. En idiomas, comprueba nivel de entrada, objetivo de salida, horas y tipo de acreditación: asistir a clases y obtener un certificado de examen son cosas distintas."
+            ],
+            "sources": ["boe", "migration", "fp", "ruct"]
+          },
+          {
+            "id": "elegir",
+            "title": "Cómo elegir según el trabajo que quieres poder hacer",
+            "paragraphs": [
+              "Escribe dos tareas que te gustaría dominar al terminar: por ejemplo, diagnosticar una instalación o gestionar el servicio de un restaurante. Pide al centro que te explique en qué módulo y con qué práctica aprenderías cada una. Si el objetivo es ejercer una profesión regulada, consulta además qué habilitación o reconocimiento exige.",
+              "Después aplica cuatro filtros: formación previa requerida, idioma de las clases, tiempo disponible y presupuesto total. Una matrícula asequible puede dejar de serlo si no has contado materiales, exámenes, desplazamientos o meses sin ingresos. Distingue tu presupuesto educativo del de llegada y alojamiento.",
+              "No conviertas el explorador en una decisión automática. Sirve para reducir preguntas pendientes y descubrir qué centros consultar, no para recomendar el mejor curso del país ni decidir tu admisión.",
+              "Para empezar desde cero en estética, la práctica supervisada y la evaluación de técnicas importan más que una lista larga de tratamientos. Si ya tienes experiencia comercial, marketing digital y logística responden a trabajos diferentes: el primero se centra en campañas y medición; la segunda, en pedidos, almacén y distribución. Compara los módulos con las tareas que realmente quieres realizar.",
+              "En electricidad y climatización, separa conocimientos técnicos, prácticas y requisitos legales para ejecutar o certificar instalaciones. En cuidados de salud, distingue apoyo o gestión de una profesión regulada. Para hostelería, decide si buscas aprender servicio de sala, cocina o dirigir un establecimiento: no todas las formaciones cubren esas tres metas con la misma profundidad.",
+              "Construye una lista corta de dos o tres programas. Descarta los que no encajan con tu acceso o modalidad; después compara horas, evaluación y presupuesto. Si un programa online incluye prácticas obligatorias, presupuestarlas y conocer dónde se realizan es parte de la decisión, no un detalle posterior."
+            ],
+            "sources": []
+          },
+          {
+            "id": "centros",
+            "title": "Centros que conocemos y puedes consultar",
+            "paragraphs": [
+              "KORS Academy y Albali Centros colaboran con VPI. Los ejemplos siguientes describen la oferta publicada actualmente; no constituyen un ranking. Puedes visitar directamente sus webs o pedir a VPI que te ayude a identificar un contacto pertinente. No trasladamos tus datos automáticamente.",
+              "Las fichas de KORS combinan estética con empresa, logística y hostelería en Madrid. Albali ofrece oficios técnicos y especialización profesional, además de hostelería y cuidados de salud. Son perfiles diferentes: compara los requisitos de acceso además de tu interés por la materia.",
+              "Abre cada programa para ver los datos publicados y qué sigue sin estar especificado. Las denominaciones de diplomas se atribuyen al centro; no acreditan por sí solas elegibilidad migratoria ni habilitación profesional."
+            ],
+            "sources": ["kors", "albali"]
+          },
+          {
+            "id": "antes-de-pagar",
+            "title": "Qué comprobar antes de pagar una matrícula",
+            "paragraphs": [
+              "Solicita una oferta escrita que permita comparar: nombre legal del centro, programa exacto, título que se expide, autorización cuando proceda, modalidad, duración, calendario y condiciones de acceso. Una captura publicitaria no sustituye al contrato de matrícula.",
+              "Pregunta qué documentación emite el centro y en qué momento. Distingue una preinscripción de una admisión, y una reserva de una matrícula confirmada. Si necesitas homologar o reconocer estudios previos, incorpora ese trámite al calendario antes de fijar una fecha de llegada.",
+              "Pide el coste completo y las reglas de cancelación, aplazamiento y devolución. Pregunta expresamente qué ocurre si el curso cambia de fecha, no reúnes el acceso académico o recibes una decisión administrativa desfavorable. No supongas que una denegación genera devolución automática.",
+              "Lee los conceptos del precio: una reserva puede descontarse de la matrícula o sumarse a ella. Un pago anunciado en una web puede ser solo la matrícula inicial. En la ficha de Estética Integral de KORS se muestra 1.500 € junto a variantes de pago; por eso no lo presentamos como coste completo. Pide una suma final que incluya lo obligatorio y diferencie los servicios opcionales.",
+              "Para comprobar una titulación, guarda la denominación exacta y el nombre de quien la expide. Contrasta los títulos universitarios oficiales en RUCT y la oferta de FP y sus centros en los canales oficiales de educación. Un suplemento Europass o una certificación de calidad aporta información distinta: no sustituye por sí solo el reconocimiento académico o la autorización exigida por un trámite.",
+              "Para una previsión de 2027, pide una convocatoria fechada: comienzo, final, sede, plazas y condiciones. El catálogo consultado el 4 de diciembre de 2026 permite conocer opciones actuales, pero no acredita que estén convocadas para tus fechas. La disponibilidad continua anunciada por un centro también necesita confirmación individual."
+            ],
+            "sources": ["ruct", "kors"]
+          },
+          {
+            "id": "presupuesto",
+            "title": "Construye un presupuesto que puedas ajustar",
+            "paragraphs": [
+              "Separa lo que pagas una vez de lo que se repite cada mes. Matrícula, viaje y materiales iniciales van en la primera columna; alojamiento, alimentación y transporte, en la mensual. Si la matrícula ya incluye materiales, introduce solo el coste adicional para no duplicarlo.",
+              "En el seguro elige la opción que corresponda a tu presupuesto: importe para toda la estancia o coste mensual. Fraccionar pagos no cambia necesariamente el periodo contractual. La calculadora multiplica los gastos mensuales por la duración indicada; una fianza que incluyas como gasto inicial aumenta el dinero necesario aunque pueda recuperarse después.",
+              "Todos los campos empiezan vacíos. Utiliza presupuestos propios en euros, revisa qué incluyen y contempla posibles cambios. Los cálculos permanecen en tu navegador y no acreditan medios económicos para extranjería. Los meses fraccionarios son una aproximación: algunos proveedores facturan meses completos."
+            ],
+            "sources": []
+          },
+          {
+            "id": "llegada",
+            "title": "Cómo organizar tu llegada sin mezclar decisiones",
+            "paragraphs": [
+              "Cuando tengas una opción concreta, prepara un calendario con admisión, matrícula, documentación, solicitud cuando corresponda y llegada. Verifica plazos con la autoridad competente; no uses un calendario genérico del centro como instrucción jurídica personalizada.",
+              "El alojamiento, transporte y manutención merecen un presupuesto separado. Comprueba qué pagos son recuperables antes de reservar. Si el programa exige prácticas presenciales, averigua si tendrás que desplazarte o cambiar de ciudad.",
+              "En el seguro médico, la pregunta útil es qué cobertura y periodo exige tu procedimiento y qué puede tramitarse para tu situación. Una matrícula no confirma aceptación del seguro. Si ya elegiste formación, utiliza el enlace específico para estudiantes y lleva las fechas documentadas del programa."
+            ],
+            "sources": ["migration"]
+          }
+        ],
+        "tableTitle": "Distingue la formación antes de comparar centros",
+        "tableHeaders": ["Vía", "Qué comprobar", "No dar por supuesto"],
+        "tableRows": [
+          [
+            "Universidad",
+            "Institución, programa y carácter del título",
+            "Que cualquier curso llamado máster tenga el mismo reconocimiento"
+          ],
+          [
+            "FP oficial",
+            "Centro y enseñanza autorizados, acceso y título",
+            "Que un diploma privado sea equivalente a un título de FP"
+          ],
+          [
+            "Formación privada / especialización",
+            "Entidad emisora, competencias, prácticas y contrato",
+            "Que la publicidad acredite habilitación profesional o visado"
+          ],
+          [
+            "Idiomas y otras actividades",
+            "Tipo de actividad, centro y condiciones del procedimiento aplicable",
+            "Que todas las actividades permitan la misma autorización"
+          ]
+        ],
+        "checklistTitle": "Checklist del futuro estudiante",
+        "pdfTitle": "Checklist del futuro estudiante en España",
+        "checklist": [
+          {
+            "title": "Centro y programa",
+            "text": "Anota el nombre legal del centro y la denominación exacta del programa que vas a contratar."
+          },
+          {
+            "title": "Naturaleza y reconocimiento",
+            "text": "Pide el título que se expide, su entidad emisora y cómo comprobar el reconocimiento o autorización que se afirma."
+          },
+          {
+            "title": "Modalidad y duración",
+            "text": "Separa horas lectivas y prácticas, lugar, asistencia exigida y quién organiza la plaza de prácticas."
+          },
+          {
+            "title": "Acceso y requisitos previos",
+            "text": "Comprueba estudios previos, idioma, homologación o reconocimiento cuando proceda y documentación de acceso."
+          },
+          {
+            "title": "Fechas y documentos",
+            "text": "Obtén inicio, final, calendario y contenido de admisión/matrícula por escrito; no uses una convocatoria antigua como confirmación."
+          },
+          {
+            "title": "Coste completo",
+            "text": "Desglosa reserva, matrícula, materiales, exámenes, prácticas y cualquier otro importe. Guarda la oferta y el contrato."
+          },
+          {
+            "title": "Cancelación y cambios",
+            "text": "Pide condiciones de devolución y aplazamiento, incluidos cambios personales, académicos o una decisión administrativa desfavorable."
+          },
+          {
+            "title": "Procedimiento administrativo",
+            "text": "Consulta qué vía podría corresponder a ese programa y a tu situación; ni el pago ni la publicidad del centro garantizan autorización."
+          },
+          {
+            "title": "Seguro y llegada",
+            "text": "Revisa fechas y condiciones del seguro y suma gastos únicos más mensuales × meses. Evita duplicar materiales incluidos o seguro."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Puedo escoger primero un curso barato y resolver el visado después?",
+            "a": "Conviene verificar ambas decisiones antes de pagar. El precio no demuestra reconocimiento, adecuación al procedimiento ni condiciones de devolución. Pide la documentación del programa y consulta la vía aplicable."
+          },
+          {
+            "q": "¿La oferta publicada ahora confirma cursos para 2027?",
+            "a": "No. Esta guía describe áreas consultadas en diciembre de 2026. Solicita al centro convocatoria, fechas, plazas, modalidad y presupuesto de la edición que te interese."
+          },
+          {
+            "q": "¿Los cursos sanitarios permiten ejercer cualquier profesión sanitaria?",
+            "a": "No lo presupongas. Hay profesiones reguladas y formaciones auxiliares con alcances distintos. Verifica el título, reconocimiento y requisitos de ejercicio antes de elegir."
+          },
+          {
+            "q": "¿VPI envía mis respuestas al centro?",
+            "a": "No. El explorador calcula el resultado en tu navegador. Solo tú decides abrir WhatsApp de VPI o visitar la web oficial de un centro. No se envían automáticamente tus selecciones a colaboradores."
+          }
+        ],
+        "closingTitle": "Convierte tus dudas en preguntas concretas",
+        "closing": "Si todavía estás buscando, VPI puede orientarte para consultar opciones de sus colaboradores. Si ya elegiste formación, prepara tu consulta de seguro con las fechas y el procedimiento que correspondan. Una conversación no implica matrícula ni contratación."
+      },
+      "en": {
+        "category": "Education and study in Spain",
+        "title": "What to Study in Spain as an International Student in 2027",
+        "subtitle": "Choose what you want to learn before choosing a provider. Compare education routes, explore collaborators and use a checklist before committing to enrolment.",
+        "metaTitle": "What to study in Spain as an international student in 2027 | VPI",
+        "metaDescription": "Compare training routes and questions for Spanish providers. Explore subject areas, consult KORS and Albali, and download a free enrolment checklist.",
+        "imageAlt": "Practical wiring work on an electrical panel in a technical environment",
+        "imageCredit": "ranjeet. / Pexels. Illustrative technical stock photograph; not a KORS or Albali facility or student.",
+        "quick": "Start with your learning goal and the type of qualification. Then check the provider, programme, teaching format, recognition and enrolment terms. If you need permission to study in Spain, verify the programme’s suitability and your own circumstances separately.",
+        "note": "2027 planning guide · programmes checked on 4 December 2026. Individual 2027 intakes are not confirmed by this review.",
+        "sections": [
+          {
+            "id": "vias",
+            "title": "Understand the education routes before choosing",
+            "paragraphs": [
+              "Similar course names can describe very different qualifications. The word “master” does not, by itself, establish an official university degree, while “professional” does not automatically mean official vocational education. Ask for the exact qualification, its awarding body and the register where a claim can be checked.",
+              "University study, Formación Profesional (FP, Spain’s vocational education system), private training, professional development and language learning serve different goals. Decide whether you need a specific qualification, a practical skill, an update in a trade or stronger language ability. Those goals do not always require the same route.",
+              "Immigration suitability is a separate question. Training activities do not all fall under the same permission categories, and being in Spain does not necessarily let you use the same application route as someone abroad. Check current official guidance and your circumstances before committing money.",
+              "At a university, distinguish an official grado or máster universitario from continuing education or a university-specific award (título propio). An official degree should be identifiable in the relevant official register; university delivery alone does not make another award official. Both can have professional value, but they are not interchangeable for further study, regulated professions or administrative procedures.",
+              "For Formación Profesional (FP, vocational education), identify the qualification and authorised centre rather than a subject heading alone. A private “assistant” course may teach useful skills without awarding the corresponding Técnico qualification. For languages, check entry level, target level, hours and certification: attending classes is different from earning an examination certificate."
+            ],
+            "sources": ["boe", "migration", "fp", "ruct"]
+          },
+          {
+            "id": "elegir",
+            "title": "Choose around the work you want to be able to do",
+            "paragraphs": [
+              "Write down two tasks you want to perform after the course, such as assessing an installation or managing restaurant service. Ask the provider which module and practical activity teaches each task. If you intend to enter a regulated profession, separately check the authorisation or recognition needed.",
+              "Then apply four filters: prior education, teaching language, time available and the full cost. Tuition that looks affordable may not be once you include equipment, examinations, travel or time without earnings. Keep your education budget separate from moving and accommodation costs.",
+              "Treat the explorer as a way to narrow down unanswered questions and providers to contact. It does not select the best course in Spain or decide whether you can enrol.",
+              "If starting beauty training from scratch, supervised practice and assessment matter more than a long treatment list. For someone with commercial experience, digital marketing and logistics lead towards different activities: campaigns and measurement versus orders, warehousing and distribution. Compare modules against the tasks you actually want to perform.",
+              "For electrical work and air conditioning, separate technical learning, placements and legal requirements to carry out or certify installations. In healthcare, distinguish support or management from a regulated profession. In hospitality, decide between restaurant service, cooking and managing a venue: programmes do not necessarily address all three equally.",
+              "Build a shortlist of two or three programmes. Eliminate those that do not fit your entry qualifications or delivery needs, then compare hours, assessment and budget. If an online course includes compulsory placements, their location and cost belong in the initial decision."
+            ],
+            "sources": []
+          },
+          {
+            "id": "centros",
+            "title": "Training providers you can explore",
+            "paragraphs": [
+              "KORS Academy and Albali Centros collaborate with VPI. The programme examples below describe the current published offer; they are not a ranking. You can visit either provider directly or ask VPI to help you identify a relevant contact. We do not pass your details on automatically.",
+              "KORS’s published specifications combine beauty training with business, logistics and hospitality options in Madrid. Albali offers technical trades and professional specialisation alongside hospitality and healthcare-related courses. These are different student profiles: compare entry requirements as well as subject interests.",
+              "Programme names remain in their original Spanish form so you can find the exact official specification. Open each example for the published details and the information still missing. Provider descriptions of awards are attributed; they do not establish immigration eligibility or professional licensing."
+            ],
+            "sources": ["kors", "albali"]
+          },
+          {
+            "id": "antes-de-pagar",
+            "title": "What to check before paying tuition",
+            "paragraphs": [
+              "Request a written offer you can compare: the provider’s legal name, the exact programme, qualification awarded, any applicable authorisation, delivery format, duration, dates and entry requirements. An advertising screenshot does not replace an enrolment contract.",
+              "Ask which documents the centre issues and when. Distinguish an expression of interest from admission, and a deposit from confirmed enrolment. If overseas qualifications need recognition, allow for that process before committing to an arrival date.",
+              "Get the complete price and the cancellation, deferral and refund rules. Ask what happens if the course dates change, you do not meet entry requirements or an administrative application is refused. Do not assume refusal automatically creates a refund right.",
+              "Read the price components: a reservation fee may be credited towards tuition or added to it. An advertised payment may be only the initial enrolment charge. KORS’s Estética Integral specification displays €1,500 alongside payment variants, so we do not present that as the full price. Request an itemised total separating compulsory and optional services.",
+              "To verify an award, save its exact title and awarding institution. Check official university degrees through RUCT and vocational qualifications and centres through official education channels. A Europass supplement or quality certification serves a different purpose: it does not itself establish academic recognition or the authorisation needed for an application.",
+              "For 2027 planning, request a dated intake specification covering start, finish, venue, places and terms. A catalogue reviewed on 4 December 2026 identifies current options, not confirmed availability for your dates. Even advertised rolling enrolment needs individual confirmation."
+            ],
+            "sources": ["ruct", "kors"]
+          },
+          {
+            "id": "presupuesto",
+            "title": "Build a budget you can adjust",
+            "paragraphs": [
+              "Separate money due once from living costs that repeat each month. Tuition, travel and initial materials go into the one-time column. Housing, food and transport belong in the monthly column. If a tuition quote already includes materials, enter only the additional amount rather than counting them twice.",
+              "Use the insurance payment option that matches your quote: an amount covering the whole stay, or a monthly cost. Instalments are a payment arrangement and do not necessarily change the insurance contract period. The calculator multiplies monthly costs by the duration you enter; a deposit entered under initial costs increases cash needed even if it might later be refundable.",
+              "All fields start empty. Enter your own quotes in euros, review what they include and leave room for changes. The estimate stays in your browser and is not evidence of the financial means required by an immigration procedure. Fractional months are a planning approximation; providers may bill full months."
+            ],
+            "sources": []
+          },
+          {
+            "id": "llegada",
+            "title": "Plan arrival without collapsing separate decisions",
+            "paragraphs": [
+              "Once you have a specific option, map admission, enrolment, paperwork, any application and arrival. Check deadlines with the responsible authority rather than treating a provider’s general timeline as personal legal advice.",
+              "Give accommodation, transport and living expenses their own budget. Check which payments are recoverable before booking. If a programme includes in-person placements, find out whether you will need to travel or move to another city.",
+              "For health insurance, establish the benefits and coverage period required by your procedure and what can be arranged for your circumstances. Enrolment does not establish insurance acceptance. If you have chosen a course, use the student insurance route and bring its documented dates."
+            ],
+            "sources": ["migration"]
+          }
+        ],
+        "tableTitle": "Compare education routes before comparing providers",
+        "tableHeaders": ["Route", "What to verify", "Do not assume"],
+        "tableRows": [
+          [
+            "University study",
+            "Institution, programme and qualification status",
+            "Every course marketed as a master has the same recognition"
+          ],
+          [
+            "Official FP",
+            "Authorised provider/programme, entry route and award",
+            "A private diploma is equivalent to an official FP qualification"
+          ],
+          [
+            "Private training / professional development",
+            "Awarding body, skills, placements and contract",
+            "Marketing establishes a professional licence or visa suitability"
+          ],
+          [
+            "Languages and other activities",
+            "Activity type, provider and applicable procedure",
+            "All learning activities allow the same immigration permission"
+          ]
+        ],
+        "checklistTitle": "Your checklist before enrolling",
+        "pdfTitle": "Your Checklist Before Enrolling in Spain",
+        "checklist": [
+          {
+            "title": "Provider and programme",
+            "text": "Record the provider’s legal name and the exact programme you would be contracting for."
+          },
+          {
+            "title": "Qualification and recognition",
+            "text": "Ask what qualification is issued, who awards it and how to verify any claimed recognition or authorisation."
+          },
+          {
+            "title": "Format and duration",
+            "text": "Record teaching and placement hours separately, venue, attendance rules and who arranges the placement."
+          },
+          {
+            "title": "Entry requirements",
+            "text": "Check prior education, language, recognition of overseas qualifications where applicable and admission documents."
+          },
+          {
+            "title": "Dates and paperwork",
+            "text": "Get the start, end, schedule and admission/enrolment documentation in writing. An old intake is not a confirmed new place."
+          },
+          {
+            "title": "Complete cost",
+            "text": "Separate the deposit, tuition, materials, examinations, placements and other charges. Keep the offer and contract."
+          },
+          {
+            "title": "Cancellation and changes",
+            "text": "Request refund and deferral terms covering personal or academic changes and an unfavourable administrative decision."
+          },
+          {
+            "title": "Administrative procedure",
+            "text": "Check which route may apply to that programme and your circumstances. Payment and provider advertising do not guarantee permission."
+          },
+          {
+            "title": "Insurance and arrival",
+            "text": "Review insurance dates and terms, and total one-time plus monthly costs × months. Avoid counting included materials or insurance twice."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I choose a cheap course first and deal with immigration later?",
+            "a": "Check both decisions before paying. Price does not establish recognition, suitability for a procedure or refund terms. Request programme documentation and check the applicable route."
+          },
+          {
+            "q": "Does today’s catalogue confirm courses for 2027?",
+            "a": "No. This guide describes areas reviewed in December 2026. Ask the provider about the intake, dates, places, teaching format and price for the edition you want."
+          },
+          {
+            "q": "Does healthcare training qualify me for any healthcare profession?",
+            "a": "Do not assume so. Regulated professions and support courses have different scopes. Verify the qualification, recognition and professional requirements before choosing."
+          },
+          {
+            "q": "Does VPI send my answers to a training provider?",
+            "a": "No. The explorer calculates its result in your browser. You choose whether to open VPI’s WhatsApp or visit a provider’s website. Your selections are not automatically sent to collaborators."
+          }
+        ],
+        "closingTitle": "Turn uncertainty into specific questions",
+        "closing": "If you are still searching, VPI can help you prepare enquiries about its collaborators’ options. If you have chosen a course, prepare your insurance conversation around the relevant dates and procedure. Asking a question does not commit you to enrolment or insurance."
+      }
+    }
+  }
+}

@@ -1,3 +1,5 @@
+import { getPilotCatalogEntries } from '@/lib/editorial-pilot/catalog';
+import { toLegacyBlogPost } from '@/lib/blog-catalog';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Header } from '@/components/header';
@@ -33,11 +35,14 @@ export const metadata: Metadata = {
 export const dynamic = 'force-static';
 
 export default async function BlogPage() {
+  const pilotPosts = getPilotCatalogEntries()
+    .map(entry => toLegacyBlogPost(entry, 'es'))
+    .filter((post): post is NonNullable<typeof post> => Boolean(post));
   // Obtener imágenes de Pexels para todos los posts
   const postsWithImages = await Promise.all(
-    blogPosts.map(async (post) => ({
+    [...pilotPosts,...blogPosts].map(async (post) => ({
       ...post,
-      pexelsImage: await getPexelsImage(post.slug),
+      pexelsImage: pilotPosts.some(candidate=>candidate.slug===post.slug) ? post.image : await getPexelsImage(post.slug),
     }))
   );
 
@@ -75,8 +80,8 @@ export default async function BlogPage() {
                 "datePublished": post.date,
                 "image": post.pexelsImage.startsWith('http') ? post.pexelsImage : `https://valentinproteccionintegral.com${post.pexelsImage}`,
                 "author": {
-                  "@type": "Person",
-                  "name": "Rosa Valentín"
+                  "@type": pilotPosts.some(candidate=>candidate.slug===post.slug) ? "Organization" : "Person",
+                  "name": pilotPosts.some(candidate=>candidate.slug===post.slug) ? "Valentín Protección Integral" : "Rosa Valentín"
                 }
               }))
           })

@@ -1,5 +1,6 @@
 'use client';
 
+import { pilotLanguageTarget } from '@/lib/editorial-pilot/registry';
 import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
 import { withBlueprintReferral } from '@/lib/blueprint-referral';
 import { useLocale, useTranslations } from 'next-intl';
@@ -69,6 +70,9 @@ export function LanguageSwitcher({ tone = 'dark', appearance = 'pill' }: { tone?
   const visaPairs = [['/visados/seguro-medico', '/en/visa-health-insurance'], ['/visados/seguro-medico/estudios', '/en/visa-health-insurance/student-visa'], ['/visados/seguro-medico/residencia-no-lucrativa', '/en/visa-health-insurance/non-lucrative-residence'], ['/visados/seguro-medico/teletrabajo-internacional', '/en/visa-health-insurance/digital-nomad'], ['/visados/seguro-medico/requisitos-consulares', '/en/visa-health-insurance/consulate-requirements']];
   const visaPair = partner ? visaPairs.find((pair) => pair.includes(pathname) || pair.includes(`/en${effectivePathname}`)) : undefined;
   const supported = (visaPath && Boolean(visaPair)) || supportedPathnames.has(effectivePathname) || blogEquivalent;
+
+  const pilotTarget = pilotLanguageTarget(pathname, locale);
+  if (pilotTarget) return <a href={withBlueprintReferral(pilotTarget, partner)} hrefLang={locale === 'es' ? 'en' : 'es'} className={controlClassName} aria-label={locale === 'es' ? 'Leer en inglés' : 'Read in Spanish'}>ES / EN</a>;
 
   if (!supported || localeUnavailable) {
     return <span className={`inline-flex min-w-[62px] shrink-0 justify-center whitespace-nowrap text-xs font-semibold ${tone === 'light' ? 'text-white/45' : 'text-[#0b2e6b]/45'}`} title="English version not available for this page" aria-disabled="true">ES / EN</span>;

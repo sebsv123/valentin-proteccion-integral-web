@@ -1,0 +1,86 @@
+{
+  "insurance": {
+    "es": {
+      "title": "Cómo preparar tu seguro médico antes de mudarte a España: guía práctica",
+      "excerpt": "Entiende las coberturas, ordena las fechas y revisa los documentos antes de contratar. Para estudiantes, futuros residentes, jubilados y familias.",
+      "image": "/editorial-pilot/assets/insurance-hero.webp",
+      "imageAlt": "Cajas de mudanza preparadas en una habitación luminosa, como escena ilustrativa de un traslado",
+      "metaTitle": "Seguro médico antes de mudarte a España | VPI",
+      "metaDescription": "Compara seguro de viaje y salud, entiende las condiciones y organiza fechas y certificados antes del traslado. Orientador y checklist gratuita.",
+      "sections": [
+        {
+          "heading": "Antes de viajar: resuelve tres decisiones",
+          "content": [
+            "Identifica tu procedimiento, ordena las fechas y después compara las condiciones reales. Confirma la aceptación y revisa el certificado antes de contar con la cobertura. Elegir solo por la prima no resuelve esas decisiones."
+          ]
+        }
+      ],
+      "tips": [
+        "Identifica tu procedimiento, ordena las fechas y después compara las condiciones reales. Confirma la aceptación y revisa el certificado antes de contar con la cobertura. Elegir solo por la prima no resuelve esas decisiones."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "How to Arrange Health Insurance Before Moving to Spain: A Practical Guide",
+      "excerpt": "Understand cover, dates and documents before committing to a policy. A working guide for students, residents, retirees and families.",
+      "image": "/editorial-pilot/assets/insurance-hero.webp",
+      "imageAlt": "Moving boxes in a bright room, illustrating the practical preparation for a move",
+      "metaTitle": "Health insurance before moving to Spain | VPI",
+      "metaDescription": "Compare travel and long-stay health insurance, understand policy terms and plan dates and certificates. Includes a planning tool and free checklist.",
+      "sections": [
+        {
+          "heading": "Before travelling: settle three decisions",
+          "content": [
+            "Identify your procedure, map your dates, then compare actual policy terms. Confirm acceptance and check the certificate before relying on cover. The lowest premium alone will not answer those questions."
+          ]
+        }
+      ],
+      "tips": [
+        "Identify your procedure, map your dates, then compare actual policy terms. Confirm acceptance and check the certificate before relying on cover. The lowest premium alone will not answer those questions."
+      ],
+      "faqs": []
+    }
+  },
+  "study": {
+    "es": {
+      "title": "Qué estudiar en España siendo extranjero: guía para elegir tu formación en 2027",
+      "excerpt": "Antes de escoger un centro, decide qué quieres aprender y qué documentación necesitas comprobar. Vías educativas, colaboradores y una checklist para comparar sin prisas.",
+      "image": "/editorial-pilot/assets/study-hero.webp",
+      "imageAlt": "Trabajo práctico sobre cableado y un cuadro eléctrico en un entorno técnico",
+      "metaTitle": "Qué estudiar en España siendo extranjero en 2027 | VPI",
+      "metaDescription": "Compara vías formativas y preguntas para elegir centro en España. Explora áreas, consulta KORS y Albali y descarga una checklist antes de matricularte.",
+      "sections": [
+        {
+          "heading": "Qué opciones tienes para estudiar en España",
+          "content": [
+            "Elige primero el objetivo y la naturaleza de la formación; después contrasta centro, programa, modalidad, reconocimiento y condiciones de matrícula. Si necesitas una autorización para estudiar en España, comprueba por separado la compatibilidad del programa y tu situación."
+          ]
+        }
+      ],
+      "tips": [
+        "Elige primero el objetivo y la naturaleza de la formación; después contrasta centro, programa, modalidad, reconocimiento y condiciones de matrícula. Si necesitas una autorización para estudiar en España, comprueba por separado la compatibilidad del programa y tu situación."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "What to Study in Spain as an International Student in 2027",
+      "excerpt": "Choose what you want to learn before choosing a provider. Compare education routes, explore collaborators and use a checklist before committing to enrolment.",
+      "image": "/editorial-pilot/assets/study-hero.webp",
+      "imageAlt": "Practical wiring work on an electrical panel in a technical environment",
+      "metaTitle": "What to study in Spain as an international student in 2027 | VPI",
+      "metaDescription": "Compare training routes and questions for Spanish providers. Explore subject areas, consult KORS and Albali, and download a free enrolment checklist.",
+      "sections": [
+        {
+          "heading": "Understand the education routes before choosing",
+          "content": [
+            "Start with your learning goal and the type of qualification. Then check the provider, programme, teaching format, recognition and enrolment terms. If you need permission to study in Spain, verify the programme’s suitability and your own circumstances separately."
+          ]
+        }
+      ],
+      "tips": [
+        "Start with your learning goal and the type of qualification. Then check the provider, programme, teaching format, recognition and enrolment terms. If you need permission to study in Spain, verify the programme’s suitability and your own circumstances separately."
+      ],
+      "faqs": []
+    }
+  }
+}

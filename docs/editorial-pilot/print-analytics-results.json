@@ -1,0 +1,33 @@
+{
+  "resultPrintPages": 1,
+  "printedSelections": true,
+  "articleOmittedFromResultPrint": true,
+  "events": [
+    {
+      "event": "editorial_contact_training",
+      "article_id": "study",
+      "language": "en"
+    },
+    {
+      "event": "editorial_partner_albali",
+      "article_id": "study",
+      "language": "en"
+    },
+    {
+      "event": "editorial_partner_kors",
+      "article_id": "study",
+      "language": "en"
+    },
+    {
+      "event": "editorial_checklist_download",
+      "article_id": "study",
+      "language": "en"
+    },
+    {
+      "event": "editorial_contact_insurance",
+      "article_id": "study",
+      "language": "en"
+    }
+  ],
+  "headerLanguageLinkRetainsBlueprint": true
+}

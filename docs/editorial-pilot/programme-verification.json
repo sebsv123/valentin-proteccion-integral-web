@@ -1,0 +1,532 @@
+[
+  {
+    "id": "kors-logistica",
+    "url": "https://korsacademy.com/carrito/cursos-visado-estancia-estudios/logistica-comercial/",
+    "status": 200,
+    "finalUrl": "https://korsacademy.com/carrito/cursos-visado-estancia-estudios/logistica-comercial/",
+    "checked": "2026-12-04",
+    "fields": {
+      "id": "kors-logistica",
+      "partner": "kors",
+      "area": "business",
+      "name": "Logística Comercial",
+      "url": "https://korsacademy.com/carrito/cursos-visado-estancia-estudios/logistica-comercial/",
+      "verified": "2026-12-04",
+      "confirmed2027": false,
+      "skills": {
+        "es": "Recepción y expedición, preparación de pedidos, embalaje y atención al cliente.",
+        "en": "Goods receipt and dispatch, order preparation, packaging and customer service."
+      },
+      "duration": {
+        "es": "1 año.",
+        "en": "1 year."
+      },
+      "practice": {
+        "es": "No publica un número de horas prácticas.",
+        "en": "No number of practical hours is published."
+      },
+      "mode": {
+        "es": "Presencial.",
+        "en": "In person."
+      },
+      "location": {
+        "es": "Madrid, barrio de Salamanca; confirmar sede concreta.",
+        "en": "Salamanca district, Madrid; confirm the venue."
+      },
+      "entry": {
+        "es": "La ficha remite a consulta de requisitos.",
+        "en": "The specification asks applicants to enquire about entry requirements."
+      },
+      "award": {
+        "es": "El centro lo describe como título propio universitario; confirmar entidad expedidora y denominación. No equivale por sí solo a un título universitario oficial.",
+        "en": "Described by the provider as a university-specific award (título propio); confirm awarding institution and title. This alone does not establish an official university degree."
+      },
+      "price": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "question": {
+        "es": "Pide horas lectivas y prácticas, universidad expedidora, calendario y coste completo.",
+        "en": "Request teaching and practical hours, awarding university, timetable and full cost."
+      }
+    },
+    "limit": "Provider specification, not independent recognition or a confirmed 2027 intake."
+  },
+  {
+    "id": "kors-marketing",
+    "url": "https://korsacademy.com/carrito/empresa-y-marketing/marketing-y-ventas/",
+    "status": 200,
+    "finalUrl": "https://korsacademy.com/carrito/empresa-y-marketing/marketing-y-ventas/",
+    "checked": "2026-12-04",
+    "fields": {
+      "id": "kors-marketing",
+      "partner": "kors",
+      "area": "business",
+      "name": "Curso de Marketing y Ventas",
+      "url": "https://korsacademy.com/carrito/empresa-y-marketing/marketing-y-ventas/",
+      "verified": "2026-12-04",
+      "confirmed2027": false,
+      "skills": {
+        "es": "Gestión de ventas y cobros, análisis de mercado, CRM y relaciones con clientes.",
+        "en": "Sales and payment management, market analysis, CRM and customer relationships."
+      },
+      "duration": {
+        "es": "1 año.",
+        "en": "1 year."
+      },
+      "practice": {
+        "es": "No publica un número de horas prácticas.",
+        "en": "No number of practical hours is published."
+      },
+      "mode": {
+        "es": "Presencial.",
+        "en": "In person."
+      },
+      "location": {
+        "es": "Madrid, barrio de Salamanca; confirmar sede concreta.",
+        "en": "Salamanca district, Madrid; confirm the venue."
+      },
+      "entry": {
+        "es": "La ficha remite a consulta de requisitos.",
+        "en": "The specification asks applicants to enquire about entry requirements."
+      },
+      "award": {
+        "es": "El centro lo describe como título propio universitario; confirmar entidad expedidora y denominación. No equivale por sí solo a un título universitario oficial.",
+        "en": "Described by the provider as a university-specific award (título propio); confirm awarding institution and title. This alone does not establish an official university degree."
+      },
+      "price": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "question": {
+        "es": "Pide horas lectivas y prácticas, universidad expedidora, calendario y coste completo.",
+        "en": "Request teaching and practical hours, awarding university, timetable and full cost."
+      }
+    },
+    "limit": "Provider specification, not independent recognition or a confirmed 2027 intake."
+  },
+  {
+    "id": "kors-digital",
+    "url": "https://korsacademy.com/carrito/empresa-y-marketing/curso-de-marketing-digital/",
+    "status": 200,
+    "finalUrl": "https://korsacademy.com/carrito/empresa-y-marketing/curso-de-marketing-digital/",
+    "checked": "2026-12-04",
+    "fields": {
+      "id": "kors-digital",
+      "partner": "kors",
+      "area": "business",
+      "name": "Curso de Marketing Digital",
+      "url": "https://korsacademy.com/carrito/empresa-y-marketing/curso-de-marketing-digital/",
+      "verified": "2026-12-04",
+      "confirmed2027": false,
+      "skills": {
+        "es": "Estrategia digital, contenidos, SEO, publicidad y analítica.",
+        "en": "Digital strategy, content, SEO, advertising and analytics."
+      },
+      "duration": {
+        "es": "1 año.",
+        "en": "1 year."
+      },
+      "practice": {
+        "es": "No publica un número de horas prácticas.",
+        "en": "No number of practical hours is published."
+      },
+      "mode": {
+        "es": "Presencial.",
+        "en": "In person."
+      },
+      "location": {
+        "es": "Madrid, barrio de Salamanca; confirmar sede concreta.",
+        "en": "Salamanca district, Madrid; confirm the venue."
+      },
+      "entry": {
+        "es": "La ficha remite a consulta de requisitos.",
+        "en": "The specification asks applicants to enquire about entry requirements."
+      },
+      "award": {
+        "es": "El centro lo describe como título propio universitario; confirmar entidad expedidora y denominación. No equivale por sí solo a un título universitario oficial.",
+        "en": "Described by the provider as a university-specific award (título propio); confirm awarding institution and title. This alone does not establish an official university degree."
+      },
+      "price": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "question": {
+        "es": "Pide horas lectivas y prácticas, universidad expedidora, calendario y coste completo.",
+        "en": "Request teaching and practical hours, awarding university, timetable and full cost."
+      }
+    },
+    "limit": "Provider specification, not independent recognition or a confirmed 2027 intake."
+  },
+  {
+    "id": "kors-bar",
+    "url": "https://korsacademy.com/carrito/hosteleria-y-turismo/curso-en-operaciones-de-restaurante-y-bar/",
+    "status": 200,
+    "finalUrl": "https://korsacademy.com/carrito/hosteleria-y-turismo/curso-en-operaciones-de-restaurante-y-bar/",
+    "checked": "2026-12-04",
+    "fields": {
+      "id": "kors-bar",
+      "partner": "kors",
+      "area": "hospitality",
+      "name": "Curso en Operaciones de Restaurante y Bar",
+      "url": "https://korsacademy.com/carrito/hosteleria-y-turismo/curso-en-operaciones-de-restaurante-y-bar/",
+      "verified": "2026-12-04",
+      "confirmed2027": false,
+      "skills": {
+        "es": "Servicio de sala, atención al cliente, supervisión y control de costes.",
+        "en": "Restaurant service, customer care, supervision and cost control."
+      },
+      "duration": {
+        "es": "1 año.",
+        "en": "1 year."
+      },
+      "practice": {
+        "es": "No publica un número de horas prácticas.",
+        "en": "No number of practical hours is published."
+      },
+      "mode": {
+        "es": "Presencial.",
+        "en": "In person."
+      },
+      "location": {
+        "es": "Madrid, barrio de Salamanca; confirmar sede concreta.",
+        "en": "Salamanca district, Madrid; confirm the venue."
+      },
+      "entry": {
+        "es": "La ficha remite a consulta de requisitos.",
+        "en": "The specification asks applicants to enquire about entry requirements."
+      },
+      "award": {
+        "es": "El centro lo describe como título propio universitario; confirmar entidad expedidora y denominación. No equivale por sí solo a un título universitario oficial.",
+        "en": "Described by the provider as a university-specific award (título propio); confirm awarding institution and title. This alone does not establish an official university degree."
+      },
+      "price": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "question": {
+        "es": "Pide horas lectivas y prácticas, universidad expedidora, calendario y coste completo.",
+        "en": "Request teaching and practical hours, awarding university, timetable and full cost."
+      }
+    },
+    "limit": "Provider specification, not independent recognition or a confirmed 2027 intake."
+  },
+  {
+    "id": "kors-estetica",
+    "url": "https://korsacademy.com/carrito/masteres-y-cursos-oficiales/curso-europeo-en-estetica-integral/",
+    "status": 200,
+    "finalUrl": "https://korsacademy.com/carrito/masteres-y-cursos-oficiales/curso-europeo-en-estetica-integral/",
+    "checked": "2026-12-04",
+    "fields": {
+      "id": "kors-estetica",
+      "partner": "kors",
+      "area": "beauty",
+      "name": "Curso Europeo en Estética Integral",
+      "url": "https://korsacademy.com/carrito/masteres-y-cursos-oficiales/curso-europeo-en-estetica-integral/",
+      "verified": "2026-12-04",
+      "confirmed2027": false,
+      "skills": {
+        "es": "Higiene facial, maquillaje, depilación, manicura y pedicura.",
+        "en": "Facial care, make-up, hair removal, manicure and pedicure."
+      },
+      "duration": {
+        "es": "1 año.",
+        "en": "1 year."
+      },
+      "practice": {
+        "es": "En el centro y en empresa; la ficha no cuantifica las horas.",
+        "en": "At the centre and on placement; hours are not quantified."
+      },
+      "mode": {
+        "es": "Semipresencial.",
+        "en": "Blended learning."
+      },
+      "location": {
+        "es": "Madrid, barrio de Salamanca; confirmar sede concreta.",
+        "en": "Salamanca district, Madrid; confirm the venue."
+      },
+      "entry": {
+        "es": "La ficha indica que no exige conocimientos previos de estética.",
+        "en": "The specification says previous beauty training is not required."
+      },
+      "award": {
+        "es": "El centro anuncia Estética Internacional Nivel 2 (NVQ), expedida por ITEC. La equivalencia española y cualquier acreditación posterior requieren comprobación propia.",
+        "en": "The provider advertises International Beauty Level 2 (NVQ), issued by ITEC. Spanish equivalence and any later accreditation require separate verification."
+      },
+      "price": {
+        "es": "Se muestra 1.500 € con variantes de matrícula/pagos pendientes; no queda acreditado como coste total. Solicita desglose.",
+        "en": "€1,500 is displayed with enrolment/outstanding-payment variants; this is not established as the full price. Request an itemised total."
+      },
+      "question": {
+        "es": "Confirma horas de práctica, organismo expedidor, evaluación y alcance del diploma; el PAC no es automático.",
+        "en": "Confirm practical hours, awarding body, assessment and scope; Spanish competence accreditation is not automatic."
+      }
+    },
+    "limit": "Provider specification, not independent recognition or a confirmed 2027 intake."
+  },
+  {
+    "id": "albali-electricidad",
+    "url": "https://albalicentros.com/master-profesional/electricidad/",
+    "status": 200,
+    "finalUrl": "https://albalicentros.com/master-profesional/electricidad/",
+    "checked": "2026-12-04",
+    "fields": {
+      "id": "albali-electricidad",
+      "partner": "albali",
+      "area": "technical",
+      "name": "Máster Profesional en Instalaciones Eléctricas de Baja Tensión e Instalaciones Solares Fotovoltaicas",
+      "url": "https://albalicentros.com/master-profesional/electricidad/",
+      "verified": "2026-12-04",
+      "confirmed2027": false,
+      "skills": {
+        "es": "Distribución y cálculo en baja tensión, puesta a tierra, sistemas fotovoltaicos y seguridad.",
+        "en": "Low-voltage distribution and calculations, grounding, photovoltaic systems and safety."
+      },
+      "duration": {
+        "es": "600 h de formación + 300 h de prácticas; no se deduce una duración en meses.",
+        "en": "600 training hours + 300 placement hours; this does not establish a duration in months."
+      },
+      "practice": {
+        "es": "300 horas, según la ficha.",
+        "en": "300 hours, according to the specification."
+      },
+      "mode": {
+        "es": "La ficha ofrece presencial u online con prácticas obligatorias; confirmar formato de la convocatoria.",
+        "en": "The specification lists in-person or online study with compulsory placements; confirm the intake format."
+      },
+      "location": {
+        "es": "La ficha indica «Toda España»; la sede y plaza de prácticas deben confirmarse por escrito.",
+        "en": "Listed as “throughout Spain”; confirm teaching venue and placement in writing."
+      },
+      "entry": {
+        "es": "Graduados universitarios, formación equivalente o experiencia acreditada de al menos tres años en puestos equivalentes, según el centro; confirmar admisión individual.",
+        "en": "University graduates, equivalent training or at least three years of documented experience in equivalent roles, according to the provider; confirm individual admission."
+      },
+      "award": {
+        "es": "Máster profesional del centro. La referencia comercial a CUALIFICAM no lo convierte en un máster universitario oficial ni acredita habilitación profesional.",
+        "en": "Provider professional master’s programme. A marketing reference to CUALIFICAM does not establish an official university master’s degree or professional licence."
+      },
+      "price": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "question": {
+        "es": "Confirma acceso con tus estudios, calendario, sede, prácticas y entidad que emite el diploma.",
+        "en": "Confirm admission with your qualifications, timetable, venue, placement and awarding institution."
+      }
+    },
+    "limit": "Provider specification, not independent recognition or a confirmed 2027 intake."
+  },
+  {
+    "id": "albali-hosteleria",
+    "url": "https://albalicentros.com/master-profesional/hosteleria/",
+    "status": 200,
+    "finalUrl": "https://albalicentros.com/master-profesional/hosteleria/",
+    "checked": "2026-12-04",
+    "fields": {
+      "id": "albali-hosteleria",
+      "partner": "albali",
+      "area": "hospitality",
+      "name": "Máster Profesional en Hostelería, Artes Culinarias y Gestión de Establecimientos Gastronómicos",
+      "url": "https://albalicentros.com/master-profesional/hosteleria/",
+      "verified": "2026-12-04",
+      "confirmed2027": false,
+      "skills": {
+        "es": "Cocina, servicio de sala, gestión, coctelería, barismo y sumillería.",
+        "en": "Cooking, restaurant service, management, cocktails, barista skills and wine service."
+      },
+      "duration": {
+        "es": "600 h de formación + 300 h de prácticas; no se deduce una duración en meses.",
+        "en": "600 training hours + 300 placement hours; this does not establish a duration in months."
+      },
+      "practice": {
+        "es": "300 horas, según la ficha.",
+        "en": "300 hours, according to the specification."
+      },
+      "mode": {
+        "es": "La ficha ofrece presencial u online con prácticas obligatorias; confirmar formato de la convocatoria.",
+        "en": "The specification lists in-person or online study with compulsory placements; confirm the intake format."
+      },
+      "location": {
+        "es": "La ficha indica «Toda España»; la sede y plaza de prácticas deben confirmarse por escrito.",
+        "en": "Listed as “throughout Spain”; confirm teaching venue and placement in writing."
+      },
+      "entry": {
+        "es": "Graduados universitarios, formación equivalente o experiencia acreditada de al menos tres años en puestos equivalentes, según el centro; confirmar admisión individual.",
+        "en": "University graduates, equivalent training or at least three years of documented experience in equivalent roles, according to the provider; confirm individual admission."
+      },
+      "award": {
+        "es": "Máster profesional del centro. La referencia comercial a CUALIFICAM no lo convierte en un máster universitario oficial ni acredita habilitación profesional.",
+        "en": "Provider professional master’s programme. A marketing reference to CUALIFICAM does not establish an official university master’s degree or professional licence."
+      },
+      "price": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "question": {
+        "es": "Confirma acceso con tus estudios, calendario, sede, prácticas y entidad que emite el diploma.",
+        "en": "Confirm admission with your qualifications, timetable, venue, placement and awarding institution."
+      }
+    },
+    "limit": "Provider specification, not independent recognition or a confirmed 2027 intake."
+  },
+  {
+    "id": "albali-salud",
+    "url": "https://albalicentros.com/master-profesional/en-cuidados-de-la-salud/",
+    "status": 200,
+    "finalUrl": "https://albalicentros.com/master-profesional/en-cuidados-de-la-salud/",
+    "checked": "2026-12-04",
+    "fields": {
+      "id": "albali-salud",
+      "partner": "albali",
+      "area": "health",
+      "name": "Máster Profesional en Cuidados de la Salud",
+      "url": "https://albalicentros.com/master-profesional/en-cuidados-de-la-salud/",
+      "verified": "2026-12-04",
+      "confirmed2027": false,
+      "skills": {
+        "es": "Primeros auxilios, salud mental, prevención y gestión sanitaria. No sustituye una profesión sanitaria regulada.",
+        "en": "First aid, mental health, prevention and healthcare management. It does not replace a regulated healthcare qualification."
+      },
+      "duration": {
+        "es": "600 h de formación + 300 h de prácticas; no se deduce una duración en meses.",
+        "en": "600 training hours + 300 placement hours; this does not establish a duration in months."
+      },
+      "practice": {
+        "es": "300 horas, según la ficha.",
+        "en": "300 hours, according to the specification."
+      },
+      "mode": {
+        "es": "La ficha ofrece presencial u online con prácticas obligatorias; confirmar formato de la convocatoria.",
+        "en": "The specification lists in-person or online study with compulsory placements; confirm the intake format."
+      },
+      "location": {
+        "es": "La ficha indica «Toda España»; la sede y plaza de prácticas deben confirmarse por escrito.",
+        "en": "Listed as “throughout Spain”; confirm teaching venue and placement in writing."
+      },
+      "entry": {
+        "es": "Graduados universitarios, formación equivalente o experiencia acreditada de al menos tres años en puestos equivalentes, según el centro; confirmar admisión individual.",
+        "en": "University graduates, equivalent training or at least three years of documented experience in equivalent roles, according to the provider; confirm individual admission."
+      },
+      "award": {
+        "es": "Máster profesional del centro. La referencia comercial a CUALIFICAM no lo convierte en un máster universitario oficial ni acredita habilitación profesional.",
+        "en": "Provider professional master’s programme. A marketing reference to CUALIFICAM does not establish an official university master’s degree or professional licence."
+      },
+      "price": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "question": {
+        "es": "Confirma acceso con tus estudios, calendario, sede, prácticas y entidad que emite el diploma.",
+        "en": "Confirm admission with your qualifications, timetable, venue, placement and awarding institution."
+      }
+    },
+    "limit": "Provider specification, not independent recognition or a confirmed 2027 intake."
+  },
+  {
+    "id": "albali-clima",
+    "url": "https://albalicentros.com/cursos/curso-de-aire-acondicionado-y-climatizacion/",
+    "status": 200,
+    "finalUrl": "https://albalicentros.com/cursos/curso-de-aire-acondicionado-y-climatizacion/",
+    "checked": "2026-12-04",
+    "fields": {
+      "id": "albali-clima",
+      "partner": "albali",
+      "area": "technical",
+      "name": "Curso de Aire Acondicionado y Climatización",
+      "url": "https://albalicentros.com/cursos/curso-de-aire-acondicionado-y-climatizacion/",
+      "verified": "2026-12-04",
+      "confirmed2027": false,
+      "skills": {
+        "es": "Formación orientada a instalaciones de climatización. El alcance del carné anunciado requiere verificación específica.",
+        "en": "Training focused on air-conditioning installations. Verify separately the scope of any advertised licence."
+      },
+      "duration": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "practice": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "mode": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "location": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "entry": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "award": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "price": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "question": {
+        "es": "Solicita programa, horas, modalidad, sede, requisitos y qué examen o autorización permite obtener.",
+        "en": "Request the syllabus, hours, format, venue, requirements and the examination or authorisation available."
+      }
+    },
+    "limit": "Provider specification, not independent recognition or a confirmed 2027 intake."
+  },
+  {
+    "id": "albali-farmacia",
+    "url": "https://albalicentros.com/cursos/curso-de-auxiliar-de-farmacia-y-parafarmacia/",
+    "status": 200,
+    "finalUrl": "https://albalicentros.com/cursos/curso-de-auxiliar-de-farmacia-y-parafarmacia/",
+    "checked": "2026-12-04",
+    "fields": {
+      "id": "albali-farmacia",
+      "partner": "albali",
+      "area": "health",
+      "name": "Curso de Auxiliar de Farmacia y Parafarmacia",
+      "url": "https://albalicentros.com/cursos/curso-de-auxiliar-de-farmacia-y-parafarmacia/",
+      "verified": "2026-12-04",
+      "confirmed2027": false,
+      "skills": {
+        "es": "Farmacología, organización de productos, dermofarmacia y normativa. Funciones de apoyo, no habilitación farmacéutica.",
+        "en": "Pharmacology, product organisation, skin-care products and regulation. Support skills, not a pharmacist’s licence."
+      },
+      "duration": {
+        "es": "Flexible según modalidad y ritmo; no se publica una duración cerrada.",
+        "en": "Flexible by format and study pace; no fixed duration is published."
+      },
+      "practice": {
+        "es": "Se anuncia posibilidad de prácticas, sin horas ni plaza individual confirmadas.",
+        "en": "Placement opportunities are advertised; hours and an individual place are not confirmed."
+      },
+      "mode": {
+        "es": "Clases en directo y sesiones grabadas según la ficha.",
+        "en": "Live classes and recorded sessions according to the specification."
+      },
+      "location": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "entry": {
+        "es": "No exige experiencia previa; remite a consulta de condiciones específicas de acceso.",
+        "en": "Previous experience is not required; specific entry conditions require enquiry."
+      },
+      "award": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "price": {
+        "es": "No publicado en la ficha consultada.",
+        "en": "Not published in the specification reviewed."
+      },
+      "question": {
+        "es": "Confirma diploma, horas y prácticas. Distingue este curso del título de Técnico en Farmacia y Parafarmacia.",
+        "en": "Confirm the diploma, hours and placements. Distinguish this course from the Técnico en Farmacia y Parafarmacia qualification."
+      }
+    },
+    "limit": "Provider specification, not independent recognition or a confirmed 2027 intake."
+  }
+]

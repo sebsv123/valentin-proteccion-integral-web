@@ -60,8 +60,17 @@ jobs:
       - name: Email contact destination and privacy contracts
         run: npm run test:email-contact
 
+      - name: Editorial pilot logic (120 combinations, budget and programmes)
+        run: npm run test:editorial-pilot
+
       - name: Build
         run: npm run build
+
+      - name: Editorial pilot preview safety and resources
+        run: npm run test:editorial-pilot:rendered
+
+      - name: Isolated editorial publication candidate and rebuilt rollback
+        run: npm run test:editorial-release
 
       - name: Corporate social metadata and brand regression
         run: npm run test:social:rendered

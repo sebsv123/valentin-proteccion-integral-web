@@ -1,5 +1,6 @@
 "use client";
 
+import { EditorialDiscoveryLinks } from '@/components/editorial-pilot/discovery-links';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Calendar, CheckCircle, Clock, FileText, ChevronRight } from 'lucide-react';
@@ -46,6 +47,7 @@ export function BlogArticle({ post, locale = 'es', relatedPosts }: { post: BlogP
         </div>
       </header>
 
+      <EditorialDiscoveryLinks slug={post.slug} locale={locale} />
       {/* Content */}
       <section aria-label={locale === 'en' ? 'Article content' : 'Contenido del artículo'} className="section-pad pt-0">
         <div className="container-shell">
