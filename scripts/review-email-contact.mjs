@@ -100,6 +100,44 @@ try {
       'contacto@valentinproteccionintegral.com',
     );
     assert.deepEqual(await page.evaluate(() => window.dataLayer), []);
+    if (process.env.VPI_QA_AXE) {
+      await page.addScriptTag({ path: process.env.VPI_QA_AXE });
+      const a11y = await page.evaluate(() =>
+        axe.run(
+          { include: [['[data-email-contact]']] },
+          {
+            runOnly: {
+              type: 'tag',
+              values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'],
+            },
+          },
+        ),
+      );
+      assert.deepEqual(a11y.violations, []);
+    }
+    await component.locator('a').focus();
+    await page.keyboard.press('Tab');
+    assert(
+      await component
+        .locator('button')
+        .evaluate((e) => e === document.activeElement),
+    );
+    await page.evaluate(() =>
+      Object.defineProperty(navigator, 'clipboard', {
+        configurable: true,
+        value: {
+          writeText: async () => {
+            throw Error('disabled');
+          },
+        },
+      }),
+    );
+    await component.locator('button').click();
+    assert(
+      (await component.locator('[role=status]').innerText()).includes(
+        path.startsWith('/en') ? 'manually' : 'manualmente',
+      ),
+    );
     report.copy++;
     await page.setViewportSize({ width: 1920, height: 1080 });
     await page.screenshot({
