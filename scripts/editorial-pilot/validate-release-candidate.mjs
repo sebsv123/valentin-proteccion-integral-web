@@ -18,6 +18,18 @@ import { createServer } from 'node:net';
 import { setTimeout as delay } from 'node:timers/promises';
 import assert from 'node:assert/strict';
 import sharp from 'sharp';
+import { pilotPath, pilotAsset } from '../../lib/editorial-pilot/registry.ts';
+const protectedBatchIds = ['senior', 'property', 'corporate'];
+const protectedBatchPaths = protectedBatchIds.flatMap((id) =>
+  ['es', 'en'].map((l) => pilotPath(id, l)),
+);
+const protectedBatchAssets = protectedBatchIds.flatMap((id) => [
+  pilotAsset(`${id}-hero.webp`),
+  ...['es', 'en'].flatMap((l) => [
+    pilotAsset(`${id}-${l}.pdf`),
+    pilotAsset(`${id}-${l}-social.jpg`),
+  ]),
+]);
 const root = process.cwd(),
   original = readFileSync('lib/editorial-pilot/release.json', 'utf8');
 assert(['review', 'published'].includes(JSON.parse(original).status));
@@ -251,6 +263,8 @@ try {
       report.assets++;
     }
   const sitemap = await (await fetch(server.base + '/sitemap.xml')).text();
+  for (const path of protectedBatchPaths)
+    assert(!sitemap.includes(path), 'Future guide in published sitemap');
   for (const path of routes)
     assert.equal(
       sitemap.split('https://valentinproteccionintegral.com' + path + '</loc>')
@@ -266,6 +280,8 @@ try {
       locale === 'en' ? p.startsWith('/en/') : !p.startsWith('/en/'),
     ))
       assert(listing.includes(path));
+    for (const path of protectedBatchPaths)
+      assert(!listing.includes(path), 'Future guide in published catalogue');
     assert(
       !listing.includes(
         '"@type":"Person","name":"Valentín Protección Integral"',
@@ -312,6 +328,8 @@ try {
     '/en/blog/future-editorial-draft',
     '/editorial-pilot/assets/future-es.pdf',
     '/editorial-pilot/assets/study-private.pdf',
+    ...protectedBatchPaths,
+    ...protectedBatchAssets,
   ]) {
     assert.equal((await fetch(server.base + path)).status, 404, path);
     report.negativeRoutes++;
@@ -351,7 +369,7 @@ try {
     original;
   assert(report.branchManifestUnchanged);
   writeFileSync(
-    join(root, 'docs/editorial-pilot/release-candidate-results.json'),
+    join(root, 'docs/editorial-batch-two/release-candidate-results.json'),
     JSON.stringify(report, null, 2) + '\n',
   );
   console.log(

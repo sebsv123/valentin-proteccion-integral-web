@@ -6,7 +6,14 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pilotPreviewEnabled } from '@/lib/editorial-pilot/preview';
 export const dynamic = 'force-dynamic';
-const allowed = new Set(releaseAssetNames);
+const draftAssets = ['senior', 'property', 'corporate'].flatMap((id) => [
+  `${id}-hero.webp`,
+  ...['es', 'en'].flatMap((locale) => [
+    `${id}-${locale}-social.jpg`,
+    `${id}-${locale}.pdf`,
+  ]),
+]);
+const allowed = new Set([...releaseAssetNames, ...draftAssets]);
 export async function GET(
   _request: Request,
   { params }: { params: Promise<{ name: string }> },

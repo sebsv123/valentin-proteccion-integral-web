@@ -10,7 +10,7 @@ const require = createRequire(`${process.env.VPI_QA_MODULES}/package.json`);
 const { chromium } = require('playwright');
 const base = process.env.VPI_QA_BASE || 'http://127.0.0.1:3173';
 assert(/^http:\/\/127\.0\.0\.1:\d+$/.test(base));
-const output = 'docs/editorial-pilot/screenshots';
+const output = process.env.VPI_QA_OUTPUT || 'docs/editorial-pilot/screenshots';
 await mkdir(output, { recursive: true });
 const report = {
   browser: '',
@@ -338,7 +338,7 @@ try {
 } finally {
   await browser.close();
   await writeFile(
-    'docs/editorial-pilot/browser-results.json',
+    process.env.VPI_QA_REPORT || 'docs/editorial-pilot/browser-results.json',
     JSON.stringify(report, null, 2) + '\n',
   );
 }

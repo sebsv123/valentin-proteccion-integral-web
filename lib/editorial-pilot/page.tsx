@@ -1,3 +1,6 @@
+import { batchQuestions } from './batch-questions';
+import { BusinessBudgetCalculator } from '@/components/editorial-pilot/business-budget-calculator';
+import { EmailContact } from '@/components/email-contact';
 import { isPilotPublished, publicationDate, editorialAuthor } from './release';
 import 'server-only';
 import type { Metadata } from 'next';
@@ -28,7 +31,7 @@ import { getPilotArticle, pilotSources } from './content';
 import {
   pilotPath,
   pilotAsset,
-  pilotReviewed,
+  pilotReviewedFor,
   type PilotId,
   type PilotLocale,
 } from './registry';
@@ -44,6 +47,7 @@ function guard(id: PilotId) {
 }
 export function pilotMetadata(id: PilotId, locale: PilotLocale): Metadata {
   guard(id);
+  const reviewed = pilotReviewedFor(id);
   const p = getPilotArticle(id, locale),
     url = domain + pilotPath(id, locale);
   return {
@@ -65,7 +69,7 @@ export function pilotMetadata(id: PilotId, locale: PilotLocale): Metadata {
       ...(isPilotPublished(id) ? { publishedTime: publicationDate()! } : {}),
       url,
       locale: locale === 'en' ? 'en_GB' : 'es_ES',
-      modifiedTime: publicationDate() ?? pilotReviewed,
+      modifiedTime: isPilotPublished(id) ? publicationDate()! : reviewed,
       images: [
         {
           url: domain + pilotAsset(`${id}-${locale}-social.jpg`),
@@ -89,6 +93,7 @@ export async function renderPilot(
   props: PilotRouteProps,
 ) {
   guard(id);
+  const reviewed = pilotReviewedFor(id);
   if (locale === 'en' && (await props.params).locale !== 'en') notFound();
   const partner = getBlueprintPartner((await props.searchParams).partner),
     p = getPilotArticle(id, locale),
@@ -99,7 +104,7 @@ export async function renderPilot(
   const date = new Intl.DateTimeFormat(en ? 'en-GB' : 'es-ES', {
     dateStyle: 'long',
     timeZone: 'Europe/Madrid',
-  }).format(new Date(pilotReviewed));
+  }).format(new Date(reviewed));
   const published = isPilotPublished(id) ? publicationDate() : null;
   const schema = {
     '@context': 'https://schema.org',
@@ -109,7 +114,7 @@ export async function renderPilot(
     inLanguage: locale,
     creativeWorkStatus: published ? 'Published' : 'Draft',
     ...(published ? { datePublished: published } : {}),
-    dateModified: publicationDate() ?? pilotReviewed,
+    dateModified: isPilotPublished(id) ? publicationDate()! : reviewed,
     mainEntityOfPage: domain + pilotPath(id, locale),
     image: domain + pilotAsset(`${id}-${locale}-social.jpg`),
     author: { '@type': 'Organization', ...editorialAuthor },
@@ -158,7 +163,7 @@ export async function renderPilot(
                   <span>{en ? 'VPI editorial team' : 'Redacción VPI'}</span>
                   <span>
                     {en ? 'Sources reviewed' : 'Fuentes revisadas'}{' '}
-                    <time dateTime={pilotReviewed}>{date}</time>
+                    <time dateTime={reviewed}>{date}</time>
                   </span>
                   {published ? (
                     <span>
@@ -214,8 +219,16 @@ export async function renderPilot(
                     </li>
                   ))}
                   <li>
-                    <a href="#orientador">
-                      {en ? 'Your planning tool' : 'Tu orientador'}
+                    <a
+                      href={id === 'corporate' ? '#presupuesto' : '#orientador'}
+                    >
+                      {id === 'corporate'
+                        ? en
+                          ? 'Your budget'
+                          : 'Tu presupuesto'
+                        : en
+                          ? 'Your planning tool'
+                          : 'Tu orientador'}
                     </a>
                   </li>
                   <li>
@@ -257,7 +270,9 @@ export async function renderPilot(
                     </p>
                   )}
                   {((id === 'study' && index === 0) ||
-                    (id === 'insurance' && section.id === 'viaje-o-salud')) &&
+                    (id === 'insurance' && section.id === 'viaje-o-salud') ||
+                    (['senior', 'property', 'corporate'].includes(id) &&
+                      section.id === 'comparar')) &&
                     p.tableRows &&
                     p.tableHeaders &&
                     p.tableTitle && (
@@ -344,8 +359,26 @@ export async function renderPilot(
                     </section>
                   )}
                   {((id === 'insurance' && section.id === 'perfiles') ||
-                    (id === 'study' && section.id === 'elegir')) && (
+                    (id === 'study' && section.id === 'elegir') ||
+                    ((id === 'senior' || id === 'property') &&
+                      section.id === 'comparar')) && (
                     <PracticalTool id={id} locale={locale} />
+                  )}
+                  {id === 'corporate' && section.id === 'presupuesto' && (
+                    <BusinessBudgetCalculator locale={locale} />
+                  )}
+                  {((id === 'senior' && section.id === 'continuidad') ||
+                    (id === 'property' && section.id === 'hipoteca') ||
+                    (id === 'corporate' && section.id === 'propuesta')) && (
+                    <CopyQuestions
+                      locale={locale}
+                      title={
+                        en
+                          ? 'Questions to copy before requesting a proposal'
+                          : 'Preguntas para copiar antes de pedir propuesta'
+                      }
+                      items={[...batchQuestions[id][locale]]}
+                    />
                   )}
                   {id === 'study' && section.id === 'presupuesto' && (
                     <BudgetCalculator locale={locale} />
@@ -391,16 +424,67 @@ export async function renderPilot(
               <section className={styles.closing}>
                 <h2>{p.closingTitle}</h2>
                 <p>{p.closing}</p>
+                {['senior', 'property', 'corporate'].includes(id) && (
+                  <>
+                    <EmailContact
+                      locale={locale}
+                      context={
+                        id === 'corporate'
+                          ? 'business'
+                          : id === 'property'
+                            ? 'home'
+                            : 'insurance'
+                      }
+                      partner={partner}
+                    />
+                    <PilotTrackedLink
+                      id={id}
+                      locale={locale}
+                      event="contact_insurance"
+                      href={buildWhatsAppHref(
+                        (en
+                          ? `Hello, I am reading VPI’s guide: ${p.title}. I would like personalised guidance.`
+                          : `Hola, estoy leyendo la guía de VPI: ${p.title}. Me gustaría recibir asesoramiento.`) +
+                          (partner ? ' Blueprint Spain.' : ''),
+                      )}
+                    >
+                      {en
+                        ? 'Discuss this with VPI on WhatsApp'
+                        : 'Consultar esta guía con VPI por WhatsApp'}{' '}
+                      →
+                    </PilotTrackedLink>
+                  </>
+                )}
                 <PilotTrackedLink
                   id={id}
                   locale={locale}
                   event="contact_insurance"
                   className={styles.primary}
-                  href={en ? '/en/foreigners' : '/extranjeros'}
+                  href={
+                    id === 'corporate'
+                      ? en
+                        ? '/en/business/health-insurance'
+                        : '/empresas/salud'
+                      : id === 'property'
+                        ? en
+                          ? '/en/contact'
+                          : '/contacto'
+                        : en
+                          ? '/en/foreigners'
+                          : '/extranjeros'
+                  }
                 >
-                  {en
-                    ? 'Prepare an insurance enquiry'
-                    : 'Preparar mi consulta de seguro'}{' '}
+                  {id === 'corporate'
+                    ? en
+                      ? 'Request a company proposal'
+                      : 'Solicitar propuesta empresarial'
+                    : id === 'property'
+                      ? en
+                        ? 'Ask about home insurance'
+                        : 'Consultar seguro de hogar'
+                      : en
+                        ? 'Prepare an insurance enquiry'
+                        : 'Preparar mi consulta de seguro'}{' '}
                   →
                 </PilotTrackedLink>
               </section>
@@ -408,9 +492,13 @@ export async function renderPilot(
                 <h2>{en ? 'Sources and review' : 'Fuentes y revisión'}</h2>
                 <p>
                   {en ? 'Sources checked on' : 'Fuentes consultadas el'} {date}.{' '}
-                  {en
-                    ? 'Provider catalogues may change. Check the current programme and official instructions before acting.'
-                    : 'Los catálogos pueden cambiar. Confirma la ficha actual del programa y las instrucciones oficiales antes de actuar.'}
+                  {['senior', 'property', 'corporate'].includes(id)
+                    ? en
+                      ? 'Public information and terms can change. Compare the applicable offer, contract and official rules before making a decision.'
+                      : 'La información pública y las condiciones pueden cambiar. Contrasta la oferta, el contrato y las normas aplicables antes de decidir.'
+                    : en
+                      ? 'Provider catalogues may change. Check the current programme and official instructions before acting.'
+                      : 'Los catálogos pueden cambiar. Confirma la ficha actual del programa y las instrucciones oficiales antes de actuar.'}
                 </p>
                 <ul>
                   {sources.map((source) => (
@@ -435,13 +523,13 @@ export async function renderPilot(
                 </h3>
                 <Link
                   href={pilotPath(
-                    id === 'study' ? 'insurance' : 'study',
+                    id === 'insurance' ? 'study' : 'insurance',
                     locale,
                   )}
                 >
                   {
                     getPilotArticle(
-                      id === 'study' ? 'insurance' : 'study',
+                      id === 'insurance' ? 'study' : 'insurance',
                       locale,
                     ).title
                   }{' '}

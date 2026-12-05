@@ -1,0 +1,102 @@
+[
+  {
+    "command": "npm run typecheck",
+    "exitCode": 0,
+    "seconds": 19.1
+  },
+  {
+    "command": "npm run lint",
+    "exitCode": 0,
+    "seconds": 0.2
+  },
+  {
+    "command": "npm run test:isfas",
+    "exitCode": 0,
+    "seconds": 0.3
+  },
+  {
+    "command": "npm run test:health-money",
+    "exitCode": 0,
+    "seconds": 0.4
+  },
+  {
+    "command": "npm run test:lcp-delivery",
+    "exitCode": 0,
+    "seconds": 0.9
+  },
+  {
+    "command": "npm run test:related:contract",
+    "exitCode": 0,
+    "seconds": 0.4
+  },
+  {
+    "command": "npm run test:related",
+    "exitCode": 0,
+    "seconds": 0.3
+  },
+  {
+    "command": "npm run test:hardening",
+    "exitCode": 0,
+    "seconds": 0.5
+  },
+  {
+    "command": "npm run test:leads",
+    "exitCode": 0,
+    "seconds": 0.8
+  },
+  {
+    "command": "npm run test:leadform",
+    "exitCode": 0,
+    "seconds": 1.0
+  },
+  {
+    "command": "npm run test:security-images",
+    "exitCode": 0,
+    "seconds": 0.6
+  },
+  {
+    "command": "npm run test:blueprint",
+    "exitCode": 0,
+    "seconds": 0.5
+  },
+  {
+    "command": "npm run test:editorial-pilot",
+    "exitCode": 0,
+    "seconds": 0.7
+  },
+  {
+    "command": "npm run test:editorial-pilot:rendered",
+    "exitCode": 0,
+    "seconds": 9.3
+  },
+  {
+    "command": "npm run test:editorial-batch:rendered",
+    "exitCode": 0,
+    "seconds": 7.1
+  },
+  {
+    "command": "npm run test:social:rendered",
+    "exitCode": 0,
+    "seconds": 3.3
+  },
+  {
+    "command": "npm run test:related:rendered",
+    "exitCode": 0,
+    "seconds": 1.5
+  },
+  {
+    "command": "npm run test:en-foreigners:rendered",
+    "exitCode": 0,
+    "seconds": 1.6
+  },
+  {
+    "command": "npm run test:blueprint:rendered",
+    "exitCode": 0,
+    "seconds": 5.1
+  },
+  {
+    "command": "npm run test:blueprint:editorial",
+    "exitCode": 0,
+    "seconds": 3.7
+  }
+]

@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
-    branches: [main]
+    branches: [main, codex/bilingual-editorial-pilot]
 
 jobs:
   build:
@@ -57,7 +57,7 @@ jobs:
       - name: Blueprint referral contracts
         run: npm run test:blueprint
 
-      - name: Editorial pilot logic (120 combinations, budget and programmes)
+      - name: Editorial logic (624 combinations, budgets and programmes)
         run: npm run test:editorial-pilot
 
       - name: Build
@@ -65,6 +65,9 @@ jobs:
 
       - name: Editorial pilot preview safety and resources
         run: npm run test:editorial-pilot:rendered
+
+      - name: Second editorial batch protected routes, resources and metadata
+        run: npm run test:editorial-batch:rendered
 
       - name: Isolated editorial publication candidate and rebuilt rollback
         run: npm run test:editorial-release

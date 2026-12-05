@@ -14,7 +14,7 @@ export function EditorialDiscoveryLinks({
   slug: string;
   locale: PilotLocale;
 }) {
-  const match: Record<string, PilotId[]> = {
+  const match: Record<string, (keyof typeof catalogContent)[]> = {
     'guia-seguro-salud-espana-2026': ['insurance'],
     'health-insurance-guide-spain-2026': ['insurance'],
     'moving-usa-spain-documents-insurance': ['insurance', 'study'],

@@ -1,0 +1,12 @@
+{
+  "candidateBuild": true,
+  "pages": 8,
+  "assets": 10,
+  "catalogues": 2,
+  "contextualLinks": 3,
+  "negativeRoutes": 27,
+  "rollbackBuild": true,
+  "rollbackChecks": 10,
+  "branchManifestUnchanged": true,
+  "futureDraftAbsentFromClientBundles": true
+}

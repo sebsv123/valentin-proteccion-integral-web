@@ -1,3 +1,4 @@
+import { recommendBatch } from './batch-recommendations.ts';
 import { programmesForArea } from './programmes.ts';
 import { toolCopy } from './tool-copy.ts';
 import {
@@ -95,6 +96,13 @@ export function recommend(
   answers: PilotAnswers,
   partners?: readonly EducationPartner[],
 ) {
+  if (id === 'corporate') return null;
+  if (id === 'senior' || id === 'property') {
+    const r = recommendBatch(id, locale, answers);
+    return r
+      ? { ...r, copyText: r.copyText + '\n\n' + toolCopy[locale].caveat }
+      : null;
+  }
   const copy = toolCopy[locale][id];
   const selected: string[] = [];
   for (const question of copy.questions) {
