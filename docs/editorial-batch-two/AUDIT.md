@@ -1,6 +1,6 @@
 # Segunda tanda · auditoría previa y fichas editoriales
 
-Fecha: 05/12/2026. Main público sigue en c7f4350; PR28 abierta en 12e15eb, sin aprobación profesional definitiva registrada. El piloto aún no se presenta como publicado. Se reutiliza su infraestructura mediante rama dependiente, sin activación, sin duplicar renderer y sin alterar su manifiesto. La PR de email parte de main y se revisa aparte.
+Estado de partida de la auditoría previa (05/12/2026, antes de la consolidación): main público seguía en c7f4350; PR28 abierta en 12e15eb, sin aprobación profesional definitiva registrada. El piloto aún no se presenta como publicado. Se reutiliza su infraestructura mediante rama dependiente, sin activación, sin duplicar renderer y sin alterar su manifiesto. La PR de email parte de main y se revisa aparte.
 
 Inventario: 34 entradas, 32 ES y 31 EN en el catálogo público; las dos piezas bilingües del piloto son candidatas protegidas. Se conserva el inventario completo. Fuentes propias: sitio público, páginas comerciales, condiciones citadas y configuración de VPI; no se han obtenido documentos contractuales internos adicionales ni testimonios autorizados nuevos.
 
@@ -37,3 +37,5 @@ Vivienda: ¿qué capital distingue reconstrucción y compra?, ¿qué aporta la c
 Empresa: ¿cómo separar plantilla y familiares?, ¿qué aporta una póliza colectiva?, ¿qué revisar en altas/bajas?, ¿qué paga empresa y trabajador?, ¿qué condiciones fiscales corresponden a cada figura? Enlaces al recorrido empresarial ES/EN y correo contextual; presupuesto y preguntas preparan una propuesta comparable.
 
 No se añaden todavía enlaces de descubrimiento desde artículos públicos a borradores. Los enlaces de relacionados se sirven dentro de la preview; catálogo y sitemap no cambian. Fuentes/competidores considerados en la investigación abierta: Finect, Selectra, Rankia, Doctori y comparadores de póliza; se observan formatos y preguntas, nunca se trasladan sus precios/edades o posicionamiento como evidencia contractual.
+
+Consolidación posterior: #28 y #29 integradas/publicadas; esta rama actualizada sobre main. El inventario inicial se conserva como evidencia histórica, no como estado actual. Catálogo público36 entradas tras el piloto; segunda tanda fuera de catálogo hasta aprobación.

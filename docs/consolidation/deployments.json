@@ -13,12 +13,22 @@
     "readyAndDomainAssigned": true,
     "previousDeployment": "dpl_2Xj1nBoySSv9x5dgVBQ7A4JG4X3v",
     "previousUrl": "https://valentin-proteccion-integral-8s58k4whr-sebsv123s-projects.vercel.app",
-    "ci": "https://github.com/sebsv123/valentin-proteccion-integral-web/actions/runs/47548722094"
+    "ci": "https://github.com/sebsv123/valentin-proteccion-integral-web/actions/runs/47548722094",
+    "readyAt": "2026-12-05T17:38:49.482Z",
+    "mainCi": "https://github.com/sebsv123/valentin-proteccion-integral-web/actions/runs/47548946539"
   },
   "emailPublication": {
     "pr": 29,
     "previousDeployment": "dpl_9TVNsNZuqgxGqF2GBJoLUCk5iGXz",
-    "ci": "https://github.com/sebsv123/valentin-proteccion-integral-web/actions/runs/47549342784"
+    "ci": "https://github.com/sebsv123/valentin-proteccion-integral-web/actions/runs/47549342784",
+    "mergeCommit": "b0487ec7ceace90d5fde1d3817879960eeaa39b7",
+    "mergedAt": "2026-12-05T17:45:07Z",
+    "deploymentId": "dpl_9ad6uKMXVEZkbZvkZhNdbnr7RkHL",
+    "deploymentUrl": "https://valentin-proteccion-integral-7rsfpvt12-sebsv123s-projects.vercel.app",
+    "readyAndDomainAssigned": true,
+    "target": "production",
+    "readyAt": "2026-12-05T17:46:09.490Z",
+    "mainCi": "https://github.com/sebsv123/valentin-proteccion-integral-web/actions/runs/47549650584"
   },
   "batchTwo": {
     "pr": 30,

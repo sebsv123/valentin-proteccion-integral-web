@@ -5,7 +5,23 @@
     "es": "Ley de Contrato de Seguro · información y contratación",
     "en": "Insurance Contract Act · information and purchase",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "asisa",
+    "url": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+    "es": "ASISA · documentación pública de Health Residents",
+    "en": "ASISA · public Health Residents documentation",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "dip",
+    "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-health-insurance/2026/DIP_ASISA_HEALTH_RESIDENTS_2026_AFR01S0127.pdf",
+    "es": "ASISA · documento de información del producto (2026)",
+    "en": "ASISA · insurance product information document (2026)",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "euhealth",
@@ -13,7 +29,7 @@
     "es": "Your Europe · cobertura sanitaria al vivir en otro país",
     "en": "Your Europe · health cover when living abroad",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "senior-asisa",
@@ -21,7 +37,7 @@
     "es": "ASISA Esencial · ficha oficial",
     "en": "ASISA Esencial · provider specification",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "senior-adeslas",
@@ -29,7 +45,7 @@
     "es": "Adeslas Seniors · ficha oficial",
     "en": "Adeslas Seniors · provider specification",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "public-health",
@@ -37,7 +53,7 @@
     "es": "Sanidad · convenio especial de asistencia sanitaria",
     "en": "Spanish health ministry · special healthcare agreement",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "public-law",
@@ -45,7 +61,7 @@
     "es": "BOE · RD 576/2013, convenio sanitario",
     "en": "BOE · Royal Decree 576/2013, healthcare agreement",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "home-asisa",
@@ -53,7 +69,7 @@
     "es": "ASISA Hogar · propietarios",
     "en": "ASISA Home · owners",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "home-contract",
@@ -61,7 +77,7 @@
     "es": "ASISA Hogar · condiciones generales publicadas",
     "en": "ASISA Home · published general conditions",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "mortgage-law",
@@ -69,7 +85,7 @@
     "es": "BOE · Ley 5/2019, artículo 17",
     "en": "BOE · Law 5/2019, article 17",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "asisa-business",
@@ -77,7 +93,7 @@
     "es": "ASISA · seguros médicos de empresa",
     "en": "ASISA · company health insurance",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "adeslas-business",
@@ -85,7 +101,7 @@
     "es": "Adeslas · seguros médicos para empresas",
     "en": "Adeslas · company health insurance",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "tax-law",
@@ -93,7 +109,7 @@
     "es": "BOE · Ley IRPF, artículos 30 y 42",
     "en": "BOE · Personal Income Tax Act, articles 30 and 42",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   },
   {
     "id": "tax-employee",
@@ -101,6 +117,46 @@
     "es": "AEAT · seguro de enfermedad y retribución en especie",
     "en": "Spanish tax agency · health insurance benefits in kind",
     "checkedAt": "2026-12-05",
-    "scope": "Public primary source; individual offer and applicable circumstances still required."
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "senior-ambulatory",
+    "url": "https://www.asisa.es/seguros-medicos/seguros-sin-hospitalizacion",
+    "es": "ASISA · modalidades sin hospitalización",
+    "en": "ASISA · outpatient policies without hospital cover",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "senior-terms",
+    "url": "https://www.segurcaixaadeslas.es/sites/default/files/2025-12/ccgg-seniors-26.pdf",
+    "es": "Adeslas Seniors · condiciones generales 2026",
+    "en": "Adeslas Seniors · 2026 general terms",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "asisa-pyme-complete",
+    "url": "https://www.asisa.es/autonomos-pymes/seguros-medicos/salud-pymes-plus",
+    "es": "ASISA Completa Pymes · ficha oficial",
+    "en": "ASISA Completa Pymes · official specification",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "asisa-pyme-reimbursement",
+    "url": "https://www.asisa.es/autonomos-pymes/seguros-medicos/reembolso-pymes",
+    "es": "ASISA Reembolso Pymes · ficha oficial",
+    "en": "ASISA Reembolso Pymes · official specification",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "adeslas-company-product",
+    "url": "https://www.segurcaixaadeslas.es/empresas/seguros-medicos/adeslas-empresas",
+    "es": "Adeslas Empresas · ficha oficial",
+    "en": "Adeslas Empresas · official specification",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
   }
 ]

@@ -96,13 +96,13 @@
     {
       "id": "senior",
       "locale": "es",
-      "bytes": 168885,
+      "bytes": 174188,
       "pages": 2
     },
     {
       "id": "senior",
       "locale": "en",
-      "bytes": 162563,
+      "bytes": 167019,
       "pages": 2
     },
     {
@@ -120,13 +120,13 @@
     {
       "id": "corporate",
       "locale": "es",
-      "bytes": 163781,
+      "bytes": 166917,
       "pages": 2
     },
     {
       "id": "corporate",
       "locale": "en",
-      "bytes": 164021,
+      "bytes": 166596,
       "pages": 2
     }
   ],

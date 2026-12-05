@@ -6,8 +6,8 @@
   },
   {
     "file": "content/editorial-pilot/assets/corporate-en.pdf",
-    "bytes": 164021,
-    "sha256": "66cf197244d6f9a37f0c9832e7fe1f40b32653c26cf657c173df233273a976d8"
+    "bytes": 166596,
+    "sha256": "111ab76233e17d259a601d87c99272d43d4de223bd6abc512d75f12d5e7e9169"
   },
   {
     "file": "content/editorial-pilot/assets/corporate-es-social.jpg",
@@ -16,8 +16,8 @@
   },
   {
     "file": "content/editorial-pilot/assets/corporate-es.pdf",
-    "bytes": 163781,
-    "sha256": "b48608ad9d8fa25ad7e8f498cdddbc63af7da1c7e3ade12b2a6cac7952f8811e"
+    "bytes": 166917,
+    "sha256": "75273c247b531c006df45a5b68bcefa3061593aa593d5827ecebe7c8fbf3299e"
   },
   {
     "file": "content/editorial-pilot/assets/corporate-hero.webp",
@@ -32,7 +32,7 @@
   {
     "file": "content/editorial-pilot/assets/property-en.pdf",
     "bytes": 158026,
-    "sha256": "0ba386cf4d184b8584a3c1135367bd1b18aa6ef9e4f5719ae4c1c8118ec42ff5"
+    "sha256": "ea131f7782a4a35de8169d665ccbf5d45b0247cba1aeccefd3a63c527edc649e"
   },
   {
     "file": "content/editorial-pilot/assets/property-es-social.jpg",
@@ -42,7 +42,7 @@
   {
     "file": "content/editorial-pilot/assets/property-es.pdf",
     "bytes": 163612,
-    "sha256": "ba249d351c0b8e33d1c5ef6ee4c3e250e81067f32c7ce752db04b65483298f91"
+    "sha256": "cad20166fdda233627a5c28caf28aa52fad3d08b2814f7084122ddbc518328e9"
   },
   {
     "file": "content/editorial-pilot/assets/property-hero.webp",
@@ -56,8 +56,8 @@
   },
   {
     "file": "content/editorial-pilot/assets/senior-en.pdf",
-    "bytes": 162563,
-    "sha256": "8c4d438ffcb97949c58edfc9da0f9dd7dfc4cc16d3ccea6952a38bfd087506bf"
+    "bytes": 167019,
+    "sha256": "af399ab0d066c7acc88876d2ad11b2aa93818373aaa5c325cc519b6f1deb486e"
   },
   {
     "file": "content/editorial-pilot/assets/senior-es-social.jpg",
@@ -66,8 +66,8 @@
   },
   {
     "file": "content/editorial-pilot/assets/senior-es.pdf",
-    "bytes": 168885,
-    "sha256": "c27bf74fd1c2511e4448bdea46c1244b3647ad0dfab93c3e829c19415c9bcbc7"
+    "bytes": 174188,
+    "sha256": "9be0bcb3600cd378142f170df86bfe7f24ef6c478d6b2103d9ce6f8615390fd5"
   },
   {
     "file": "content/editorial-pilot/assets/senior-hero.webp",

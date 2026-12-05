@@ -4,9 +4,9 @@ Implementadas seis guías ES/EN sobre salud 70+, protección de vivienda y salud
 
 ## Estado y dependencias
 
-PR #28 permanece abierta en 12e15eb; su aprobación técnica no se considera aprobación profesional definitiva. Su manifiesto sigue review, fecha null y IDs insurance/study. Esta rama parte de ella y se presenta como PR dependiente hasta integrarla con autorización. No se ha publicado el piloto ni estas seis guías.
+Las PR #28 y #29 ya están integradas en main y publicadas. Esta rama se ha actualizado sobre main b0487ec7ceace90d5fde1d3817879960eeaa39b7. Se conserva exactamente el manifiesto publicado de la primera tanda y su fecha original 2026-12-05T17:34:32.199Z. EmailContact y email-contact.ts se toman de main, con una única implementación; no existe otra dirección ni componente paralelo.
 
-El email se desarrolla en una PR separada desde main. Aquí se reutilizan exactamente sus dos módulos EmailContact/email-contact; no se trasladan sus cambios de navegación/footer, ni se introduce otra dirección. Tras aprobar la infraestructura y el correo, integrar/rebasar conservando un único componente y las entradas de bloqueo de ramas. CI también se ejecuta para la base temporal del piloto.
+La segunda tanda sigue en revisión: batch-release.json está review, fecha null y IDs senior/property/corporate. No se hace merge o despliegue de esta PR. La allowlist explícita de la segunda tanda es independiente de la primera. Se conservan las protecciones de las tres ramas. [Procedimiento de activación futura y reversión](PUBLICATION_BATCH_TWO.md), [publicaciones y evidencia real](../consolidation/README.md).
 
 ## Guías locales
 
@@ -22,7 +22,7 @@ LEAD_DELIVERY_CONTEXT=test npm run build
 VPI_EDITORIAL_PILOT_PREVIEW=1 LEAD_DELIVERY_CONTEXT=test npm run start -- --hostname 127.0.0.1 --port 3175
 ```
 
-Preview solo127.0.0.1; no URL externa sin protección ni credenciales compartidas. En Vercel el flag local no permite abrir borradores. La rama tiene autodeploy bloqueado. Las rutas, fotos, seis sociales y seis PDF responden404 fuera de esa preview, incluso al activar únicamente el piloto. No se desactiva globalmente la protección ni se amplía la allowlist pública. Sin fecha de publicación ni reviewedBy.
+Preview solo 127.0.0.1; no URL externa sin protección ni credenciales compartidas. En Vercel el flag local no permite abrir borradores. La rama tiene autodeploy bloqueado. Las rutas, fotos, seis sociales y seis PDF responden 404 fuera de esa preview, incluso al activar únicamente el piloto. No se desactiva globalmente la protección. La allowlist preparada para la segunda tanda exige su propio manifiesto aprobado y fecha real; añadir un ID al registro no activa nada. Sin fecha de publicación ni reviewedBy.
 
 ## Herramientas y privacidad
 
@@ -43,6 +43,6 @@ No hay envío, almacenamiento de respuestas ni importes en eventos. Inicio/final
 
 Para QA manual, Playwright/axe viven fuera del runtime y no se añaden dependencias de producción. Scripts aceptan VPI_QA_MODULES y VPI_AXE_PATH. El navegador permite únicamente GET/HEAD en loopback y bloquea escrituras/red externa. No se envían formularios, correos o WhatsApp. La validación HTML no acredita una tarjeta real de WhatsApp ni limpieza de su caché.
 
-Pendiente de VPI: aprobación editorial/profesional y visual; contraste de oferta individual si se desea mencionar una condición comercial adicional; autorización de publicación futura mediante una allowlist específica. No se inventan documentos internos o experiencia propia. Historias VPI y VIP Global Perú permanecen fuera del desarrollo. No hay autorización de merge/despliegue de esta tanda.
+Pendiente de VPI: aprobación editorial/profesional y visual; contraste de oferta individual si se desea mencionar una condición comercial adicional; autorización definitiva de publicación futura mediante el manifiesto independiente preparado. No se inventan documentos internos o experiencia propia. Historias VPI y VIP Global Perú permanecen fuera del desarrollo. No hay autorización de merge/despliegue de esta tanda.
 
-Reproducir esa revisión adicional: `VPI_QA_MODULES=/ruta/qa-con-playwright node scripts/editorial-pilot/review-batch-privacy-print.mjs`. La versión con aplicación completa fue validada en [CI](https://github.com/sebsv123/valentin-proteccion-integral-web/actions/runs/47545166041); los commits posteriores solo incorporan este caso y sus evidencias. La CI vuelve a comprobar el HEAD de la PR.
+Reproducir esa revisión adicional: `VPI_QA_MODULES=/ruta/qa-con-playwright node scripts/editorial-pilot/review-batch-privacy-print.mjs`. La CI vuelve a comprobar el HEAD consolidado de la PR, incluidas las simulaciones de ambas tandas y sus reversiones.

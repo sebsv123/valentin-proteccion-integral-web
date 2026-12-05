@@ -23,3 +23,15 @@ Los enlaces internos, anclas, PDFs y sociales se comprueban contra HTML servido 
 No se actualiza la oferta educativa del piloto ni se confirma ninguna convocatoria 2027. Sus verificaciones anteriores permanecen en docs/editorial-pilot/. No se incorpora VIP Global Perú, ni testimonios, ni casos reales no acreditados.
 
 Antes de publicación, VPI debe aprobar interpretación profesional, canales comerciales de hogar/colectivos y vigencia de las ofertas aplicables. No se ha recibido esa aprobación. El contenido permanece como borrador protegido.
+
+## Ampliación acotada para consolidación
+
+Se añadió la página oficial ASISA sin hospitalización, que identifica Esencial como ambulatorio; su complemento de indemnización no se presenta como ingreso cubierto para 70+. Seniors 2026 acredita asistencia hospitalaria, sujeta a prescripción/autorización. La edad de Esencial no se transfiere a Health Residents; se conserva consulta por los canales profesionales publicados, sin confirmar de antemano admisión o disponibilidad individual.
+
+ASISA Hogar: condicionado Propietarios v2, folleto oficial 2026 y DIP públicos. Se explican defensa por ocupación, alojamiento en vivienda habitual condicionado, bricolaje, ayuda digital y equipamiento. Equipamiento/tecnología se atribuye al pack Con Todo y exige contratación expresa; joyas y pack solar se identifican como opcionales. No se inventan límites. Para resolver cualquier diferencia entre resúmenes comerciales y oferta concreta se necesita cuadro vigente por modalidad y condiciones particulares sin datos de clientes.
+
+Empresa: fichas oficiales ASISA Completa Pymes y Reembolso Pymes; ficha Adeslas Empresas con hospitalización/sin copagos. No se trasladan rangos de tamaño discrepantes entre página general y ficha ni importes de campaña. Se distingue reembolso general de una prestación accesoria específica y de asistencia en viaje. La calculadora no cambia.
+
+Drive: consulta de metadatos para localizar documentación general, sin documentos pertinentes adicionales; no se abrieron contratos privados de clientes, notas ajenas o listados comerciales. No se publican nombres, IDs o URLs internos. Documentos pendientes exactos en PUBLICATION_BATCH_TWO.md. No se modifica la puntuación editorial por el hecho de consolidar; la aprobación profesional de esta tanda sigue pendiente.
+
+Documentos públicos adicionales de hogar: [folleto 2026](https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/propietarios/FOLLETO-ASISA-HOGAR-PROPIETARIO-2026.pdf), [DIP Propietarios v2](https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/propietarios/DIP-WAFR01G0008-Propietario-v2.pdf). La asignación de una garantía a una oferta concreta se confirma en condiciones particulares, sin deducirla de la presentación comercial. La FAQ de ASISA Completa Pymes contiene resúmenes fiscales que no se trasladan a la guía: para fiscalidad se mantienen BOE/AEAT y la separación empresa/trabajador/autónomo. Los GET 403 de Adeslas se conservan como tales, aunque su contenido primario fue consultable mediante lector web.
