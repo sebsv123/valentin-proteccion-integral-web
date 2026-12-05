@@ -1,5 +1,6 @@
 "use client";
 
+import { EmailContact } from '@/components/email-contact';
 import { ReferralLink as Link, useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
 import { blueprintWhatsAppMessage } from '@/lib/blueprint-referral';
 import { getForeignersIntakePath } from '@/lib/foreigners-intake';
@@ -59,6 +60,7 @@ export function VpiHeaderActions({ locale, trackingLocation }: { locale: 'es' | 
   const whatsappHref = buildWhatsAppHref(partner ? blueprintWhatsAppMessage(locale) : isEnglish ? 'Hello, I would like help choosing insurance.' : WHATSAPP_MESSAGE_DEFAULT);
   return <div className="flex items-center justify-end gap-1 whitespace-nowrap">
     <LanguageSwitcher tone="dark" appearance="plain" />
+    <EmailContact locale={locale} compact className="hidden xl:block text-[11px]" />
     <a href={whatsappHref} target="_blank" rel="noreferrer" onClick={() => trackWhatsAppClick(trackingLocation)} className="inline-flex min-h-10 items-center gap-1 rounded-full px-2 text-[11px] font-bold text-current hover:bg-white/55" aria-label="WhatsApp"><WhatsAppIcon className="h-4 w-4 text-[#128c7e]" />WhatsApp</a>
     <Link href={partner ? getForeignersIntakePath(locale) : getVpiRoute(locale, 'contact')} className="inline-flex min-h-10 items-center justify-center rounded-full bg-[#1268c4] px-3 text-center text-[11px] font-bold text-white shadow-[0_8px_22px_rgba(18,104,196,0.2)] transition hover:bg-[#0e58a7] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1268c4] focus-visible:ring-offset-2">{isEnglish ? 'Tell us what you need' : 'Cuéntanos qué necesitas'}</Link>
   </div>;
@@ -87,6 +89,7 @@ export function VpiMobileNavigation({ id, open, locale, onClose, trackingLocatio
         {nav.resources.map((item) => <Link key={item.href} href={item.href} onClick={onClose} className={linkClass}>{item.label}</Link>)}
       </nav>
       <div className="mt-8 grid shrink-0 gap-3 border-t border-[#0b2e6b]/10 pt-6">
+        <EmailContact locale={locale} />
         <a href={whatsappHref} target="_blank" rel="noreferrer" onClick={() => trackWhatsAppClick(trackingLocation)} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#128c7e]/25 text-sm font-bold text-[#0b2e6b]"><WhatsAppIcon className="h-4 w-4 text-[#128c7e]" />WhatsApp</a>
         <a href={`tel:${site.phoneHref}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#0b2e6b]/15 font-bold text-[#0b2e6b]"><Phone className="h-4 w-4" />{site.phone}</a>
         <a href={site.instagram} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#0b2e6b]/15 font-bold text-[#0b2e6b]"><Instagram className="h-4 w-4" />Instagram</a>

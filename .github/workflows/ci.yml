@@ -57,6 +57,9 @@ jobs:
       - name: Blueprint referral contracts
         run: npm run test:blueprint
 
+      - name: Email contact destination and privacy contracts
+        run: npm run test:email-contact
+
       - name: Editorial logic (624 combinations, budgets and programmes)
         run: npm run test:editorial-pilot
 

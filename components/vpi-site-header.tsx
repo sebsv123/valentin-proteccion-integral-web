@@ -1,5 +1,6 @@
 "use client";
 
+import { EmailContact } from '@/components/email-contact';
 import { Menu } from 'lucide-react';
 import { useEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
 import { VpiBrandLockup } from '@/components/vpi-brand-lockup';
@@ -125,6 +126,7 @@ export function VpiSiteHeader({
           <div className={navigationClassName}>{desktopNavigation}</div>
           <div className={actionsClassName}>{desktopActions}</div>
           <div className="flex shrink-0 items-center gap-1 sm:gap-2 min-[1440px]:hidden">
+            <EmailContact locale={locale} compact className="hidden xl:block text-[11px]" />
             {mobileUtility ?? <LanguageSwitcher tone={darkTop ? 'light' : 'dark'} appearance="plain" />}
             <button
               ref={triggerRef}

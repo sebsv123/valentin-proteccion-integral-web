@@ -22,7 +22,8 @@ const subjects = {
 /** Only a public page family and an allowlisted collaborator code. Never personal data or answers. */
 export function emailContextForPath(path: string): EmailContext {
   if (/(?:empresas|business)/.test(path)) return 'business';
-  if (/(?:hogar|property|home-insurance|insurance\/home)/.test(path)) return 'home';
+  if (/(?:hogar|property|home-insurance|insurance\/home)/.test(path))
+    return 'home';
   if (/(?:que-estudiar|what-to-study|formacion|education)/.test(path))
     return 'education';
   if (/(?:seguros|insurance|extranjeros|foreigners|visados)/.test(path))

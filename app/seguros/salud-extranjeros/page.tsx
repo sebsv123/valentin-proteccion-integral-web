@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { EmailContact } from '@/components/email-contact';
 import Image from "next/image";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
@@ -686,7 +687,7 @@ export function SaludExtranjerosPageView({ locale = 'es' }: { locale?: 'es' | 'e
           <div className="flex items-center justify-center gap-4 mt-4 text-sm">
             <a href="tel:+34603448765" className="text-slate-400 hover:text-white transition-colors">603 44 87 65</a>
             <span className="text-slate-600">·</span>
-            <a href="mailto:contacto@valentinproteccionintegral.com" className="text-slate-400 hover:text-white transition-colors">contacto@valentinproteccionintegral.com</a>
+            <EmailContact className="mx-auto max-w-sm text-slate-100" />
           </div>
         </div>
       </footer>
