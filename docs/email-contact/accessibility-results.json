@@ -1,0 +1,14 @@
+[
+  {
+    "locale": "es",
+    "axeViolations": 0,
+    "keyboard": true,
+    "clipboardDeniedFallback": true
+  },
+  {
+    "locale": "en",
+    "axeViolations": 0,
+    "keyboard": true,
+    "clipboardDeniedFallback": true
+  }
+]

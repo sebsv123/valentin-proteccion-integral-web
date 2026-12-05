@@ -1,0 +1,86 @@
+[
+  {
+    "width": 1280,
+    "path": "/",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  },
+  {
+    "width": 1280,
+    "path": "/en",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  },
+  {
+    "width": 1280,
+    "path": "/extranjeros",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  },
+  {
+    "width": 1280,
+    "path": "/en/foreigners",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  },
+  {
+    "width": 1280,
+    "path": "/empresas/salud",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  },
+  {
+    "width": 1280,
+    "path": "/en/business/health-insurance",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  },
+  {
+    "width": 1440,
+    "path": "/",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  },
+  {
+    "width": 1440,
+    "path": "/en",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  },
+  {
+    "width": 1440,
+    "path": "/extranjeros",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  },
+  {
+    "width": 1440,
+    "path": "/en/foreigners",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  },
+  {
+    "width": 1440,
+    "path": "/empresas/salud",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  },
+  {
+    "width": 1440,
+    "path": "/en/business/health-insurance",
+    "emailVisible": true,
+    "noOverflow": true,
+    "noOverlap": true
+  }
+]

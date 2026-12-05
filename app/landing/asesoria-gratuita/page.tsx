@@ -1,5 +1,6 @@
 'use client';
 
+import { EmailContact } from '@/components/email-contact';
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
@@ -368,6 +369,7 @@ export default function AsesoriaGratuitaLanding() {
 
       {/* ── LEGAL FOOTER ───────────────────────────────────────────────── */}
       <footer className="bg-gray-900 text-gray-400 py-12">
+        <EmailContact className="mx-auto mb-6 max-w-sm text-slate-100" />
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
           <div className="grid md:grid-cols-2 gap-8 mb-8">
             <div>

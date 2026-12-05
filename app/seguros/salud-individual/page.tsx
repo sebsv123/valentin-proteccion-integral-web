@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import { EmailContact } from '@/components/email-contact';
 import Image from "next/image";
 import dynamicImport from "next/dynamic";
 import { buildWhatsAppHref } from "@/lib/products";
@@ -660,7 +661,7 @@ export default async function SaludIndividualPage() {
         <div className="flex items-center justify-center gap-4 mt-3">
           <a href="tel:+34603448765" className="text-white/40 hover:text-white/70 transition-colors">603 44 87 65</a>
           <span className="text-white/20">·</span>
-          <a href="mailto:contacto@valentinproteccionintegral.com" className="text-white/40 hover:text-white/70 transition-colors">contacto@valentinproteccionintegral.com</a>
+          <EmailContact className="mx-auto max-w-sm text-slate-100" />
         </div>
       </footer>
       <StickyWhatsApp />

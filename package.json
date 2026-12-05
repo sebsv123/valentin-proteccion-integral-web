@@ -32,6 +32,7 @@
     "test:blueprint": "node --test scripts/blueprint-referral.test.ts",
     "test:blueprint:rendered": "node scripts/validate-blueprint-rendered.mjs",
     "test:blueprint:editorial": "node scripts/validate-blueprint-editorial.mjs",
+    "test:email-contact": "node --test scripts/email-contact.test.ts",
     "test:editorial-pilot": "node --test scripts/editorial-pilot/recommendations.test.ts scripts/editorial-pilot/budget.test.ts scripts/editorial-pilot/release.test.ts",
     "test:editorial-pilot:rendered": "node scripts/editorial-pilot/validate-rendered.mjs",
     "preview:editorial-pilot": "VPI_EDITORIAL_PILOT_PREVIEW=1 next start --hostname 127.0.0.1 --port 3173",

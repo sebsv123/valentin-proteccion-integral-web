@@ -1,3 +1,4 @@
+import { EmailContact } from '@/components/email-contact';
 import { withBlueprintReferral, blueprintWhatsAppMessage, type BlueprintPartner } from '@/lib/blueprint-referral';
 import { getForeignersIntakePath } from '@/lib/foreigners-intake';
 import Link from 'next/link';
@@ -66,7 +67,7 @@ export function Footer({ healthVariant = false, partner }: { healthVariant?: boo
             <p className="font-heading text-lg font-semibold text-[var(--blue-deep)]">{isEnglish ? 'Contact' : 'Contacto'}</p>
             <div className="mt-4 space-y-3 text-[var(--muted)]">
               <a href="tel:+34603448765" className="block hover:text-[var(--blue)] text-sm">+34 603 448 765</a>
-              <a href="mailto:contacto@valentinproteccionintegral.com" className="block hover:text-[var(--blue)] text-sm">contacto@valentinproteccionintegral.com</a>
+              <EmailContact locale={isEnglish ? 'en' : 'es'} partner={partner} className="text-sm" />
               <p className="font-medium text-[var(--blue-deep)] text-sm">Boadilla del Monte, Madrid</p>
               <a href={site.instagram} target="_blank" rel="noopener noreferrer" className="block hover:text-[var(--blue)] text-sm">@segurosvalentin</a>
               <WhatsAppButton href={buildWhatsAppHref(partner ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es') : isEnglish ? 'Hello, I would like clear insurance guidance.' : 'Hola, quiero una orientación sobre seguros.')} location="footer-contacto" className="block hover:text-[var(--blue)] text-sm">{isEnglish ? 'Open WhatsApp' : 'Abrir WhatsApp'}</WhatsAppButton>

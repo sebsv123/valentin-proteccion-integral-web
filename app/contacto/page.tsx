@@ -1,3 +1,5 @@
+import { EmailContact } from '@/components/email-contact';
+import { siteConfig } from '@/lib/site-config';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { Header } from '@/components/header';
@@ -58,7 +60,7 @@ export function ContactoPageView({ locale = 'es' }: { locale?: 'es' | 'en' } = {
             "description": en ? "Personal insurance guidance in Boadilla del Monte, Madrid, with official registration. Health, life, dental, pet, accident and travel insurance." : "Asesoramiento personalizado en seguros en Boadilla del Monte, Madrid, con registro oficial. Salud, vida, dental, mascotas, accidentes y viaje.",
             "url": en ? "https://valentinproteccionintegral.com/en/contact" : "https://valentinproteccionintegral.com/contacto",
             "telephone": "+34603448765",
-            "email": "info@valentinproteccionintegral.com",
+            "email": siteConfig.contact.email,
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "Boadilla del Monte",
@@ -104,6 +106,7 @@ export function ContactoPageView({ locale = 'es' }: { locale?: 'es' | 'en' } = {
                     {copy.body}
                   </p>
                   <div className="mt-6 grid gap-3">
+                    <EmailContact locale={locale} context="general" />
                     <a href={buildWhatsAppHref(en ? 'Hello, I would like to resolve an insurance question.' : 'Hola, quiero resolver una duda sobre seguros.')} className="btn-whatsapp justify-center"><WhatsAppIcon className="h-4 w-4" /> {copy.whatsapp}</a>
                     <a href={`tel:${site.phoneHref}`} className="btn-secondary justify-center">{copy.phone} {site.phone}</a>
                   </div>
