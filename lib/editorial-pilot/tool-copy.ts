@@ -1,5 +1,7 @@
+import { batchToolCopy } from './batch-copy.ts';
 export const toolCopy = {
   es: {
+    ...batchToolCopy.es,
     insurance: {
       title: 'Prepara tu seguro médico en España',
       intro:
@@ -94,6 +96,7 @@ export const toolCopy = {
     noJs: 'El interactivo necesita JavaScript. Puedes leer la guía y utilizar la checklist y el PDF sin activarlo.',
   },
   en: {
+    ...batchToolCopy.en,
     insurance: {
       title: 'Prepare Your Health Insurance in Spain',
       intro:

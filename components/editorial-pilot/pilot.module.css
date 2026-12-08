@@ -736,3 +736,13 @@
     margin-bottom: 18px;
   }
 }
+
+.senior {
+  --paper: #eef3ed;
+}
+.property {
+  --paper: #f6eee5;
+}
+.corporate {
+  --paper: #eaf1f7;
+}

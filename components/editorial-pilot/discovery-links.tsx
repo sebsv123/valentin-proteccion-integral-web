@@ -4,7 +4,9 @@ import {
   type PilotLocale,
   type PilotId,
 } from '@/lib/editorial-pilot/registry';
-import catalogContent from '@/lib/editorial-pilot/catalog-content.json';
+import pilotContent from '@/lib/editorial-pilot/catalog-content.json';
+import batchContent from '@/lib/editorial-pilot/batch-catalog-content.json';
+const catalogContent = { ...pilotContent, ...batchContent };
 import { ReferralLink } from '@/components/extranjeros/blueprint-referral';
 /** Contextual additions only; existing article text and commercial routes are preserved. */
 export function EditorialDiscoveryLinks({
@@ -14,10 +16,10 @@ export function EditorialDiscoveryLinks({
   slug: string;
   locale: PilotLocale;
 }) {
-  const match: Record<string, PilotId[]> = {
-    'guia-seguro-salud-espana-2026': ['insurance'],
-    'health-insurance-guide-spain-2026': ['insurance'],
-    'moving-usa-spain-documents-insurance': ['insurance', 'study'],
+  const match: Record<string, (keyof typeof catalogContent)[]> = {
+    'guia-seguro-salud-espana-2026': ['insurance', 'senior', 'corporate'],
+    'health-insurance-guide-spain-2026': ['insurance', 'senior', 'corporate'],
+    'moving-usa-spain-documents-insurance': ['insurance', 'study', 'property'],
   };
   const ids = (match[slug] ?? []).filter(isPilotPublished);
   if (!ids.length) return null;

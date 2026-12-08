@@ -1,12 +1,13 @@
 import {
   releaseAssetNames,
+  batchAssetNames,
   isReleasedAsset,
 } from '@/lib/editorial-pilot/release';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pilotPreviewEnabled } from '@/lib/editorial-pilot/preview';
 export const dynamic = 'force-dynamic';
-const allowed = new Set(releaseAssetNames);
+const allowed = new Set([...releaseAssetNames, ...batchAssetNames]);
 export async function GET(
   _request: Request,
   { params }: { params: Promise<{ name: string }> },

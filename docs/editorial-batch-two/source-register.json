@@ -1,0 +1,186 @@
+[
+  {
+    "id": "contract",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+    "es": "Ley de Contrato de Seguro · información y contratación",
+    "en": "Insurance Contract Act · information and purchase",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "asisa",
+    "url": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+    "es": "ASISA · documentación pública de Health Residents",
+    "en": "ASISA · public Health Residents documentation",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "dip",
+    "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-health-insurance/2026/DIP_ASISA_HEALTH_RESIDENTS_2026_AFR01S0127.pdf",
+    "es": "ASISA · documento de información del producto (2026)",
+    "en": "ASISA · insurance product information document (2026)",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "euhealth",
+    "url": "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_es.htm",
+    "es": "Your Europe · cobertura sanitaria al vivir en otro país",
+    "en": "Your Europe · health cover when living abroad",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "senior-asisa",
+    "url": "https://www.asisa.es/seguros-medicos/esencial",
+    "es": "ASISA Esencial · ficha oficial",
+    "en": "ASISA Esencial · provider specification",
+    "checkedAt": "2026-12-08",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "senior-adeslas",
+    "url": "https://www.segurcaixaadeslas.es/particulares/seguros-medicos/seguros-para-mayores/adeslas-seniors",
+    "es": "Adeslas Seniors · ficha oficial",
+    "en": "Adeslas Seniors · provider specification",
+    "checkedAt": "2026-12-08",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "public-health",
+    "url": "https://www.sanidad.gob.es/servCiudadanos/internacional/convenioEspecial.htm",
+    "es": "Sanidad · convenio especial de asistencia sanitaria",
+    "en": "Spanish health ministry · special healthcare agreement",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "public-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-8190",
+    "es": "BOE · RD 576/2013, convenio sanitario",
+    "en": "BOE · Royal Decree 576/2013, healthcare agreement",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "home-asisa",
+    "url": "https://www.asisa.es/seguros-de-hogar/propietarios",
+    "es": "ASISA Hogar · propietarios",
+    "en": "ASISA Home · owners",
+    "checkedAt": "2026-12-08",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "home-contract",
+    "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/propietarios/CCGG-WAFR01G0001-Hogar-Propietario-v2.pdf",
+    "es": "ASISA Hogar · condiciones generales publicadas",
+    "en": "ASISA Home · published general conditions",
+    "checkedAt": "2026-12-08",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "mortgage-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814",
+    "es": "BOE · Ley 5/2019, artículo 17",
+    "en": "BOE · Law 5/2019, article 17",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "asisa-business",
+    "url": "https://colectivos.asisa.es/seguros-medicos-empresas",
+    "es": "ASISA · seguros médicos de empresa",
+    "en": "ASISA · company health insurance",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "adeslas-business",
+    "url": "https://www.segurcaixaadeslas.es/empresas/seguros-medicos",
+    "es": "Adeslas · seguros médicos para empresas",
+    "en": "Adeslas · company health insurance",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "tax-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+    "es": "BOE · Ley IRPF, artículos 30 y 42",
+    "en": "BOE · Personal Income Tax Act, articles 30 and 42",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "tax-employee",
+    "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c03-rendimientos-trabajo/rendimientos-trabajo-especie/rendimientos-trabajo-especie-exentos/gastos-seguros-enfermedad.html",
+    "es": "AEAT · seguro de enfermedad y retribución en especie",
+    "en": "Spanish tax agency · health insurance benefits in kind",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "senior-ambulatory",
+    "url": "https://www.asisa.es/seguros-medicos/seguros-sin-hospitalizacion",
+    "es": "ASISA · modalidades sin hospitalización",
+    "en": "ASISA · outpatient policies without hospital cover",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "senior-terms",
+    "url": "https://www.segurcaixaadeslas.es/sites/default/files/2025-12/ccgg-seniors-26.pdf",
+    "es": "Adeslas Seniors · condiciones generales 2026",
+    "en": "Adeslas Seniors · 2026 general terms",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "asisa-pyme-complete",
+    "url": "https://www.asisa.es/autonomos-pymes/seguros-medicos/salud-pymes-plus",
+    "es": "ASISA Completa Pymes · ficha oficial",
+    "en": "ASISA Completa Pymes · official specification",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "asisa-pyme-reimbursement",
+    "url": "https://www.asisa.es/autonomos-pymes/seguros-medicos/reembolso-pymes",
+    "es": "ASISA Reembolso Pymes · ficha oficial",
+    "en": "ASISA Reembolso Pymes · official specification",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "adeslas-company-product",
+    "url": "https://www.segurcaixaadeslas.es/empresas/seguros-medicos/adeslas-empresas",
+    "es": "Adeslas Empresas · ficha oficial",
+    "en": "Adeslas Empresas · official specification",
+    "checkedAt": "2026-12-05",
+    "scope": "Public primary evidence; individual channel availability and terms require confirmation."
+  },
+  {
+    "id": "asisa-integral-public",
+    "url": "https://colectivos.asisa.es/DocumentosWeb?nombreArchivo=PRODUCTOS%5CPYMES%5CASISA_Integral_Pymes%5CASISA_INTEGRAL_PYMES-Nota_Informativa.pdf",
+    "es": "ASISA Integral Pymes · nota informativa pública",
+    "en": "ASISA Integral Pymes · public pre-contract information",
+    "checkedAt": "2026-12-08",
+    "scope": "Public source; product-specific conditions, not individual acceptance."
+  },
+  {
+    "id": "adeslas-pymes-total",
+    "url": "https://www.segurcaixaadeslas.es/pymes-autonomos/seguros-medicos/adeslas-pymes-total",
+    "es": "Adeslas PYMES Total · ficha oficial",
+    "en": "Adeslas PYMES Total · official specification",
+    "checkedAt": "2026-12-08",
+    "scope": "Public source; product-specific conditions, not individual acceptance."
+  },
+  {
+    "id": "adeslas-pymes-terms",
+    "url": "https://www.segurcaixaadeslas.es/sites/default/files/2026-05/ccgg-adeslas-pymes-total-26.pdf",
+    "es": "Adeslas PYMES Total · condiciones generales 2026",
+    "en": "Adeslas PYMES Total · 2026 general terms",
+    "checkedAt": "2026-12-08",
+    "scope": "Public source; product-specific conditions, not individual acceptance."
+  }
+]

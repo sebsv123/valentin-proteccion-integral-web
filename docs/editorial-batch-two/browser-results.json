@@ -1,0 +1,191 @@
+{
+  "combinations": 504,
+  "pages": [
+    {
+      "id": "senior",
+      "locale": "es",
+      "device": "desktop"
+    },
+    {
+      "id": "senior",
+      "locale": "es",
+      "device": "tablet"
+    },
+    {
+      "id": "senior",
+      "locale": "es",
+      "device": "mobile"
+    },
+    {
+      "id": "senior",
+      "locale": "en",
+      "device": "desktop"
+    },
+    {
+      "id": "senior",
+      "locale": "en",
+      "device": "tablet"
+    },
+    {
+      "id": "senior",
+      "locale": "en",
+      "device": "mobile"
+    },
+    {
+      "id": "property",
+      "locale": "es",
+      "device": "desktop"
+    },
+    {
+      "id": "property",
+      "locale": "es",
+      "device": "tablet"
+    },
+    {
+      "id": "property",
+      "locale": "es",
+      "device": "mobile"
+    },
+    {
+      "id": "property",
+      "locale": "en",
+      "device": "desktop"
+    },
+    {
+      "id": "property",
+      "locale": "en",
+      "device": "tablet"
+    },
+    {
+      "id": "property",
+      "locale": "en",
+      "device": "mobile"
+    },
+    {
+      "id": "corporate",
+      "locale": "es",
+      "device": "desktop"
+    },
+    {
+      "id": "corporate",
+      "locale": "es",
+      "device": "tablet"
+    },
+    {
+      "id": "corporate",
+      "locale": "es",
+      "device": "mobile"
+    },
+    {
+      "id": "corporate",
+      "locale": "en",
+      "device": "desktop"
+    },
+    {
+      "id": "corporate",
+      "locale": "en",
+      "device": "tablet"
+    },
+    {
+      "id": "corporate",
+      "locale": "en",
+      "device": "mobile"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "senior",
+      "locale": "es",
+      "bytes": 174577,
+      "pages": 2
+    },
+    {
+      "id": "senior",
+      "locale": "en",
+      "bytes": 167410,
+      "pages": 2
+    },
+    {
+      "id": "property",
+      "locale": "es",
+      "bytes": 164003,
+      "pages": 2
+    },
+    {
+      "id": "property",
+      "locale": "en",
+      "bytes": 158418,
+      "pages": 2
+    },
+    {
+      "id": "corporate",
+      "locale": "es",
+      "bytes": 170365,
+      "pages": 2
+    },
+    {
+      "id": "corporate",
+      "locale": "en",
+      "bytes": 170347,
+      "pages": 2
+    }
+  ],
+  "a11y": [
+    {
+      "id": "senior",
+      "locale": "es",
+      "violations": 0
+    },
+    {
+      "id": "senior",
+      "locale": "en",
+      "violations": 0
+    },
+    {
+      "id": "property",
+      "locale": "es",
+      "violations": 0
+    },
+    {
+      "id": "property",
+      "locale": "en",
+      "violations": 0
+    },
+    {
+      "id": "corporate",
+      "locale": "es",
+      "violations": 0
+    },
+    {
+      "id": "corporate",
+      "locale": "en",
+      "violations": 0
+    }
+  ],
+  "errors": [],
+  "writes": [],
+  "calculator": [
+    {
+      "locale": "es",
+      "initialEmpty": true,
+      "invalid": 5,
+      "decimal": true,
+      "totals": true,
+      "copy": true,
+      "print": true,
+      "reset": true,
+      "noAnalytics": true
+    },
+    {
+      "locale": "en",
+      "initialEmpty": true,
+      "invalid": 5,
+      "decimal": true,
+      "totals": true,
+      "copy": true,
+      "print": true,
+      "reset": true,
+      "noAnalytics": true
+    }
+  ]
+}

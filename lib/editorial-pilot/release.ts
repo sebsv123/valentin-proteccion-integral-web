@@ -1,4 +1,5 @@
 import manifest from './release.json' with { type: 'json' };
+import batchManifest from './batch-release.json' with { type: 'json' };
 /** Deliberately separate from the registry: adding a future draft never publishes it. */
 export const releaseArticleIds = ['insurance', 'study'] as const;
 export const editorialAuthor = {
@@ -28,11 +29,37 @@ export function publicationDate(value: unknown = manifest): string | null {
     ? m.publishedAt
     : null;
 }
+export const batchArticleIds = ['senior', 'property', 'corporate'] as const;
+export function batchPublicationDate(
+  value: unknown = batchManifest,
+): string | null {
+  if (!value || typeof value !== 'object') return null;
+  const m = value as Record<string, unknown>;
+  if (
+    m.releaseId !== 'vpi-editorial-batch-two-2026' ||
+    m.status !== 'published' ||
+    typeof m.publishedAt !== 'string'
+  )
+    return null;
+  if (
+    !Array.isArray(m.articles) ||
+    m.articles.length !== 3 ||
+    new Set(m.articles).size !== 3 ||
+    !m.articles.every((id) => batchArticleIds.some((a) => a === id))
+  )
+    return null;
+  const date = new Date(m.publishedAt);
+  return Number.isFinite(date.getTime()) && date.toISOString() === m.publishedAt
+    ? m.publishedAt
+    : null;
+}
+export function articlePublicationDate(id: string): string | null {
+  if (releaseArticleIds.some((a) => a === id)) return publicationDate();
+  if (batchArticleIds.some((a) => a === id)) return batchPublicationDate();
+  return null;
+}
 export function isPilotPublished(id: string) {
-  return (
-    releaseArticleIds.some((allowed) => allowed === id) &&
-    publicationDate() !== null
-  );
+  return articlePublicationDate(id) !== null;
 }
 export const releaseAssetNames = releaseArticleIds.flatMap((id) => [
   `${id}-hero.webp`,
@@ -41,8 +68,13 @@ export const releaseAssetNames = releaseArticleIds.flatMap((id) => [
     `${id}-${locale}.pdf`,
   ]),
 ]);
+export const batchAssetNames = batchArticleIds.flatMap((id) => [
+  `${id}-hero.webp`,
+  ...['es', 'en'].flatMap((l) => [`${id}-${l}-social.jpg`, `${id}-${l}.pdf`]),
+]);
 export function isReleasedAsset(name: string) {
   return (
-    releaseAssetNames.includes(name) && isPilotPublished(name.split('-')[0])
+    [...releaseAssetNames, ...batchAssetNames].includes(name) &&
+    isPilotPublished(name.split('-')[0])
   );
 }

@@ -1,0 +1,221 @@
+{
+  "checkedAt": "2026-12-05T17:47:35.270Z",
+  "base": "https://valentinproteccionintegral.com",
+  "pages": [
+    {
+      "id": "insurance",
+      "locale": "en",
+      "path": "/en/blog/health-insurance-before-moving-to-spain",
+      "ua": "VPI-production-review",
+      "status": 200,
+      "publishedAt": "2026-12-05T17:34:32.199Z",
+      "og": "https://valentinproteccionintegral.com/editorial-pilot/assets/insurance-en-social.jpg",
+      "title": "Health insurance before moving to Spain | VPI",
+      "description": "Compare travel and long-stay health insurance, understand policy terms and plan dates and certificates. Includes a planning tool and free checklist."
+    },
+    {
+      "id": "study",
+      "locale": "es",
+      "path": "/blog/que-estudiar-en-espana-extranjeros",
+      "ua": "VPI-production-review",
+      "status": 200,
+      "publishedAt": "2026-12-05T17:34:32.199Z",
+      "og": "https://valentinproteccionintegral.com/editorial-pilot/assets/study-es-social.jpg",
+      "title": "Qué estudiar en España siendo extranjero en 2027 | VPI",
+      "description": "Compara vías formativas y preguntas para elegir centro en España. Explora áreas, consulta KORS y Albali y descarga una checklist antes de matricularte."
+    },
+    {
+      "id": "study",
+      "locale": "en",
+      "path": "/en/blog/what-to-study-in-spain-international-students",
+      "ua": "VPI-production-review",
+      "status": 200,
+      "publishedAt": "2026-12-05T17:34:32.199Z",
+      "og": "https://valentinproteccionintegral.com/editorial-pilot/assets/study-en-social.jpg",
+      "title": "What to study in Spain as an international student in 2027 | VPI",
+      "description": "Compare training routes and questions for Spanish providers. Explore subject areas, consult KORS and Albali, and download a free enrolment checklist."
+    },
+    {
+      "id": "insurance",
+      "locale": "en",
+      "path": "/en/blog/health-insurance-before-moving-to-spain",
+      "ua": "WhatsApp/2.24.0",
+      "status": 200,
+      "publishedAt": "2026-12-05T17:34:32.199Z",
+      "og": "https://valentinproteccionintegral.com/editorial-pilot/assets/insurance-en-social.jpg",
+      "title": "Health insurance before moving to Spain | VPI",
+      "description": "Compare travel and long-stay health insurance, understand policy terms and plan dates and certificates. Includes a planning tool and free checklist."
+    },
+    {
+      "id": "insurance",
+      "locale": "es",
+      "path": "/blog/seguro-medico-antes-de-mudarse-a-espana",
+      "ua": "VPI-production-review",
+      "status": 200,
+      "publishedAt": "2026-12-05T17:34:32.199Z",
+      "og": "https://valentinproteccionintegral.com/editorial-pilot/assets/insurance-es-social.jpg",
+      "title": "Seguro médico antes de mudarte a España | VPI",
+      "description": "Compara seguro de viaje y salud, entiende las condiciones y organiza fechas y certificados antes del traslado. Orientador y checklist gratuita."
+    },
+    {
+      "id": "study",
+      "locale": "es",
+      "path": "/blog/que-estudiar-en-espana-extranjeros",
+      "ua": "WhatsApp/2.24.0",
+      "status": 200,
+      "publishedAt": "2026-12-05T17:34:32.199Z",
+      "og": "https://valentinproteccionintegral.com/editorial-pilot/assets/study-es-social.jpg",
+      "title": "Qué estudiar en España siendo extranjero en 2027 | VPI",
+      "description": "Compara vías formativas y preguntas para elegir centro en España. Explora áreas, consulta KORS y Albali y descarga una checklist antes de matricularte."
+    },
+    {
+      "id": "study",
+      "locale": "en",
+      "path": "/en/blog/what-to-study-in-spain-international-students",
+      "ua": "WhatsApp/2.24.0",
+      "status": 200,
+      "publishedAt": "2026-12-05T17:34:32.199Z",
+      "og": "https://valentinproteccionintegral.com/editorial-pilot/assets/study-en-social.jpg",
+      "title": "What to study in Spain as an international student in 2027 | VPI",
+      "description": "Compare training routes and questions for Spanish providers. Explore subject areas, consult KORS and Albali, and download a free enrolment checklist."
+    },
+    {
+      "id": "insurance",
+      "locale": "es",
+      "path": "/blog/seguro-medico-antes-de-mudarse-a-espana",
+      "ua": "WhatsApp/2.24.0",
+      "status": 200,
+      "publishedAt": "2026-12-05T17:34:32.199Z",
+      "og": "https://valentinproteccionintegral.com/editorial-pilot/assets/insurance-es-social.jpg",
+      "title": "Seguro médico antes de mudarte a España | VPI",
+      "description": "Compara seguro de viaje y salud, entiende las condiciones y organiza fechas y certificados antes del traslado. Orientador y checklist gratuita."
+    }
+  ],
+  "resources": [
+    {
+      "path": "/editorial-pilot/assets/insurance-en.pdf",
+      "status": 200,
+      "bytes": 152783,
+      "pages": 2,
+      "sha256": "37842086f5e678d571f79ee6e3b7b18c551add59c2f0fc9cdbaeed66e06e53af"
+    },
+    {
+      "path": "/editorial-pilot/assets/study-en.pdf",
+      "status": 200,
+      "bytes": 174489,
+      "pages": 2,
+      "sha256": "a3b4666d4520227a3b5507abd66f747ce28d7e3acd6e047746bbaa2d6433ab50"
+    },
+    {
+      "path": "/editorial-pilot/assets/insurance-es.pdf",
+      "status": 200,
+      "bytes": 161320,
+      "pages": 2,
+      "sha256": "a4253ae727493c48863fe3a6da62479bec818239b9774c1755ceb57215f0e7aa"
+    },
+    {
+      "path": "/editorial-pilot/assets/study-es.pdf",
+      "status": 200,
+      "bytes": 182896,
+      "pages": 2,
+      "sha256": "f8c2e3315a5aa4f71d747a67e3ec655ec18ed70e39ed56d95e784a769bf78122"
+    },
+    {
+      "path": "/editorial-pilot/assets/insurance-en-social.jpg",
+      "status": 200,
+      "bytes": 76989,
+      "sha256": "d5d3f199fb5ff286daf3fa69b54fb282a6960744c779dcdc5d711c718df5f2a4"
+    },
+    {
+      "path": "/editorial-pilot/assets/study-en-social.jpg",
+      "status": 200,
+      "bytes": 99996,
+      "sha256": "6e78ce2a4fe7777a22416e032ddc03e860daa498ad2834cf53e9ece719469786"
+    },
+    {
+      "path": "/editorial-pilot/assets/study-es-social.jpg",
+      "status": 200,
+      "bytes": 101065,
+      "sha256": "b798676f1e1e888f398c0b970212b51afed3f456d9dfa6fe878a7ef48a47a7b0"
+    },
+    {
+      "path": "/editorial-pilot/assets/insurance-es-social.jpg",
+      "status": 200,
+      "bytes": 78589,
+      "sha256": "419e9f132427cd482d7ec9c17bb01a95df273b5693637cf151f68453adb89b66"
+    }
+  ],
+  "discovery": [
+    {
+      "path": "/sitemap.xml",
+      "status": 200
+    },
+    {
+      "path": "/blog",
+      "status": 200
+    },
+    {
+      "path": "/en/blog",
+      "status": 200
+    }
+  ],
+  "blueprint": [
+    {
+      "path": "/en/foreigners?partner=blueprint",
+      "status": 200
+    },
+    {
+      "path": "/extranjeros?partner=blueprint",
+      "status": 200
+    },
+    {
+      "path": "/en/visa-health-insurance?partner=blueprint",
+      "status": 200
+    },
+    {
+      "path": "/visados/seguro-medico?partner=blueprint",
+      "status": 200
+    },
+    {
+      "path": "/en/start?partner=blueprint",
+      "status": 307,
+      "destination": "https://docs.google.com/forms/d/e/1FAIpQLSeRH-NPSLCwX5eQKqiW0BKIgByM0BIF-4BtZOp3nNFYCOBffA/viewform"
+    },
+    {
+      "path": "/start?partner=blueprint",
+      "status": 307,
+      "destination": "https://docs.google.com/forms/d/e/1FAIpQLSeRH-NPSLCwX5eQKqiW0BKIgByM0BIF-4BtZOp3nNFYCOBffA/viewform"
+    }
+  ],
+  "futureDrafts": [
+    {
+      "path": "/blog/seguro-medico-extranjeros-mayores-70-espana",
+      "status": 404
+    },
+    {
+      "path": "/en/blog/health-insurance-expats-over-70-spain",
+      "status": 404
+    },
+    {
+      "path": "/blog/comprar-vivienda-espana-extranjero-proteger-propiedad",
+      "status": 404
+    },
+    {
+      "path": "/en/blog/buying-property-spain-foreigner-protect-home",
+      "status": 404
+    },
+    {
+      "path": "/blog/seguro-medico-empresas-internacionales-empleados-espana",
+      "status": 404
+    },
+    {
+      "path": "/en/blog/health-insurance-international-companies-employees-spain",
+      "status": 404
+    },
+    {
+      "path": "/editorial-pilot/assets/senior-es.pdf",
+      "status": 404
+    }
+  ],
+  "messagesSent": false
+}
