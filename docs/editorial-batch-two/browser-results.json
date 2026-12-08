@@ -96,37 +96,37 @@
     {
       "id": "senior",
       "locale": "es",
-      "bytes": 174188,
+      "bytes": 174577,
       "pages": 2
     },
     {
       "id": "senior",
       "locale": "en",
-      "bytes": 167019,
+      "bytes": 167410,
       "pages": 2
     },
     {
       "id": "property",
       "locale": "es",
-      "bytes": 163612,
+      "bytes": 164003,
       "pages": 2
     },
     {
       "id": "property",
       "locale": "en",
-      "bytes": 158026,
+      "bytes": 158418,
       "pages": 2
     },
     {
       "id": "corporate",
       "locale": "es",
-      "bytes": 166917,
+      "bytes": 170365,
       "pages": 2
     },
     {
       "id": "corporate",
       "locale": "en",
-      "bytes": 166596,
+      "bytes": 170347,
       "pages": 2
     }
   ],

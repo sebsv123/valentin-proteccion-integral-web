@@ -40,7 +40,7 @@ try {
         en = locale === 'en';
       const photo = `data:image/webp;base64,${readFileSync(asset(`${id}-hero.webp`)).toString('base64')}`;
       const reviewDay = ['senior', 'property', 'corporate'].includes(id)
-        ? '5'
+        ? '8'
         : '4';
       const headline = ['senior', 'property', 'corporate'].includes(id)
         ? {
@@ -173,6 +173,6 @@ writeFileSync(
     root,
   ),
   process.env.VPI_EDITORIAL_RESOURCE_IDS
-    ? 'Generated six A4 checklists and six 1200x630 social cards from shared ES/EN content, current G2 and existing fonts. Sources checked 2026-12-05. Stock image provenance: ASSETS.md. No API or runtime dependency.\n'
+    ? 'Generated six A4 checklists and six 1200x630 social cards from shared ES/EN content, current G2 and existing fonts. Sources checked 2026-12-08. Stock image provenance: ASSETS.md. No API or runtime dependency.\n'
     : 'Generated from shared localized checklist content, official G2 and existing fonts. Browser-print A4 PDFs; four image-specific 1200×630 social cards. Review 2026-12-04. No external API or runtime dependency.\n',
 );

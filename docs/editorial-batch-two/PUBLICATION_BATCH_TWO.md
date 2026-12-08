@@ -35,13 +35,8 @@ Reversión en código: `node scripts/editorial-pilot/prepare-batch-publication.m
 
 Reversión inmediata de plataforma: restaurar el despliegue estable anterior identificado al publicar. La primera tanda estará incluida en ese despliegue. Comprobar alias y asignación automática antes de otra promoción. No hay migraciones ni envíos a terceros que revertir.
 
-## Revisión profesional pendiente y documentos concretos
+## Cierre informativo y aprobación final
 
-No se ha encontrado documentación comercial general adicional de VPI en la búsqueda autorizada de Drive. Se consultó metadato; no se abrieron expedientes de clientes ni se trasladaron datos privados al repositorio. La investigación pública sí aporta fichas de productos, condicionado y folleto oficiales.
+Los artículos informativos están completos con fuentes públicas y condiciones atribuidas por producto. La falta de condiciones particulares de una futura oferta no bloquea su cierre. Las condiciones individuales y la disponibilidad por canal se confirman cuando exista una solicitud concreta.
 
-Para confirmar comercialización y una oferta concreta, VPI puede aportar, sin datos de clientes:
-- Confirmación de canal/modalidad disponible para Sebastián-ASISA y Rosa-Adeslas; fichas y criterios vigentes de admisión por edad/documentación para Esencial, Seniors y Health Residents. No se presupone que una edad de un producto se aplique a otro o que un senior sea válido para residencia.
-- ASISA Hogar Propietario: DIP, condicionado general vigente, cuadro de garantías por Lo Necesario/Con Todo y ejemplo anonimizado de condiciones particulares o ficha de selección de garantías. El folleto y las tablas públicas no bastan para afirmar una garantía contratada en una oferta individual.
-- Empresa: dossier vigente de las modalidades que ambos canales pueden tramitar, IPID/condiciones de cuadro y reembolso, ámbito territorial y reglas de incorporación del colectivo. No se requieren tarifas ni campañas para publicar la guía informativa, y no se inventan.
-
-VPI debe aprobar la interpretación contractual, migratoria y fiscal y la revisión visual antes de activar la segunda tanda. La autorización del piloto no se extiende a estos seis artículos.
+El [cierre editorial del 08/12/2026](EDITORIAL_CLOSE_2026-12-08.md) distingue afirmaciones verificadas de cuestiones operativas pendientes, incluida la discrepancia de edad señalada por VPI. No se publican manuales internos ni se requiere documentación privada de clientes. VPI conserva la aprobación definitiva de publicación de esta tanda; la autorización del piloto no la sustituye.

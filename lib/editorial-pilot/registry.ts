@@ -39,5 +39,5 @@ export const pilotAsset = (name: string) => `/editorial-pilot/assets/${name}`;
 
 export const pilotReviewedFor = (id: PilotId) =>
   ['senior', 'property', 'corporate'].includes(id)
-    ? '2026-12-05'
+    ? '2026-12-08'
     : pilotReviewed;

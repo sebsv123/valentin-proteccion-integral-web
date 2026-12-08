@@ -1,0 +1,47 @@
+[
+  {
+    "id": "asisa-integral-public",
+    "url": "https://colectivos.asisa.es/DocumentosWeb?nombreArchivo=PRODUCTOS%5CPYMES%5CASISA_Integral_Pymes%5CASISA_INTEGRAL_PYMES-Nota_Informativa.pdf",
+    "checkedAt": "2026-12-08",
+    "status": 200,
+    "bytes": 133103,
+    "sha256": "37be899f373097ccdd2d0f78b3792fe4c80d0107c4f952f6b3da986fc16e70f2"
+  },
+  {
+    "id": "adeslas-pymes-total",
+    "url": "https://www.segurcaixaadeslas.es/pymes-autonomos/seguros-medicos/adeslas-pymes-total",
+    "checkedAt": "2026-12-08",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "readerVerified": true
+  },
+  {
+    "id": "adeslas-pymes-terms",
+    "url": "https://www.segurcaixaadeslas.es/sites/default/files/2026-05/ccgg-adeslas-pymes-total-26.pdf",
+    "checkedAt": "2026-12-08",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "readerVerified": true
+  },
+  {
+    "id": "home-contract",
+    "checkedAt": "2026-12-08",
+    "status": 200,
+    "sha256": "2f83a096a397caf3b73d27eeceaecd1f368cd7b5f19333bf0b74d816f796d909",
+    "printedPagesReviewed": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      47,
+      48,
+      49,
+      50
+    ]
+  }
+]

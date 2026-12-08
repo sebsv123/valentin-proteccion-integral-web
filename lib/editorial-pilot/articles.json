@@ -161,6 +161,24 @@
       "url": "https://www.segurcaixaadeslas.es/empresas/seguros-medicos/adeslas-empresas",
       "es": "Adeslas Empresas · ficha oficial",
       "en": "Adeslas Empresas · official specification"
+    },
+    {
+      "id": "asisa-integral-public",
+      "url": "https://colectivos.asisa.es/DocumentosWeb?nombreArchivo=PRODUCTOS%5CPYMES%5CASISA_Integral_Pymes%5CASISA_INTEGRAL_PYMES-Nota_Informativa.pdf",
+      "es": "ASISA Integral Pymes · nota informativa pública",
+      "en": "ASISA Integral Pymes · public pre-contract information"
+    },
+    {
+      "id": "adeslas-pymes-total",
+      "url": "https://www.segurcaixaadeslas.es/pymes-autonomos/seguros-medicos/adeslas-pymes-total",
+      "es": "Adeslas PYMES Total · ficha oficial",
+      "en": "Adeslas PYMES Total · official specification"
+    },
+    {
+      "id": "adeslas-pymes-terms",
+      "url": "https://www.segurcaixaadeslas.es/sites/default/files/2026-05/ccgg-adeslas-pymes-total-26.pdf",
+      "es": "Adeslas PYMES Total · condiciones generales 2026",
+      "en": "Adeslas PYMES Total · 2026 general terms"
     }
   ],
   "articles": {
@@ -969,8 +987,8 @@
             "title": "Edad de entrada y permanencia no significan lo mismo",
             "paragraphs": [
               "La edad máxima de entrada se aplica a una contratación nueva. La permanencia describe las condiciones para continuar asegurado, sujetas al contrato y renovación. Que una persona mantenga una póliza a los 82 años no demuestra que otro solicitante pueda entrar a esa edad en la misma modalidad.",
-              "ASISA Esencial es una modalidad ambulatoria: consultas, pruebas y tratamientos según contrato, sin cubrir el ingreso hospitalario. Su ficha publica contratación hasta los 85 años y sin edad máxima de permanencia. La garantía opcional de indemnización por hospitalización es un pago económico, no asistencia hospitalaria; además, la ficha la limita a menores de 70. No debe contarse como solución de ingreso para este perfil.",
-              "Adeslas Seniors, en cambio, publica asistencia médica, quirúrgica y hospitalización en su cuadro Seniors, con entrada de 55 a 84 años y cuestionario de salud. La hospitalización requiere las prescripciones y autorizaciones de sus condiciones. Los copagos, carencias, exclusiones y la decisión individual de admisión siguen importando: esta diferencia de alcance no constituye un ranking.",
+              "ASISA Esencial es una modalidad ambulatoria: consultas, pruebas y tratamientos según contrato, sin cubrir el ingreso hospitalario. Su ficha publica contratación hasta los 85 años y sin edad máxima de permanencia. Ese límite público no garantiza admisión por el canal de VPI. La garantía opcional de indemnización por hospitalización es un pago económico, no asistencia hospitalaria; además, la ficha la limita a menores de 70. No debe contarse como solución de ingreso para este perfil.",
+              "Adeslas Seniors, en cambio, publica asistencia médica, quirúrgica y hospitalización con copagos en su cuadro Seniors, con entrada de 55 a 84 años y cuestionario de salud. La hospitalización requiere las prescripciones y autorizaciones de sus condiciones. Los copagos, carencias, exclusiones y la decisión individual de admisión siguen importando: esta diferencia de alcance no constituye un ranking.",
               "ASISA Health Residents es un producto distinto, orientado a residencia: no hereda la edad de entrada de Esencial. Una póliza senior con hospitalización tampoco acredita automáticamente un requisito migratorio. Puedes consultar estas alternativas por los canales publicados de VPI —Sebastián para ASISA y Rosa para Adeslas—; la disponibilidad de la modalidad y tu oferta se confirman individualmente antes de contratar."
             ],
             "sources": [
@@ -1135,8 +1153,8 @@
             "title": "Entry age and continued membership are different",
             "paragraphs": [
               "An entry-age limit applies to a new application. Continued membership concerns remaining insured under the contract and renewal terms. Someone retaining a policy at 82 does not establish that another person can join the same product at that age.",
-              "ASISA Esencial is an outpatient policy: consultations, tests and treatments under its terms, without inpatient hospital cover. Its page publishes entry up to 85 and no maximum age for continued membership. Optional hospital cash is a payment rather than hospital care; the page also restricts that option to people under 70. It should not be counted as an inpatient solution for this age group.",
-              "Adeslas Seniors instead publishes medical, surgical and hospital care through its Seniors network, entry from 55 to 84 and a health questionnaire. Hospital care requires the prescriptions and authorisations specified in its terms. Copayments, waiting periods, exclusions and individual acceptance still matter. This comparison of scope is not a ranking.",
+              "ASISA Esencial is an outpatient policy: consultations, tests and treatments under its terms, without inpatient hospital cover. Its page publishes entry up to 85 and no maximum age for continued membership. That published limit does not guarantee acceptance through VPI’s channel. Optional hospital cash is a payment rather than hospital care; the page also restricts that option to people under 70. It should not be counted as an inpatient solution for this age group.",
+              "Adeslas Seniors instead publishes medical, surgical and hospital care with copayments through its Seniors network, entry from 55 to 84 and a health questionnaire. Hospital care requires the prescriptions and authorisations specified in its terms. Copayments, waiting periods, exclusions and individual acceptance still matter. This comparison of scope is not a ranking.",
               "ASISA Health Residents is a separate product intended for residence applications; it does not inherit Esencial’s entry age. Hospital cover in a senior policy does not automatically meet immigration requirements either. Enquiries can go through VPI’s published channels —Sebastián for ASISA and Rosa for Adeslas— with the available product and individual offer confirmed before purchase."
             ],
             "sources": [
@@ -1344,10 +1362,11 @@
               "home-contract"
             ],
             "paragraphs": [
-              "El condicionado público Propietario v2 distingue Lo Necesario y Con Todo. Las garantías y límites de tu oferta deben constar en las condiciones particulares: un servicio anunciado no se incorpora automáticamente a cualquier póliza.",
-              "Ocupación: la defensa y reclamación requieren contratación expresa. Para la vivienda habitual, contempla alojamiento alternativo bajo requisitos y límites. No equivale a cubrir cualquier alquiler impagado, recuperar la vivienda en un plazo fijo o pagar daños sin condiciones.",
-              "Asistencia y bricolaje: por ejemplo, pequeñas tareas domésticas; confirma desplazamiento, trabajo incluido y materiales. Tu Hogar Digital orienta sobre conexiones y dispositivos: resolver un problema de WiFi no significa sustituir gratuitamente un ordenador averiado.",
-              "Equipamiento y Tecnología del Hogar pertenece al pack Con Todo según ese condicionado y exige contratación expresa del pack. La página también publica joyas y Pack Energía Solar y Punto de Recarga como opcionales: deben figurar contratados. Si tienes placas o domótica, pide el alcance aplicable, sin presumir reparación universal."
+              "El condicionado público Propietario v2 distingue Lo Necesario y Con Todo. Los siguientes ejemplos corresponden a garantías expresamente contratadas y a sus límites, no a cualquier vivienda o modalidad. La oferta y las condiciones particulares deben identificar las garantías que realmente se incluyen.",
+              "Ocupación: la tabla publica hasta 6.000 € para la reclamación. Para alojamiento alternativo de la vivienda habitual, hasta 700 €/mes durante seis meses como máximo: exige, entre otros requisitos, demanda admitida y justificantes del gasto. Para suministros, hasta 100 €/mes durante seis meses, con procedimiento judicial, ocupación de al menos un mes y facturas pagadas. La ocupación debe ser posterior a la contratación; no se equipara a una disputa con un antiguo inquilino ni garantiza desalojo en un plazo.",
+              "Los daños vandálicos por ocupación al continente y al contenido son garantías diferenciadas: el condicionado fija límites propios, franquicias de 300 € por siniestro y requisitos de recuperación del inmueble y acreditación de su estado previo. Para continente exige además ocupación de al menos un mes. No es una cobertura ilimitada de cualquier deterioro; desgaste y otras exclusiones siguen aplicándose.",
+              "Manitas: un servicio por anualidad con hasta tres horas de mano de obra, compartidas con el manitas tecnológico; si hacen falta dos operarios, el límite es de 1,5 horas. Incluye desplazamiento y trabajo previsto, no materiales ni exceso de tiempo. Tu Hogar Digital contempla instalación y configuración inicial de dispositivos domóticos y ayuda tecnológica, con límites y exclusiones; no equivale a reparar cualquier aparato.",
+              "El pack Con Todo incorpora Equipamiento y Tecnología del Hogar: un siniestro anual conjunto de electrodomésticos y domótica, hasta 1.500 € anuales. No es un capital por dispositivo; aplican las condiciones de antigüedad, causas cubiertas, depreciación y factura. Los servicios de valor añadido del pack incluyen apoyo psicológico vinculado a determinados siniestros cubiertos, no terapia general ilimitada. Joyas y Pack Energía Solar y Punto de Recarga siguen siendo opcionales que deben figurar contratados."
             ]
           },
           {
@@ -1529,10 +1548,11 @@
               "home-contract"
             ],
             "paragraphs": [
-              "The public Owner v2 terms distinguish Lo Necesario and Con Todo. Your particular conditions must identify benefits and limits; an advertised service does not automatically belong to every policy.",
-              "Unlawful occupation: legal defence and recovery claims require express purchase. Alternative accommodation for the main home has conditions and limits. It does not cover every unpaid tenancy, guarantee a recovery date or pay damage without conditions.",
-              "Home assistance and DIY can help with small domestic tasks; establish call-out, included work and materials. Tu Hogar Digital assists with connections and devices: resolving WiFi trouble does not mean replacing a broken computer free of charge.",
-              "Under these terms, Home Equipment and Technology belongs to the Con Todo pack and requires that pack to be expressly purchased. The page also lists jewellery and the Solar Energy and Charging Point Pack as optional; they must be included in the contract. For solar panels or smart-home equipment, obtain the applicable scope rather than assuming every repair is covered."
+              "The public Owner v2 terms distinguish Lo Necesario and Con Todo. These examples concern expressly purchased benefits and their limits, rather than every home or policy option. The offer and particular conditions must identify the benefits actually included.",
+              "Unlawful occupation: the schedule lists up to €6,000 for the recovery claim. Alternative accommodation for the insured main home has a maximum of €700/month for six months, requiring an admitted court claim and evidence of accommodation costs, among other conditions. Utilities have a maximum of €100/month for six months, with court proceedings, at least one month of occupation and paid invoices. Occupation must begin after the benefit is purchased; this is not equivalent to a former-tenant dispute or a guaranteed eviction date.",
+              "Occupation-related vandalism to buildings and contents has separate benefits, limits and €300 excesses per claim, with conditions on recovering possession and evidence of the property’s previous state. Buildings cover additionally requires at least one month of occupation. It is not unlimited cover for all deterioration; wear and other exclusions still apply.",
+              "The handyman service provides one service per policy year with up to three labour hours, shared with the technology handyman; two workers reduce the time allowance to 1.5 hours. Call-out and specified labour are included, but materials and excess time are not. Tu Hogar Digital provides smart-device installation, initial setup and technology assistance under its limits and exclusions; it does not repair every appliance.",
+              "The Con Todo pack includes Home Equipment and Technology: one annual claim shared across appliances and smart-home devices, up to €1,500 annually. This is not a limit per device; age, covered causes, depreciation and invoice conditions apply. Pack services include psychological support linked to specified insured incidents, rather than unlimited general therapy. Jewellery and the Solar Energy and Charging Point Pack remain optional and must be expressly included."
             ]
           },
           {
@@ -1677,15 +1697,19 @@
               "Con copago, una parte del coste se abona al utilizar servicios cubiertos según la tabla aplicable. Sin copagos no significa sin exclusiones, límites o autorizaciones. Para comparar ofertas, usa la misma definición de prestaciones, red, hospitalización y grupo; una prima inferior con un alcance distinto no es una comparación completa.",
               "Cobertura nacional, reembolso internacional y asistencia en viaje resuelven necesidades diferentes. Una garantía para incidencias durante desplazamientos no confirma cobertura médica habitual en otro país. Si hay empleados que viajan o alternan residencia, pide territorio, duración, autorizaciones y cómo se liquidan los gastos.",
               "ASISA y Adeslas publican soluciones para empresas, pero la oferta concreta del colectivo es la que debe acreditar límites, admisión, carencias y condiciones de incorporación. No se trasladan condiciones promocionales de una página o de una póliza particular a toda la plantilla.",
-              "Ejemplos publicados para preparar una propuesta: ASISA Completa Pymes incorpora asistencia hospitalaria; ASISA Reembolso Pymes combina cuadro médico y elección fuera de él mediante reembolso sujeto a límites y documentación. La ficha de Adeslas Empresas describe asistencia de cuadro con hospitalización y sin copagos. No son ofertas intercambiables ni prueban disponibilidad para cualquier tamaño de colectivo.",
-              "Reembolso significa abonar y recuperar gastos en las condiciones pactadas; una prestación de reembolso limitada a fisioterapia no convierte toda la póliza en reembolso mundial. La asistencia en viajes atiende contingencias durante desplazamientos, no sustituye cobertura médica habitual internacional. Para empleados que viven fuera, confirma territorio y residencia, sublímites, autorizaciones y modalidad concreta con Sebastián/ASISA o Rosa/Adeslas. No se presupone aceptación o una tarifa empresarial."
+              "Como ejemplos de modalidad, ASISA Completa Pymes publica asistencia hospitalaria y Adeslas Empresas, asistencia de cuadro con hospitalización y sin copagos. ASISA Integral Pymes es una modalidad mixta: cuadro médico y reembolso fuera de él. Su nota informativa pública establece el 90% en España y el 80% en el extranjero, con un capital máximo anual de 180.000 € y sublímites por prestación. No significa reembolso íntegro o ilimitado; los porcentajes corresponden a gastos admitidos según contrato.",
+              "Adeslas PYMES Total es otro producto: su ficha pública consultada describe asistencia sanitaria con hospitalización sin copagos, duración inicial de tres años con primas y coste de actos dentales sin incremento durante ese periodo y 46 actos dentales sin coste adicional. El resto de tratamientos dentales puede tener coste. La ficha exige cuestionario de salud y publica contratación hasta los 67 años. Su condicionado exige domicilio en España del tomador y los asegurados y permite actualizar condiciones económicas tras el periodo inicial. Confirma la comercialización y las condiciones de tu oferta: esa ventaja no se extiende a Adeslas Empresas ni congela el coste total si cambia el grupo o las coberturas.",
+              "El reembolso médico internacional liquida gastos sanitarios elegibles conforme a territorio, porcentaje, capital y sublímites; la asistencia en viaje atiende contingencias durante desplazamientos y tiene su propio alcance. Una prestación accesoria de reembolso, por ejemplo fisioterapia, tampoco convierte la póliza completa en reembolso mundial. Los empleados que residan fuera deben confirmar el ámbito aplicable con Sebastián/ASISA o Rosa/Adeslas. Ninguno de estos ejemplos implica admisión, prima o renovación garantizadas para otro producto."
             ],
             "sources": [
               "asisa-business",
               "adeslas-business",
               "asisa-pyme-complete",
               "asisa-pyme-reimbursement",
-              "adeslas-company-product"
+              "adeslas-company-product",
+              "asisa-integral-public",
+              "adeslas-pymes-total",
+              "adeslas-pymes-terms"
             ]
           },
           {
@@ -1859,15 +1883,19 @@
               "With copayments, specified covered services involve user charges under the applicable schedule. No copayments does not mean no exclusions, limits or authorisations. Compare offers using the same benefits, network, hospital cover and group definition; a lower premium for a different scope is not a complete comparison.",
               "National cover, international reimbursement and travel assistance address different needs. Benefits for incidents during business trips do not establish routine medical cover abroad. For travelling staff or people splitting residence, request territory, duration, authorisations and claims/payment arrangements.",
               "ASISA and Adeslas publish company solutions, but the group’s actual offer must establish limits, acceptance, waiting periods and joining terms. Do not transfer a web promotion or individual policy’s conditions to the whole workforce.",
-              "Published examples help frame a proposal: ASISA Completa Pymes includes hospital care; ASISA Reembolso Pymes combines its network with out-of-network choice through reimbursement, subject to limits and evidence. The Adeslas Empresas specification describes network care with hospitalisation and no copayments. These are not interchangeable offers or evidence of availability for every group size.",
-              "Reimbursement means paying and recovering costs under agreed terms; a limited physiotherapy reimbursement benefit does not turn the whole policy into worldwide reimbursement. Travel assistance addresses incidents during trips rather than ongoing international healthcare. For staff living abroad, confirm territory, residence, sublimits, authorisations and the exact option through Sebastián/ASISA or Rosa/Adeslas. Acceptance and company pricing are not assumed."
+              "Examples of different arrangements include ASISA Completa Pymes with hospital care and Adeslas Empresas with network hospital care and no copayments. ASISA Integral Pymes combines its network with out-of-network reimbursement. Its public pre-contract information specifies 90% in Spain and 80% abroad, an annual maximum of €180,000 and benefit-specific sublimits. This does not mean full or unlimited reimbursement; percentages apply to eligible expenses under the contract.",
+              "Adeslas PYMES Total is a separate product. The official page reviewed describes hospital-inclusive healthcare without copayments, an initial three-year term with no increase in premiums or dental treatment charges during that period, and 46 dental services without an additional charge. Other dental treatments may carry a charge. Its published application conditions include a health questionnaire and an entry limit of 67. The terms require the policyholder and insured people to be domiciled in Spain and allow economic terms to be updated after the initial period. Confirm current availability and your offer’s terms: this benefit does not extend to Adeslas Empresas or freeze the total group cost if membership or cover changes.",
+              "International medical reimbursement settles eligible healthcare costs within its territory, percentages, capital and sublimits; travel assistance addresses incidents during trips under its own scope. An accessory reimbursement benefit, such as physiotherapy, does not turn the entire policy into worldwide reimbursement. Staff residing abroad should confirm the applicable territory through Sebastián/ASISA or Rosa/Adeslas. These examples do not guarantee acceptance, pricing or renewal terms for another product."
             ],
             "sources": [
               "asisa-business",
               "adeslas-business",
               "asisa-pyme-complete",
               "asisa-pyme-reimbursement",
-              "adeslas-company-product"
+              "adeslas-company-product",
+              "asisa-integral-public",
+              "adeslas-pymes-total",
+              "adeslas-pymes-terms"
             ]
           },
           {

@@ -1,0 +1,28 @@
+{
+  "baseline": "28ac6bcac368dfeb8282dc9515c6f7bc804ced05",
+  "firstBatchContentUnchanged": true,
+  "firstBatchAssetsUnchanged": true,
+  "emailInfrastructureUnchanged": true,
+  "bothManifestsUnchanged": true,
+  "checkedFiles": [
+    "lib/editorial-pilot/release.json",
+    "lib/editorial-pilot/batch-release.json",
+    "lib/editorial-pilot/catalog-content.json",
+    "components/email-contact.tsx",
+    "lib/email-contact.ts",
+    "components/vpi-navigation.tsx",
+    "components/vpi-site-header.tsx",
+    "components/footer.tsx",
+    "lib/site-config.ts",
+    "content/editorial-pilot/assets/insurance-en-social.jpg",
+    "content/editorial-pilot/assets/insurance-en.pdf",
+    "content/editorial-pilot/assets/insurance-es-social.jpg",
+    "content/editorial-pilot/assets/insurance-es.pdf",
+    "content/editorial-pilot/assets/insurance-hero.webp",
+    "content/editorial-pilot/assets/study-en-social.jpg",
+    "content/editorial-pilot/assets/study-en.pdf",
+    "content/editorial-pilot/assets/study-es-social.jpg",
+    "content/editorial-pilot/assets/study-es.pdf",
+    "content/editorial-pilot/assets/study-hero.webp"
+  ]
+}

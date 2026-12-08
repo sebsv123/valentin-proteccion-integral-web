@@ -46,3 +46,5 @@ Para QA manual, Playwright/axe viven fuera del runtime y no se añaden dependenc
 Pendiente de VPI: aprobación editorial/profesional y visual; contraste de oferta individual si se desea mencionar una condición comercial adicional; autorización definitiva de publicación futura mediante el manifiesto independiente preparado. No se inventan documentos internos o experiencia propia. Historias VPI y VIP Global Perú permanecen fuera del desarrollo. No hay autorización de merge/despliegue de esta tanda.
 
 Reproducir esa revisión adicional: `VPI_QA_MODULES=/ruta/qa-con-playwright node scripts/editorial-pilot/review-batch-privacy-print.mjs`. La CI vuelve a comprobar el HEAD consolidado de la PR, incluidas las simulaciones de ambas tandas y sus reversiones.
+
+[Cierre editorial final del 8/12/2026](EDITORIAL_CLOSE_2026-12-08.md): contraste público de los datos aportados por VPI, límites/condiciones de hogar y ejemplos de Integral Pymes y PYMES Total. No se bloquea el artículo por condiciones particulares de una futura oferta individual. Los seis borradores siguen protegidos hasta aprobación.
