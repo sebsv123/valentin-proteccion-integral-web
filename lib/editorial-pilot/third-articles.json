@@ -1,0 +1,1164 @@
+{
+  "sources": [
+    {
+      "id": "third-lcs",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+      "es": "BOE · Ley de Contrato de Seguro, arts. 22 y 83–88",
+      "en": "BOE · Insurance Contract Act, Articles 22 and 83–88"
+    },
+    {
+      "id": "third-asisa-cap",
+      "url": "https://www.asisa.es/seguros-medicos/completa-plus-plus",
+      "es": "ASISA · Completa ++, documentación oficial",
+      "en": "ASISA · Completa ++ official documents"
+    },
+    {
+      "id": "third-asisa-note",
+      "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-completa-plus-plus/2026/NOTA_INFORMATIVA_ASISA_COMPLETA_%2B%2B_2026_AFR01S0080.pdf",
+      "es": "ASISA · nota informativa Completa ++ 2026, pp. 16–17",
+      "en": "ASISA · Completa ++ 2026 information note, pp. 16–17"
+    },
+    {
+      "id": "third-momento",
+      "url": "https://colectivos.asisa.es/seguro-momento",
+      "es": "ASISA · catálogo oficial Momento",
+      "en": "ASISA · official Momento catalogue"
+    },
+    {
+      "id": "third-billing",
+      "url": "https://www.asisa.es/preguntas-frecuentes/area-privada/mis-recibos/copagos/mi-poliza-de-salud-tiene-copagos-como-debo-abonarlos",
+      "es": "ASISA · cobro de copagos",
+      "en": "ASISA · how copayments are collected"
+    },
+    {
+      "id": "third-adeslas",
+      "url": "https://www.segurcaixaadeslas.es/sites/default/files/noindex/2026-03/ni-adeslas-plena-vital-26.pdf",
+      "es": "Adeslas · Plena Vital 2026, sección 8.2",
+      "en": "Adeslas · Plena Vital 2026, Section 8.2"
+    },
+    {
+      "id": "third-adeslas-terms",
+      "url": "https://www.segurcaixaadeslas.es/sites/default/files/2025-12/ccgg-plena-vital-26.pdf",
+      "es": "Adeslas · condiciones generales Plena Vital 2026",
+      "en": "Adeslas · Plena Vital 2026 general terms"
+    },
+    {
+      "id": "third-life",
+      "url": "https://www.asisa.es/seguros-de-vida",
+      "es": "ASISA · seguros de vida y beneficiarios",
+      "en": "ASISA · life insurance and beneficiaries"
+    },
+    {
+      "id": "third-mortgage",
+      "url": "https://www.asisa.es/seguros-de-vida/proteccion-hipoteca",
+      "es": "ASISA · Vida Capital Decreciente",
+      "en": "ASISA · decreasing life cover for mortgages"
+    },
+    {
+      "id": "third-regulation",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+      "es": "BOE · RD 1155/2024 consolidado, arts. 53, 55 y 64",
+      "en": "BOE · consolidated Royal Decree 1155/2024, Articles 53, 55 and 64"
+    },
+    {
+      "id": "third-nlu",
+      "url": "https://www.inclusion.gob.es/web/migraciones/w/renovacion-de-la-autorizacion-de-residencia-temporal-no-lucrativa",
+      "es": "Migraciones · renovación de residencia no lucrativa",
+      "en": "Migration Ministry · non-lucrative residence renewal"
+    },
+    {
+      "id": "third-study",
+      "url": "https://www.inclusion.gob.es/web/migraciones/w/estancia-por-estudios",
+      "es": "Migraciones · estudios superiores y prórroga",
+      "en": "Migration Ministry · higher studies and extensions"
+    },
+    {
+      "id": "third-uge",
+      "url": "https://www.inclusion.gob.es/web/unidadgrandesempresas/teletrabajadores",
+      "es": "UGE · teletrabajadores internacionales",
+      "en": "UGE · international remote workers"
+    },
+    {
+      "id": "third-uge-health",
+      "url": "https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/informacion-documentacion-titulares",
+      "es": "UGE · documentación sanitaria y Seguridad Social",
+      "en": "UGE · healthcare documents and social security"
+    },
+    {
+      "id": "third-telework-law",
+      "url": "https://www.boe.es/eli/es/l/2013/09/27/14/con",
+      "es": "BOE · Ley 14/2013 consolidada",
+      "en": "BOE · consolidated Law 14/2013"
+    },
+    {
+      "id": "third-residents",
+      "url": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+      "es": "ASISA · producto para residencia y documentos",
+      "en": "ASISA · residence product and documents"
+    }
+  ],
+  "articles": {
+    "copays": {
+      "es": {
+        "category": "DECISIONES DE SALUD",
+        "title": "Seguro médico con o sin copagos: ¿cuándo compensa cada uno?",
+        "subtitle": "Compara prima y uso previsto, separa lo que queda fuera del tope y mira la cobertura antes de elegir.",
+        "metaTitle": "Seguro médico con o sin copagos: compara costes | VPI",
+        "metaDescription": "Compara dos ofertas con un simulador local: primas, actos, topes individuales, escenarios y puntos de equilibrio. Ejemplos y checklist gratuita.",
+        "imageAlt": "Calculadora y cuaderno sobre una mesa de trabajo para organizar un presupuesto",
+        "imageCredit": "Cht Gsml / Unsplash. Fotografía ilustrativa; no representa clientes de VPI.",
+        "quick": "Suma la prima anual y los copagos previstos de cada oferta, aplicando el límite solo donde corresponda. Después compara la protección: un menor coste no compensa una prestación necesaria que no está cubierta.",
+        "note": "Fuentes consultadas el 8 de diciembre de 2026. Condiciones de cada producto y procedimiento sujetas a comprobación.",
+        "sections": [
+          {
+            "id": "entender",
+            "title": "Cuatro importes que conviene separar",
+            "paragraphs": [
+              "La prima es el precio del seguro. El copago es la participación que pagas por utilizar una prestación cubierta: una consulta, una prueba o una sesión pueden tener importes diferentes. No equivale al precio completo de acudir por tu cuenta a un profesional fuera del cuadro.",
+              "Una franquicia es una parte del coste que el contrato deja a tu cargo en una garantía concreta. Un servicio excluido o fuera de los límites contratados puede ser enteramente de tu cuenta. Ni una franquicia ni una factura por una prestación excluida deben meterse automáticamente en el tope de copagos.",
+              "El cobro puede llegar después de la asistencia. Como ejemplo, ASISA explica la domiciliación junto a la prima y recibos trimestrales de copagos cuando la prima es semestral o anual. Guarda el detalle de actos para comprobar cargos; la periodicidad concreta se confirma con tu compañía."
+            ],
+            "sources": [
+              "third-billing",
+              "third-adeslas-terms"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "La prima baja traslada parte del coste al uso",
+            "paragraphs": [
+              "Una modalidad sin copagos concentra más gasto en la prima; una con copagos añade un coste variable. «Copago bajo» o «alto» describe esa estructura, pero no permite comparar por sí solo redes, hospitalización, autorizaciones o límites de sesiones.",
+              "Pide dos presupuestos para la misma persona, fechas y ámbito de cobertura. Revisa si incluyen hospitalización o solo asistencia ambulatoria, y compara carencias, exclusiones, cuadro médico y garantías opcionales. Una tarifa con menos cobertura no es una versión equivalente más barata.",
+              "Para parejas y familias, calcula por persona y suma después. Si una persona acumula 500 € de actos y otra 50 €, con un tope hipotético de 300 € cada una se pagan 300 + 50 = 350 €, no 300 € para toda la familia. Las primas también deben corresponder al mismo grupo."
+            ],
+            "sources": [
+              "third-asisa-cap",
+              "third-adeslas"
+            ]
+          },
+          {
+            "id": "limites",
+            "title": "Un tope de 300 € no limita cualquier gasto sanitario",
+            "paragraphs": [
+              "La nota informativa de ASISA Completa ++ de 2026 fija 300 € por asegurado y anualidad para sus copagos médicos. La tabla incluye primaria, urgencias, pruebas, tratamientos y sesiones. El dental opcional utiliza franquicias de un cuadro separado: no las contamos dentro de ese límite médico.",
+              "El catálogo oficial de ASISA Momento también publica un tope de 300 € por persona y año. Es una denominación documental distinta: confirma con Sebastián qué modalidad está disponible por su canal y qué condiciones tiene tu oferta. No trasladamos ese tope a toda ASISA ni suponemos que productos con nombres parecidos son idénticos.",
+              "En Adeslas Plena Vital, la nota de 2026 identifica el máximo de 300 € por asegurado y anualidad, proporcional si el alta abarca una fracción de anualidad. Esa precisión cambia el cálculo del primer periodo. Confirma la anualidad, partidas elegibles, importe restante y tratamiento de franquicias; una anualidad de póliza no tiene por qué coincidir con enero–diciembre."
+            ],
+            "sources": [
+              "third-asisa-note",
+              "third-momento",
+              "third-adeslas"
+            ]
+          },
+          {
+            "id": "simulador",
+            "title": "Compara tus dos ofertas, una persona cada vez",
+            "paragraphs": [
+              "Empieza con el modo sencillo: prima, estimación anual de copagos que computan, límite de esa persona si lo hay y gastos no sujetos a él. El modo detallado reparte el mismo uso anual entre seis categorías y permite asignar importes y cómputo distintos a cada oferta.",
+              "Las curvas mantienen la composición de tu escenario y multiplican su utilización. No predicen cuántas veces acudirás al médico. Si ambas ofertas tienen copagos, cambiar la mezcla de pruebas y consultas puede mover, eliminar o crear más de un cruce. Un tramo de igualdad tampoco es un único punto de equilibrio.",
+              "Los gastos separados siguen variando con el uso y no quedan protegidos por el tope. El «máximo de componentes limitados» suma prima y tope; no es un techo de todo tu gasto médico. El simulador compara un año completo. Si tu primer periodo es parcial, pide el cálculo específico de primas y límite ajustado; no uses por defecto el tope de una anualidad íntegra."
+            ],
+            "sources": []
+          },
+          {
+            "id": "ejemplos",
+            "title": "Tres cálculos hipotéticos que puedes reproducir",
+            "paragraphs": [
+              "Ejemplo 1. Oferta A: 50 €/mes y 180 € de copagos anuales; oferta B: 70 €/mes sin copagos. A cuesta 600 + 180 = 780 €; B, 840 €. La diferencia son 60 €. Sin tope ni gastos adicionales, el equilibrio aparece con 240 € de copagos en A.",
+              "Ejemplo 2. A cuesta 50 €/mes y tiene un tope individual de 300 €; B, 80 €/mes sin copagos. El máximo de prima más copagos limitados de A es 900 € frente a 960 € de B. No hay equilibrio por esos componentes: ni usando mucho A alcanza la prima de B. Esto no compara calidad o prestaciones.",
+              "Ejemplo 3. A: 60 €/mes, 100 € de copagos elegibles y 200 € fuera del tope de 300 €. Total: 720 + 100 + 200 = 1.020 €. B: 65 €/mes, 200 € elegibles y 20 € fuera de un tope de 100 €. Total: 780 + 100 + 20 = 900 €. Ambas tienen copagos; un tope inferior puede importar más que una prima inferior. Son números inventados para explicar el método, no tarifas de VPI."
+            ],
+            "sources": []
+          },
+          {
+            "id": "proteccion",
+            "title": "Cuando el menor coste no resuelve tu necesidad",
+            "paragraphs": [
+              "Antes de contratar para un trámite migratorio, identifica la vía y la instrucción aplicable. La normativa y las listas competentes pueden exigir características sanitarias que no se resuelven con un tope de gasto. Una póliza con copagos limitados no se convierte por ello en una póliza sin copagos.",
+              "Si necesitas una prueba, tratamiento u hospital concreto, verifica primero su cobertura y autorizaciones. No retrases atención necesaria para mantener un escenario de bajo uso ni utilices esta estimación como recomendación médica. Los importes calculados sirven para comparar presupuestos, no para recomendar automáticamente un producto."
+            ],
+            "sources": [
+              "third-regulation",
+              "third-study"
+            ]
+          }
+        ],
+        "tableTitle": "Comparar antes de decidir",
+        "tableHeaders": [
+          "Estructura",
+          "Coste que conoces",
+          "Coste que debes revisar"
+        ],
+        "tableRows": [
+          [
+            "Sin copagos",
+            "Prima del periodo",
+            "Franquicias, exclusiones y opcionales pueden subsistir"
+          ],
+          [
+            "Con copagos",
+            "Prima + actos utilizados",
+            "Importe por prestación y por sesión"
+          ],
+          [
+            "Con tope individual",
+            "Prima + copagos elegibles hasta el tope",
+            "Anualidad, conceptos fuera del límite y altas parciales"
+          ]
+        ],
+        "checklistTitle": "Tu checklist para decidir con la documentación delante",
+        "pdfTitle": "Checklist para comparar seguros de salud",
+        "checklist": [
+          {
+            "title": "Misma cobertura",
+            "text": "Personas, fechas, hospitalización y cuadro médico comparables."
+          },
+          {
+            "title": "Prima total",
+            "text": "Usa importe real anual o doce mensualidades, sin asumir descuentos."
+          },
+          {
+            "title": "Actos y sesiones",
+            "text": "Comprueba si una visita produce varios cargos y qué precisa autorización."
+          },
+          {
+            "title": "Límite individual",
+            "text": "Anota asegurado, anualidad y ajustes por alta parcial."
+          },
+          {
+            "title": "Fuera del límite",
+            "text": "Separa franquicias, dental opcional y prestaciones no cubiertas."
+          },
+          {
+            "title": "Uso variable",
+            "text": "Compara bajo, previsto y alto, sin confundirlo con una predicción."
+          },
+          {
+            "title": "Documentos",
+            "text": "Guarda nota, condiciones generales/particulares y tabla vigente."
+          },
+          {
+            "title": "Trámite aplicable",
+            "text": "Confirma requisitos sanitarios antes de elegir por precio."
+          }
+        ],
+        "copyQuestions": [
+          "¿Qué actos computan para el límite y cuáles quedan fuera?",
+          "¿El máximo es por asegurado, por póliza o por anualidad? ¿Se prorratea mi alta?",
+          "¿Qué importe tiene cada acto o sesión en mi oferta y cómo se cobra?",
+          "¿Existen franquicias, autorizaciones, carencias o exclusiones?",
+          "¿Son realmente equivalentes las coberturas de ambos presupuestos?",
+          "¿Qué documento acredita la cobertura para mi procedimiento, si lo necesito?"
+        ],
+        "faq": [
+          {
+            "q": "¿Sin copagos significa que nunca pagaré nada más?",
+            "a": "No. Debes distinguir la asistencia cubierta de las franquicias, extras opcionales, exclusiones y servicios fuera del contrato."
+          },
+          {
+            "q": "¿El simulador recomienda la opción más barata?",
+            "a": "Solo calcula los componentes introducidos. La decisión también depende de cobertura, continuidad y requisitos; no ordena aseguradoras."
+          },
+          {
+            "q": "¿Puedo calcular una familia?",
+            "a": "Repite el cálculo para cada asegurado con su prima, uso y tope. Suma resultados; no compartas un límite individual entre todos."
+          }
+        ],
+        "closingTitle": "Pon los dos presupuestos en contexto",
+        "closing": "Podemos ayudarte a revisar importes, límites y coberturas por los canales de VPI: Sebastián para ASISA y Rosa para Adeslas. Consulta antes de contratar si una diferencia de coste responde a una protección distinta."
+      },
+      "en": {
+        "category": "HEALTH INSURANCE DECISIONS",
+        "title": "Health Insurance With or Without Copayments in Spain: Which Costs Less?",
+        "subtitle": "Compare premiums and expected use, isolate costs outside the cap, and check the cover before choosing.",
+        "metaTitle": "Health Insurance Copayment Cost Comparison in Spain | VPI",
+        "metaDescription": "Compare two quotes locally: premiums, medical acts, individual caps, scenarios and break-even points. Worked examples and a free checklist.",
+        "imageAlt": "Calculator and notebook on a work desk for planning a budget",
+        "imageCredit": "Cht Gsml / Unsplash. Illustrative photograph; not VPI clients.",
+        "quick": "Add each offer’s annual premium and expected copayments, applying a cap only to eligible charges. Then compare protection: a lower total cannot make an excluded service meet your needs.",
+        "note": "Sources checked on 8 December 2026. Check the terms of your actual product and procedure.",
+        "sections": [
+          {
+            "id": "entender",
+            "title": "Four different costs to keep apart",
+            "paragraphs": [
+              "The premium buys the insurance. A copayment is your contribution when using a covered service: an appointment, test or treatment session may carry different charges. It is not the full private price of seeing a clinician outside the policy’s network.",
+              "A deductible or excess is an amount the contract leaves for you to pay under a particular benefit. An excluded service, or care exceeding a contractual limit, may be entirely at your expense. Neither a deductible nor an excluded bill automatically belongs inside a copayment cap.",
+              "Charges may arrive after treatment. ASISA, for example, describes collecting copayments by direct debit with the premium, or quarterly when premiums are paid half-yearly or annually. Keep the itemised record so you can check it. Your own insurer’s billing schedule may differ."
+            ],
+            "sources": [
+              "third-billing",
+              "third-adeslas-terms"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "A lower premium can shift cost towards use",
+            "paragraphs": [
+              "A policy without copayments puts more of the cost into the premium; a copayment policy adds a variable amount. «Low» and «high» copayments describe pricing structure, not hospital cover, network quality, approvals or session limits.",
+              "Compare quotes for the same person, dates and scope. Check whether each includes inpatient treatment or outpatient care only, as well as waiting periods, exclusions, network and optional benefits. A policy with less cover is not simply a cheaper equivalent.",
+              "For a couple or family, calculate each insured person separately and then add the results. With a hypothetical €300 cap per person, €500 of eligible charges for one person and €50 for another mean €300 + €50 = €350, not a single €300 family cap. Premiums must cover the same people too."
+            ],
+            "sources": [
+              "third-asisa-cap",
+              "third-adeslas"
+            ]
+          },
+          {
+            "id": "limites",
+            "title": "A €300 cap does not limit every healthcare expense",
+            "paragraphs": [
+              "The 2026 ASISA Completa ++ information note sets a €300 medical copayment limit per insured person and policy year. Its schedule covers primary care, emergencies, tests, treatments and sessions. Optional dental cover has a separate schedule of charges paid to providers; we do not treat these as capped medical copayments.",
+              "ASISA’s official Momento catalogue also publishes a €300 limit per person per year. This is a separate documented product name: ask Sebastián which option is available through his channel and which terms apply to your quote. The cap does not extend to every ASISA policy, and similar names do not prove identical cover.",
+              "The 2026 Adeslas Plena Vital note sets a €300 maximum per insured person and policy year, proportionate to a part-year enrolment. That detail matters in the first period. Check eligible charges, the policy-year dates and any reduced allowance. A policy year need not run from January to December."
+            ],
+            "sources": [
+              "third-asisa-note",
+              "third-momento",
+              "third-adeslas"
+            ]
+          },
+          {
+            "id": "simulador",
+            "title": "Compare two quotes for one person",
+            "paragraphs": [
+              "Begin in simple mode: premium, expected annual charges eligible for a cap, that person’s cap if any, and costs outside it. Detailed mode uses the same annual pattern across six service categories, with separate rates and cap eligibility for each offer.",
+              "The curves keep your mix of services fixed and scale its use. They do not predict medical appointments. Where both policies charge copayments, changing the mix of tests and consultations may move, remove or create several intersections. An interval of equal costs is not one break-even point.",
+              "Separate costs continue to vary with use and are not protected by the cap. The maximum for limited components is premium plus cap; it is not a ceiling on all healthcare spending. The simulator compares a full year. For a part-year first period, obtain the specific premium and adjusted cap calculation rather than assuming a full policy-year allowance."
+            ],
+            "sources": []
+          },
+          {
+            "id": "ejemplos",
+            "title": "Three hypothetical calculations you can reproduce",
+            "paragraphs": [
+              "Example 1. A costs €50/month with €180 annual copayments; B costs €70/month without copayments. A totals €600 + €180 = €780; B totals €840. The difference is €60. Without a cap or other charges, A reaches break-even at €240 of copayments.",
+              "Example 2. A costs €50/month with a €300 individual cap; B costs €80/month without copayments. A’s premium plus capped charges cannot exceed €900, compared with B’s €960 premium. These components never break even, even at high use. This says nothing about equivalent benefits.",
+              "Example 3. A: €60/month, €100 eligible charges and €200 outside a €300 cap. Total: €720 + €100 + €200 = €1,020. B: €65/month, €200 eligible and €20 outside a €100 cap. Total: €780 + €100 + €20 = €900. Both have copayments; the lower cap can matter more than the lower premium. These are invented teaching figures, not VPI prices."
+            ],
+            "sources": []
+          },
+          {
+            "id": "proteccion",
+            "title": "When a cheaper total does not meet the need",
+            "paragraphs": [
+              "For an immigration application, identify the route and the competent authority’s instructions first. Healthcare requirements are not satisfied simply by limiting spending. A policy with capped copayments is still a policy with copayments.",
+              "If a particular hospital, test or treatment matters, verify cover and approval rules first. Do not delay necessary care to fit a low-use scenario. This is a budgeting comparison, not medical advice or an automatic product recommendation."
+            ],
+            "sources": [
+              "third-regulation",
+              "third-study"
+            ]
+          }
+        ],
+        "tableTitle": "Compare before deciding",
+        "tableHeaders": [
+          "Structure",
+          "Cost you can identify",
+          "What still needs checking"
+        ],
+        "tableRows": [
+          [
+            "Without copayments",
+            "Period premium",
+            "Deductibles, exclusions and optional charges may remain"
+          ],
+          [
+            "With copayments",
+            "Premium plus services used",
+            "Charge per service and per session"
+          ],
+          [
+            "With an individual cap",
+            "Premium plus eligible charges up to the cap",
+            "Policy year, outside costs and part-year adjustments"
+          ]
+        ],
+        "checklistTitle": "Your checklist for a documented decision",
+        "pdfTitle": "Your Health Insurance Comparison Checklist",
+        "checklist": [
+          {
+            "title": "Equivalent cover",
+            "text": "Match people, dates, inpatient cover and network."
+          },
+          {
+            "title": "Total premium",
+            "text": "Use the real annual quote or twelve monthly payments, without assumed discounts."
+          },
+          {
+            "title": "Services and sessions",
+            "text": "Check multiple charges per visit and approval requirements."
+          },
+          {
+            "title": "Individual cap",
+            "text": "Record person, policy year and part-year adjustments."
+          },
+          {
+            "title": "Outside the cap",
+            "text": "Separate deductibles, optional dental and excluded care."
+          },
+          {
+            "title": "Variable use",
+            "text": "Compare low, expected and high use without treating them as predictions."
+          },
+          {
+            "title": "Documents",
+            "text": "Keep the current quote, information note, terms and schedule."
+          },
+          {
+            "title": "Application route",
+            "text": "Check healthcare requirements before choosing on price."
+          }
+        ],
+        "copyQuestions": [
+          "Which charges count towards the cap and which do not?",
+          "Is the maximum per person, per policy or per policy year? Is a part-year enrolment adjusted?",
+          "What does each service or session cost under my quote, and how is it billed?",
+          "Are there deductibles, approvals, waiting periods or exclusions?",
+          "Do the two quotes actually provide equivalent cover?",
+          "Which document establishes cover for my procedure, if I need one?"
+        ],
+        "faq": [
+          {
+            "q": "Does no copayments mean no other costs?",
+            "a": "No. Distinguish covered care from deductibles, optional extras, exclusions and services outside the contract."
+          },
+          {
+            "q": "Does the tool recommend the cheapest policy?",
+            "a": "It calculates only the inputs you provide. Cover, continuity and administrative requirements also matter; it does not rank insurers."
+          },
+          {
+            "q": "Can I compare a family?",
+            "a": "Repeat the comparison for each person with their premium, use and cap, then add totals. Do not pool an individual cap across the family."
+          }
+        ],
+        "closingTitle": "Put both quotes into context",
+        "closing": "VPI can help review charges, caps and benefits through its published channels: Sebastián for ASISA and Rosa for Adeslas. Check whether a price difference reflects a difference in protection before purchasing."
+      }
+    },
+    "life": {
+      "es": {
+        "category": "PROTECCIÓN FAMILIAR",
+        "title": "¿Cuánto capital necesitas en tu seguro de vida? Calcula la protección de tu familia.",
+        "subtitle": "Parte del dinero que faltaría en casa y de los recursos realmente disponibles, sin contar dos veces la hipoteca.",
+        "metaTitle": "Calcula el capital de tu seguro de vida | VPI",
+        "metaDescription": "Estima la brecha de protección familiar con déficit de ingresos, deudas y recursos disponibles. Calculadora local, horizontes y checklist gratuita.",
+        "imageAlt": "Personas conversando en el patio de una vivienda, escena ilustrativa de convivencia",
+        "imageCredit": "Hybrid Storytellers / Unsplash. Escena ilustrativa; no es una historia de clientes.",
+        "quick": "El capital útil depende de la brecha económica que quieres cubrir. Suma ingresos que faltarían, deudas que cancelarías y necesidades puntuales; resta solo recursos líquidos y seguros realmente aplicables a esas necesidades.",
+        "note": "Fuentes consultadas el 8 de diciembre de 2026. Condiciones de cada producto y procedimiento sujetas a comprobación.",
+        "sections": [
+          {
+            "id": "necesidades",
+            "title": "Empieza por el presupuesto que quedaría",
+            "paragraphs": [
+              "Piensa en el hogar después del fallecimiento de la persona cuya aportación quieres proteger. ¿Qué ingresos continuarían y qué gastos seguirían? El déficit mensual es la diferencia pendiente, no el salario completo si la pareja conserva ingresos propios.",
+              "Incluye los gastos que hoy cubre trabajo no remunerado: cuidado de menores o dependientes y tareas que habría que contratar. Si prevés una pensión o ayuda, no la restes como segura sin comprobar derecho, importe y fecha de cobro. La calculadora no presupone prestaciones públicas.",
+              "Elige un horizonte por una razón: hasta completar una etapa educativa, recuperar ingresos o reorganizar el hogar. Cinco, diez y quince años plantean necesidades distintas. El modelo trabaja a euros constantes, sin inflación ni rendimientos de inversión supuestos."
+            ],
+            "sources": []
+          },
+          {
+            "id": "comparar",
+            "title": "Deuda cancelada y renta familiar son necesidades distintas",
+            "paragraphs": [
+              "Si quieres liquidar una hipoteca con el capital, incluye su saldo pendiente en deudas y retira su cuota del déficit mensual futuro. Dejar ambos importes completos contaría dos veces la misma necesidad. Las cuotas de otros préstamos que cancelarías requieren el mismo ajuste.",
+              "Una póliza vinculada al préstamo puede pagar al banco conforme a su designación o cesión. Ese importe no es automáticamente dinero para la manutención familiar. La calculadora lo aplica como máximo a la deuda que quieres cancelar; un exceso no se descuenta de los gastos del hogar sin verificar que estará disponible.",
+              "No introduzcas la misma póliza en capital libre y vinculado. Si el contrato reconoce un remanente libre, documenta qué parte corresponde a deuda y qué parte a beneficiarios. Revisa saldo y capital vigentes, no solo el importe original del préstamo."
+            ],
+            "sources": [
+              "third-lcs",
+              "third-mortgage"
+            ]
+          },
+          {
+            "id": "recursos",
+            "title": "Qué recursos puedes restar de verdad",
+            "paragraphs": [
+              "Cuenta ahorros líquidos asignados a esta finalidad. La vivienda habitual, un activo difícil de vender o dinero reservado a otro objetivo no equivalen a efectivo disponible para la familia. Tampoco todos los recursos llegan inmediatamente: puede ser útil mantener un fondo accesible mientras se tramita una prestación.",
+              "En seguros existentes comprueba persona asegurada, garantía por fallecimiento, capital vigente, beneficiarios, duración y cesiones. Una póliza de accidentes que paga solo en un supuesto concreto no sustituye sin más una cobertura de fallecimiento con alcance distinto.",
+              "La necesidad bruta es déficit × 12 × años + deudas a cancelar + educación + extraordinarios. La brecha es esa necesidad menos ahorros asignados, capital libre aplicable y capital vinculado aplicado a deuda, con un mínimo de cero. No se descuentan recursos hipotéticos."
+            ],
+            "sources": [
+              "third-lcs",
+              "third-life"
+            ]
+          },
+          {
+            "id": "calculadora",
+            "title": "Calcula y compara horizontes de protección",
+            "paragraphs": [
+              "Introduce tus propios importes. Si cancelas deuda, confirma que has retirado sus cuotas del déficit. Los campos opcionales vacíos cuentan como cero; déficit y horizonte deben introducirse expresamente, incluso si son cero.",
+              "El desglose permite revisar qué parte es sustitución de ingresos y cuál corresponde a necesidades puntuales. Prueba otro horizonte sin modificar las deudas o los ahorros por inercia: el plazo cambia el déficit acumulado, no convierte un mismo recurso en varias aportaciones.",
+              "Una brecha cero significa que los recursos introducidos alcanzan esas necesidades bajo tus supuestos. No verifica que estén disponibles, que la póliza pague ni que la protección contratada sea adecuada. El resultado no es un capital recomendado de forma vinculante."
+            ],
+            "sources": []
+          },
+          {
+            "id": "ejemplos",
+            "title": "Tres hogares hipotéticos, tres decisiones diferentes",
+            "paragraphs": [
+              "Con alquiler y un solo ingreso principal: déficit de 900 €/mes durante cinco años, 12.000 € para educación y 4.000 € de adaptación. Necesidad: 54.000 + 12.000 + 4.000 = 70.000 €. Si hay 10.000 € líquidos y 20.000 € de cobertura libre aplicable, la brecha es 40.000 €.",
+              "Con hipoteca: déficit de 1.200 €/mes sin su cuota, diez años, deuda de 90.000 €, educación de 20.000 € y adaptación de 6.000 €. Bruto: 260.000 €. Con 25.000 € líquidos, 50.000 € libres y 60.000 € de seguro al banco, los recursos aplicables son 135.000 € y la brecha 125.000 €.",
+              "Sin deuda y con recursos suficientes: déficit de 400 €/mes durante tres años y 2.000 € extraordinarios dan 16.400 €. Si has asignado 20.000 € líquidos, la brecha es cero. No supone una recomendación de cancelar seguros. Son ejemplos inventados de planificación, no casos de VPI."
+            ],
+            "sources": []
+          },
+          {
+            "id": "garantias",
+            "title": "Fallecimiento, incapacidad y ahorro no son la misma protección",
+            "paragraphs": [
+              "El seguro de vida riesgo protege frente al evento definido durante el periodo contratado; un producto de ahorro o inversión tiene otra finalidad y estructura. No compares capital de fallecimiento con un saldo de ahorro como si fueran prestaciones idénticas.",
+              "La incapacidad exige revisar su propia definición, causas, capital y condiciones. Que una póliza pague por fallecimiento no implica que ese dinero esté disponible si la persona sigue viva y no puede trabajar. La página pública de ASISA Vida Capital Decreciente, por ejemplo, presenta la incapacidad permanente absoluta como opcional: se confirma en el contrato, no se presume.",
+              "La designación de beneficiarios merece una revisión expresa tras cambios familiares. Comprueba también vencimiento de cada garantía, capital constante o decreciente y posibles actualizaciones. No hace falta enviar información personal o médica para utilizar esta herramienta."
+            ],
+            "sources": [
+              "third-life",
+              "third-mortgage",
+              "third-lcs"
+            ]
+          },
+          {
+            "id": "revisar",
+            "title": "Cuándo volver a hacer las cuentas",
+            "paragraphs": [
+              "Revisa el cálculo si cambian ingresos, deudas, dependientes o el trabajo de cuidados, y antes de renovar o sustituir una póliza. Mantén juntos el desglose de necesidades y los contratos: así podrás explicar por qué elegiste ese capital.",
+              "Antes de dar de baja un seguro existente, confirma aceptación, fecha de efecto y condiciones del sustituto. La contratación, la definición del riesgo cubierto y el pago del siniestro dependen de la aseguradora y del contrato aplicable."
+            ],
+            "sources": [
+              "third-lcs"
+            ]
+          }
+        ],
+        "tableTitle": "Comparar antes de decidir",
+        "tableHeaders": [
+          "Partida",
+          "Qué incluir",
+          "Qué evitar"
+        ],
+        "tableRows": [
+          [
+            "Déficit del hogar",
+            "Gasto futuro menos ingresos que continuarían",
+            "Repetir cuotas de deudas que vas a liquidar"
+          ],
+          [
+            "Capital vinculado",
+            "Parte destinada a la deuda incluida",
+            "Tratarlo como renta libre adicional"
+          ],
+          [
+            "Recursos líquidos",
+            "Ahorros expresamente asignados",
+            "Restar vivienda o dinero reservado a otro fin"
+          ],
+          [
+            "Coberturas",
+            "Capital de fallecimiento aplicable",
+            "Contar dos veces la misma póliza o presumir incapacidad"
+          ]
+        ],
+        "checklistTitle": "Tu checklist para decidir con la documentación delante",
+        "pdfTitle": "Checklist para revisar tu protección familiar",
+        "checklist": [
+          {
+            "title": "Déficit revisado",
+            "text": "Calcula gastos e ingresos posteriores, incluido el trabajo de cuidados."
+          },
+          {
+            "title": "Horizonte justificado",
+            "text": "Relaciona los años con una etapa económica concreta."
+          },
+          {
+            "title": "Deudas separadas",
+            "text": "Si cancelas deuda, excluye sus cuotas del déficit futuro."
+          },
+          {
+            "title": "Beneficiarios",
+            "text": "Comprueba designación, cesiones al banco y remanente disponible."
+          },
+          {
+            "title": "Ahorro líquido",
+            "text": "Resta solo recursos asignados y realmente accesibles."
+          },
+          {
+            "title": "Pólizas existentes",
+            "text": "Confirma capital vigente y garantía aplicable, sin duplicarlas."
+          },
+          {
+            "title": "Fallecimiento/incapacidad",
+            "text": "Haz una revisión distinta de cada escenario y contrato."
+          },
+          {
+            "title": "Actualización",
+            "text": "Anota cambios familiares, económicos y vencimientos."
+          }
+        ],
+        "copyQuestions": [
+          "¿Qué capital por fallecimiento está vigente y hasta cuándo?",
+          "¿Quién recibe cada parte: banco, pareja u otros beneficiarios?",
+          "¿El capital disminuye o permanece constante?",
+          "¿La incapacidad está contratada? ¿Con qué definición y capital?",
+          "¿Qué exclusiones y documentación se aplican al siniestro?",
+          "¿Cómo debo revisar beneficiarios y capital cuando cambia mi familia?"
+        ],
+        "faq": [
+          {
+            "q": "¿Debo asegurar varios años de salario?",
+            "a": "Puede servir de referencia muy inicial, pero el déficit real, las deudas y los recursos asignados permiten explicar mejor qué necesidad quieres cubrir."
+          },
+          {
+            "q": "¿Puedo sumar seguros de vida distintos?",
+            "a": "Identifica qué pólizas cubren el mismo evento y a qué beneficiarios pagan. En el cálculo solo cuenta el capital efectivamente aplicable y no lo dupliques entre libre y vinculado."
+          },
+          {
+            "q": "¿Se aplican inflación o rendimientos?",
+            "a": "No. El cálculo básico usa euros constantes, sin rentabilidad, fiscalidad ni prestaciones públicas asumidas. Revisa importes y horizonte periódicamente."
+          }
+        ],
+        "closingTitle": "Convierte el cálculo en una revisión de protección",
+        "closing": "Podemos ayudarte a ordenar capitales, beneficiarios y garantías antes de solicitar una oferta de vida. No necesitamos que envíes estos resultados económicos automáticamente: tú decides qué compartir."
+      },
+      "en": {
+        "category": "FAMILY PROTECTION",
+        "title": "How Much Life Insurance Cover Do You Need in Spain?",
+        "subtitle": "Start with the income your household would lose and the resources it could actually use, without counting the mortgage twice.",
+        "metaTitle": "Calculate Your Life Insurance Cover in Spain | VPI",
+        "metaDescription": "Estimate your family protection gap from income shortfall, debts and available resources. Local calculator, time horizons and a free checklist.",
+        "imageAlt": "People talking on a home patio, an illustrative scene of life together",
+        "imageCredit": "Hybrid Storytellers / Unsplash. Illustrative scene, not a client story.",
+        "quick": "Useful cover starts with the financial gap you want to protect. Add the household income shortfall, debts to clear and one-off needs, then subtract only liquid resources and insurance genuinely available for those purposes.",
+        "note": "Sources checked on 8 December 2026. Check the terms of your actual product and procedure.",
+        "sections": [
+          {
+            "id": "necesidades",
+            "title": "Start with the household budget that would remain",
+            "paragraphs": [
+              "Consider the household after the death of the person whose contribution you want to protect. Which income would continue, and which expenses would remain? The monthly shortfall is the amount still missing, rather than automatically that person’s entire salary.",
+              "Include unpaid work that might need replacing, such as childcare or care for a dependant. Do not assume a survivor’s pension or other benefit without checking entitlement, amount and timing. The calculator assumes no public benefits.",
+              "Choose a time horizon for a reason: completing an educational stage, replacing income or reorganising the household. Five, ten and fifteen years produce different needs. This model uses constant euros, with no assumed inflation or investment returns."
+            ],
+            "sources": []
+          },
+          {
+            "id": "comparar",
+            "title": "Clearing debt is different from replacing income",
+            "paragraphs": [
+              "If the capital is intended to repay a mortgage, include the outstanding balance in debts and remove its repayments from the future monthly shortfall. Including both in full would count the same need twice. Do the same for any other loan you plan to repay.",
+              "A loan-linked policy may pay the lender under a beneficiary designation or assignment. That amount is not automatically money available for household spending. The calculator applies it only up to the debt you intend to clear. It does not use any excess to fund living costs without confirmation.",
+              "Do not put the same policy into both unrestricted and loan-linked cover. If the contract provides an unrestricted remainder, document the portions allocated to the lender and to other beneficiaries. Check today’s debt and insured amount, rather than only the original loan."
+            ],
+            "sources": [
+              "third-lcs",
+              "third-mortgage"
+            ]
+          },
+          {
+            "id": "recursos",
+            "title": "Which resources can you really subtract?",
+            "paragraphs": [
+              "Count liquid savings assigned to this purpose. The family home, an asset that is difficult to sell, or money reserved for another goal is not equivalent to accessible cash. Insurance benefits may also take time to process, so an accessible interim fund can matter.",
+              "For existing policies, check the insured person, death benefit, current amount, beneficiaries, duration and assignments. Accident-only cover is not automatically equivalent to death cover with a different scope.",
+              "Gross need equals monthly shortfall × 12 × years, plus debts, education and extraordinary costs. The gap is that need minus assigned savings, applicable unrestricted cover and loan-linked cover applied to included debt, with a minimum of zero. Hypothetical resources are not deducted."
+            ],
+            "sources": [
+              "third-lcs",
+              "third-life"
+            ]
+          },
+          {
+            "id": "calculadora",
+            "title": "Calculate the gap across different time horizons",
+            "paragraphs": [
+              "Enter your own amounts. If you intend to clear debt, confirm that you have removed its repayments from the shortfall. Blank optional fields count as zero; the shortfall and horizon must be entered explicitly, even when zero.",
+              "The breakdown distinguishes income replacement from one-off needs. Try another horizon without automatically changing debts or savings: time changes the accumulated shortfall, but does not turn the same resource into several contributions.",
+              "A zero gap means the resources entered meet the needs entered under those assumptions. It does not establish that the money is accessible, that an insurance claim will be paid or that existing cover is adequate. The estimate is not a binding recommendation of an insured amount."
+            ],
+            "sources": []
+          },
+          {
+            "id": "ejemplos",
+            "title": "Three hypothetical households and different needs",
+            "paragraphs": [
+              "Renting with one main earner: a €900 monthly shortfall for five years, €12,000 education costs and €4,000 adaptation costs. Gross need is €54,000 + €12,000 + €4,000 = €70,000. With €10,000 assigned cash and €20,000 applicable unrestricted cover, the gap is €40,000.",
+              "With a mortgage: a €1,200 monthly shortfall excluding mortgage repayments, ten years, €90,000 debt, €20,000 education and €6,000 adaptation. Gross need is €260,000. With €25,000 cash, €50,000 unrestricted cover and €60,000 payable to the lender, applicable resources are €135,000 and the gap is €125,000.",
+              "No debt and sufficient resources: a €400 monthly shortfall for three years and €2,000 extraordinary costs give €16,400. With €20,000 assigned liquid savings, the gap is zero. This is not a recommendation to cancel insurance. These are invented planning examples, not VPI client experiences."
+            ],
+            "sources": []
+          },
+          {
+            "id": "garantias",
+            "title": "Death, incapacity and savings are different purposes",
+            "paragraphs": [
+              "Term life insurance protects against the event defined during the contracted period. Savings or investment products have a different purpose and structure. A death benefit and an accumulated savings balance are not interchangeable promises.",
+              "Incapacity needs its own review of definitions, causes, capital and conditions. A death benefit is not automatically available while the insured person is alive but unable to work. ASISA’s public decreasing-capital mortgage product, for example, lists permanent incapacity for any occupation (Incapacidad Permanente Absoluta) as optional cover, subject to its contractual definition. Do not assume it is included.",
+              "Review beneficiary designations after family changes, along with expiry dates for each benefit and whether capital remains level or decreases. No personal or medical details are needed to use this planning tool."
+            ],
+            "sources": [
+              "third-life",
+              "third-mortgage",
+              "third-lcs"
+            ]
+          },
+          {
+            "id": "revisar",
+            "title": "When to run the figures again",
+            "paragraphs": [
+              "Revisit the calculation when income, debts, dependants or care responsibilities change, and before renewing or replacing cover. Keep the needs breakdown with your policies so the reason for the selected capital remains clear.",
+              "Before cancelling existing cover, confirm acceptance, start date and terms of any replacement. Underwriting, covered events and claims decisions depend on the insurer and the applicable contract."
+            ],
+            "sources": [
+              "third-lcs"
+            ]
+          }
+        ],
+        "tableTitle": "Compare before deciding",
+        "tableHeaders": [
+          "Component",
+          "What to include",
+          "What to avoid"
+        ],
+        "tableRows": [
+          [
+            "Household shortfall",
+            "Future expenses less continuing income",
+            "Repayments on debt you plan to clear"
+          ],
+          [
+            "Loan-linked capital",
+            "Amount allocated to included debt",
+            "Treating it as additional unrestricted income"
+          ],
+          [
+            "Liquid resources",
+            "Savings explicitly assigned to this purpose",
+            "Subtracting the home or money earmarked elsewhere"
+          ],
+          [
+            "Existing cover",
+            "Applicable death benefits",
+            "Counting a policy twice or assuming incapacity cover"
+          ]
+        ],
+        "checklistTitle": "Your checklist for a documented decision",
+        "pdfTitle": "Your Family Protection Review Checklist",
+        "checklist": [
+          {
+            "title": "Reviewed shortfall",
+            "text": "Calculate future income and costs, including replacement care."
+          },
+          {
+            "title": "Reasoned horizon",
+            "text": "Link the years to a defined financial stage."
+          },
+          {
+            "title": "Separate debts",
+            "text": "Remove repayments from the shortfall if the debt will be cleared."
+          },
+          {
+            "title": "Beneficiaries",
+            "text": "Check designations, lender assignments and any available remainder."
+          },
+          {
+            "title": "Liquid savings",
+            "text": "Subtract only assigned, accessible resources."
+          },
+          {
+            "title": "Existing policies",
+            "text": "Confirm current capital and relevant benefits without double counting."
+          },
+          {
+            "title": "Death/incapacity",
+            "text": "Review each scenario and contract separately."
+          },
+          {
+            "title": "Updates",
+            "text": "Record family changes, finances and benefit expiry dates."
+          }
+        ],
+        "copyQuestions": [
+          "What death benefit is currently in force, and until when?",
+          "Who receives each portion: lender, partner or other beneficiaries?",
+          "Does the insured amount stay level or decrease?",
+          "Is incapacity cover included, with which definition and amount?",
+          "Which exclusions and claims documents apply?",
+          "How should I update beneficiaries and capital when my family changes?"
+        ],
+        "faq": [
+          {
+            "q": "Should I insure several years of salary?",
+            "a": "That can be a very rough starting point. The actual shortfall, debts and assigned resources explain the need more clearly."
+          },
+          {
+            "q": "Can I add different life policies together?",
+            "a": "Check which policies cover the same event and who they pay. Count only applicable capital and avoid entering it under both unrestricted and loan-linked cover."
+          },
+          {
+            "q": "Does the calculation assume inflation or investment returns?",
+            "a": "No. It uses constant euros without assumed returns, tax treatment or public benefits. Revisit amounts and time horizons periodically."
+          }
+        ],
+        "closingTitle": "Turn the estimate into a protection review",
+        "closing": "VPI can help organise insured amounts, beneficiaries and benefits before you request a life insurance quote. Financial results are not added automatically to a contact message; you choose what to share."
+      }
+    },
+    "renewal": {
+      "es": {
+        "category": "CONTINUIDAD Y RESIDENCIA",
+        "title": "Renovar tu residencia en España: cómo revisar tu seguro médico.",
+        "subtitle": "Ordena las fechas de autorización, contrato y certificado para preparar la documentación y mantener la asistencia.",
+        "metaTitle": "Renovar residencia y revisar seguro médico | VPI",
+        "metaDescription": "Planifica la renovación o prórroga: seguro, documentación y calendario civil. Plazos diferenciados, recordatorios ICS locales y checklist gratuita.",
+        "imageAlt": "Dos personas revisando documentación sobre una mesa",
+        "imageCredit": "Olena Kholina / Unsplash. Escena ilustrativa; no muestra un expediente o clientes de VPI.",
+        "quick": "Revisa tres fechas por separado: autorización, periodo contractual del seguro y documentación exigida. Renovar un permiso no renueva automáticamente tu póliza, y recibir una nueva tarjeta TIE no sustituye la resolución que autoriza tu estancia o residencia.",
+        "note": "Fuentes consultadas el 8 de diciembre de 2026. Condiciones de cada producto y procedimiento sujetas a comprobación.",
+        "sections": [
+          {
+            "id": "tramite",
+            "title": "Primero identifica qué se renueva",
+            "paragraphs": [
+              "La autorización de residencia, la estancia por estudios y la tarjeta TIE son cosas distintas. Lee tu resolución para identificar el régimen y su vigencia. La TIE documenta una situación administrativa; pedir una tarjeta nueva no es siempre solicitar una nueva autorización.",
+              "En no lucrativa, el artículo 64 del reglamento exige haber mantenido durante la autorización el seguro de enfermedad y continuar con él. La documentación debe acreditar cobertura durante el periodo por el que se pretende renovar. Un recibo aislado no explica por sí solo alcance, personas y fechas.",
+              "En estudios se habla de prórroga de estancia. El artículo 55 regula los supuestos y la acreditación de continuidad; los estudios superiores pueden tener autorización para toda su duración. No confundas la obligación de acreditar matrícula en cursos posteriores con una prórroga anual universal."
+            ],
+            "sources": [
+              "third-regulation",
+              "third-nlu",
+              "third-study"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "Mantener o cambiar: compara el proceso completo",
+            "paragraphs": [
+              "Mantener el seguro puede simplificar continuidad y documentación, pero revisa la nueva prima, condiciones y recibos. Cambiar puede aportar una cobertura o coste diferente; también exige confirmar admisión, cuestionario de salud, exclusiones y carencias del nuevo contrato.",
+              "No des por hecho que cambiar elimina carencias o conserva la aceptación de una preexistencia. Pide por escrito cualquier reconocimiento de antigüedad y sus límites. Una oferta comercial o solicitud en trámite no es una póliza aceptada y en vigor.",
+              "VPI mantiene sus canales diferenciados: Sebastián para ASISA y Rosa para Adeslas. Las modalidades para residentes ya autorizados y sus opciones de pago no se trasladan automáticamente a un primer visado. Un pago mensual puede ser fraccionamiento de un contrato anual, no una baja libre cada mes."
+            ],
+            "sources": [
+              "third-lcs",
+              "third-residents"
+            ]
+          },
+          {
+            "id": "cobertura",
+            "title": "Seguro privado, cobertura pública y derechos exportables",
+            "paragraphs": [
+              "Una persona con derecho efectivo a asistencia pública debe identificar el documento que lo acredita y si sirve para su procedimiento. Tener NIE, empadronamiento o una tarjeta extranjera no permite deducir automáticamente que existe ese derecho o que cubre todo el periodo exigido.",
+              "El teletrabajo internacional sigue el régimen de la Ley 14/2013 y la UGE. Su documentación diferencia Seguridad Social española, legislación exportable conforme al instrumento aplicable y seguro público o privado equiparable cuando corresponda. Un seguro privado no sustituye por sí solo la obligación de cotizar.",
+              "Para otros permisos, modificaciones o situaciones familiares, usa la hoja competente del trámite concreto. Este planificador no transfiere los plazos de no lucrativa a todo el mundo ni evalúa la elegibilidad de una solicitud."
+            ],
+            "sources": [
+              "third-telework-law",
+              "third-uge-health",
+              "third-uge"
+            ]
+          },
+          {
+            "id": "planificador",
+            "title": "Tu calendario: recomendaciones, contrato y administración",
+            "paragraphs": [
+              "Los avisos de 90 y 60 días son recordatorios recomendados para reunir documentos y comparar fechas. No son obligaciones legales. El planificador los muestra separados de los hitos contractuales y de las ventanas administrativas verificadas.",
+              "En un seguro privado prorrogable, la Ley de Contrato de Seguro establece notificación escrita del tomador al menos un mes antes del final del periodo si se opone a la prórroga. La aseguradora tiene dos meses para oponerse y debe comunicar modificaciones con dos meses de antelación. Son meses civiles, no reglas automáticas de 30 o 60 días. Confirma el periodo en tus condiciones particulares.",
+              "Para no lucrativa y los supuestos de prórroga de estudios identificados, se muestran dos meses anteriores y tres posteriores al vencimiento según los artículos 64 y 55. Presentar tarde puede acarrear sanción: el extremo posterior no es una fecha recomendada para esperar. Si el trámite es UGE, otro régimen o solo tarjeta TIE, no calculamos una ventana oficial sin más datos. Las fechas base por meses civiles no ajustan días inhábiles ni festivos de la oficina competente: verifica el cómputo administrativo antes de presentar.",
+              "El calendario ICS incluye solo los dos recordatorios de preparación, con títulos genéricos, sin nombres, respuestas ni datos médicos. Se descarga a tu dispositivo y tú decides si lo importas. No se envía ni sincroniza con ningún servicio."
+            ],
+            "sources": [
+              "third-lcs",
+              "third-regulation"
+            ]
+          },
+          {
+            "id": "documentos",
+            "title": "Qué pedir a la aseguradora y qué comprobar",
+            "paragraphs": [
+              "Solicita un certificado identificando a cada asegurado, entidad, modalidad, ámbito territorial y fechas de efecto y finalización. Si el procedimiento lo exige, debe explicar las prestaciones y condiciones relevantes de forma compatible con la póliza. Un certificado no amplía una exclusión del contrato.",
+              "Guarda póliza, condiciones particulares, certificado y justificantes de pago del periodo que se pide acreditar. Comprueba nombres y datos documentales en privado; no los necesitas en esta herramienta. En familia, revisa fechas y cobertura de cada miembro, no solo del titular.",
+              "No todos los certificados caducan de la misma manera ni todas las oficinas solicitan el mismo texto o idioma. Pide la documentación con la antelación indicada por la entidad y comprueba la instrucción administrativa vigente. No existe aquí una promesa de emisión inmediata o aceptación universal."
+            ],
+            "sources": [
+              "third-nlu",
+              "third-study",
+              "third-residents"
+            ]
+          },
+          {
+            "id": "continuidad",
+            "title": "Evita un intervalo sin asistencia",
+            "paragraphs": [
+              "Ejemplo hipotético: tu autorización termina el 31 de marzo y el periodo del seguro el 28 de febrero. Si no se prorroga o sustituye, el mes de marzo necesita cobertura confirmada. La fecha posterior del permiso no extiende la póliza ni demuestra que un certificado anterior siga siendo suficiente.",
+              "Si el seguro vence después de la autorización, tampoco basta con esa fecha: el periodo que debes acreditar puede extenderse más allá. Coordina la nueva documentación y la decisión administrativa sin asumir una cancelación o devolución automática.",
+              "Antes de comunicar una oposición a la prórroga, confirma la alternativa aceptada, su fecha de inicio y cualquier solapamiento necesario. Si ya pasó un plazo, pide orientación sobre el caso concreto; no canceles ni dejes de pagar por una fecha generada por el planificador."
+            ],
+            "sources": [
+              "third-lcs",
+              "third-regulation"
+            ]
+          }
+        ],
+        "tableTitle": "Comparar antes de decidir",
+        "tableHeaders": [
+          "Decisión",
+          "Qué revisar",
+          "Qué no presumir"
+        ],
+        "tableRows": [
+          [
+            "Mantener",
+            "Prima nueva, condiciones, pago y certificado",
+            "Que el documento anterior acredita cualquier periodo nuevo"
+          ],
+          [
+            "Cambiar",
+            "Admisión, inicio, carencias, exclusiones y aviso al actual",
+            "Que antigüedad o preexistencias se transfieren automáticamente"
+          ],
+          [
+            "Pública/exportable",
+            "Derecho documentado, vigencia y autoridad competente",
+            "Que NIE/TIE o seguro privado sustituyen toda obligación sanitaria"
+          ]
+        ],
+        "checklistTitle": "Tu checklist para decidir con la documentación delante",
+        "pdfTitle": "Checklist documental para tu renovación",
+        "checklist": [
+          {
+            "title": "Procedimiento",
+            "text": "Lee resolución y distingue autorización, estancia y TIE."
+          },
+          {
+            "title": "Tres fechas",
+            "text": "Autorización, periodo contractual y certificado requerido."
+          },
+          {
+            "title": "Personas cubiertas",
+            "text": "Comprueba por separado a titular, pareja y familiares."
+          },
+          {
+            "title": "Póliza y recibos",
+            "text": "Guarda condiciones, pagos y continuidad del periodo anterior."
+          },
+          {
+            "title": "Certificado",
+            "text": "Entidad, ámbito, modalidad, personas y fechas correctos."
+          },
+          {
+            "title": "Alternativa aceptada",
+            "text": "No canceles la cobertura actual por una mera oferta."
+          },
+          {
+            "title": "Aviso contractual",
+            "text": "Verifica meses civiles y comunicación escrita con constancia."
+          },
+          {
+            "title": "Presentación",
+            "text": "Comprueba ventana oficial y conserva justificante de registro."
+          }
+        ],
+        "copyQuestions": [
+          "¿Cuál es el final exacto del periodo contractual y cuándo se prorroga?",
+          "¿Qué documento acredita continuidad y qué periodo puede certificar?",
+          "¿Qué copagos, carencias o exclusiones figuran en mi modalidad?",
+          "¿Cuánto tarda la emisión del certificado y qué justificantes necesita?",
+          "Si cambio, ¿qué reconocimiento de antigüedad está confirmado por escrito?",
+          "¿Cómo coordino inicio y finalización sin un intervalo descubierto?"
+        ],
+        "faq": [
+          {
+            "q": "¿Renovar la TIE equivale a renovar la residencia?",
+            "a": "No necesariamente. La tarjeta documenta la situación; revisa la resolución y el trámite de la autoridad competente."
+          },
+          {
+            "q": "¿El recordatorio de 60 días es el inicio legal de cualquier renovación?",
+            "a": "No. Es planificación recomendada. Los procedimientos calculados aquí utilizan meses civiles según su norma; otros requieren consultar su fuente."
+          },
+          {
+            "q": "¿Puedo cancelar si me han concedido otra autorización?",
+            "a": "No se presume una causa de baja o devolución. Revisa el contrato, su periodo y las condiciones aplicables antes de actuar."
+          }
+        ],
+        "closingTitle": "Prepara tu consulta con las fechas ordenadas",
+        "closing": "Podemos ayudarte con las condiciones del seguro y su documentación para el procedimiento identificado. El WhatsApp o correo no incorporan automáticamente tus fechas ni resultados; puedes copiarlos si decides compartirlos."
+      },
+      "en": {
+        "category": "CONTINUITY AND RESIDENCE",
+        "title": "Renewing Your Spanish Residency: How to Review Your Health Insurance.",
+        "subtitle": "Separate the dates on your authorisation, insurance contract and certificate so you can prepare documents and maintain care.",
+        "metaTitle": "Spanish Residency Renewal and Health Insurance | VPI",
+        "metaDescription": "Plan your renewal or study extension with a civil-date calendar. Separate deadlines, local ICS reminders and a free documentation checklist.",
+        "imageAlt": "Two people reviewing documents together at a table",
+        "imageCredit": "Olena Kholina / Unsplash. Illustrative scene; not VPI clients or an actual application file.",
+        "quick": "Keep three dates separate: your authorisation, the insurance contract period and the documentation required. Renewing a permit does not automatically renew a policy, and a new TIE card is not the decision authorising your stay or residence.",
+        "note": "Sources checked on 8 December 2026. Check the terms of your actual product and procedure.",
+        "sections": [
+          {
+            "id": "tramite",
+            "title": "Identify what is actually being renewed",
+            "paragraphs": [
+              "A residence authorisation, a study stay and a TIE identity card are different things. Read your approval decision to identify the legal route and validity period. The TIE documents your status; requesting a replacement card is not always an application for a new authorisation.",
+              "For non-lucrative residence, Article 64 requires having maintained health insurance throughout the authorisation and continuing with it. Evidence must address the period for which renewal is requested. One payment receipt does not by itself establish the scope of cover, insured people and dates.",
+              "For studies, the procedure is an extension of a study stay, or prórroga de estancia. Article 55 governs the relevant cases and continuity requirements. Higher-study authorisations may cover the whole programme; providing enrolment evidence for a later academic year is not universally an annual extension application."
+            ],
+            "sources": [
+              "third-regulation",
+              "third-nlu",
+              "third-study"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "Keeping or changing cover: compare the whole process",
+            "paragraphs": [
+              "Keeping cover may simplify continuity and paperwork, but check the renewal premium, terms and payments. Changing may offer a different cost or scope, while also requiring confirmation of acceptance, health questionnaire, exclusions and waiting periods.",
+              "Do not assume a new insurer will waive waiting periods or preserve acceptance of a pre-existing condition. Obtain any recognition of previous cover and its limits in writing. A quote or pending application is not an accepted policy in force.",
+              "VPI’s channels remain distinct: Sebastián for ASISA and Rosa for Adeslas. Products and payment options for already-authorised residents do not automatically apply to first visa applications. Monthly payment may be instalments on an annual contract rather than a right to cancel each month."
+            ],
+            "sources": [
+              "third-lcs",
+              "third-residents"
+            ]
+          },
+          {
+            "id": "cobertura",
+            "title": "Private insurance, public entitlement and exportable rights",
+            "paragraphs": [
+              "If you have an actual right to Spanish public healthcare, identify the document establishing it and whether it meets the requirements of your procedure. A NIE number, municipal registration or foreign healthcare card does not automatically establish that right or its full duration.",
+              "International remote workers use the Law 14/2013 and UGE framework. Official documents distinguish Spanish social security, exportable coverage under an applicable instrument, and comparable public or private insurance where required. Private insurance alone does not replace social-security contribution duties.",
+              "For other permits, changes of status or family situations, use the competent authority’s guidance for that specific route. This planner does not transfer non-lucrative residence rules to every procedure or assess application eligibility."
+            ],
+            "sources": [
+              "third-telework-law",
+              "third-uge-health",
+              "third-uge"
+            ]
+          },
+          {
+            "id": "planificador",
+            "title": "Your calendar: planning, contract and administration",
+            "paragraphs": [
+              "The 90- and 60-day reminders are suggested preparation dates for collecting documents and reviewing continuity. They are not legal duties. The planner distinguishes them from contractual milestones and verified administrative windows.",
+              "For renewable private insurance, Spain’s Insurance Contract Act requires written notice from the policyholder at least one calendar month before the current period ends to oppose renewal. The insurer has a two-month notice period and must communicate contract changes at least two months ahead. Calendar months are not automatic 30- or 60-day periods. Check the period in your individual policy terms.",
+              "For the identified non-lucrative residence and study-extension cases, Articles 64 and 55 provide the two calendar months before expiry and three after. Late filing may lead to a penalty; the later endpoint is not a recommended date to wait for. For UGE, other regimes or a TIE-only procedure, we do not calculate an official window without sufficient classification. Calendar-month base dates do not adjust for non-working days or the competent office’s public holidays. Verify the administrative counting rules before filing.",
+              "The ICS file contains only the two preparation reminders with generic titles. It includes no names, answers or medical information. It downloads to your device and you choose whether to import it; nothing is sent or synchronised automatically."
+            ],
+            "sources": [
+              "third-lcs",
+              "third-regulation"
+            ]
+          },
+          {
+            "id": "documentos",
+            "title": "What to request and what to check",
+            "paragraphs": [
+              "Ask for a certificate identifying each insured person, the insurer, plan, territorial scope and start/end dates. Where the procedure requires it, the document should explain relevant benefits and conditions consistently with the policy. A certificate cannot expand excluded cover.",
+              "Keep the policy, individual terms, certificate and payment evidence for the period you need to establish. Check names and identity-document details privately; the tool does not need them. For families, verify each member’s dates and cover rather than only the policyholder’s.",
+              "Certificates do not all have the same validity, and authorities do not all request identical wording or languages. Allow the issuing time the insurer specifies and check current administrative instructions. No immediate issue or universal acceptance is promised here."
+            ],
+            "sources": [
+              "third-nlu",
+              "third-study",
+              "third-residents"
+            ]
+          },
+          {
+            "id": "continuidad",
+            "title": "Avoid an uninsured gap",
+            "paragraphs": [
+              "Hypothetical example: your authorisation expires on 31 March but the insurance period ends on 28 February. Unless cover renews or is replaced, March needs confirmed protection. A later permit expiry does not extend the policy or establish that an earlier certificate remains sufficient.",
+              "If insurance ends after the authorisation, that date still does not answer everything: the required evidence period may extend further. Coordinate documents and the administrative procedure without assuming a right to cancellation or a refund.",
+              "Before giving notice against renewal, confirm the accepted alternative, its start date and any necessary overlap. If a date has already passed, obtain case-specific guidance rather than cancelling or withholding payment because of a generated milestone."
+            ],
+            "sources": [
+              "third-lcs",
+              "third-regulation"
+            ]
+          }
+        ],
+        "tableTitle": "Compare before deciding",
+        "tableHeaders": [
+          "Decision",
+          "What to review",
+          "What not to assume"
+        ],
+        "tableRows": [
+          [
+            "Keep cover",
+            "New premium, terms, payments and certificate",
+            "That an old document establishes every future period"
+          ],
+          [
+            "Change cover",
+            "Acceptance, start date, waiting periods, exclusions and notice",
+            "That previous membership or accepted conditions automatically transfer"
+          ],
+          [
+            "Public/exportable",
+            "Documented entitlement, duration and competent authority",
+            "That a NIE/TIE or private policy replaces every healthcare obligation"
+          ]
+        ],
+        "checklistTitle": "Your checklist for a documented decision",
+        "pdfTitle": "Your Renewal Document Checklist",
+        "checklist": [
+          {
+            "title": "Procedure",
+            "text": "Read the decision; distinguish authorisation, study stay and TIE."
+          },
+          {
+            "title": "Three dates",
+            "text": "Authorisation, insurance contract period and required certificate."
+          },
+          {
+            "title": "Insured people",
+            "text": "Check policyholder, partner and dependants individually."
+          },
+          {
+            "title": "Policy and receipts",
+            "text": "Keep terms, payments and evidence of previous continuity."
+          },
+          {
+            "title": "Certificate",
+            "text": "Correct insurer, scope, plan, people and dates."
+          },
+          {
+            "title": "Accepted alternative",
+            "text": "Do not cancel existing cover on the strength of a quote."
+          },
+          {
+            "title": "Contract notice",
+            "text": "Check calendar months and traceable written communication."
+          },
+          {
+            "title": "Filing",
+            "text": "Check the official window and keep submission evidence."
+          }
+        ],
+        "copyQuestions": [
+          "Exactly when does my current insurance period end and renew?",
+          "Which document establishes continuity, and what period can it certify?",
+          "Which copayments, waiting periods and exclusions apply to my plan?",
+          "How long does certificate issue take, and which payment evidence is needed?",
+          "If I change, what recognition of previous cover is confirmed in writing?",
+          "How can I coordinate the end and start dates without an uninsured gap?"
+        ],
+        "faq": [
+          {
+            "q": "Is renewing a TIE the same as renewing residence?",
+            "a": "Not necessarily. The card documents your status. Check the approval decision and the competent authority’s procedure."
+          },
+          {
+            "q": "Does the 60-day reminder start every legal renewal window?",
+            "a": "No. It is a planning suggestion. The verified procedures calculated here use calendar months; other routes require their own official guidance."
+          },
+          {
+            "q": "Can I cancel because I received a different authorisation?",
+            "a": "Do not assume a cancellation or refund entitlement. Check the contract, its period and applicable conditions before acting."
+          }
+        ],
+        "closingTitle": "Prepare an enquiry with the dates organised",
+        "closing": "VPI can help review insurance conditions and documents for the identified procedure. Your dates and results are not automatically placed into WhatsApp or email; you can copy them if you choose to share them."
+      }
+    }
+  }
+}

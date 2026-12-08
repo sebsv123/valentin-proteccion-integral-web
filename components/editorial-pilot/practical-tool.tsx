@@ -8,7 +8,7 @@ import {
   type PilotAnswers,
 } from '@/lib/editorial-pilot/recommendations';
 import { toolCopy } from '@/lib/editorial-pilot/tool-copy';
-import type { PilotId, PilotLocale } from '@/lib/editorial-pilot/registry';
+import type { PilotLocale } from '@/lib/editorial-pilot/registry';
 import { trackPilotEvent } from '@/lib/editorial-pilot/analytics';
 import { buildWhatsAppHref } from '@/lib/products';
 import {
@@ -21,7 +21,7 @@ export function PracticalTool({
   id,
   locale,
 }: {
-  id: Exclude<PilotId, 'corporate'>;
+  id: 'insurance' | 'study' | 'senior' | 'property';
   locale: PilotLocale;
 }) {
   const [answers, setAnswers] = useState<PilotAnswers>({});

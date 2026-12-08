@@ -1,0 +1,107 @@
+{
+  "checkedAt": "2026-12-08T15:33:53.688439+00:00",
+  "results": [
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+      "status": 200,
+      "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://www.asisa.es/seguros-medicos/completa-plus-plus",
+      "status": 200,
+      "finalUrl": "https://www.asisa.es/seguros-medicos/completa-plus-plus",
+      "contentType": "text/html;charset=utf-8"
+    },
+    {
+      "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-completa-plus-plus/2026/NOTA_INFORMATIVA_ASISA_COMPLETA_%2B%2B_2026_AFR01S0080.pdf",
+      "status": 200,
+      "finalUrl": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-completa-plus-plus/2026/NOTA_INFORMATIVA_ASISA_COMPLETA_%2B%2B_2026_AFR01S0080.pdf",
+      "contentType": "application/pdf"
+    },
+    {
+      "url": "https://colectivos.asisa.es/seguro-momento",
+      "status": 200,
+      "finalUrl": "https://colectivos.asisa.es/seguro-momento",
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://www.asisa.es/preguntas-frecuentes/area-privada/mis-recibos/copagos/mi-poliza-de-salud-tiene-copagos-como-debo-abonarlos",
+      "status": 200,
+      "finalUrl": "https://www.asisa.es/preguntas-frecuentes/area-privada/mis-recibos/copagos/mi-poliza-de-salud-tiene-copagos-como-debo-abonarlos",
+      "contentType": "text/html;charset=utf-8"
+    },
+    {
+      "url": "https://www.segurcaixaadeslas.es/sites/default/files/noindex/2026-03/ni-adeslas-plena-vital-26.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.segurcaixaadeslas.es/sites/default/files/2025-12/ccgg-plena-vital-26.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.asisa.es/seguros-de-vida",
+      "status": 200,
+      "finalUrl": "https://www.asisa.es/seguros-de-vida",
+      "contentType": "text/html;charset=utf-8"
+    },
+    {
+      "url": "https://www.asisa.es/seguros-de-vida/proteccion-hipoteca",
+      "status": 200,
+      "finalUrl": "https://www.asisa.es/seguros-de-vida/proteccion-hipoteca",
+      "contentType": "text/html;charset=utf-8"
+    },
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+      "status": 200,
+      "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://www.inclusion.gob.es/web/migraciones/w/renovacion-de-la-autorizacion-de-residencia-temporal-no-lucrativa",
+      "status": 200,
+      "finalUrl": "https://www.inclusion.gob.es/web/migraciones/w/renovacion-de-la-autorizacion-de-residencia-temporal-no-lucrativa",
+      "contentType": "text/html;charset=UTF-8"
+    },
+    {
+      "url": "https://www.inclusion.gob.es/web/migraciones/w/estancia-por-estudios",
+      "status": 200,
+      "finalUrl": "https://www.inclusion.gob.es/web/migraciones/w/estancia-por-estudios",
+      "contentType": "text/html;charset=UTF-8"
+    },
+    {
+      "url": "https://www.inclusion.gob.es/web/unidadgrandesempresas/teletrabajadores",
+      "status": 200,
+      "finalUrl": "https://www.inclusion.gob.es/web/unidadgrandesempresas/teletrabajadores",
+      "contentType": "text/html;charset=UTF-8"
+    },
+    {
+      "url": "https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/informacion-documentacion-titulares",
+      "status": 200,
+      "finalUrl": "https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/informacion-documentacion-titulares",
+      "contentType": "application/pdf"
+    },
+    {
+      "url": "https://www.boe.es/eli/es/l/2013/09/27/14/con",
+      "status": 200,
+      "finalUrl": "https://www.boe.es/eli/es/l/2013/09/27/14/con",
+      "contentType": "text/html;charset=UTF-8"
+    },
+    {
+      "url": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+      "status": 200,
+      "finalUrl": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+      "contentType": "text/html;charset=utf-8"
+    }
+  ],
+  "webReadCrossCheck": {
+    "checked": "2026-12-08",
+    "documentsRetrieved": [
+      "https://www.segurcaixaadeslas.es/sites/default/files/noindex/2026-03/ni-adeslas-plena-vital-26.pdf",
+      "https://www.segurcaixaadeslas.es/sites/default/files/2025-12/ccgg-plena-vital-26.pdf",
+      "https://www.inclusion.gob.es/web/migraciones/tipos-de-autorizacion",
+      "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/regimen-general/tarjeta-de-identidad-de-extranjero/"
+    ],
+    "method": "Official URLs opened and content read through web tool; direct automated-download 403 retained as limitation, not relabelled HTTP200."
+  }
+}

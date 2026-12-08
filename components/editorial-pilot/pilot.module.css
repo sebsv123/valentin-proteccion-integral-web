@@ -746,3 +746,14 @@
 .corporate {
   --paper: #eaf1f7;
 }
+
+/* Third-cohort themes; existing article presentation remains unchanged. */
+.copays {
+  --paper: #edf3f7;
+}
+.life {
+  --paper: #f6efe5;
+}
+.renewal {
+  --paper: #edf3ee;
+}

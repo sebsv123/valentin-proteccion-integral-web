@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-08T15:40:09.562271+00:00",
+  "results": [
+    {
+      "script": "test:isfas",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-isfas.log"
+    },
+    {
+      "script": "test:health-money",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-health-money.log"
+    },
+    {
+      "script": "test:lcp-delivery",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-lcp-delivery.log"
+    },
+    {
+      "script": "test:related:contract",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-related-contract.log"
+    },
+    {
+      "script": "test:related",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-related.log"
+    },
+    {
+      "script": "test:hardening",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-hardening.log"
+    },
+    {
+      "script": "test:leads",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-leads.log"
+    },
+    {
+      "script": "test:leadform",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-leadform.log"
+    },
+    {
+      "script": "test:security-images",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-security-images.log"
+    },
+    {
+      "script": "test:blueprint",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-blueprint.log"
+    },
+    {
+      "script": "test:email-contact",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-email-contact.log"
+    },
+    {
+      "script": "test:editorial-pilot",
+      "exitCode": 0,
+      "log": "/tmp/vpi-third-test-editorial-pilot.log"
+    }
+  ]
+}

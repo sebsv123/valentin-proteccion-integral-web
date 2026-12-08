@@ -1,0 +1,39 @@
+{
+  "startDate": "2026-12-05",
+  "endDate": "2026-12-08",
+  "dataState": "all",
+  "filters": [
+    {
+      "dimension": "page",
+      "operator": "contains",
+      "expression": "/blog/"
+    }
+  ],
+  "dimensions": [
+    "page"
+  ],
+  "rowLimit": 1000,
+  "hasMore": false,
+  "rowCount": 10,
+  "rows": [
+    {
+      "keys": [
+        "https://valentinproteccionintegral.com/blog/que-estudiar-en-espana-extranjeros"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "keys": [
+        "https://valentinproteccionintegral.com/en/blog/health-insurance-before-moving-to-spain"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    }
+  ],
+  "missingRows": "Other published URLs absent from this incomplete recent sample; not proof of zero demand or an indexing failure."
+}

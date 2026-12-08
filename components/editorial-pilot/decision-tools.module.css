@@ -1,0 +1,236 @@
+.tool {
+  background: #edf3f7;
+  border-top: 4px solid #0b2e6b;
+  padding: clamp(20px, 4vw, 36px);
+  margin: 32px 0;
+  color: #22354c;
+  scroll-margin-top: 100px;
+}
+.tool fieldset {
+  border: 0;
+  border-bottom: 1px solid #b7c8d6;
+  padding: 0 0 24px;
+  margin: 0 0 24px;
+  min-width: 0;
+}
+.tool legend {
+  font-weight: 700;
+  color: #0b2e6b;
+  margin: 0 0 18px;
+  font-size: 1.15rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.field {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.field label,
+.field > span {
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.tool :is(input:not([type='checkbox']), select) {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  background: #fff;
+  color: #20364c;
+  border: 1px solid #7590a8;
+  border-radius: 4px;
+  min-height: 48px;
+  padding: 10px;
+  font: inherit;
+}
+.tool :is(input, select, button, summary):focus-visible {
+  outline: 3px solid #c96532;
+  outline-offset: 3px;
+}
+.tool [aria-invalid='true'] {
+  border: 2px solid #a12020 !important;
+}
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin: 10px 0 18px;
+}
+.check input {
+  margin-top: 5px;
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  accent-color: #0b2e6b;
+}
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.tool button {
+  border: 1px solid #0b2e6b;
+  background: white;
+  color: #0b2e6b;
+  padding: 12px 18px;
+  border-radius: 4px;
+  min-height: 46px;
+  font:
+    600 0.9rem/1.5 var(--font-body),
+    sans-serif;
+  cursor: pointer;
+}
+.tool button[type='submit'] {
+  background: #0b2e6b;
+  color: white;
+}
+.tool details {
+  border-top: 1px solid #b7c8d6;
+  padding: 18px 0;
+}
+.tool summary {
+  font-weight: 600;
+  color: #0b2e6b;
+  cursor: pointer;
+  line-height: 1.55;
+}
+.tool details > div {
+  padding-top: 18px;
+}
+.help {
+  font-size: 0.85rem !important;
+  line-height: 1.65 !important;
+  color: #425b72;
+}
+.error {
+  color: #8e2222 !important;
+  font-weight: 600;
+}
+.result {
+  border-top: 1px solid #91adbf;
+  padding-top: 24px;
+  margin-top: 24px;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 100px;
+}
+.totals {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px 20px;
+  margin: 20px 0;
+  font-size: 0.9rem;
+}
+.totals dt {
+  font-weight: 500;
+  line-height: 1.6;
+}
+.totals dd {
+  font-weight: 700;
+  color: #0b2e6b;
+  margin: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.emphasis {
+  padding: 20px;
+  background: #fff;
+  border-left: 4px solid #137c72;
+  margin-bottom: 20px;
+}
+.emphasis strong {
+  display: block;
+  font:
+    700 clamp(1.7rem, 5vw, 2.4rem)/1.2 var(--font-heading),
+    serif;
+  color: #0b2e6b;
+  margin-top: 8px;
+}
+.graph {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #fff;
+  margin: 20px 0;
+}
+.graph text {
+  font: 12px sans-serif;
+  fill: #22354c;
+}
+.timeline {
+  list-style: none;
+  padding: 0 !important;
+  margin: 24px 0 !important;
+}
+.timeline li {
+  border-left: 3px solid #91adbf;
+  padding: 0 0 26px 20px;
+  position: relative;
+}
+.timeline li:before {
+  content: '';
+  position: absolute;
+  left: -7px;
+  top: 6px;
+  border-radius: 50%;
+  width: 11px;
+  height: 11px;
+  background: #0b2e6b;
+}
+.timeline time {
+  display: block;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #0b2e6b;
+}
+.badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  background: #fff;
+  border: 1px solid #91adbf;
+  border-radius: 3px;
+  padding: 3px 7px;
+  margin: 6px 6px 8px 0;
+  color: #29425c;
+}
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .tool {
+    padding: 20px 16px;
+  }
+  .totals {
+    gap: 10px;
+  }
+  .tool button {
+    max-width: 100%;
+  }
+  .tool details summary {
+    font-size: 0.95rem;
+  }
+}
+@media print {
+  .tool {
+    padding: 0;
+    background: #fff;
+  }
+  .graph {
+    max-height: 70mm;
+  }
+  .actions {
+    display: none !important;
+  }
+  .timeline li {
+    break-inside: avoid;
+  }
+}

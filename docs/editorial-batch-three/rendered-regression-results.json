@@ -1,0 +1,34 @@
+[
+  {
+    "script": "test:editorial-pilot:rendered",
+    "exitCode": 0
+  },
+  {
+    "script": "test:editorial-batch:rendered",
+    "exitCode": 0
+  },
+  {
+    "script": "test:editorial-third:rendered",
+    "exitCode": 0
+  },
+  {
+    "script": "test:social:rendered",
+    "exitCode": 0
+  },
+  {
+    "script": "test:related:rendered",
+    "exitCode": 0
+  },
+  {
+    "script": "test:en-foreigners:rendered",
+    "exitCode": 0
+  },
+  {
+    "script": "test:blueprint:rendered",
+    "exitCode": 0
+  },
+  {
+    "script": "test:blueprint:editorial",
+    "exitCode": 0
+  }
+]

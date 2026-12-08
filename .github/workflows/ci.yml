@@ -60,7 +60,7 @@ jobs:
       - name: Email contact destination and privacy contracts
         run: npm run test:email-contact
 
-      - name: Editorial logic (624 combinations, budgets and programmes)
+      - name: Editorial logic, decision tools, budgets and independent releases
         run: npm run test:editorial-pilot
 
       - name: Build
@@ -71,6 +71,9 @@ jobs:
 
       - name: Second editorial batch protected routes, resources and metadata
         run: npm run test:editorial-batch:rendered
+
+      - name: Third editorial batch preview safety and resources
+        run: npm run test:editorial-third:rendered
 
       - name: Isolated editorial publication candidate and rebuilt rollback
         run: npm run test:editorial-release

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "copays",
+    "source": "https://unsplash.com/photos/desk-with-calculator-notebook-pencil-and-plant-QfQW294I8sQ",
+    "download": "https://images.unsplash.com/photo-1762831063004-bbd3ea38ba3a?auto=format&fit=crop&w=1600&h=1067&q=86",
+    "author": "Cht Gsml",
+    "license": "https://unsplash.com/license",
+    "checked": "2026-12-08",
+    "access": "Photo page/free license verified through web; original page direct fetch unavailable; image obtained from linked public CDN.",
+    "usage": "Illustrative editorial hero and social crop; no client or VPI/partner premises identification",
+    "modification": "1600x1067 crop, WebP optimisation; social image with official G2 symbol and headline"
+  },
+  {
+    "id": "life",
+    "source": "https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-with-a-fire-in-it-nEQY2vfKnt4",
+    "download": "https://images.unsplash.com/photo-1657143378406-a9f97bc0e6e8?auto=format&fit=crop&w=1600&h=1067&q=86",
+    "author": "Hybrid Storytellers",
+    "license": "https://unsplash.com/license",
+    "checked": "2026-12-08",
+    "access": "Photo page/free license verified through web; original page direct fetch unavailable; image obtained from linked public CDN.",
+    "usage": "Illustrative editorial hero and social crop; no client or VPI/partner premises identification",
+    "modification": "1600x1067 crop, WebP optimisation; social image with official G2 symbol and headline"
+  },
+  {
+    "id": "renewal",
+    "source": "https://unsplash.com/photos/two-people-reviewing-documents-at-a-table-MhqUBTxQ3Hw",
+    "download": "https://images.unsplash.com/photo-1775163024488-e88e4a71179f?auto=format&fit=crop&w=1600&h=1067&q=86",
+    "author": "Olena Kholina",
+    "license": "https://unsplash.com/license",
+    "checked": "2026-12-08",
+    "access": "Photo page/free license verified through web; original page direct fetch unavailable; image obtained from linked public CDN.",
+    "usage": "Illustrative editorial hero and social crop; no client or VPI/partner premises identification",
+    "modification": "1600x1067 crop, WebP optimisation; social image with official G2 symbol and headline"
+  }
+]
