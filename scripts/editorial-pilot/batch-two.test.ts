@@ -3,7 +3,10 @@ import assert from 'node:assert/strict';
 import { batchToolCopy } from '../../lib/editorial-pilot/batch-copy.ts';
 import { recommend } from '../../lib/editorial-pilot/recommendations.ts';
 import { calculateBusinessBudget } from '../../lib/editorial-pilot/business-budget.ts';
-import { isPilotPublished } from '../../lib/editorial-pilot/release.ts';
+import {
+  isPilotPublished,
+  batchPublicationDate,
+} from '../../lib/editorial-pilot/release.ts';
 let combinations = 0;
 for (const locale of ['es', 'en'] as const)
   for (const id of ['senior', 'property'] as const) {
@@ -56,10 +59,10 @@ for (const locale of ['es', 'en'] as const)
       );
     });
   }
-test('all 504 new combinations covered; draft IDs are not released', () => {
+test('all 504 combinations covered; cohort follows its independent manifest', () => {
   assert.equal(combinations, 504);
   for (const id of ['senior', 'property', 'corporate'])
-    assert.equal(isPilotPublished(id), false);
+    assert.equal(isPilotPublished(id), Boolean(batchPublicationDate()));
 });
 const input = {
   employees: '10',

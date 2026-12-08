@@ -1,0 +1,22 @@
+{
+  "approvedCommit": "66de1be3b84ffa64d33ae8407ddcc5aaf1b3bc92",
+  "activationAt": "2026-12-08T12:37:37.051Z",
+  "firstPublishedAt": "2026-12-05T17:34:32.199Z",
+  "projectId": "prj_znwM3Z2Lpq6BXqHfdFusgFzINYct",
+  "team": "sebsv123s-projects",
+  "domain": "https://valentinproteccionintegral.com",
+  "previousDeployment": {
+    "id": "dpl_Wm6Aq55LooWUUBsYxKgdv5veTBgS",
+    "url": "https://valentin-proteccion-integral-plfjg15an-sebsv123s-projects.vercel.app",
+    "target": "production",
+    "readyState": "READY",
+    "sha": "b0487ec7ceace90d5fde1d3817879960eeaa39b7",
+    "aliasConfirmed": true
+  },
+  "authorization": "Explicit user approval to activate, merge and publish PR30 at the approved commit; no human professional reviewer attributed.",
+  "activationScope": [
+    "senior",
+    "property",
+    "corporate"
+  ]
+}

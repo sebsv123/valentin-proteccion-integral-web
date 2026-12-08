@@ -16,18 +16,27 @@ const good = {
   publishedAt: '2026-12-05T16:00:00.000Z',
   articles: ['senior', 'property', 'corporate'],
 };
-test('first publication stays live, second cohort has its own closed manifest', () => {
+test('first publication stays live; second cohort follows its independent manifest', () => {
   assert(publicationDate());
   assert.equal(articlePublicationDate('insurance'), publicationDate());
   assert.equal(articlePublicationDate('study'), publicationDate());
-  assert.equal(batchPublicationDate(), null);
-  for (const id of good.articles) assert.equal(isPilotPublished(id), false);
+  const date = batchPublicationDate();
+  const current = JSON.parse(
+    readFileSync('lib/editorial-pilot/batch-release.json', 'utf8'),
+  );
+  assert.equal(
+    Boolean(date),
+    current.status === 'published',
+    'A published manifest must have a valid explicit cohort and timestamp',
+  );
+  for (const id of good.articles)
+    assert.equal(isPilotPublished(id), Boolean(date));
   assert.equal(batchPublicationDate(good), good.publishedAt);
   assert.equal(articlePublicationDate('future'), null);
   assert.equal(releaseAssetNames.length, 10);
   assert.equal(batchAssetNames.length, 15);
   assert.equal(isReleasedAsset('insurance-es.pdf'), true);
-  assert.equal(isReleasedAsset('senior-es.pdf'), false);
+  assert.equal(isReleasedAsset('senior-es.pdf'), Boolean(date));
 });
 for (const [name, value] of Object.entries({
   empty: null,

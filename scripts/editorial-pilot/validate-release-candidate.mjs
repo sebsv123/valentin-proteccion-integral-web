@@ -36,11 +36,7 @@ const originalBatch = readFileSync(
   'lib/editorial-pilot/batch-release.json',
   'utf8',
 );
-assert.equal(
-  JSON.parse(originalBatch).status,
-  'review',
-  'Unapproved second batch must stay in review in this branch',
-);
+assert(['review', 'published'].includes(JSON.parse(originalBatch).status));
 assert(['review', 'published'].includes(JSON.parse(original).status));
 const dir = mkdtempSync(join(tmpdir(), 'vpi-release-candidate-'));
 let server;
@@ -168,6 +164,12 @@ try {
       recursive: true,
     });
   }
+  // Always start the isolated scenario with the second cohort closed, regardless of the approved branch state.
+  execFileSync(
+    process.execPath,
+    ['scripts/editorial-pilot/prepare-batch-publication.mjs', '--review'],
+    { cwd: dir, env, stdio: 'pipe' },
+  );
   const stamp =
     JSON.parse(original).publishedAt ??
     new Date(Date.now() - 1000).toISOString();

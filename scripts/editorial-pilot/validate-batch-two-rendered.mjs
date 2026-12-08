@@ -7,6 +7,13 @@ import { createServer } from 'node:net';
 import { setTimeout as delay } from 'node:timers/promises';
 import sharp from 'sharp';
 import { pilotPath, pilotAsset } from '../../lib/editorial-pilot/registry.ts';
+import { batchPublicationDate } from '../../lib/editorial-pilot/release.ts';
+if (batchPublicationDate()) {
+  console.log(
+    'Published second-batch manifest: mandatory test:editorial-release verifies both published cohorts, resources, future-draft isolation and rebuilt independent rollback.',
+  );
+  process.exit(0);
+}
 const ids = ['senior', 'property', 'corporate'];
 const routes = ids.flatMap((id) =>
   ['es', 'en'].map((locale) => ({ id, locale, path: pilotPath(id, locale) })),
