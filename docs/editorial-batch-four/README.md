@@ -33,3 +33,7 @@ Se conserva la alternativa segura existente: `LEAD_DELIVERY_CONTEXT=test npm run
 - [Procedimiento de publicación y reversión](PUBLICATION_BATCH_FOUR.md).
 
 Las condiciones pendientes no se convierten en hechos ni se atribuye una revisión profesional humana. Los manuales internos del proyecto Agente Seguros no han estado disponibles en este entorno y no se incorporan al repositorio.
+
+## PR y CI
+
+[PR #32 en borrador](https://github.com/sebsv123/valentin-proteccion-integral-web/pull/32). El primer CI remoto ha pasado: [ejecución 48348098636](https://github.com/sebsv123/valentin-proteccion-integral-web/actions/runs/48348098636), sobre `89dfe5e3a5c05c88efc51dfb0185ae0ea791f726`. El commit de cierre adjunta evidencias y corrige la apertura de un panel en el script de QA; no cambia contenido ni herramientas. Su CI final debe constar correcto antes de entregar para aprobación.

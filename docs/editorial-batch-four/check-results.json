@@ -1,0 +1,117 @@
+[
+  {
+    "script": "typecheck",
+    "status": "pass",
+    "seconds": 1.513
+  },
+  {
+    "script": "lint",
+    "status": "pass",
+    "seconds": 0.107
+  },
+  {
+    "script": "test:isfas",
+    "status": "pass",
+    "seconds": 0.096
+  },
+  {
+    "script": "test:health-money",
+    "status": "pass",
+    "seconds": 0.179
+  },
+  {
+    "script": "test:lcp-delivery",
+    "status": "pass",
+    "seconds": 0.365
+  },
+  {
+    "script": "test:related:contract",
+    "status": "pass",
+    "seconds": 0.146
+  },
+  {
+    "script": "test:related",
+    "status": "pass",
+    "seconds": 0.103
+  },
+  {
+    "script": "test:hardening",
+    "status": "pass",
+    "seconds": 0.212
+  },
+  {
+    "script": "test:leads",
+    "status": "pass",
+    "seconds": 0.316
+  },
+  {
+    "script": "test:leadform",
+    "status": "pass",
+    "seconds": 0.41
+  },
+  {
+    "script": "test:security-images",
+    "status": "pass",
+    "seconds": 0.296
+  },
+  {
+    "script": "test:blueprint",
+    "status": "pass",
+    "seconds": 0.184
+  },
+  {
+    "script": "test:email-contact",
+    "status": "pass",
+    "seconds": 0.167
+  },
+  {
+    "script": "test:editorial-pilot",
+    "status": "pass",
+    "seconds": 0.47
+  },
+  {
+    "script": "test:editorial-pilot:rendered",
+    "status": "pass",
+    "seconds": 0.151
+  },
+  {
+    "script": "test:editorial-batch:rendered",
+    "status": "pass",
+    "seconds": 0.146
+  },
+  {
+    "script": "test:editorial-third:rendered",
+    "status": "pass",
+    "seconds": 0.154
+  },
+  {
+    "script": "test:editorial-release",
+    "status": "pass",
+    "seconds": 76.506
+  },
+  {
+    "script": "test:social:rendered",
+    "status": "pass",
+    "seconds": 2.117
+  },
+  {
+    "script": "test:related:rendered",
+    "status": "pass",
+    "seconds": 1.119
+  },
+  {
+    "script": "test:en-foreigners:rendered",
+    "status": "pass",
+    "seconds": 1.222
+  },
+  {
+    "script": "test:blueprint:rendered",
+    "status": "pass",
+    "seconds": 2.113
+  },
+  {
+    "script": "test:blueprint:editorial",
+    "status": "pass",
+    "seconds": 1.649
+  }
+]

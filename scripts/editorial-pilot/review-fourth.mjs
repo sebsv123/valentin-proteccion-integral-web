@@ -192,7 +192,7 @@ try {
                 const detail = page
                   .locator('#fourth-tool form > details')
                   .nth(1);
-                if (!(await detail.getAttribute('open')))
+                if (!(await detail.evaluate((el) => el.open)))
                   await detail.locator('summary').click();
                 await page
                   .locator('#occupation-1-defence-state')
@@ -225,12 +225,10 @@ try {
         await page.locator('#occupation-use').selectOption('main');
         await clickResult();
       }
-      await page
-        .locator('[data-fourth-result]')
-        .screenshot({
-          path: `${dir}/${id}-${locale}-result.png`,
-          style: 'header:has(nav){visibility:hidden!important}',
-        });
+      await page.locator('[data-fourth-result]').screenshot({
+        path: `${dir}/${id}-${locale}-result.png`,
+        style: 'header:has(nav){visibility:hidden!important}',
+      });
       report.toolStates.push({ id, locale });
       await page
         .getByRole('button', {
@@ -243,12 +241,10 @@ try {
       report.copy++;
       for (const width of [1440, 390]) {
         await page.setViewportSize({ width, height: 900 });
-        await page
-          .locator('#fourth-tool')
-          .screenshot({
-            path: `${dir}/${id}-${locale}-tool-${width}.png`,
-            style: 'header:has(nav){visibility:hidden!important}',
-          });
+        await page.locator('#fourth-tool').screenshot({
+          path: `${dir}/${id}-${locale}-tool-${width}.png`,
+          style: 'header:has(nav){visibility:hidden!important}',
+        });
       }
       // Exercise actual print rendering with the existing isolated print-root mechanism.
       await page.evaluate(() => {
