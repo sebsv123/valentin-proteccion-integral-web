@@ -32,8 +32,16 @@ Se conserva la alternativa segura existente: `LEAD_DELIVERY_CONTEXT=test npm run
 - [Pruebas, privacidad, accesibilidad y preservación](VALIDATION.md).
 - [Procedimiento de publicación y reversión](PUBLICATION_BATCH_FOUR.md).
 
-Las condiciones pendientes no se convierten en hechos ni se atribuye una revisión profesional humana. Los manuales internos del proyecto Agente Seguros no han estado disponibles en este entorno y no se incorporan al repositorio.
+Las condiciones pendientes no se convierten en hechos ni se atribuye una revisión profesional humana. Los archivos internos del proyecto Agente Seguros no han estado disponibles en este entorno y no se incorporan al repositorio. Para el cierre se utiliza la confirmación documental comunicada por VPI sobre ASISA (pp. 159/161), sin atribuir inspección directa del original a Codex. Las referencias de Ocaso se contrastan con fuentes públicas actuales.
 
 ## PR y CI
 
 [PR #32 en borrador](https://github.com/sebsv123/valentin-proteccion-integral-web/pull/32). El primer CI remoto ha pasado: [ejecución 48348098636](https://github.com/sebsv123/valentin-proteccion-integral-web/actions/runs/48348098636), sobre `89dfe5e3a5c05c88efc51dfb0185ae0ea791f726`. El commit de cierre adjunta evidencias y corrige la apertura de un panel en el script de QA; no cambia contenido ni herramientas. Su CI final debe constar correcto antes de entregar para aprobación.
+
+## Candidata definitiva tras ajustes comerciales
+
+Se refuerzan la respuesta y el presupuesto con pasaporte ES/EN, conservando el contacto genérico y la separación de seguros ordinarios y migratorios. La identificación general ASISA está respaldada por la confirmación aportada por VPI; no se atribuye disponibilidad universal ni admisión individual. Health Residents Premium/con copagos no se asigna automáticamente a personas sin visado/residencia.
+
+En decesos se incorpora la asistencia presencial y de gestión acreditada y el ejemplo actual Decesos Senior para mayores de 70, separando garantías opcionales, duración y pagos posteriores. Las cifras municipales continúan sin IVA. Cuatro PDFs y las capturas afectadas se actualizan en la misma galería privada. Sin nuevas herramientas ni rediseño; los otros tres pares de artículos conservan su contenido.
+
+El procedimiento de publicación está preparado en PUBLICATION_BATCH_FOUR.md. La candidata permanece en revisión, sin fecha de publicación ni activación. La confirmación de identificación no se presenta como revisión profesional humana integral ni como aprobación de publicación.

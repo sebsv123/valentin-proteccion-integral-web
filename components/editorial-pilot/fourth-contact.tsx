@@ -31,7 +31,14 @@ export function FourthContact({
         id={id}
         locale={locale}
       >
-        {en ? 'Ask VPI on WhatsApp' : 'Consultar a VPI por WhatsApp'} →
+        {id === 'passport'
+          ? en
+            ? 'Request a quote with a passport'
+            : 'Solicitar presupuesto con pasaporte'
+          : en
+            ? 'Ask VPI on WhatsApp'
+            : 'Consultar a VPI por WhatsApp'}{' '}
+        →
       </PilotTrackedLink>
       <EmailContact
         locale={locale}

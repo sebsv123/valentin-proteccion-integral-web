@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "id": "passport",
+      "locale": "es",
+      "view": "desktop"
+    },
+    {
+      "id": "passport",
+      "locale": "es",
+      "view": "tablet"
+    },
+    {
+      "id": "passport",
+      "locale": "es",
+      "view": "mobile"
+    },
+    {
+      "id": "passport",
+      "locale": "en",
+      "view": "desktop"
+    },
+    {
+      "id": "passport",
+      "locale": "en",
+      "view": "tablet"
+    },
+    {
+      "id": "passport",
+      "locale": "en",
+      "view": "mobile"
+    },
+    {
+      "id": "funeral",
+      "locale": "es",
+      "view": "desktop"
+    },
+    {
+      "id": "funeral",
+      "locale": "es",
+      "view": "tablet"
+    },
+    {
+      "id": "funeral",
+      "locale": "es",
+      "view": "mobile"
+    },
+    {
+      "id": "funeral",
+      "locale": "en",
+      "view": "desktop"
+    },
+    {
+      "id": "funeral",
+      "locale": "en",
+      "view": "tablet"
+    },
+    {
+      "id": "funeral",
+      "locale": "en",
+      "view": "mobile"
+    }
+  ],
+  "ctas": [
+    {
+      "locale": "es",
+      "generic": true,
+      "noMigrationForm": true
+    },
+    {
+      "locale": "en",
+      "generic": true,
+      "noMigrationForm": true
+    }
+  ],
+  "writes": [],
+  "errors": []
+}

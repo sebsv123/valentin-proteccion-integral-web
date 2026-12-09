@@ -225,5 +225,26 @@
     "labelEn": "UNEDasiss · university entrance",
     "checkedAt": "2026-12-09",
     "scope": "Documents and educational recognition are separate from admission and immigration."
+  },
+  {
+    "id": "ocaso-assistance",
+    "url": "https://www.ocaso.es/atencion-cliente/siniestros/decesos",
+    "label": "OCASO · asistencia por fallecimiento",
+    "checkedAt": "2026-12-09",
+    "scope": "Immediate in-person specialist assistance and coordination; no response-time guarantee."
+  },
+  {
+    "id": "ocaso-senior",
+    "url": "https://www.ocaso.es/seguros/decesos-prima-unica",
+    "label": "OCASO · Decesos Senior",
+    "checkedAt": "2026-12-09",
+    "scope": "Currently marketed for over-70s; target audience is not guaranteed individual acceptance."
+  },
+  {
+    "id": "ocaso-senior-terms",
+    "url": "https://www.ocaso.es/documents/d/ocaso/condiciones-generales-del-seguro-ocaso-decesos-senior.pdf",
+    "label": "OCASO · Senior CCGG 05/26",
+    "checkedAt": "2026-12-09",
+    "scope": "Burial/cremation; single premium for funeral expenses/home transfer; optional legal, travel and health services have own payment/duration (Contract bases, section 4, p. 36)."
   }
 ]

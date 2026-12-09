@@ -229,12 +229,12 @@
     {
       "id": "passport",
       "locale": "es",
-      "bytes": 183155
+      "bytes": 183376
     },
     {
       "id": "passport",
       "locale": "en",
-      "bytes": 176065
+      "bytes": 176265
     },
     {
       "id": "sports",
@@ -249,12 +249,12 @@
     {
       "id": "funeral",
       "locale": "es",
-      "bytes": 179346
+      "bytes": 183839
     },
     {
       "id": "funeral",
       "locale": "en",
-      "bytes": 169690
+      "bytes": 173203
     },
     {
       "id": "occupation",

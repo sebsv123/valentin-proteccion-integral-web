@@ -46,3 +46,9 @@ Fechas que deben conservarse byte a byte en sus manifiestos:
 - Primera: `2026-12-05T17:34:32.199Z`.
 - Segunda: `2026-12-08T12:37:37.051Z`.
 - Tercera: `2026-12-09T13:49:13.000Z`.
+
+## Candidata definitiva: cierre comercial de PR #32
+
+La identificación con pasaporte en el proceso general ASISA queda respaldada por la confirmación documental aportada por VPI (pp. 159/161 del manual 2026), sin inspección del original por Codex. Se refuerzan respuesta y CTA ES/EN; se excluye la asignación automática de Health Residents Premium/con copagos a personas sin visado/residencia. En decesos se incorpora únicamente el contraste público actual de asistencia y Decesos Senior; no se utilizan tarifas del manual 2023 ni se generalizan complementos. Cuatro PDFs actualizados; mensajes y cálculos siguen siendo locales/genéricos.
+
+La candidata conserva `fourth-release.json` en `review`, fecha nula y bloqueo de despliegue de rama. La validación no ejecuta los pasos de publicación. Después de aprobación definitiva, activar exclusivamente esta cohorte con la fecha UTC real y ejecutar el CI de activación indicado arriba. Las condiciones de una oferta individual se confirman al preparar esa oferta y no se presentan como admisión garantizada ni como impedimento para cerrar la guía informativa.

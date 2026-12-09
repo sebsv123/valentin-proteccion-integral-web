@@ -6,7 +6,7 @@ Orden de puntuaciones: utilidad /25, rigor /20, originalidad /20, experiencia /1
 
 | Versión | Desglose | Total | Evidencia y límite |
 |---|---|---:|---|
-| Pasaporte ES | 24/18/19/3/9/4/5/5 | 87 | Respuesta y propuesta tempranas, derechos públicos, pasaporte/NIE/TIE, modalidad ambulatoria frente a hospitalaria; cuatro dimensiones de orientación. El 3 en experiencia reconoce solo reglas reales de canal existentes, sin inventar casos. Falta confirmar productos ordinarios y condiciones de canal con pasaporte. |
+| Pasaporte ES | 24/18/19/3/9/4/5/5 | 87 | Respuesta y propuesta tempranas, derechos públicos, pasaporte/NIE/TIE, modalidad ambulatoria frente a hospitalaria; cuatro dimensiones de orientación. El 3 en experiencia reconoce solo reglas reales de canal existentes, sin inventar casos. VPI ha confirmado la identificación general por pasaporte en ASISA; producto/canal y aceptación se concretan en cada propuesta. |
 | Passport EN | 24/18/19/3/9/4/5/5 | 87 | Explain Spanish identifiers and private care independently of visa evidence. Natural terminology (outpatient care, policyholder, waiting periods), same legal limits and generic contacts. No claim that a passport guarantees acceptance. |
 | Deporte ES | 24/18/19/3/9/4/5/5 | 87 | Separa accidente/indemnización/RC/federativo, competición estatal y regla autonómica, cuatro artes marciales, autorizaciones y protocolo. Matriz de seis preguntas, 1.080 combinaciones. No se acredita cobertura de combate de una oferta concreta. |
 | Sports EN | 24/18/19/3/9/4/5/5 | 87 | Distinguishes a federation licence from the policy scope; names sparring, throws and overseas limits without inventing cover. Translates concepts rather than promising a generic sports policy. |
@@ -31,4 +31,8 @@ Composición editorial existente, cinco ilustraciones originales diferenciadas, 
 
 ## Límites de la puntuación
 
-No se puntúa como experiencia propia lo que procede de un condicionado público. La confirmación comercial de pasaporte, las disciplinas aceptadas y las ofertas individuales siguen pendientes de VPI; no impiden que las explicaciones informativas y herramientas estén completas. Cualquier error crítico detectado en revisión profesional bloquea publicación con independencia de la suma.
+No se puntúa como experiencia propia lo que procede de un condicionado público. La identificación general ASISA por pasaporte está respaldada por la confirmación documental aportada por VPI. Las condiciones de producto/canal, las disciplinas aceptadas y las ofertas individuales siguen pendientes para una propuesta concreta; no impiden que las explicaciones informativas y herramientas estén completas. Cualquier error crítico detectado en revisión profesional bloquea publicación con independencia de la suma.
+
+## Cierre comercial de la candidata
+
+Se mantiene la puntuación: los ajustes no se utilizan para inflarla. ES/EN refuerzan la respuesta y el presupuesto con pasaporte, conservando el mensaje de contacto genérico. Ocaso incorpora apoyo presencial y un ejemplo actual de prima única para mayores de 70, con complementos separados y condiciones propias. No se cambia el resto de artículos, herramientas, precios o reglas jurídicas. Las referencias de manuales fueron aportadas por VPI; no constituyen una revisión profesional integral de las publicaciones ni inspección de archivos internos por Codex.

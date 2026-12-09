@@ -268,5 +268,29 @@
     "bytes": 436115,
     "finalUrl": "https://albalicentros.com/master-profesional/electricidad/",
     "checkedAt": "2026-12-09T16:08:53.120424+00:00"
+  },
+  {
+    "id": "ocaso-assistance",
+    "url": "https://www.ocaso.es/atencion-cliente/siniestros/decesos",
+    "status": 200,
+    "bytes": 509232,
+    "finalUrl": "https://www.ocaso.es/atencion-cliente/siniestros/decesos",
+    "checkedAt": "2026-12-09T18:28:38.066460+00:00"
+  },
+  {
+    "id": "ocaso-senior",
+    "url": "https://www.ocaso.es/seguros/decesos-prima-unica",
+    "status": 200,
+    "bytes": 601934,
+    "finalUrl": "https://www.ocaso.es/seguros/decesos-prima-unica",
+    "checkedAt": "2026-12-09T18:28:38.502732+00:00"
+  },
+  {
+    "id": "ocaso-senior-terms",
+    "url": "https://www.ocaso.es/documents/d/ocaso/condiciones-generales-del-seguro-ocaso-decesos-senior.pdf",
+    "status": 200,
+    "bytes": 795729,
+    "finalUrl": "https://www.ocaso.es/documents/d/ocaso/condiciones-generales-del-seguro-ocaso-decesos-senior.pdf",
+    "checkedAt": "2026-12-09T18:28:38.686667+00:00"
   }
 ]

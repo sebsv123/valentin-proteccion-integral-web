@@ -191,6 +191,24 @@
       "url": "https://unedasiss.uned.es/faqs",
       "es": "UNEDasiss · acceso universitario",
       "en": "UNEDasiss · university entrance"
+    },
+    {
+      "id": "f4-ocaso-assistance",
+      "url": "https://www.ocaso.es/atencion-cliente/siniestros/decesos",
+      "es": "OCASO · asistencia por fallecimiento y gestiones",
+      "en": "Ocaso · bereavement assistance and administration"
+    },
+    {
+      "id": "f4-ocaso-senior",
+      "url": "https://www.ocaso.es/seguros/decesos-prima-unica",
+      "es": "OCASO · Decesos Senior, prima única",
+      "en": "Ocaso · Decesos Senior single-premium insurance"
+    },
+    {
+      "id": "f4-ocaso-senior-terms",
+      "url": "https://www.ocaso.es/documents/d/ocaso/condiciones-generales-del-seguro-ocaso-decesos-senior.pdf",
+      "es": "OCASO · condicionado Senior 05/26, coberturas y Bases del contrato, apartado 4 (p. 36)",
+      "en": "Ocaso · Senior wording, May 2026, benefits and Contract bases, section 4 (p. 36)"
     }
   ],
   "articles": {
@@ -198,12 +216,12 @@
       "es": {
         "category": "SALUD, A TU ALCANCE",
         "title": "¿Puedo contratar un seguro médico en España solo con mi pasaporte? Guía para extranjeros sin NIE.",
-        "subtitle": "Tu salud no tiene por qué esperar a tus papeles. Podemos estudiar opciones de asistencia privada según la modalidad, tu documentación y los criterios de aceptación.",
+        "subtitle": "Tu salud no tiene por qué esperar a tus papeles. Si ya vives en España y todavía no tienes NIE, podemos ayudarte a estudiar opciones de seguro médico privado con tu pasaporte.",
         "metaTitle": "Seguro médico con pasaporte y sin NIE en España | VPI",
         "metaDescription": "¿Ya vives en España y buscas asistencia privada? Conoce qué revisar para solicitar seguro con pasaporte, las coberturas y tus posibles derechos sanitarios públicos.",
         "imageAlt": "Ilustración editorial de una carpeta de identificación sin datos y una puerta abierta a la asistencia médica",
         "imageCredit": "VPI · Ilustración editorial original; no representa personas ni instalaciones reales.",
-        "quick": "Sí: puedes consultar a VPI opciones de contratación con pasaporte aunque todavía no tengas NIE o residencia autorizada. Primero distinguimos qué asistencia buscas y qué documentación admite la modalidad. La propuesta y su aceptación deben confirmarse; no todos los productos aceptan los mismos documentos.",
+        "quick": "Sí. ASISA contempla el pasaporte como documento identificativo en su proceso general de contratación. Si ya vives en España, VPI puede ayudarte a estudiar y solicitar un presupuesto de seguro médico privado con pasaporte, aunque todavía no tengas NIE. Partimos de la asistencia que necesitas y confirmamos las condiciones de la modalidad propuesta y la aceptación individual.",
         "note": "Fuentes revisadas el 9 de diciembre de 2026. Las ofertas y procedimientos concretos requieren su documentación aplicable.",
         "sections": [
           {
@@ -211,7 +229,7 @@
             "title": "Primero, asistencia médica; después, el producto",
             "paragraphs": [
               "Vivir ya en España cambia la pregunta. Puede que necesites consultas, pruebas o acceso a un hospital privado y que no estés preparando ningún visado. En ese caso conviene empezar por una propuesta de salud ordinaria, sin obligarte a elegir un trámite migratorio que no corresponde a tu situación.",
-              "El pasaporte permite identificarte, pero contratar no consiste únicamente en presentar un documento. La aseguradora debe admitir la identificación del tomador —quien contrata y asume las obligaciones de la póliza— y de cada asegurado, además del resto de requisitos del producto. VPI puede estudiar esas opciones contigo; no hay una admisión automática por disponer de pasaporte.",
+              "La documentación general de contratación de ASISA contempla DNI, NIE o pasaporte como identificación personal y recoge el pasaporte en los datos del tomador y del asegurado. Por tanto, es una vía real para iniciar la contratación, no solo un documento para una consulta previa. Después confirmamos producto, requisitos del tomador y aceptación de cada persona; la posibilidad de identificarse no hace disponibles todas las modalidades.",
               "Para una primera consulta basta explicar qué asistencia quieres comparar. No necesitamos que publiques tu situación administrativa, el motivo de una solicitud de protección internacional o información médica. Los contactos de esta guía preparan mensajes genéricos; decides qué compartir después por el canal adecuado."
             ],
             "sources": ["f4-identity", "f4-insurance-law"]
@@ -232,7 +250,7 @@
             "paragraphs": [
               "Una modalidad ambulatoria se centra en consultas y determinadas pruebas o tratamientos. No debe confundirse con un seguro que incluye asistencia hospitalaria. Una indemnización por ingreso entrega la cantidad pactada bajo sus condiciones; no equivale a que la compañía pague toda la factura del hospital.",
               "En asistencia completa, compara hospitalización, cuadro médico, autorizaciones y exclusiones antes de mirar solo la cuota. Con copagos, parte del coste depende del uso; sin copagos, la ausencia de cargos por acto no elimina necesariamente carencias, cuestionario o exclusiones.",
-              "ASISA Esencial es un ejemplo público de cobertura ambulatoria y Completa ++, de cobertura completa con copagos. Estas fichas permiten entender modalidades; no acreditan por sí solas su contratación con pasaporte por nuestro canal. Health Residents es un producto independiente orientado a necesidades de extranjería, que no se asigna automáticamente a toda persona sin NIE.",
+              "ASISA Esencial es un ejemplo público de cobertura ambulatoria y Completa ++, de cobertura completa con copagos. Estas fichas permiten entender modalidades; no acreditan por sí solas su contratación con pasaporte por nuestro canal. Health Residents es un producto independiente orientado a necesidades de extranjería, que no se asigna automáticamente a toda persona sin NIE. Health Residents Premium y su modalidad con copagos están dirigidos a personas que ya cuentan con visado o residencia; no se ofrecen automáticamente a quien no tiene residencia autorizada. La asistencia privada ordinaria y el seguro para un trámite se estudian por separado.",
               "La restricción comercial de VPI para primeras contrataciones de Adeslas destinadas a trámites migratorios no debe extenderse sin más a salud ordinaria. En el recorrido migratorio de VPI se estudian renovaciones con Adeslas; las posibilidades ordinarias de asistencia requieren su propia confirmación. Identificarse como cliente con pasaporte en una web tampoco acredita admisión de una nueva póliza."
             ],
             "sources": [
@@ -354,7 +372,7 @@
           },
           {
             "title": "Identificación",
-            "text": "Confirma documentos de tomador y asegurados; no envíes el expediente por canales abiertos."
+            "text": "ASISA contempla el pasaporte como identificación; confirma documentos vigentes del tomador y de cada asegurado."
           },
           {
             "title": "Domicilio y pago",
@@ -384,7 +402,7 @@
         "faq": [
           {
             "q": "¿Puedo consultar aunque todavía no tenga NIE?",
-            "a": "Sí. Puedes pedir a VPI que estudie opciones con pasaporte. La contratación dependerá de que el producto admita la documentación y se cumplan sus criterios de aceptación."
+            "a": "Sí. El proceso general de contratación de ASISA contempla la identificación con pasaporte. VPI puede ayudarte a solicitar presupuesto y confirmar la modalidad adecuada y la aceptación individual; no tienes que seleccionar un visado para consultar asistencia privada ordinaria."
           },
           {
             "q": "¿Necesito Health Residents por no tener NIE?",
@@ -404,17 +422,17 @@
           }
         ],
         "closingTitle": "Consulta el siguiente paso con VPI",
-        "closing": "Podemos ayudarte a comparar el alcance de asistencia y a preparar una propuesta con la documentación que admita cada modalidad. La primera consulta por correo o WhatsApp es genérica; no necesitas seleccionar un visado ni enviar aquí documentos o información médica."
+        "closing": "Solicita a VPI un presupuesto de seguro médico privado. Podemos ayudarte a estudiar opciones con tu pasaporte y confirmar cobertura y requisitos de la propuesta. Los mensajes de contacto siguen siendo genéricos: no necesitas seleccionar un visado ni enviar aquí documentos o información médica."
       },
       "en": {
         "category": "HEALTH WITHIN REACH",
         "title": "Can You Get Health Insurance in Spain With Just a Passport? A Guide for Foreigners Without a NIE.",
-        "subtitle": "Your health does not have to wait for your paperwork. We can explore private care options subject to the product, your documents and acceptance criteria.",
+        "subtitle": "Your health does not have to wait for your paperwork. If you already live in Spain but do not yet have a NIE, we can help you explore private health insurance options using your passport.",
         "metaTitle": "Health insurance with a passport and no NIE in Spain | VPI",
         "metaDescription": "Already living in Spain and looking for private care? Understand passport-based enquiries, cover options and possible public healthcare rights.",
         "imageAlt": "Editorial illustration of an unlabelled identity folder and an open doorway to medical care",
         "imageCredit": "VPI · Original editorial illustration; not real people or premises.",
-        "quick": "Yes: you can ask VPI to explore insurance options using a passport even if you do not yet have a NIE or an authorised residence status. We first establish the care you need and the documents the product accepts. A proposal and its acceptance must be confirmed; document requirements differ between products.",
+        "quick": "Yes. ASISA accepts a passport as identification in its general application process. If you already live in Spain, VPI can help you explore options and request a private health insurance quote with your passport, even before you have a NIE. We start with the care you need, then confirm the proposed product’s requirements and individual acceptance.",
         "note": "Sources reviewed 9 December 2026. Individual offers and official procedures require their applicable documents.",
         "sections": [
           {
@@ -422,7 +440,7 @@
             "title": "Start with the care you need, then choose the product",
             "paragraphs": [
               "If you already live in Spain, you may simply want private appointments, tests or hospital care. You may not be applying for a visa at all. In that case, the starting point is an ordinary health insurance enquiry, without making you select an immigration procedure that does not fit your situation.",
-              "A passport identifies you, but buying insurance involves more than showing a document. The insurer must accept identification for the policyholder —the person entering the contract and taking on its obligations— and each insured person, together with the product’s other requirements. VPI can explore those options with you; holding a passport does not guarantee acceptance.",
+              "ASISA’s general application documentation provides for a DNI, NIE or passport as personal identification and includes passport details for the policyholder and insured person. A passport is therefore a real starting point for an application, not simply a document for a preliminary enquiry. We then confirm the product, the policyholder’s requirements and each person’s acceptance; the identification option does not make every product available.",
               "For an initial conversation, explain the type of care you want to compare. You do not need to publish your administrative status, the reasons for an international protection application or medical information. Contact links in this guide prepare generic messages; you choose what to share later through an appropriate channel."
             ],
             "sources": ["f4-identity", "f4-insurance-law"]
@@ -443,7 +461,7 @@
             "paragraphs": [
               "Outpatient insurance covers appointments and specified tests or treatments. It is different from insurance paying for hospital care. A hospital cash benefit pays an agreed sum under its conditions; it does not mean the insurer pays the whole hospital bill.",
               "For full medical cover, compare hospital benefits, the provider network, authorisations and exclusions before looking only at the premium. With copayments, part of the cost depends on use. A policy without copayments may still have waiting periods, a health questionnaire or exclusions.",
-              "ASISA Esencial is a public example of outpatient cover; Completa ++ illustrates full medical insurance with copayments. Their specifications explain the categories but do not establish passport-based acceptance through VPI’s channel. Health Residents is a separate immigration-oriented product and is not automatically selected for everyone without a NIE.",
+              "ASISA Esencial is a public example of outpatient cover; Completa ++ illustrates full medical insurance with copayments. Their specifications explain the categories but do not establish passport-based acceptance through VPI’s channel. Health Residents is a separate immigration-oriented product and is not automatically selected for everyone without a NIE. Health Residents Premium and its copayment variant are intended for people who already hold a visa or residence authorisation; they are not automatically offered to someone without authorised residence. Ordinary private care and application-specific insurance need separate consideration.",
               "VPI’s restriction on initial Adeslas policies intended for immigration applications should not be treated as a blanket rule for ordinary health insurance. VPI’s immigration route considers Adeslas for renewals; ordinary care options need their own confirmation. Using a passport to access an existing customer’s online account is not proof of acceptance for a new policy."
             ],
             "sources": [
@@ -565,7 +583,7 @@
           },
           {
             "title": "Identification",
-            "text": "Confirm policyholder and insured-person documents; do not send a case file through open channels."
+            "text": "ASISA provides for passport identification; confirm valid documents for the policyholder and each insured person."
           },
           {
             "title": "Address and payment",
@@ -595,7 +613,7 @@
         "faq": [
           {
             "q": "Can I ask for options before I have a NIE?",
-            "a": "Yes. You can ask VPI to explore options using a passport. Purchase depends on the product accepting the documents and its acceptance criteria being met."
+            "a": "Yes. ASISA’s general application process provides for passport identification. VPI can help request a quote and confirm the appropriate product and individual acceptance; you do not have to select a visa procedure to ask for ordinary private care."
           },
           {
             "q": "Do I need Health Residents because I have no NIE?",
@@ -615,7 +633,7 @@
           }
         ],
         "closingTitle": "Discuss the next step with VPI",
-        "closing": "We can help compare the care available and prepare an enquiry using documents accepted by the relevant product. Your initial email or WhatsApp enquiry is generic; you do not need to choose a visa or send documents or medical information here."
+        "closing": "Ask VPI for a private health insurance quote. We can help explore options with your passport and confirm the proposed cover and requirements. Contact messages stay generic: you do not need to select a visa or send documents or medical information here."
       }
     },
     "sports": {
@@ -1073,10 +1091,18 @@
             "title": "Capital de servicio, traslado y repatriación",
             "paragraphs": [
               "En decesos, el capital de servicio delimita la prestación funeraria según contrato. Un seguro de vida, en cambio, prevé la prestación económica asegurada para su finalidad y beneficiarios. Tener uno no significa que incluya la organización propia del otro: conviene revisar ambos sin descontar dos veces los mismos recursos.",
-              "El DIP público de Ocaso Decesos, versión 05/26, distingue garantías entre prima periódica y única. Presenta traslado y asistencia en viaje como opcionales en prima única, y repatriación como opción de la modalidad periódica. Es un resumen de producto, no una confirmación de las condiciones de una oferta de VPI ni del contenido de un manual interno.",
+              "La página pública vigente de asistencia por fallecimiento de Ocaso describe apoyo inmediato y presencial de personal especializado, coordinación del sepelio y ayuda con los trámites. Su documento público de producto también recoge gestiones de herencias y pensiones y asesoramiento legal. Ese acompañamiento es distinto de recibir una cantidad de dinero: conviene que la familia sepa a quién llamar y cómo se organiza el servicio contratado.",
+              "Como ejemplo concreto de prima única, Ocaso presenta actualmente Decesos Senior para mayores de 70 años. Su condicionado de mayo de 2026 contempla sepelio o incineración conforme a la póliza. La prima única se refiere a gastos de sepelio y al traslado a domicilio definido; asistencia legal, viaje y servicios de salud son garantías opcionales con condiciones propias. La cláusula de pago prevé para esos complementos un periodo inicial de diez años y primas anuales posteriores si continúan. Por eso no debe interpretarse que cualquier servicio adicional queda pagado para siempre.",
+              "No traslades todas las garantías de una póliza periódica a la prima única. El DIP general Ocaso Decesos 05/26 reserva el capital de accidentes y la repatriación opcionales a prima periódica y señala otras coberturas como opcionales en prima única. Hay que contrastar el producto y las condiciones particulares, sin mezclar el resumen general con el condicionado Senior o con material comercial histórico. Solicita un presupuesto vigente para la persona y los servicios que quieras cubrir; una tarifa histórica o pertenecer al grupo de edad al que se dirige no acredita el precio actual ni la admisión.",
               "Confirma lugar de prestación, traslado deseado, personas aseguradas, carencias, exclusiones y condiciones de uso de servicios. Si ya hay póliza, localiza teléfono y documentación antes de que la familia los necesite. Para una propuesta de prima única, pide el producto actual y sus condiciones escritas."
             ],
-            "sources": ["f4-insurance-law", "f4-ocaso-dip"]
+            "sources": [
+              "f4-insurance-law",
+              "f4-ocaso-dip",
+              "f4-ocaso-assistance",
+              "f4-ocaso-senior",
+              "f4-ocaso-senior-terms"
+            ]
           },
           {
             "id": "familia",
@@ -1135,7 +1161,8 @@
           "¿Qué capital de servicio y actualizaciones contempla la póliza?",
           "¿Traslado, asistencia en viaje y repatriación son garantías distintas?",
           "¿Qué requisitos, carencias y autorizaciones existen?",
-          "¿Qué ocurre si encargo un servicio por mi cuenta o supera el capital?"
+          "¿Qué ocurre si encargo un servicio por mi cuenta o supera el capital?",
+          "¿Qué garantías opcionales tienen duración propia o primas posteriores?"
         ],
         "checklistTitle": "Checklist familiar de gastos y protección",
         "pdfTitle": "Preparar los gastos funerarios: checklist familiar",
@@ -1162,11 +1189,11 @@
           },
           {
             "title": "Póliza",
-            "text": "Comprueba personas, capital de servicio y teléfono de asistencia."
+            "text": "Comprueba servicio funerario, elección de entierro/incineración, capital y contacto de asistencia."
           },
           {
             "title": "Modalidad",
-            "text": "Revisa prima y reglas de actualización, no solo el primer pago."
+            "text": "Separa prima de decesos y complementos opcionales, su duración y posibles pagos posteriores."
           },
           {
             "title": "Decisiones",
@@ -1189,6 +1216,10 @@
           {
             "q": "¿Prima única incluye automáticamente repatriación?",
             "a": "No. Hay que comprobar producto y garantías. El DIP Ocaso consultado diferencia sus opciones y no permite trasladarlas automáticamente entre modalidades."
+          },
+          {
+            "q": "¿Puedo estudiar una prima única después de los 70?",
+            "a": "Sí. Ocaso presenta actualmente Decesos Senior para ese grupo de edad. VPI puede ayudarte a revisar propuesta vigente, aceptación y garantías. Los servicios adicionales no están todos incluidos automáticamente ni pagados de forma indefinida."
           }
         ],
         "closingTitle": "Consulta el siguiente paso con VPI",
@@ -1250,10 +1281,18 @@
             "title": "Service capital, transport and repatriation",
             "paragraphs": [
               "In funeral insurance, service capital limits the funeral service on the policy’s terms. Life insurance instead provides the insured financial benefit for its stated purpose and beneficiaries. Having one does not establish the organisational service of the other: review both without subtracting the same resources twice.",
-              "Ocaso’s public funeral insurance product information document, version 05/26, distinguishes periodic and single-premium benefits. It lists transfer and travel assistance as optional for single premium, and repatriation as an option for periodic premium. This is a product summary, not confirmation of a VPI offer or the contents of an internal sales manual.",
+              "Ocaso’s current public bereavement service page describes immediate, in-person support by specialist staff, coordination of the funeral and administrative help. Its public product summary also describes inheritance and pension procedures and legal advice. This practical help is different from receiving a sum of money: the family should know whom to call and how the contracted service is arranged.",
+              "For a concrete single-premium example, Ocaso currently markets Decesos Senior to people over 70. Its May 2026 wording provides for burial or cremation on the policy’s terms. The single premium applies to funeral expenses and the stated home-transfer benefit; optional legal, travel and health services have their own conditions. The payment clause gives those supplementary services an initial ten-year period followed by annual premiums if continued. A single-premium funeral policy therefore does not mean every additional service is paid for indefinitely.",
+              "Do not transfer every periodic-policy benefit to single premium. Ocaso’s general May 2026 product summary lists accidental death/disability capital and repatriation as options for periodic premium only, and marks other benefits optional for single premium. Check the specific product and policy schedule rather than merging the general summary with the Senior wording or historical sales material. Request a current quote for the person and chosen services; a historic rate or the advertised age group does not establish the current premium or acceptance.",
               "Confirm service location, intended transport, insured people, waiting periods, exclusions and how to use the service. For an existing policy, locate its telephone and documents before the family needs them. For a single-premium proposal, request the current product and written terms."
             ],
-            "sources": ["f4-insurance-law", "f4-ocaso-dip"]
+            "sources": [
+              "f4-insurance-law",
+              "f4-ocaso-dip",
+              "f4-ocaso-assistance",
+              "f4-ocaso-senior",
+              "f4-ocaso-senior-terms"
+            ]
           },
           {
             "id": "familia",
@@ -1312,7 +1351,8 @@
           "What service capital and updates does the policy provide?",
           "Are transfer, travel assistance and repatriation separate benefits?",
           "Which requirements, waiting periods and authorisations apply?",
-          "What happens if I commission a service myself or its cost exceeds the capital?"
+          "What happens if I commission a service myself or its cost exceeds the capital?",
+          "Which optional benefits have their own duration or later premiums?"
         ],
         "checklistTitle": "Family expense and protection checklist",
         "pdfTitle": "Planning funeral expenses: a family checklist",
@@ -1339,11 +1379,11 @@
           },
           {
             "title": "Policy",
-            "text": "Check insured people, service capital and assistance telephone."
+            "text": "Check the funeral service, burial/cremation choice, service capital and assistance contact."
           },
           {
             "title": "Payment type",
-            "text": "Review premium and update rules, not just the first payment."
+            "text": "Separate the funeral premium from optional benefits, their duration and any later payments."
           },
           {
             "title": "Decisions",
@@ -1366,6 +1406,10 @@
           {
             "q": "Does single premium automatically include repatriation?",
             "a": "No. Check the product and benefits. The Ocaso summary reviewed distinguishes options and does not support automatically transferring them between premium types."
+          },
+          {
+            "q": "Is single premium an option to explore after 70?",
+            "a": "Yes. Ocaso currently presents Decesos Senior for that age group. VPI can help review a current proposal, acceptance and benefits. Additional services are not all automatically included or paid for indefinitely."
           }
         ],
         "closingTitle": "Discuss the next step with VPI",

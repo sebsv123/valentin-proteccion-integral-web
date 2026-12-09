@@ -275,3 +275,38 @@ test('fourth content evidence IDs, G2, complete bilingual resources and generic 
   );
   assert.doesNotMatch(contact, /JSON.stringify|input\[|fetch\(/);
 });
+
+test('passport quotation keeps a generic message and a direct contact without visa selection', () => {
+  const contact = readFileSync(
+    'components/editorial-pilot/fourth-contact.tsx',
+    'utf8',
+  );
+  assert.match(contact, /Solicitar presupuesto con pasaporte/);
+  assert.match(contact, /Request a quote with a passport/);
+  assert.doesNotMatch(
+    contact,
+    /visa-health-insurance|\/visados\/|<form|LeadForm/,
+  );
+  for (const locale of ['es', 'en'] as const) {
+    assert.doesNotMatch(
+      fourthContactMessage('passport', locale),
+      /passport|pasaporte|NIE|asylum|asilo|residencia|residency/i,
+    );
+  }
+});
+test('municipal costs remain tax-exclusive and Ocaso Senior has product-specific evidence', () => {
+  const data = JSON.parse(
+    readFileSync('lib/editorial-pilot/fourth-articles.json', 'utf8'),
+  );
+  for (const locale of ['es', 'en']) {
+    const p = data.articles.funeral[locale];
+    assert.match(
+      p.tableHeaders.join(' '),
+      locale === 'es' ? /sin IVA/ : /excluding VAT/,
+    );
+    assert.equal(p.tableRows.length, 3);
+    const section = p.sections.find((s: { id: string }) => s.id === 'poliza');
+    assert.ok(section.sources.includes('f4-ocaso-senior-terms'));
+    assert.ok(section.sources.includes('f4-ocaso-assistance'));
+  }
+});
