@@ -1,7 +1,12 @@
 import 'server-only';
 import data from './articles.json';
 import thirdData from './third-articles.json';
-const articles = { ...data.articles, ...thirdData.articles };
+import fourthData from './fourth-articles.json';
+const articles = {
+  ...data.articles,
+  ...thirdData.articles,
+  ...fourthData.articles,
+};
 import type { PilotId, PilotLocale } from './registry';
 export type PilotArticle = {
   copyQuestions?: string[];
@@ -34,4 +39,8 @@ export const getPilotArticle = (
   id: PilotId,
   locale: PilotLocale,
 ): PilotArticle => articles[id][locale];
-export const pilotSources = [...data.sources, ...thirdData.sources];
+export const pilotSources = [
+  ...data.sources,
+  ...thirdData.sources,
+  ...fourthData.sources,
+];

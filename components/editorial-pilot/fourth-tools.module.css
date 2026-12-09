@@ -1,0 +1,253 @@
+.tool {
+  border-top: 4px solid var(--blue-deep, #103569);
+  padding: clamp(1rem, 3vw, 2.4rem);
+  background: #edf4f6;
+  margin: 2rem 0;
+  color: #173959;
+  scroll-margin-top: 6rem;
+}
+.tool h3 {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: clamp(1.45rem, 3vw, 1.9rem);
+  line-height: 1.2;
+}
+.tool p {
+  line-height: 1.65;
+}
+.intro,
+.help {
+  font-size: 0.9rem;
+  color: #436078;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem 1.5rem;
+  margin: 1.5rem 0;
+}
+.field {
+  min-width: 0;
+}
+.field label {
+  display: block;
+  font-weight: 600;
+  line-height: 1.45;
+  margin-bottom: 0.5rem;
+}
+.field input,
+.field select,
+.field textarea {
+  font: inherit;
+  background: white;
+  color: #19395c;
+  border: 1px solid #6c849b;
+  border-radius: 4px;
+  width: 100%;
+  min-height: 48px;
+  padding: 0.7rem;
+  max-width: 100%;
+}
+.field textarea {
+  min-height: 100px;
+}
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible,
+.tool summary:focus-visible,
+.tool button:focus-visible,
+.contact a:focus-visible {
+  outline: 3px solid #1268c4;
+  outline-offset: 3px;
+}
+.field [aria-invalid='true'] {
+  border: 2px solid #a9223b;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1.5rem 0;
+}
+.actions button,
+.tool button {
+  font: inherit;
+  min-height: 48px;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid #103569;
+  border-radius: 4px;
+  background: white;
+  color: #103569;
+  font-weight: 600;
+}
+.actions button[type='submit'] {
+  background: #103569;
+  color: white;
+}
+.result {
+  border-top: 1px solid #8199aa;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+}
+.result ul,
+.result ol {
+  padding-left: 1.5rem;
+}
+.result li {
+  line-height: 1.65;
+  margin: 0.75rem 0;
+}
+.result h4 {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 1.3rem;
+}
+.contact {
+  background: #f5f0e7;
+  padding: 1.1rem 1.4rem;
+  margin: 1.3rem 0;
+}
+.contact > a {
+  display: inline-block;
+  font-weight: 600;
+  text-decoration: underline;
+  margin-bottom: 1rem;
+}
+.contact p {
+  font-size: 0.9rem;
+}
+.contact [data-email-contact] {
+  margin-top: 0.7rem;
+}
+.tool details {
+  border-top: 1px solid #a6bac5;
+  padding: 1rem 0;
+}
+.tool summary {
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 44px;
+}
+.tool fieldset {
+  border: 0;
+  border-top: 1px solid #a6bac5;
+  margin: 1.2rem 0;
+  padding: 1rem 0;
+  min-width: 0;
+}
+.tool legend {
+  font-weight: 600;
+  padding-right: 1rem;
+}
+.tableWrap {
+  overflow: auto;
+  max-width: 100%;
+  border: 1px solid #a6bac5;
+}
+.tool table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.9rem;
+  min-width: 490px;
+}
+.tool th,
+.tool td {
+  padding: 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #cbd9df;
+  line-height: 1.6;
+}
+.tool th {
+  background: #dfecef;
+}
+.total {
+  font-size: clamp(1.7rem, 5vw, 2.4rem);
+  font-weight: 700;
+  color: #103569;
+}
+.timeline {
+  border-left: 2px solid #8aadb9;
+  list-style: none;
+  padding-left: 1.4rem !important;
+}
+.timeline li {
+  position: relative;
+  padding: 0.5rem 0;
+}
+.timeline li:before {
+  content: '';
+  position: absolute;
+  left: -1.85rem;
+  top: 1.1rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: #103569;
+}
+.status {
+  border: 1px solid #8aadb9;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.8rem;
+  display: inline-block;
+}
+.tool [role='alert'] {
+  color: #8f1930;
+  font-weight: 600;
+}
+.tool button {
+  cursor: pointer;
+}
+.tool button:hover {
+  background: #dcebf0;
+}
+.tool button[type='submit']:hover {
+  background: #194879;
+}
+.tool a {
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 650px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .tool {
+    padding: 1rem;
+  }
+  .actions button {
+    width: 100%;
+  }
+  .tool table {
+    min-width: 0;
+    font-size: 0.84rem;
+  }
+  .tool th,
+  .tool td {
+    padding: 0.55rem;
+    overflow-wrap: anywhere;
+  }
+  .tool .tableWrap {
+    overflow: visible;
+  }
+  .tool .total {
+    overflow-wrap: anywhere;
+  }
+}
+@media print {
+  .contact,
+  .actions {
+    display: none !important;
+  }
+  .tool {
+    padding: 0;
+    background: white;
+  }
+  .tool table {
+    min-width: 0;
+  }
+  .tool details {
+    break-inside: avoid;
+  }
+  .tool .result {
+    border: 0;
+  }
+}

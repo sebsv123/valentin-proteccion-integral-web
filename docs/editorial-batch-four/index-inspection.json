@@ -1,0 +1,343 @@
+{
+  "retrievedAt": "2026-12-09",
+  "method": "Search Console URL Inspection API via authorized OpenSEO; existing index data, not live crawl",
+  "results": [
+    {
+      "url": "https://valentinproteccionintegral.com/blog/seguro-medico-antes-de-mudarse-a-espana",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=-3Gx2DEGmRKc6nTU3iuGYA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Enviada e indexada",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-12-07T12:14:28Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://valentinproteccionintegral.com/blog/seguro-medico-antes-de-mudarse-a-espana",
+          "userCanonical": "https://valentinproteccionintegral.com/blog/seguro-medico-antes-de-mudarse-a-espana",
+          "referringUrls": [
+            "https://valentinproteccionintegral.com/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/en/blog/health-insurance-before-moving-to-spain",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=SInwV762G8JKyy9bwCiycg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Enviada e indexada",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-12-07T12:50:39Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://valentinproteccionintegral.com/en/blog/health-insurance-before-moving-to-spain",
+          "userCanonical": "https://valentinproteccionintegral.com/en/blog/health-insurance-before-moving-to-spain",
+          "referringUrls": [
+            "https://valentinproteccionintegral.com/blog/seguro-medico-antes-de-mudarse-a-espana",
+            "https://valentinproteccionintegral.com/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/blog/que-estudiar-en-espana-extranjeros",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=t8DPRR1PwXmV9Va3HLtNYA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Enviada e indexada",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-12-07T13:07:39Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://valentinproteccionintegral.com/blog/que-estudiar-en-espana-extranjeros",
+          "userCanonical": "https://valentinproteccionintegral.com/blog/que-estudiar-en-espana-extranjeros",
+          "referringUrls": [
+            "https://valentinproteccionintegral.com/en/blog/what-to-study-in-spain-international-students",
+            "https://valentinproteccionintegral.com/blog/seguro-medico-antes-de-mudarse-a-espana"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/en/blog/what-to-study-in-spain-international-students",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=1ge2A5un-E28CiJmjYi3qg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Enviada e indexada",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-12-07T12:47:41Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://valentinproteccionintegral.com/en/blog/what-to-study-in-spain-international-students",
+          "userCanonical": "https://valentinproteccionintegral.com/en/blog/what-to-study-in-spain-international-students",
+          "sitemap": [
+            "https://valentinproteccionintegral.com/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://valentinproteccionintegral.com/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/blog/seguro-medico-extranjeros-mayores-70-espana",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=p_UQXM3aPSCNGqZQl53ZeQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Enviada e indexada",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-12-09T11:06:59Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://valentinproteccionintegral.com/blog/seguro-medico-extranjeros-mayores-70-espana",
+          "userCanonical": "https://valentinproteccionintegral.com/blog/seguro-medico-extranjeros-mayores-70-espana",
+          "referringUrls": [
+            "https://valentinproteccionintegral.com/en/blog/health-insurance-expats-over-70-spain",
+            "https://valentinproteccionintegral.com/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/en/blog/health-insurance-expats-over-70-spain",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=nkYcbLUTgg6LJs9xlDPZrA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Enviada e indexada",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-12-09T10:23:52Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://valentinproteccionintegral.com/en/blog/health-insurance-expats-over-70-spain",
+          "userCanonical": "https://valentinproteccionintegral.com/en/blog/health-insurance-expats-over-70-spain",
+          "sitemap": [
+            "https://valentinproteccionintegral.com/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://valentinproteccionintegral.com/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/blog/comprar-vivienda-espana-extranjero-proteger-propiedad",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=cAuq0uMCkTerA30ZjiAWZw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Enviada e indexada",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-12-09T12:46:00Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://valentinproteccionintegral.com/blog/comprar-vivienda-espana-extranjero-proteger-propiedad",
+          "userCanonical": "https://valentinproteccionintegral.com/blog/comprar-vivienda-espana-extranjero-proteger-propiedad",
+          "referringUrls": [
+            "https://valentinproteccionintegral.com/en/blog/buying-property-spain-foreigner-protect-home",
+            "https://valentinproteccionintegral.com/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/en/blog/buying-property-spain-foreigner-protect-home",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=HOKzd9nVv6Vx_s8AC-Hheg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Enviada e indexada",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-12-09T11:05:25Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://valentinproteccionintegral.com/en/blog/buying-property-spain-foreigner-protect-home",
+          "userCanonical": "https://valentinproteccionintegral.com/en/blog/buying-property-spain-foreigner-protect-home",
+          "referringUrls": [
+            "https://valentinproteccionintegral.com/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/blog/seguro-medico-empresas-internacionales-empleados-espana",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=sMsofNSSojBSUZtPnCG7Pg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Enviada e indexada",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-12-09T12:04:38Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://valentinproteccionintegral.com/blog/seguro-medico-empresas-internacionales-empleados-espana",
+          "userCanonical": "https://valentinproteccionintegral.com/blog/seguro-medico-empresas-internacionales-empleados-espana",
+          "referringUrls": [
+            "https://valentinproteccionintegral.com/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/en/blog/health-insurance-international-companies-employees-spain",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=O-Zq28Ju2qZ9OOi5Uj4EQA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Enviada e indexada",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-12-09T10:20:40Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://valentinproteccionintegral.com/en/blog/health-insurance-international-companies-employees-spain",
+          "userCanonical": "https://valentinproteccionintegral.com/en/blog/health-insurance-international-companies-employees-spain",
+          "referringUrls": [
+            "https://valentinproteccionintegral.com/blog/seguro-medico-empresas-internacionales-empleados-espana",
+            "https://valentinproteccionintegral.com/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/blog/seguro-medico-con-o-sin-copagos",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=u-Zr4o33zlc7YR3nCw95vw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Google no reconoce esta URL",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/en/blog/health-insurance-with-or-without-copayments-spain",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=udINM7mcK15sx4xtpaGolw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Google no reconoce esta URL",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/blog/calcular-capital-seguro-vida",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=KGpL-SnhOmKzjk6eHKHZ_A&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Google no reconoce esta URL",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/en/blog/calculate-life-insurance-cover-spain",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=BLieMvDm6i_g4At1mbFXGg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Google no reconoce esta URL",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/blog/renovar-residencia-espana-seguro-medico",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=_gi4s7YSi3Z2IxYmQVvj7g&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Google no reconoce esta URL",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://valentinproteccionintegral.com/en/blog/renewing-spanish-residency-health-insurance",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:valentinproteccionintegral.com&id=KoYjNtDGZo4ZZTy7x063MA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Google no reconoce esta URL",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    }
+  ]
+}

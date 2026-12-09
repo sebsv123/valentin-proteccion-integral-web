@@ -1,5 +1,5 @@
 import type { EducationProgramme } from '@/lib/editorial-pilot/programmes';
-import type { PilotLocale } from '@/lib/editorial-pilot/registry';
+import type { PilotId, PilotLocale } from '@/lib/editorial-pilot/registry';
 import { PilotTrackedLink } from './tracked-link';
 import styles from './pilot.module.css';
 const labels = {
@@ -28,10 +28,14 @@ export function ProgrammeList({
   programmes,
   locale,
   compact = false,
+  articleId = 'study',
+  checkedAt,
 }: {
   programmes: readonly EducationProgramme[];
   locale: PilotLocale;
   compact?: boolean;
+  articleId?: PilotId;
+  checkedAt?: string;
 }) {
   const en = locale === 'en';
   return (
@@ -63,12 +67,16 @@ export function ProgrammeList({
             ))}
           </dl>
           <p className={styles.small}>
-            {en
-              ? 'Specification checked 4 December 2026 · 2027 intake not confirmed.'
-              : 'Ficha comprobada el 4 de diciembre de 2026 · convocatoria de 2027 no confirmada.'}
+            {checkedAt
+              ? en
+                ? `Specification checked ${new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(checkedAt))} · 2027 intake not confirmed.`
+                : `Ficha comprobada el ${new Intl.DateTimeFormat('es-ES', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(checkedAt))} · convocatoria de 2027 no confirmada.`
+              : en
+                ? 'Specification checked 4 December 2026 · 2027 intake not confirmed.'
+                : 'Ficha comprobada el 4 de diciembre de 2026 · convocatoria de 2027 no confirmada.'}
           </p>
           <PilotTrackedLink
-            id="study"
+            id={articleId}
             locale={locale}
             event={`partner_${p.partner}`}
             sponsored

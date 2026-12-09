@@ -1,0 +1,2130 @@
+{
+  "sources": [
+    {
+      "id": "f4-public-health-law",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-5714",
+      "es": "RD 180/2026, artículos 2–4",
+      "en": "RD 180/2026, Articles 2–4"
+    },
+    {
+      "id": "f4-public-health-ministry",
+      "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/AccesoUsuariosCS/accesoUniversalSP.htm",
+      "es": "Sanidad · acceso universal",
+      "en": "Health ministry · universal access"
+    },
+    {
+      "id": "f4-madrid-health",
+      "url": "https://sede.comunidad.madrid/prestacion-social/asistencia-sanitaria-extranjeros-dase",
+      "es": "Madrid · DASE",
+      "en": "Madrid · healthcare access procedure"
+    },
+    {
+      "id": "f4-immigration",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+      "es": "RD 1155/2024 consolidado",
+      "en": "BOE · Immigration Regulation, consolidated"
+    },
+    {
+      "id": "f4-identity",
+      "url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/regimen-general/documentacion-de-las-personas-extranjeras/",
+      "es": "Interior · documentación",
+      "en": "Interior ministry · foreign nationals’ documents"
+    },
+    {
+      "id": "f4-insurance-law",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+      "es": "Ley de Contrato de Seguro",
+      "en": "BOE · Insurance Contract Act"
+    },
+    {
+      "id": "f4-asisa-esencial",
+      "url": "https://www.asisa.es/seguros-medicos/esencial",
+      "es": "ASISA Esencial",
+      "en": "ASISA · Esencial outpatient insurance"
+    },
+    {
+      "id": "f4-asisa-completa",
+      "url": "https://www.asisa.es/seguros-medicos/completa-plus-plus",
+      "es": "ASISA Completa ++",
+      "en": "ASISA · Completa ++"
+    },
+    {
+      "id": "f4-asisa-residents",
+      "url": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+      "es": "ASISA Health Residents",
+      "en": "ASISA · Health Residents"
+    },
+    {
+      "id": "f4-adeslas-identification",
+      "url": "https://www.segurcaixaadeslas.es/info-registro",
+      "es": "Adeslas · identificación",
+      "en": "Adeslas · customer account identification"
+    },
+    {
+      "id": "f4-sports-law",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-24430",
+      "es": "Ley 39/2022, artículo 23",
+      "en": "BOE · Sports Act, Article 23"
+    },
+    {
+      "id": "f4-sports-minimum",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-16129",
+      "es": "RD 849/1993",
+      "en": "BOE · compulsory sports insurance minimum benefits"
+    },
+    {
+      "id": "f4-sports-madrid",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8733",
+      "es": "Ley 15/1994 Madrid",
+      "en": "BOE · Madrid Sports Act"
+    },
+    {
+      "id": "f4-asisa-sports",
+      "url": "https://www.asisa.es/deportivas-escolares/accidentes-deportivos",
+      "es": "ASISA · accidentes deportivos",
+      "en": "ASISA · sports accident insurance"
+    },
+    {
+      "id": "f4-funeral-tariffs",
+      "url": "https://sfmadrid.es/sites/default/files/cssnk_transparency_portal_files/Tarifas%20SFM%202026.pdf",
+      "es": "SFM Madrid · tarifas 2026",
+      "en": "SFM Madrid · 2026 municipal tariff, excluding VAT"
+    },
+    {
+      "id": "f4-funeral-information",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-13057",
+      "es": "RD 1060/2015 · información de decesos",
+      "en": "BOE · funeral insurance pre-contract information, Article 125"
+    },
+    {
+      "id": "f4-ocaso-dip",
+      "url": "https://www.ocaso.es/documents/d/ocaso/documento-de-informacion-del-producto-de-seguro-ocaso-decesos.pdf",
+      "es": "OCASO Decesos · DIP 05/26",
+      "en": "Ocaso · funeral insurance product summary, May 2026"
+    },
+    {
+      "id": "f4-home-contract",
+      "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/propietarios/CCGG-WAFR01G0001-Hogar-Propietario-v2.pdf",
+      "es": "ASISA Hogar Propietarios v2 · pp.47–50",
+      "en": "ASISA · home owner general terms, pp. 47–50"
+    },
+    {
+      "id": "f4-home-product",
+      "url": "https://www.asisa.es/seguros-de-hogar/propietarios",
+      "es": "ASISA Hogar · propietarios",
+      "en": "ASISA · home owner insurance"
+    },
+    {
+      "id": "f4-criminal-law",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+      "es": "Código Penal · artículos 202 y 245",
+      "en": "BOE · Criminal Code, Articles 202 and 245"
+    },
+    {
+      "id": "f4-education-kors",
+      "url": "https://korsacademy.com/",
+      "es": "KORS Academy · catálogo oficial",
+      "en": "KORS Academy · official catalogue"
+    },
+    {
+      "id": "f4-education-albali",
+      "url": "https://albalicentros.com/",
+      "es": "Albali Centros · catálogo oficial",
+      "en": "Albali Centros · official catalogue"
+    },
+    {
+      "id": "f4-consulate-pe",
+      "url": "https://www.exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visados+Nacionales+-+Visado+de+estudios",
+      "es": "Exteriores · estudios · Perú",
+      "en": "Spain in Lima · study visa"
+    },
+    {
+      "id": "f4-consulate-co",
+      "url": "https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visados+Nacionales+-+Visado+de+estudios",
+      "es": "Exteriores · estudios · Colombia",
+      "en": "Spain in Bogotá · study visa"
+    },
+    {
+      "id": "f4-consulate-mx",
+      "url": "https://www.exteriores.gob.es/Embajadas/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+estudios",
+      "es": "Exteriores · estudios · México",
+      "en": "Spain in Mexico · study visa"
+    },
+    {
+      "id": "f4-consulate-ec",
+      "url": "https://www.exteriores.gob.es/Consulados/guayaquil/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Ecuador&scd=149&scs=Visados+Nacionales+-+Visado+de+estudios",
+      "es": "Exteriores · estudios · Ecuador (Guayaquil)",
+      "en": "Spain in Guayaquil · study visa"
+    },
+    {
+      "id": "f4-consulate-ar",
+      "url": "https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+estudios",
+      "es": "Exteriores · estudios · Argentina",
+      "en": "Spain in Buenos Aires · study visa"
+    },
+    {
+      "id": "f4-consulate-cl",
+      "url": "https://www.exteriores.gob.es/Consulados/santiagodechile/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Chile&scd=260&scs=Visados+Nacionales+-+Visado+de+estudios",
+      "es": "Exteriores · estudios · Chile",
+      "en": "Spain in Santiago de Chile · study visa"
+    },
+    {
+      "id": "f4-consulate-quito",
+      "url": "https://www.exteriores.gob.es/Consulados/quito/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Ecuador&scd=234&scs=Visados+Nacionales+-+Visado+de+estudios",
+      "es": "Exteriores · estudios · Ecuador (Quito)",
+      "en": "Spain in Quito · study visa"
+    },
+    {
+      "id": "f4-education-documents",
+      "url": "https://www.educacionfpydeportes.gob.es/mc/convalidacion-homologacion/convalidacion-no-universitaria/solicitud/legalizacion-traduccion.html",
+      "es": "Educación · legalización y traducción",
+      "en": "Education ministry · legalisation and translation"
+    },
+    {
+      "id": "f4-education-recognition",
+      "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/051270/ficha/051270.html",
+      "es": "Educación · homologación no universitaria",
+      "en": "Education ministry · non-university recognition"
+    },
+    {
+      "id": "f4-unedasiss",
+      "url": "https://unedasiss.uned.es/faqs",
+      "es": "UNEDasiss · acceso universitario",
+      "en": "UNEDasiss · university entrance"
+    }
+  ],
+  "articles": {
+    "passport": {
+      "es": {
+        "category": "SALUD, A TU ALCANCE",
+        "title": "¿Puedo contratar un seguro médico en España solo con mi pasaporte? Guía para extranjeros sin NIE.",
+        "subtitle": "Tu salud no tiene por qué esperar a tus papeles. Podemos estudiar opciones de asistencia privada según la modalidad, tu documentación y los criterios de aceptación.",
+        "metaTitle": "Seguro médico con pasaporte y sin NIE en España | VPI",
+        "metaDescription": "¿Ya vives en España y buscas asistencia privada? Conoce qué revisar para solicitar seguro con pasaporte, las coberturas y tus posibles derechos sanitarios públicos.",
+        "imageAlt": "Ilustración editorial de una carpeta de identificación sin datos y una puerta abierta a la asistencia médica",
+        "imageCredit": "VPI · Ilustración editorial original; no representa personas ni instalaciones reales.",
+        "quick": "Sí: puedes consultar a VPI opciones de contratación con pasaporte aunque todavía no tengas NIE o residencia autorizada. Primero distinguimos qué asistencia buscas y qué documentación admite la modalidad. La propuesta y su aceptación deben confirmarse; no todos los productos aceptan los mismos documentos.",
+        "note": "Fuentes revisadas el 9 de diciembre de 2026. Las ofertas y procedimientos concretos requieren su documentación aplicable.",
+        "sections": [
+          {
+            "id": "empezar",
+            "title": "Primero, asistencia médica; después, el producto",
+            "paragraphs": [
+              "Vivir ya en España cambia la pregunta. Puede que necesites consultas, pruebas o acceso a un hospital privado y que no estés preparando ningún visado. En ese caso conviene empezar por una propuesta de salud ordinaria, sin obligarte a elegir un trámite migratorio que no corresponde a tu situación.",
+              "El pasaporte permite identificarte, pero contratar no consiste únicamente en presentar un documento. La aseguradora debe admitir la identificación del tomador —quien contrata y asume las obligaciones de la póliza— y de cada asegurado, además del resto de requisitos del producto. VPI puede estudiar esas opciones contigo; no hay una admisión automática por disponer de pasaporte.",
+              "Para una primera consulta basta explicar qué asistencia quieres comparar. No necesitamos que publiques tu situación administrativa, el motivo de una solicitud de protección internacional o información médica. Los contactos de esta guía preparan mensajes genéricos; decides qué compartir después por el canal adecuado."
+            ],
+            "sources": ["f4-identity", "f4-insurance-law"]
+          },
+          {
+            "id": "documentos",
+            "title": "Pasaporte, NIE, TIE y residencia no son lo mismo",
+            "paragraphs": [
+              "El pasaporte acredita tu identidad y nacionalidad. El NIE es un número de identificación asignado en España: tenerlo no demuestra por sí solo que dispongas de autorización de residencia. La TIE es la tarjeta que documenta una situación administrativa; la autorización es la decisión que permite la estancia o residencia en los términos concedidos.",
+              "La documentación de protección internacional responde a otro procedimiento. No debe tratarse como si fuera una TIE de residencia ni como prueba de que cualquier aseguradora debe admitir una contratación. Pide la relación de documentos aceptados para el producto concreto sin entregar aquí el expediente.",
+              "Cuando obtengas NIE o TIE, solicita a la aseguradora la actualización de los datos y conserva confirmación escrita. No canceles una póliza solo para sustituir un número de documento: comprueba primero si basta una modificación administrativa y si se mantienen fechas, antigüedad y condiciones."
+            ],
+            "sources": ["f4-identity", "f4-immigration"]
+          },
+          {
+            "id": "comparar",
+            "title": "Cuatro vías que conviene separar",
+            "paragraphs": [
+              "Una modalidad ambulatoria se centra en consultas y determinadas pruebas o tratamientos. No debe confundirse con un seguro que incluye asistencia hospitalaria. Una indemnización por ingreso entrega la cantidad pactada bajo sus condiciones; no equivale a que la compañía pague toda la factura del hospital.",
+              "En asistencia completa, compara hospitalización, cuadro médico, autorizaciones y exclusiones antes de mirar solo la cuota. Con copagos, parte del coste depende del uso; sin copagos, la ausencia de cargos por acto no elimina necesariamente carencias, cuestionario o exclusiones.",
+              "ASISA Esencial es un ejemplo público de cobertura ambulatoria y Completa ++, de cobertura completa con copagos. Estas fichas permiten entender modalidades; no acreditan por sí solas su contratación con pasaporte por nuestro canal. Health Residents es un producto independiente orientado a necesidades de extranjería, que no se asigna automáticamente a toda persona sin NIE.",
+              "La restricción comercial de VPI para primeras contrataciones de Adeslas destinadas a trámites migratorios no debe extenderse sin más a salud ordinaria. En el recorrido migratorio de VPI se estudian renovaciones con Adeslas; las posibilidades ordinarias de asistencia requieren su propia confirmación. Identificarse como cliente con pasaporte en una web tampoco acredita admisión de una nueva póliza."
+            ],
+            "sources": [
+              "f4-asisa-esencial",
+              "f4-asisa-completa",
+              "f4-asisa-residents",
+              "f4-adeslas-identification"
+            ]
+          },
+          {
+            "id": "contratar",
+            "title": "Qué preparar para obtener una propuesta útil",
+            "paragraphs": [
+              "Prepara un documento identificativo vigente y revisa cómo debe figurar cada persona. Si la póliza será familiar, confirma quién puede ser tomador y cómo se identifica a menores. No presupongas que los mismos límites de edad o condiciones de admisión se aplican a todos los miembros.",
+              "Confirma el domicilio exigido en España, la persona titular del medio de pago y los medios admitidos. Una oferta puede contemplar domiciliación o un pago concreto; la posibilidad de pago mensual o anual depende del producto y del canal. Pagar mensualmente no convierte necesariamente el contrato en cancelable cada mes.",
+              "Pide la información precontractual, el cuestionario cuando proceda y la aceptación. Responde al cuestionario por un canal seguro y conforme a sus preguntas: contratar con pasaporte no elimina la evaluación de salud. Comprueba qué servicios tienen carencia, qué circunstancias quedan excluidas y si necesitas autorización previa.",
+              "Antes de confirmar, comprueba fecha de efecto, primer recibo, acceso al cuadro médico y entrega de documentación. Si ya tienes cobertura, coordina la sustitución antes de darla de baja. Cambiar a una modalidad con hospitalización puede exigir nueva aceptación; no es una ampliación automática por haber obtenido NIE."
+            ],
+            "sources": ["f4-insurance-law"]
+          },
+          {
+            "id": "sanidad-publica",
+            "title": "Puedes tener derecho a asistencia sanitaria pública",
+            "paragraphs": [
+              "No tener residencia autorizada no equivale a carecer de derechos sanitarios. El RD 180/2026 regula el reconocimiento de asistencia con cargo a fondos públicos para personas extranjeras que se encuentran en España sin residencia legal. El Ministerio de Sanidad explica el procedimiento y remite al servicio de salud autonómico.",
+              "La norma exige comprobar, entre otros aspectos, que no exista obligación de cobertura por otra vía, que no se pueda exportar el derecho desde otro país y que no haya un tercero obligado al pago. La administración competente valora esas circunstancias. Pregunta en tu centro de salud por la documentación y el trámite aplicables a tu comunidad; el DASE de Madrid es un ejemplo territorial, no un documento nacional único.",
+              "Sanidad indica que, al presentar la solicitud con la documentación requerida, debe facilitarse acreditación provisional para recibir asistencia sin esperar a la resolución. Para solicitantes de protección internacional, el artículo 4 prevé asistencia desde la formulación de la solicitud, con la extensión que establece la norma y atención a necesidades especiales.",
+              "La asistencia privada puede ser una opción complementaria o alternativa para acceder a su red y servicios. Esa decisión no sustituye la comprobación de tus derechos públicos ni permite a esta guía decidir quién debe financiar una atención concreta. Si necesitas atención urgente, no esperes a resolver una contratación para buscar asistencia."
+            ],
+            "sources": [
+              "f4-public-health-law",
+              "f4-public-health-ministry",
+              "f4-madrid-health"
+            ]
+          },
+          {
+            "id": "futura-residencia",
+            "title": "Si más adelante preparas una residencia, revisa de nuevo",
+            "paragraphs": [
+              "Un seguro para asistencia privada y un certificado exigido en un procedimiento migratorio responden a finalidades diferentes. Una póliza válida para tus consultas puede no cumplir el alcance, periodo o condiciones documentales exigidos por una autoridad. Identifica el procedimiento antes de pedir el certificado; no existe un requisito universal de seguro para todo arraigo.",
+              "El artículo 126 del Reglamento de Extranjería establece requisitos acumulativos para las vías de arraigo a las que se refiere. La regla ordinaria de permanencia de dos años no concede residencia automáticamente y el arraigo familiar tiene una excepción de permanencia. El precepto diferencia también el tiempo durante la tramitación de protección internacional, que no se computa en esa regla.",
+              "Las vías extraordinarias de 2026 deben leerse con sus condiciones y vigencia: las disposiciones adicionales examinadas fijaban el 30 de junio de 2026 como límite de solicitud. Ese plazo está vencido a la revisión de esta guía, el 9 de diciembre. No se presenta como una posibilidad abierta ni como sustituto de asesoramiento sobre un caso.",
+              "La contratación de un seguro no regulariza tu situación. Las decisiones sobre un procedimiento de protección internacional requieren asesoramiento jurídico independiente; no conviene alterarlo para obtener una póliza."
+            ],
+            "sources": ["f4-immigration"]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Tres situaciones hipotéticas, tres conversaciones diferentes",
+            "paragraphs": [
+              "Una persona recién llegada solo quiere consultas y pruebas privadas. La conversación empieza por ambulatorio frente a asistencia completa, documentación y red disponible; no por seleccionar un visado. Si elige ambulatorio, debe entender cómo afrontaría una necesidad hospitalaria.",
+              "Una familia con documentación de protección internacional busca una red privada adicional. Primero comprueba sus derechos públicos y, por separado, la aceptación de cada miembro y la identificación del tomador. No se convierte el expediente de asilo en un dato de captación ni se promete una póliza familiar idéntica para todos.",
+              "Una persona prevé solicitar residencia en el futuro y necesita asistencia ahora. Puede estudiar una solución actual, sabiendo que antes del trámite tendrá que revisar el procedimiento, las condiciones del seguro y el certificado. Son ejemplos de preparación, no clientes reales ni decisiones de admisión."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Prepara tu consulta sin introducir datos personales",
+            "paragraphs": [
+              "El orientador distingue documentación disponible, finalidad, grupo y alcance de cobertura. Sus resultados ayudan a preparar la propuesta; no asignan una aseguradora ni evalúan tu situación migratoria. Puedes modificar o reiniciar respuestas y copiar las notas si deseas conservarlas."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Preguntas concretas antes de aceptar",
+            "paragraphs": [
+              "Pide respuestas por escrito para el producto y la oferta que te interesan. La comparación útil reúne documentación, cobertura y continuidad: una cuota atractiva no resuelve por sí sola esas tres cuestiones."
+            ],
+            "sources": ["f4-insurance-law"]
+          }
+        ],
+        "tableTitle": "Una comparación para utilizar",
+        "tableHeaders": ["Vía", "Para qué sirve", "Qué debes comprobar"],
+        "tableRows": [
+          [
+            "Salud ambulatoria",
+            "Consultas, pruebas y servicios contratados",
+            "Hospitalización no incluida como asistencia completa; red, límites y admisión."
+          ],
+          [
+            "Salud completa con/sin copagos",
+            "Asistencia privada con el alcance pactado",
+            "Hospitalización, autorizaciones, copagos, carencias y exclusiones."
+          ],
+          [
+            "Seguro para un trámite",
+            "Acreditar requisitos de una vía administrativa concreta",
+            "Documento oficial, personas, periodo y aceptación; no garantiza resolución favorable."
+          ],
+          [
+            "Seguro de viaje",
+            "Incidencias y asistencia durante el viaje contratado",
+            "Duración, residencia, retorno y exclusiones; no sustituir una póliza de estancia prolongada por el nombre."
+          ],
+          [
+            "Asistencia pública",
+            "Atención conforme a un derecho reconocido",
+            "Procedimiento autonómico, cobertura por otra vía y documentación aplicable."
+          ]
+        ],
+        "copyQuestions": [
+          "¿Admite esta modalidad pasaporte para tomador y para cada asegurado?",
+          "¿Qué domicilio y medios de pago exige el canal de contratación?",
+          "¿Qué edades de entrada y requisitos de aceptación se aplican a cada persona?",
+          "¿Incluye asistencia hospitalaria o solo asistencia ambulatoria?",
+          "¿Qué copagos, carencias, exclusiones y autorizaciones existen?",
+          "¿Puedo pagar mensual o anualmente y cuál es la duración del contrato?",
+          "¿Cómo actualizo NIE o TIE sin perder continuidad?",
+          "Si preparo un trámite futuro, ¿qué deberá revisarse de nuevo?"
+        ],
+        "checklistTitle": "Checklist para consultar con pasaporte",
+        "pdfTitle": "Contratar salud con pasaporte: tu checklist",
+        "checklist": [
+          {
+            "title": "Finalidad",
+            "text": "Distingue asistencia privada actual de un trámite específico."
+          },
+          {
+            "title": "Identificación",
+            "text": "Confirma documentos de tomador y asegurados; no envíes el expediente por canales abiertos."
+          },
+          {
+            "title": "Domicilio y pago",
+            "text": "Obtén requisitos escritos del producto y del medio de pago."
+          },
+          {
+            "title": "Cobertura",
+            "text": "Revisa ambulatorio, hospitalización, red y autorizaciones."
+          },
+          {
+            "title": "Coste y límites",
+            "text": "Compara prima, copagos, carencias y exclusiones."
+          },
+          {
+            "title": "Aceptación",
+            "text": "Conserva propuesta, información precontractual y confirmación de alta."
+          },
+          {
+            "title": "Derechos públicos",
+            "text": "Consulta la vía sanitaria autonómica que corresponda a tus circunstancias."
+          },
+          {
+            "title": "Continuidad",
+            "text": "Coordina fechas y actualización documental antes de cancelar o cambiar."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Puedo consultar aunque todavía no tenga NIE?",
+            "a": "Sí. Puedes pedir a VPI que estudie opciones con pasaporte. La contratación dependerá de que el producto admita la documentación y se cumplan sus criterios de aceptación."
+          },
+          {
+            "q": "¿Necesito Health Residents por no tener NIE?",
+            "a": "No se elige ese producto solo por el documento. Primero se identifica si buscas asistencia ordinaria o acreditar un procedimiento y se contrastan sus normas de contratación."
+          },
+          {
+            "q": "¿Sin copagos significa cobertura inmediata de todo?",
+            "a": "No. Copagos, carencias, exclusiones, aceptación y autorizaciones son condiciones distintas que deben revisarse en la oferta."
+          },
+          {
+            "q": "¿Puedo pagar cada mes?",
+            "a": "Puede existir fraccionamiento en ciertas modalidades, pero VPI debe confirmarlo para tu producto y canal. La periodicidad del recibo no determina por sí sola la duración o cancelación."
+          },
+          {
+            "q": "¿Contratar un seguro me da residencia?",
+            "a": "No. La residencia se obtiene por el procedimiento y requisitos aplicables. El seguro no sustituye una autorización ni modifica el cómputo de permanencia."
+          }
+        ],
+        "closingTitle": "Consulta el siguiente paso con VPI",
+        "closing": "Podemos ayudarte a comparar el alcance de asistencia y a preparar una propuesta con la documentación que admita cada modalidad. La primera consulta por correo o WhatsApp es genérica; no necesitas seleccionar un visado ni enviar aquí documentos o información médica."
+      },
+      "en": {
+        "category": "HEALTH WITHIN REACH",
+        "title": "Can You Get Health Insurance in Spain With Just a Passport? A Guide for Foreigners Without a NIE.",
+        "subtitle": "Your health does not have to wait for your paperwork. We can explore private care options subject to the product, your documents and acceptance criteria.",
+        "metaTitle": "Health insurance with a passport and no NIE in Spain | VPI",
+        "metaDescription": "Already living in Spain and looking for private care? Understand passport-based enquiries, cover options and possible public healthcare rights.",
+        "imageAlt": "Editorial illustration of an unlabelled identity folder and an open doorway to medical care",
+        "imageCredit": "VPI · Original editorial illustration; not real people or premises.",
+        "quick": "Yes: you can ask VPI to explore insurance options using a passport even if you do not yet have a NIE or an authorised residence status. We first establish the care you need and the documents the product accepts. A proposal and its acceptance must be confirmed; document requirements differ between products.",
+        "note": "Sources reviewed 9 December 2026. Individual offers and official procedures require their applicable documents.",
+        "sections": [
+          {
+            "id": "empezar",
+            "title": "Start with the care you need, then choose the product",
+            "paragraphs": [
+              "If you already live in Spain, you may simply want private appointments, tests or hospital care. You may not be applying for a visa at all. In that case, the starting point is an ordinary health insurance enquiry, without making you select an immigration procedure that does not fit your situation.",
+              "A passport identifies you, but buying insurance involves more than showing a document. The insurer must accept identification for the policyholder —the person entering the contract and taking on its obligations— and each insured person, together with the product’s other requirements. VPI can explore those options with you; holding a passport does not guarantee acceptance.",
+              "For an initial conversation, explain the type of care you want to compare. You do not need to publish your administrative status, the reasons for an international protection application or medical information. Contact links in this guide prepare generic messages; you choose what to share later through an appropriate channel."
+            ],
+            "sources": ["f4-identity", "f4-insurance-law"]
+          },
+          {
+            "id": "documentos",
+            "title": "A passport, NIE, TIE and residence authorisation are different",
+            "paragraphs": [
+              "Your passport establishes identity and nationality. A NIE is a Spanish identification number: having one does not by itself prove a right of residence. A TIE is the card documenting an administrative status; the authorisation is the decision allowing the stay or residence on its stated terms.",
+              "International protection documents belong to a separate process. They should not be treated as an ordinary residence TIE or as proof that any insurer must accept an application. Ask which documents the specific product accepts without uploading your case file here.",
+              "When you obtain a NIE or TIE, ask the insurer to update its records and keep written confirmation. Do not cancel a policy just to replace an identification number: first establish whether an administrative amendment is sufficient and whether dates, continuity and terms remain unchanged."
+            ],
+            "sources": ["f4-identity", "f4-immigration"]
+          },
+          {
+            "id": "comparar",
+            "title": "Keep four different routes separate",
+            "paragraphs": [
+              "Outpatient insurance covers appointments and specified tests or treatments. It is different from insurance paying for hospital care. A hospital cash benefit pays an agreed sum under its conditions; it does not mean the insurer pays the whole hospital bill.",
+              "For full medical cover, compare hospital benefits, the provider network, authorisations and exclusions before looking only at the premium. With copayments, part of the cost depends on use. A policy without copayments may still have waiting periods, a health questionnaire or exclusions.",
+              "ASISA Esencial is a public example of outpatient cover; Completa ++ illustrates full medical insurance with copayments. Their specifications explain the categories but do not establish passport-based acceptance through VPI’s channel. Health Residents is a separate immigration-oriented product and is not automatically selected for everyone without a NIE.",
+              "VPI’s restriction on initial Adeslas policies intended for immigration applications should not be treated as a blanket rule for ordinary health insurance. VPI’s immigration route considers Adeslas for renewals; ordinary care options need their own confirmation. Using a passport to access an existing customer’s online account is not proof of acceptance for a new policy."
+            ],
+            "sources": [
+              "f4-asisa-esencial",
+              "f4-asisa-completa",
+              "f4-asisa-residents",
+              "f4-adeslas-identification"
+            ]
+          },
+          {
+            "id": "contratar",
+            "title": "Prepare the information needed for a useful proposal",
+            "paragraphs": [
+              "Prepare a current identity document and check how each person must be recorded. For family cover, confirm who can be policyholder and how minors are identified. Do not assume identical entry ages or admission conditions for every family member.",
+              "Confirm the required address in Spain, who must hold the payment account or card, and the methods accepted. Monthly or annual payments depend on the product and channel. Paying monthly does not necessarily mean you can end the contract every month.",
+              "Request pre-contract information, any required questionnaire and confirmation of acceptance. Answer the questionnaire through a secure channel and according to its questions: passport identification does not remove medical underwriting. Identify services with waiting periods, exclusions and prior-authorisation requirements.",
+              "Before committing, check the effective date, first payment, access to the medical network and policy documents. Coordinate replacement cover before cancelling an existing policy. Moving to hospital cover may require fresh acceptance; obtaining a NIE does not automatically upgrade the insurance."
+            ],
+            "sources": ["f4-insurance-law"]
+          },
+          {
+            "id": "sanidad-publica",
+            "title": "You may also have public healthcare rights",
+            "paragraphs": [
+              "Having no authorised residence status does not mean you have no public healthcare rights. Royal Decree 180/2026 governs recognition of publicly funded care for foreign people in Spain without legal residence. The Health Ministry explains the process and directs applicants to the regional health service.",
+              "The rules require checks including whether cover is compulsory through another route, whether healthcare entitlement can be exported from another country, and whether a third party is responsible for payment. The competent administration assesses these circumstances. Ask your local health centre which documents and process apply; Madrid’s DASE is a regional example, not one national document for everyone.",
+              "The ministry explains that submitting the application with the required documents should provide provisional evidence allowing care without waiting for the decision. For international protection applicants, Article 4 provides care from the point the application is made, with the scope specified by the legislation and provision for special needs.",
+              "Private care may offer a complementary or alternative way to access its network and services. Choosing it does not replace checking public rights, and this guide cannot decide who must fund a particular treatment. If you need urgent attention, do not wait for an insurance application to seek care."
+            ],
+            "sources": [
+              "f4-public-health-law",
+              "f4-public-health-ministry",
+              "f4-madrid-health"
+            ]
+          },
+          {
+            "id": "futura-residencia",
+            "title": "Review the insurance again before a future residence application",
+            "paragraphs": [
+              "Insurance for private care and an insurance certificate required in an immigration procedure serve different purposes. A policy useful for appointments may not meet the scope, period or evidence a particular authority requires. Identify the procedure before requesting its certificate; private insurance is not a universal requirement for every arraigo route.",
+              "Article 126 of Spain’s immigration regulations sets cumulative conditions for the settlement-based routes it covers. The ordinary two-year presence rule does not grant residence automatically, and the family-based route has an exception to minimum presence. The provision also distinguishes time spent while an international protection application is being processed, which is not counted under that ordinary rule.",
+              "Exceptional 2026 routes must be read with their conditions and expiry dates. The additional provisions reviewed set 30 June 2026 as the application deadline. That deadline has passed as of this guide’s review on 9 December; it is not presented as an open route or a substitute for advice on an individual case.",
+              "Buying insurance does not regularise immigration status. Decisions about an international protection case require independent legal advice; changing that process to obtain an insurance policy is not a planning step recommended here."
+            ],
+            "sources": ["f4-immigration"]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Three hypothetical situations call for different conversations",
+            "paragraphs": [
+              "A new arrival wants private appointments and tests. The discussion starts with outpatient versus full medical cover, accepted documents and the available network, rather than a visa category. Someone choosing outpatient insurance should understand how they would meet a hospital-care need.",
+              "A family with international protection documents wants an additional private network. They check public healthcare rights separately from each member’s acceptance and the policyholder’s identification. Their asylum case does not become marketing data, and identical terms for every family member are not promised.",
+              "Someone may apply for residence later but needs care now. They can explore a present solution while recognising that the later procedure, policy and certificate will require a fresh review. These are preparation examples, not real clients or admission decisions."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Prepare your enquiry without entering personal details",
+            "paragraphs": [
+              "The tool separates available documents, purpose, household and intended cover. Its notes help prepare an enquiry; they do not assign an insurer or evaluate immigration status. You can change or reset answers and copy the notes if you wish to keep them."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Specific questions to ask before accepting",
+            "paragraphs": [
+              "Get written answers for the product and proposal you are considering. A useful comparison brings together documents, benefits and continuity: an attractive premium does not settle those three issues on its own."
+            ],
+            "sources": ["f4-insurance-law"]
+          }
+        ],
+        "tableTitle": "A comparison to use",
+        "tableHeaders": ["Route", "Purpose", "What to establish"],
+        "tableRows": [
+          [
+            "Outpatient insurance",
+            "Contracted appointments, tests and services",
+            "No full hospital care; check network, limits and acceptance."
+          ],
+          [
+            "Full medical insurance with/without copayments",
+            "Private care within the agreed scope",
+            "Hospital care, authorisations, copayments, waiting periods and exclusions."
+          ],
+          [
+            "Application-specific insurance",
+            "Evidence for a defined administrative route",
+            "Official checklist, people, period and acceptance; no guarantee of a favourable decision."
+          ],
+          [
+            "Travel insurance",
+            "Incidents and care during an insured trip",
+            "Duration, residence, return and exclusions; the label does not make it long-stay medical cover."
+          ],
+          [
+            "Public healthcare",
+            "Care under an established entitlement",
+            "Regional process, cover through another route and applicable documents."
+          ]
+        ],
+        "copyQuestions": [
+          "Does this product accept a passport for the policyholder and each insured person?",
+          "What address and payment methods does this channel require?",
+          "What entry ages and acceptance requirements apply to each person?",
+          "Does it pay for hospital care or only outpatient services?",
+          "What copayments, waiting periods, exclusions and authorisations apply?",
+          "Can I pay monthly or annually, and what is the contract period?",
+          "How can I update a NIE or TIE without interrupting cover?",
+          "What will need a fresh review if I prepare a future immigration application?"
+        ],
+        "checklistTitle": "Checklist for an enquiry with a passport",
+        "pdfTitle": "Health insurance with a passport: your checklist",
+        "checklist": [
+          {
+            "title": "Purpose",
+            "text": "Separate private care now from a defined administrative application."
+          },
+          {
+            "title": "Identification",
+            "text": "Confirm policyholder and insured-person documents; do not send a case file through open channels."
+          },
+          {
+            "title": "Address and payment",
+            "text": "Obtain written product and payment-method requirements."
+          },
+          {
+            "title": "Scope",
+            "text": "Review outpatient services, hospital care, network and authorisations."
+          },
+          {
+            "title": "Cost and limits",
+            "text": "Compare premium, copayments, waiting periods and exclusions."
+          },
+          {
+            "title": "Acceptance",
+            "text": "Keep the proposal, pre-contract information and confirmation of cover."
+          },
+          {
+            "title": "Public rights",
+            "text": "Check the regional healthcare route applicable to your circumstances."
+          },
+          {
+            "title": "Continuity",
+            "text": "Coordinate dates and document updates before changing or cancelling."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I ask for options before I have a NIE?",
+            "a": "Yes. You can ask VPI to explore options using a passport. Purchase depends on the product accepting the documents and its acceptance criteria being met."
+          },
+          {
+            "q": "Do I need Health Residents because I have no NIE?",
+            "a": "That document alone does not select a product. First establish whether you need ordinary care or evidence for a specific procedure, then check its purchase rules."
+          },
+          {
+            "q": "Does no copayments mean everything is covered immediately?",
+            "a": "No. Copayments, waiting periods, exclusions, acceptance and authorisations are different conditions to check in the proposal."
+          },
+          {
+            "q": "Can I pay every month?",
+            "a": "Some products may allow instalments, but VPI must confirm this for your product and channel. Payment frequency alone does not determine contract length or cancellation."
+          },
+          {
+            "q": "Does buying insurance give me residence?",
+            "a": "No. Residence depends on the applicable procedure and requirements. Insurance is not an authorisation and does not change how presence in Spain is counted."
+          }
+        ],
+        "closingTitle": "Discuss the next step with VPI",
+        "closing": "We can help compare the care available and prepare an enquiry using documents accepted by the relevant product. Your initial email or WhatsApp enquiry is generic; you do not need to choose a visa or send documents or medical information here."
+      }
+    },
+    "sports": {
+      "es": {
+        "category": "DEPORTE Y PROTECCIÓN",
+        "title": "Seguros de accidentes para deportistas y clubes deportivos en España.",
+        "subtitle": "Una licencia, un seguro médico y la responsabilidad civil responden a riesgos distintos. Prepara la protección de tu dojo, escuela o práctica individual sin dar coberturas por supuestas.",
+        "metaTitle": "Seguro de accidentes deportivos y clubes en España | VPI",
+        "metaDescription": "Guía para deportistas y clubes de karate, taekwondo, aikido y judo: accidentes, seguro federativo, responsabilidad civil y un orientador de necesidades.",
+        "imageAlt": "Ilustración de un tatami, cinturones y material de entrenamiento, sin representar un club real",
+        "imageCredit": "VPI · Ilustración editorial original; no representa personas ni instalaciones reales.",
+        "quick": "Antes de pedir un precio, identifica disciplina, actividad, participantes y territorio. La asistencia por un accidente, una indemnización por secuelas y la responsabilidad frente a terceros son garantías diferentes. Una sola póliza puede reunir varias, pero hay que comprobarlas por separado.",
+        "note": "Fuentes revisadas el 9 de diciembre de 2026. Las ofertas y procedimientos concretos requieren su documentación aplicable.",
+        "sections": [
+          {
+            "id": "capas",
+            "title": "Las tres capas de protección que un club debe distinguir",
+            "paragraphs": [
+              "Un accidente durante un entrenamiento puede generar una factura médica, una secuela y una reclamación de otra persona. El seguro de accidentes puede contemplar asistencia y/o indemnizaciones según contrato; la responsabilidad civil responde a daños a terceros cuando exista responsabilidad cubierta. No son prestaciones intercambiables.",
+              "El seguro de salud ordinario atiende enfermedades y servicios contratados, con sus exclusiones. Tenerlo no demuestra cobertura de competición, combate o deporte profesional. El seguro federativo tiene un ámbito y un protocolo propios, y tampoco debe suponerse que cubre todas las actividades de la escuela.",
+              "Para un responsable de club, la primera tarea es hacer una matriz: qué cubre a alumnos, profesores y visitantes; qué cubre al organizador; y qué ocurre fuera de la sede habitual. Para una persona que entrena por su cuenta, hay que comprobar si procede una propuesta individual o el sistema colectivo de su club o federación."
+            ],
+            "sources": ["f4-insurance-law", "f4-sports-law"]
+          },
+          {
+            "id": "comparar",
+            "title": "Qué aporta cada seguro y dónde puede haber un hueco",
+            "paragraphs": [
+              "Compara el hecho que activa cada garantía, quién es asegurado y quién puede reclamar. Una indemnización por fallecimiento o invalidez accidental no paga automáticamente una consulta; la asistencia sanitaria no significa que exista capital por secuelas. Las definiciones de accidente e invalidez son las del contrato, no una valoración del orientador."
+            ],
+            "sources": ["f4-insurance-law"]
+          },
+          {
+            "id": "licencias",
+            "title": "Cuándo intervienen las obligaciones deportivas",
+            "paragraphs": [
+              "La Ley 39/2022 exige seguro obligatorio a deportistas federados que participen en competiciones oficiales de ámbito estatal, para los riesgos sanitarios de la modalidad correspondiente. También contempla el entrenamiento de esa práctica. El RD 849/1993 determina prestaciones mínimas en su ámbito: no convierte cualquier póliza particular en seguro federativo válido.",
+              "Las reglas autonómicas, federativas y del evento pueden añadir requisitos. En Madrid, la Ley 15/1994 regula licencia y documento de afiliación con seguro deportivo. Una clase recreativa, una competición autonómica y un campeonato estatal no deben analizarse con una única respuesta de “obligatorio/no obligatorio”.",
+              "Pide a la federación el certificado y condiciones de la póliza asociada a la licencia. Verifica quién figura, durante qué periodo, disciplina, territorio y forma de comunicar el accidente. Si organizas una actividad abierta, comprueba por separado a invitados, clases de prueba y participantes sin licencia."
+            ],
+            "sources": [
+              "f4-sports-law",
+              "f4-sports-minimum",
+              "f4-sports-madrid"
+            ]
+          },
+          {
+            "id": "artes-marciales",
+            "title": "Karate, taekwondo, aikido y judo: describe cómo se practica",
+            "paragraphs": [
+              "El nombre de la disciplina no basta. En karate puede haber kata y kumite; en taekwondo, formas y combate; en judo y aikido, proyecciones y práctica con compañero. Explica contacto, protecciones, entrenamiento libre, exhibiciones y competición. Son datos sobre la actividad que la propuesta debe recoger, no garantías que esta guía dé por incluidas.",
+              "Una escuela que imparte clases recreativas y participa después en un torneo necesita comprobar ambas prácticas. Si hay menores o diferentes sedes, verifica el alcance de la relación de asegurados y los procedimientos de alta. No esperes a un siniestro para descubrir que una clase de prueba o un desplazamiento no constaban.",
+              "La aceptación de deportes de contacto, combate o actividades de riesgo debe quedar acreditada por escrito. Una publicidad general de accidentes deportivos no prueba esa aceptación para cualquier modalidad o colectivo."
+            ],
+            "sources": ["f4-asisa-sports"]
+          },
+          {
+            "id": "asistencia",
+            "title": "Asistencia, rehabilitación y red: lo que cambia al utilizarla",
+            "paragraphs": [
+              "La página pública de ASISA Accidentes Deportivos distingue pólizas Real Decreto y deportivas adaptadas. Es una referencia para preparar preguntas sobre asistencia, rehabilitación e indemnizaciones, no una confirmación de oferta o de admisión de una disciplina por VPI.",
+              "Su explicación diferencia lesiones traumáticas de problemas no traumáticos, como determinadas sobrecargas. Por eso “incluye rehabilitación” no significa que cualquier dolor o sesión de fisioterapia quede cubierto. Debe existir el hecho cubierto y cumplirse prescripción, autorizaciones, centros y límites aplicables.",
+              "Antes de viajar a competir, pide territorio y límites por escrito. La asistencia en el extranjero, el traslado y el reembolso son garantías distintas; inscribirse en un torneo europeo no amplía automáticamente una póliza de España."
+            ],
+            "sources": ["f4-asisa-sports"]
+          },
+          {
+            "id": "protocolo",
+            "title": "Un protocolo de accidente que pueda seguir el entrenador",
+            "paragraphs": [
+              "En una urgencia vital busca asistencia inmediata y llama al 112 cuando proceda. No retrases una atención necesaria para resolver una duda de cobertura. Para la gestión con la aseguradora, utiliza después el teléfono y protocolo de la póliza y confirma qué centro y autorizaciones corresponden.",
+              "Anota fecha, lugar, actividad y cómo ocurrió el accidente; conserva el parte del club o federación, informes y justificantes. Comunica el siniestro por el canal previsto y pide número de expediente. La LCS contempla un plazo de comunicación de siete días salvo que la póliza establezca uno más amplio; no es una razón para esperar si el protocolo exige aviso o autorización antes de una prestación.",
+              "Antes de rehabilitación o seguimiento, confirma prescripción y autorización. Guarda confirmaciones y facturas sin difundir datos médicos entre familias o en grupos del club. El entrenador necesita saber el procedimiento y el contacto, no custodiar expedientes sanitarios ajenos."
+            ],
+            "sources": ["f4-insurance-law", "f4-asisa-sports"]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Dos ejemplos hipotéticos para comprobar la propuesta",
+            "paragraphs": [
+              "Un dojo de judo combina clases semanales y torneos. Su responsable separa alumnado habitual, pruebas de iniciación y competición; solicita accidente asistencial e indemnizaciones y revisa la RC del club. La póliza federativa se contrasta con esa lista para detectar huecos, sin asumir que una segunda póliza deba duplicarlo todo.",
+              "Una persona que practica karate recreativo tiene seguro médico y viaja a una exhibición. Comprueba exclusiones deportivas del seguro de salud y pide aceptación de la exhibición, contacto y territorio. El hecho de tener tarjeta sanitaria privada no decide si esa actividad está asegurada. Son ejemplos de método, no siniestros reales de VPI."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Prepara una matriz de necesidades para tu propuesta",
+            "paragraphs": [
+              "El orientador convierte seis selecciones sobre actividad y cobertura en preguntas concretas. No pide nombres, edades exactas o información médica y no certifica cumplimiento legal. Puedes imprimir el resultado para revisar la oferta con VPI y, cuando corresponda, con la federación."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Qué pedir por escrito antes de empezar",
+            "paragraphs": [
+              "Adjunta a la consulta la descripción de actividad que hayas preparado por tu cuenta. Para cerrar la contratación, la aseguradora necesitará la información del riesgo por el canal apropiado; este orientador no la remite automáticamente."
+            ],
+            "sources": ["f4-insurance-law"]
+          }
+        ],
+        "tableTitle": "Una comparación para utilizar",
+        "tableHeaders": [
+          "Protección",
+          "Qué puede resolver",
+          "Qué no se debe presuponer"
+        ],
+        "tableRows": [
+          [
+            "Accidentes con asistencia",
+            "Atención derivada del accidente cubierto",
+            "Toda fisioterapia, toda enfermedad o cualquier centro."
+          ],
+          [
+            "Indemnización accidental",
+            "Capital por fallecimiento o secuelas definidas",
+            "Que pague también los gastos médicos."
+          ],
+          [
+            "Salud ordinaria",
+            "Asistencia médica según póliza",
+            "Deportes de contacto, profesionalidad o competición."
+          ],
+          [
+            "Seguro federativo",
+            "Riesgos y práctica de la licencia/póliza",
+            "Todas las actividades de un club o todo territorio."
+          ],
+          [
+            "Responsabilidad civil",
+            "Daños a terceros con responsabilidad cubierta",
+            "Indemnizar cualquier lesión propia del deportista."
+          ]
+        ],
+        "copyQuestions": [
+          "¿Qué disciplina, contacto, entrenamiento y competición figuran aceptados?",
+          "¿Quiénes están cubiertos: alumnos, profesores, visitantes y clases de prueba?",
+          "¿Qué asistencia, indemnizaciones y RC se contratan por separado?",
+          "¿Qué lesiones no traumáticas, rehabilitación y fisioterapia quedan fuera?",
+          "¿Qué centros, autorizaciones y teléfono de accidente deben utilizarse?",
+          "¿Qué países, desplazamientos y competiciones se admiten?",
+          "¿Cómo se gestionan altas y bajas y qué certificado recibe el club?"
+        ],
+        "checklistTitle": "Checklist del deportista y responsable de club",
+        "pdfTitle": "Accidentes deportivos: checklist para clubes",
+        "checklist": [
+          {
+            "title": "Actividad",
+            "text": "Describe disciplina, contacto y nivel de práctica."
+          },
+          {
+            "title": "Participantes",
+            "text": "Comprueba quién se incluye y cómo se incorporan altas o invitados."
+          },
+          {
+            "title": "Licencias",
+            "text": "Obtén póliza y condiciones asociadas a licencia o afiliación."
+          },
+          {
+            "title": "Garantías",
+            "text": "Separa asistencia, indemnizaciones y responsabilidad civil."
+          },
+          {
+            "title": "Territorio",
+            "text": "Confirma entrenamientos, desplazamientos y competiciones."
+          },
+          {
+            "title": "Protocolo",
+            "text": "Prepara teléfono, centros, parte y autorizaciones."
+          },
+          {
+            "title": "Seguimiento",
+            "text": "Comprueba prescripción, rehabilitación y límites."
+          },
+          {
+            "title": "Documentación",
+            "text": "Conserva confirmaciones y evita difundir datos de salud."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Mi seguro de salud cubre artes marciales?",
+            "a": "Depende de sus condiciones y de la actividad. No se puede deducir de disponer de un seguro médico ordinario; revisa exclusiones y aceptación de entrenamiento o competición."
+          },
+          {
+            "q": "¿La licencia federativa sustituye todos los seguros del club?",
+            "a": "No debe suponerse. Su póliza tiene personas, actividades y límites concretos. La responsabilidad civil del organizador y otras actividades pueden necesitar una comprobación separada."
+          },
+          {
+            "q": "¿Toda fisioterapia tras entrenar es un accidente cubierto?",
+            "a": "No. La definición de accidente, la causa de la lesión, prescripción y autorizaciones importan. Algunas pólizas diferencian lesiones traumáticas y no traumáticas."
+          },
+          {
+            "q": "¿Este orientador acredita que cumplimos la ley?",
+            "a": "No. Prepara preguntas. La normativa competente y la documentación de la oferta deben confirmar obligaciones y coberturas."
+          }
+        ],
+        "closingTitle": "Consulta el siguiente paso con VPI",
+        "closing": "Podemos ayudarte a preparar una consulta individual o colectiva y a contrastar sus garantías con la actividad real del club. La disciplina, el contacto, la competición y el territorio deben quedar confirmados antes de contratar."
+      },
+      "en": {
+        "category": "SPORT AND PROTECTION",
+        "title": "Sports Accident Insurance in Spain: A Guide for Athletes and Clubs.",
+        "subtitle": "A federation licence, health insurance and liability cover address different risks. Prepare protection for your dojo, school or individual activity without assuming cover.",
+        "metaTitle": "Sports accident insurance for athletes and clubs in Spain | VPI",
+        "metaDescription": "A practical guide for karate, taekwondo, aikido and judo clubs: accident cover, federation insurance, liability and a local needs planner.",
+        "imageAlt": "Illustration of a training mat, belts and equipment, without depicting a real club",
+        "imageCredit": "VPI · Original editorial illustration; not real people or premises.",
+        "quick": "Before requesting a price, identify the discipline, activity, participants and territory. Accident treatment, compensation for lasting injury and liability to other people are different benefits. A policy may combine them, but each must be checked separately.",
+        "note": "Sources reviewed 9 December 2026. Individual offers and official procedures require their applicable documents.",
+        "sections": [
+          {
+            "id": "capas",
+            "title": "Three layers of protection a club should distinguish",
+            "paragraphs": [
+              "An accident in training can create a medical bill, lasting injury and a claim by another person. Accident insurance may provide treatment and/or compensation under the contract; civil liability addresses damage to others where an insured liability exists. Those benefits are not interchangeable.",
+              "Ordinary health insurance covers contracted care with its own exclusions. Having it does not establish cover for competition, combat or professional sport. Federation insurance has a defined scope and claims process; it should not be assumed to cover every school activity either.",
+              "A club organiser can start with a matrix: protection for pupils, instructors and visitors; protection for the organiser; and arrangements away from the regular venue. An individual athlete should establish whether an individual proposal or the relevant club or federation scheme is the appropriate route."
+            ],
+            "sources": ["f4-insurance-law", "f4-sports-law"]
+          },
+          {
+            "id": "comparar",
+            "title": "What each policy can provide and where a gap may remain",
+            "paragraphs": [
+              "Compare the event triggering each benefit, the insured person and who may claim. Accidental death or disability compensation does not automatically pay for appointments; medical treatment does not establish a capital benefit for lasting injury. Accident and disability definitions are contractual, not decided by this tool."
+            ],
+            "sources": ["f4-insurance-law"]
+          },
+          {
+            "id": "licencias",
+            "title": "When sporting insurance duties apply",
+            "paragraphs": [
+              "Law 39/2022 requires compulsory insurance for federated athletes participating in official national competitions, for health risks arising from the relevant sport, including its training. Royal Decree 849/1993 sets minimum benefits within its scope; it does not make any personal policy a valid federation policy.",
+              "Regional, federation and event rules may add requirements. Madrid’s Law 15/1994 addresses licences and affiliation documents with sports insurance. A recreational class, a regional event and a national championship should not all receive one blanket answer about compulsory insurance.",
+              "Ask the federation for the certificate and conditions associated with the licence. Verify the insured people, period, discipline, territory and claims process. For an open event, check visitors, trial classes and unlicensed participants separately."
+            ],
+            "sources": [
+              "f4-sports-law",
+              "f4-sports-minimum",
+              "f4-sports-madrid"
+            ]
+          },
+          {
+            "id": "artes-marciales",
+            "title": "Karate, taekwondo, aikido and judo: explain the activity",
+            "paragraphs": [
+              "The discipline’s name is not enough. Karate can involve kata and kumite; taekwondo, patterns and combat; judo and aikido, throws and partner practice. Describe contact, protective equipment, free practice, demonstrations and competition. These are activity details to record in a proposal, not benefits this guide declares insured.",
+              "A school offering recreational classes and entering tournaments should check both activities. Where children or several venues are involved, confirm the insured group and joining process. Do not leave trial sessions or travel unexamined until a claim occurs.",
+              "Acceptance of contact sports, combat or higher-risk activities needs written confirmation. General sports accident advertising does not establish acceptance of every format or group through VPI."
+            ],
+            "sources": ["f4-asisa-sports"]
+          },
+          {
+            "id": "asistencia",
+            "title": "Treatment, rehabilitation and the medical network",
+            "paragraphs": [
+              "ASISA’s public sports accident page distinguishes Real Decreto policies and tailored sporting policies. It is a useful basis for questions about treatment, rehabilitation and compensation; it is not confirmation of a proposal or acceptance of a particular discipline through VPI.",
+              "Its explanation distinguishes traumatic injuries from non-traumatic problems such as certain overuse conditions. Rehabilitation cover therefore does not mean every pain or physiotherapy session is included. The insured event, prescription, authorisation, network and applicable limits still matter.",
+              "Before travelling to compete, request territorial scope and limits in writing. Overseas medical treatment, transport and reimbursement are separate benefits; entering a European tournament does not automatically extend a Spain-only policy."
+            ],
+            "sources": ["f4-asisa-sports"]
+          },
+          {
+            "id": "protocolo",
+            "title": "An accident procedure an instructor can actually follow",
+            "paragraphs": [
+              "In a life-threatening emergency, seek immediate care and call 112 where appropriate. Do not delay necessary treatment to settle a coverage question. For the insurance process, then use the policy’s accident telephone and protocol and establish the relevant centre and authorisation requirements.",
+              "Record the date, place, activity and circumstances; keep the club or federation accident report, medical reports and receipts. Notify the claim through the stated channel and obtain its reference. Spain’s Insurance Contract Act provides a seven-day notification period unless the policy allows longer; that is not a reason to wait where a protocol requires earlier contact or approval for a service.",
+              "Before rehabilitation or follow-up, confirm prescription and authorisation. Keep written confirmations and invoices without circulating medical details among families or club groups. An instructor needs the procedure and contact information, not other people’s medical case files."
+            ],
+            "sources": ["f4-insurance-law", "f4-asisa-sports"]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Two hypothetical examples for reviewing an offer",
+            "paragraphs": [
+              "A judo dojo runs weekly classes and attends tournaments. Its organiser distinguishes regular members, introductory trials and competition, requests medical accident and compensation benefits, and reviews the club’s liability cover. The federation policy is checked against that list to identify gaps without assuming every benefit needs duplicating.",
+              "A recreational karate practitioner has health insurance and travels to a demonstration. They check sporting exclusions and request acceptance of the demonstration, contact and territory. A private medical card does not decide whether that activity is insured. These are planning examples, not real VPI claims."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Prepare a needs matrix for your proposal",
+            "paragraphs": [
+              "The planner turns six selections about activity and existing cover into specific questions. It asks for no names, exact ages or medical details and does not certify legal compliance. Print the result to review the offer with VPI and, where relevant, the federation."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "What to obtain in writing before activities begin",
+            "paragraphs": [
+              "Use the activity description you prepare privately for the conversation. To complete an application, the insurer will need risk information through the appropriate channel; this planner does not send it automatically."
+            ],
+            "sources": ["f4-insurance-law"]
+          }
+        ],
+        "tableTitle": "A comparison to use",
+        "tableHeaders": [
+          "Protection",
+          "What it may address",
+          "What must not be assumed"
+        ],
+        "tableRows": [
+          [
+            "Accident medical care",
+            "Treatment arising from an insured accident",
+            "Every physiotherapy session, illness or medical centre."
+          ],
+          [
+            "Accident compensation",
+            "Capital for defined death or disability benefits",
+            "Payment of medical expenses as well."
+          ],
+          [
+            "Ordinary health insurance",
+            "Medical care within the policy",
+            "Contact sports, professional activity or competition."
+          ],
+          [
+            "Federation insurance",
+            "The licensed activity and policy risks",
+            "Every club activity or country."
+          ],
+          [
+            "Civil liability",
+            "Damage to others with an insured liability",
+            "Compensation for any injury to the athlete themselves."
+          ]
+        ],
+        "copyQuestions": [
+          "Which discipline, contact, training and competition are accepted in writing?",
+          "Who is included: pupils, instructors, visitors and trial participants?",
+          "Which treatment, compensation and liability benefits are separately insured?",
+          "Which non-traumatic injuries, rehabilitation and physiotherapy are excluded?",
+          "Which centres, authorisations and accident telephone must we use?",
+          "Which countries, journeys and competitions are accepted?",
+          "How are members added or removed, and what certificate does the club receive?"
+        ],
+        "checklistTitle": "Athlete and club organiser checklist",
+        "pdfTitle": "Sports accidents: a checklist for clubs",
+        "checklist": [
+          {
+            "title": "Activity",
+            "text": "Describe discipline, contact and level of practice."
+          },
+          {
+            "title": "Participants",
+            "text": "Check who is included and how members or visitors join."
+          },
+          {
+            "title": "Licences",
+            "text": "Obtain the policy and conditions linked to a licence or affiliation."
+          },
+          {
+            "title": "Benefits",
+            "text": "Separate medical care, compensation and liability."
+          },
+          {
+            "title": "Territory",
+            "text": "Confirm training, travel and competitions."
+          },
+          {
+            "title": "Protocol",
+            "text": "Prepare the telephone, centres, report and authorisations."
+          },
+          {
+            "title": "Follow-up",
+            "text": "Check prescription, rehabilitation and limits."
+          },
+          {
+            "title": "Records",
+            "text": "Keep confirmations and avoid circulating health information."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Does my health insurance cover martial arts?",
+            "a": "That depends on the policy and activity. Ordinary health insurance alone does not establish this; check exclusions and acceptance of training or competition."
+          },
+          {
+            "q": "Does a federation licence replace every club policy?",
+            "a": "Do not assume so. Its policy specifies people, activities and limits. Organiser liability and other activities may need a separate check."
+          },
+          {
+            "q": "Is all physiotherapy after training an insured accident?",
+            "a": "No. The accident definition, cause of injury, prescription and authorisations matter. Some policies distinguish traumatic and non-traumatic injuries."
+          },
+          {
+            "q": "Does the tool prove we meet legal requirements?",
+            "a": "No. It prepares questions. The competent rules and the written offer must establish duties and benefits."
+          }
+        ],
+        "closingTitle": "Discuss the next step with VPI",
+        "closing": "We can help prepare an individual or group enquiry and compare the benefits against the club’s real activities. Discipline, contact, competition and territory need confirmation before purchase."
+      }
+    },
+    "funeral": {
+      "es": {
+        "category": "PLANIFICACIÓN FAMILIAR",
+        "title": "¿Cuánto cuesta un fallecimiento en España? Cómo preparar la protección de tu familia.",
+        "subtitle": "Organiza los gastos por servicios, identifica lo que ya está incluido y compara la protección con calma. Un presupuesto claro ayuda más que una media sin contexto.",
+        "metaTitle": "Gastos funerarios en España: presupuesto y decesos | VPI",
+        "metaDescription": "Prepara un presupuesto funerario sin duplicar partidas. Tarifas municipales identificadas, modalidades de decesos y estimador local con checklist gratuita.",
+        "imageAlt": "Ilustración serena de flores y un cuaderno para organizar decisiones familiares",
+        "imageCredit": "VPI · Ilustración editorial original; no representa personas ni instalaciones reales.",
+        "quick": "No hay un único coste de funeral aplicable a toda España. Importan la localidad, los servicios elegidos, el traslado y lo que incluya cada paquete. Pide un presupuesto desglosado y compara su total con el alcance del capital de servicio de la póliza, si existe.",
+        "note": "Fuentes revisadas el 9 de diciembre de 2026. Las ofertas y procedimientos concretos requieren su documentación aplicable.",
+        "sections": [
+          {
+            "id": "partidas",
+            "title": "Qué puede formar parte del presupuesto",
+            "paragraphs": [
+              "Empieza por los servicios funerarios: recogida y preparación, féretro, gestiones y transporte que figuren en la oferta. Después identifica despedida o tanatorio, entierro o incineración y derechos o servicios del cementerio o crematorio. El nombre “servicio integral” no permite saber por sí solo si están todos incluidos.",
+              "El traslado puede ser local, entre localidades o internacional. Repatriación añade destino, documentación y organización específica; no debe confundirse con un traslado nacional ni con asistencia en viaje. Si la familia quiere celebrar actos en lugares distintos, debe concretarlo antes de comparar.",
+              "Pide un total con impuestos y una lista de conceptos excluidos: flores, esquelas, lápida, grabado, concesión o renovación de sepultura y otros servicios pueden presupuestarse aparte. No todos serán necesarios. La comparación debe respetar las preferencias familiares, no añadir prestaciones para que una oferta parezca más completa."
+            ],
+            "sources": ["f4-funeral-tariffs"]
+          },
+          {
+            "id": "comparar",
+            "title": "Referencias públicas: partidas de Madrid, no una media nacional",
+            "paragraphs": [
+              "La Empresa Municipal de Servicios Funerarios y Cementerios de Madrid publica tarifas de 2026, vigentes desde el 1 de enero y expresadas sin IVA. Sirven para ver que tanatorio, cremación e inhumación son conceptos distintos. No son un presupuesto total ni una estimación de lo que cobrará cualquier funeraria.",
+              "La incineración de cadáveres figura con 580,16 € y la sala de velatorio estándar M-30 o Sur con 633,04 €. La inhumación de un cadáver en nicho figura con 301,48 €; ese servicio no es la concesión del derecho de uso del nicho. Hay otros conceptos y duraciones en el propio documento.",
+              "No sumes cremación e inhumación como si fueran siempre dos pasos del mismo presupuesto, ni añadas un servicio que ya incluya el paquete elegido. Para otra localidad, utiliza sus tarifas y condiciones actuales. Si incorporas impuestos o prestaciones adicionales, conserva la fuente y el cálculo de cada cambio."
+            ],
+            "sources": ["f4-funeral-tariffs"]
+          },
+          {
+            "id": "presupuesto",
+            "title": "Un método para evitar duplicidades",
+            "paragraphs": [
+              "Anota cada presupuesto con fecha, municipio, proveedor e impuestos. Marca qué partidas se pagan aparte y cuáles están dentro de otra. “Traslado incluido” debe especificar trayecto y alcance; “gestiones incluidas” debe indicar qué documentos y servicios comprende.",
+              "En el estimador puedes señalar que una partida ya está incluida en otra con importe identificado. Así se conserva visible para la revisión, pero no se vuelve a sumar. No se admiten inclusiones circulares: si A contiene B y B contiene A, hay que corregir el presupuesto antes de obtener un total.",
+              "Ejemplo hipotético: paquete de 1.800 €, entierro o cremación de 500 €, cementerio de 250 € y extras de 100 €. Si un traslado valorado en 150 € ya está dentro del paquete, el total es 2.650 €, no 2.800 €. No son tarifas ni una prima de seguro. Si la prestación de 500 € también estuviera incluida en el paquete, el total bajaría a 2.150 €."
+            ],
+            "sources": []
+          },
+          {
+            "id": "modalidades",
+            "title": "Natural, nivelada, mixta y única: cómo cambia el pago",
+            "paragraphs": [
+              "La prima natural se calcula teniendo en cuenta la edad alcanzada y puede variar con ella. La nivelada busca distribuir el riesgo a lo largo del tiempo; no debe interpretarse como garantía de una factura total invariable, porque pueden existir actualizaciones del capital de servicio y otros factores contractuales.",
+              "La mixta combina esquemas, por ejemplo una etapa ligada a la edad y otra con nivelación conforme al contrato. La prima única concentra el pago principal en una aportación: hay que comprobar servicio, capital, actualizaciones y garantías accesorias, sin dar por hecho que todo lo ofrecido en una póliza periódica está incluido.",
+              "El artículo 125 del RD 1060/2015 exige informar sobre la modalidad ofertada, su cálculo, factores de renovación, evolución estimada y actualización de capitales o prestaciones. Pide esa información y una explicación de qué ocurriría si el coste del servicio supera el capital. Comparar solo el primer recibo puede ocultar diferencias importantes."
+            ],
+            "sources": ["f4-funeral-information"]
+          },
+          {
+            "id": "poliza",
+            "title": "Capital de servicio, traslado y repatriación",
+            "paragraphs": [
+              "En decesos, el capital de servicio delimita la prestación funeraria según contrato. Un seguro de vida, en cambio, prevé la prestación económica asegurada para su finalidad y beneficiarios. Tener uno no significa que incluya la organización propia del otro: conviene revisar ambos sin descontar dos veces los mismos recursos.",
+              "El DIP público de Ocaso Decesos, versión 05/26, distingue garantías entre prima periódica y única. Presenta traslado y asistencia en viaje como opcionales en prima única, y repatriación como opción de la modalidad periódica. Es un resumen de producto, no una confirmación de las condiciones de una oferta de VPI ni del contenido de un manual interno.",
+              "Confirma lugar de prestación, traslado deseado, personas aseguradas, carencias, exclusiones y condiciones de uso de servicios. Si ya hay póliza, localiza teléfono y documentación antes de que la familia los necesite. Para una propuesta de prima única, pide el producto actual y sus condiciones escritas."
+            ],
+            "sources": ["f4-insurance-law", "f4-ocaso-dip"]
+          },
+          {
+            "id": "familia",
+            "title": "Preparar decisiones sin convertirlas en una carga",
+            "paragraphs": [
+              "Una conversación breve puede dejar claros lugar de despedida, personas de contacto y dónde se encuentra la póliza. La checklist no necesita recopilar datos bancarios, médicos o documentos identificativos en la web. Guarda las notas familiares por tu cuenta y compártelas solo con quien deba conocerlas.",
+              "Si ocurre un fallecimiento y existe cobertura, contacta con el servicio previsto en la póliza antes de encargar prestaciones por tu cuenta, cuando sea posible. Pide confirmación de autorizaciones, incluidos y extras. El reembolso de un servicio contratado al margen de ese circuito depende de las condiciones; no debe presuponerse.",
+              "Un presupuesto alto o bajo no refleja la calidad del acompañamiento por sí solo. Comprueba qué decisiones siguen abiertas y qué gastos quedarían a cargo de la familia. Ese desglose permite valorar protección y preferencias sin utilizar el miedo como argumento."
+            ],
+            "sources": ["f4-insurance-law", "f4-ocaso-dip"]
+          },
+          {
+            "id": "herramienta",
+            "title": "Prepara tu estimación con importes propios",
+            "paragraphs": [
+              "Los campos empiezan vacíos. Puedes introducir un presupuesto real que tengas o cargar voluntariamente un ejemplo hipotético. El resultado solo suma partidas independientes y no calcula primas, aceptación ni prestaciones aseguradas. Los datos no salen del navegador."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Preguntas para funeraria y mediador",
+            "paragraphs": [
+              "La funeraria confirma servicios y precio; el mediador ayuda a contrastarlos con las condiciones del seguro. Conserva ambas respuestas para no confundir un presupuesto comercial con una garantía contratada."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Una comparación para utilizar",
+        "tableHeaders": [
+          "Partida SFM Madrid 2026",
+          "Tarifa sin IVA",
+          "Alcance de la referencia"
+        ],
+        "tableRows": [
+          [
+            "Incineración de cadáveres",
+            "580,16 €",
+            "Concepto de cremación; no es el funeral completo."
+          ],
+          [
+            "Sala estándar M-30 o Sur",
+            "633,04 €",
+            "Concepto de sala según tarifa; verificar duración y servicios."
+          ],
+          [
+            "Inhumación de cadáver en nicho",
+            "301,48 €",
+            "Servicio de inhumación; no equivale a la concesión del nicho."
+          ]
+        ],
+        "copyQuestions": [
+          "¿Qué servicios y trayectos incluye exactamente el paquete?",
+          "¿El total incorpora impuestos y qué conceptos quedan fuera?",
+          "¿Qué modalidad de prima se propone y cómo puede evolucionar?",
+          "¿Qué capital de servicio y actualizaciones contempla la póliza?",
+          "¿Traslado, asistencia en viaje y repatriación son garantías distintas?",
+          "¿Qué requisitos, carencias y autorizaciones existen?",
+          "¿Qué ocurre si encargo un servicio por mi cuenta o supera el capital?"
+        ],
+        "checklistTitle": "Checklist familiar de gastos y protección",
+        "pdfTitle": "Preparar los gastos funerarios: checklist familiar",
+        "checklist": [
+          {
+            "title": "Preferencias",
+            "text": "Identifica localidad, despedida y alternativa de entierro o incineración."
+          },
+          {
+            "title": "Presupuesto",
+            "text": "Pide fecha, proveedor, servicios incluidos y total con impuestos."
+          },
+          {
+            "title": "Duplicidades",
+            "text": "Marca partidas ya incluidas y no las vuelvas a sumar."
+          },
+          {
+            "title": "Cementerio",
+            "text": "Separa servicio, concesión, duración y otros derechos."
+          },
+          {
+            "title": "Traslados",
+            "text": "Define origen, destino y si necesitas repatriación."
+          },
+          {
+            "title": "Póliza",
+            "text": "Comprueba personas, capital de servicio y teléfono de asistencia."
+          },
+          {
+            "title": "Modalidad",
+            "text": "Revisa prima y reglas de actualización, no solo el primer pago."
+          },
+          {
+            "title": "Decisiones",
+            "text": "Guarda preguntas y confirmaciones en un lugar que la familia conozca."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿La cifra de Madrid es el precio de un funeral en España?",
+            "a": "No. Son partidas de un tarifario concreto, sin IVA, de 2026. Un presupuesto completo depende de localidad, servicios, inclusiones y condiciones."
+          },
+          {
+            "q": "¿Prima nivelada significa pagar siempre lo mismo?",
+            "a": "No debe afirmarse sin leer el contrato. La nivelación del riesgo no elimina necesariamente actualizaciones de servicio, capital o prima previstas."
+          },
+          {
+            "q": "¿Decesos y vida son equivalentes?",
+            "a": "No. Decesos organiza/presta el servicio dentro de sus condiciones; vida atiende una prestación económica asegurada con sus beneficiarios y finalidad."
+          },
+          {
+            "q": "¿Prima única incluye automáticamente repatriación?",
+            "a": "No. Hay que comprobar producto y garantías. El DIP Ocaso consultado diferencia sus opciones y no permite trasladarlas automáticamente entre modalidades."
+          }
+        ],
+        "closingTitle": "Consulta el siguiente paso con VPI",
+        "closing": "Podemos ayudarte a revisar modalidad, servicio y garantías, incluidas las posibilidades de prima única cuando procedan. Para solicitar orientación no tienes que enviar los importes de tu estimación ni datos familiares por los enlaces de esta guía."
+      },
+      "en": {
+        "category": "FAMILY PLANNING",
+        "title": "How Much Does a Funeral Cost in Spain? A Practical Planning Guide.",
+        "subtitle": "Organise expenses by service, identify what is already included and compare protection calmly. An itemised quote is more useful than an average without context.",
+        "metaTitle": "Funeral costs in Spain: planning and insurance | VPI",
+        "metaDescription": "Build a funeral budget without duplicate items. Identified municipal prices, funeral insurance payment types and a private local estimator with a free checklist.",
+        "imageAlt": "Quiet illustration of flowers and a notebook for family planning",
+        "imageCredit": "VPI · Original editorial illustration; not real people or premises.",
+        "quick": "There is no single funeral cost that applies throughout Spain. Location, chosen services, transport and package inclusions matter. Request an itemised quote and compare its total with the scope of any policy’s service capital.",
+        "note": "Sources reviewed 9 December 2026. Individual offers and official procedures require their applicable documents.",
+        "sections": [
+          {
+            "id": "partidas",
+            "title": "What may be part of the budget",
+            "paragraphs": [
+              "Start with the funeral services: collection and preparation, coffin, administration and transport actually listed in the quote. Then identify the farewell or funeral-home room, burial or cremation, and cemetery or crematorium rights and services. The label “complete service” alone does not establish that everything is included.",
+              "Transport may be local, between towns or international. Repatriation adds a destination, documentation and specific arrangements; it is not the same as a national transfer or travel assistance. Families planning events in different places should specify them before comparing.",
+              "Request a tax-inclusive total and excluded items. Flowers, notices, a memorial, engraving, plot rights or renewal and other services may be priced separately; not all will be needed. The comparison should reflect family preferences, rather than adding benefits merely to make a quote look more comprehensive."
+            ],
+            "sources": ["f4-funeral-tariffs"]
+          },
+          {
+            "id": "comparar",
+            "title": "Public references: Madrid line items, not a national average",
+            "paragraphs": [
+              "Madrid’s municipal funeral and cemetery company publishes 2026 tariffs, effective from 1 January and stated excluding VAT. They show that a funeral-home room, cremation and interment are different items. They are not a complete quote or a forecast of every provider’s price.",
+              "The tariff lists cremation of a body at €580.16 and a standard M-30 or Sur viewing room at €633.04. Interment of a body in a niche is €301.48; that service is not the right to use the niche. The document contains other services and durations.",
+              "Do not add cremation and burial as though both were always required, or add a service already included in a package. For another location, use its current tariffs and conditions. Keep the source and calculation when adding taxes or extra services."
+            ],
+            "sources": ["f4-funeral-tariffs"]
+          },
+          {
+            "id": "presupuesto",
+            "title": "A method for avoiding duplicate costs",
+            "paragraphs": [
+              "Record the date, municipality, provider and tax basis of each quote. Mark separately payable items and those included within another item. “Transfer included” needs a route and scope; “administration included” needs a list of the documents and services covered.",
+              "The estimator lets you mark an item as included in another quoted item with an identified amount. The item stays visible for review but is not counted again. Circular inclusions are rejected: if A includes B and B includes A, correct the quote before calculating a total.",
+              "Hypothetical example: a €1,800 package, €500 burial or cremation, €250 cemetery cost and €100 extras. If a transfer valued at €150 is already included in the package, the total is €2,650, not €2,800. These are not tariffs or insurance premiums. If the €500 service were also included in the package, the total would be €2,150."
+            ],
+            "sources": []
+          },
+          {
+            "id": "modalidades",
+            "title": "Natural, level, mixed and single premium: how payments differ",
+            "paragraphs": [
+              "A natural premium takes attained age into account and may change with it. A level premium spreads risk across time; it should not be read as a guarantee that the total bill never changes, because service capital and other contractual factors may be updated.",
+              "A mixed premium combines methods, for example an age-related period followed by levelling on contractual terms. A single premium concentrates the main payment into one contribution. Check service, capital, updates and optional benefits instead of assuming every periodic-policy benefit is included.",
+              "Article 125 of Royal Decree 1060/2015 requires information about the offered premium type, calculation, renewal factors, estimated evolution and changes to capital or benefits. Request that information and an explanation of what happens if the service costs more than the insured capital. Comparing only the first payment can conceal meaningful differences."
+            ],
+            "sources": ["f4-funeral-information"]
+          },
+          {
+            "id": "poliza",
+            "title": "Service capital, transport and repatriation",
+            "paragraphs": [
+              "In funeral insurance, service capital limits the funeral service on the policy’s terms. Life insurance instead provides the insured financial benefit for its stated purpose and beneficiaries. Having one does not establish the organisational service of the other: review both without subtracting the same resources twice.",
+              "Ocaso’s public funeral insurance product information document, version 05/26, distinguishes periodic and single-premium benefits. It lists transfer and travel assistance as optional for single premium, and repatriation as an option for periodic premium. This is a product summary, not confirmation of a VPI offer or the contents of an internal sales manual.",
+              "Confirm service location, intended transport, insured people, waiting periods, exclusions and how to use the service. For an existing policy, locate its telephone and documents before the family needs them. For a single-premium proposal, request the current product and written terms."
+            ],
+            "sources": ["f4-insurance-law", "f4-ocaso-dip"]
+          },
+          {
+            "id": "familia",
+            "title": "Prepare decisions without adding a burden",
+            "paragraphs": [
+              "A short family conversation can establish the intended location, contact people and where the policy is kept. The checklist does not require banking, medical or identity documents on this website. Keep family notes privately and share them only with the appropriate people.",
+              "If a death occurs and insurance exists, contact the policy’s service before commissioning services independently where possible. Ask for confirmation of authorisation, inclusions and extras. Reimbursement for arrangements outside that process depends on the contract and should not be assumed.",
+              "A higher or lower quote does not establish the quality of support by itself. Check which decisions remain open and which expenses would stay with the family. That breakdown helps compare protection and preferences without relying on fear."
+            ],
+            "sources": ["f4-insurance-law", "f4-ocaso-dip"]
+          },
+          {
+            "id": "herramienta",
+            "title": "Build an estimate using your own figures",
+            "paragraphs": [
+              "Fields start empty. Enter a quote you hold or voluntarily load a clearly hypothetical example. The result adds separate items only; it calculates no premiums, acceptance decisions or insured payouts. Figures remain in your browser."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Questions for the funeral provider and insurance adviser",
+            "paragraphs": [
+              "The funeral provider confirms services and prices; the adviser helps compare them with insurance terms. Keep both answers to distinguish a commercial quote from a contracted benefit."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "A comparison to use",
+        "tableHeaders": [
+          "SFM Madrid 2026 item",
+          "Tariff excluding VAT",
+          "Scope of this reference"
+        ],
+        "tableRows": [
+          [
+            "Cremation of a body",
+            "€580.16",
+            "The cremation item, not the complete funeral."
+          ],
+          [
+            "Standard M-30 or Sur room",
+            "€633.04",
+            "Room item under the tariff; confirm duration and services."
+          ],
+          [
+            "Interment in a niche",
+            "€301.48",
+            "The interment service, not the right to use a niche."
+          ]
+        ],
+        "copyQuestions": [
+          "Exactly which services and transport routes does the package include?",
+          "Does the total include taxes, and what is excluded?",
+          "Which premium type is proposed and how may it evolve?",
+          "What service capital and updates does the policy provide?",
+          "Are transfer, travel assistance and repatriation separate benefits?",
+          "Which requirements, waiting periods and authorisations apply?",
+          "What happens if I commission a service myself or its cost exceeds the capital?"
+        ],
+        "checklistTitle": "Family expense and protection checklist",
+        "pdfTitle": "Planning funeral expenses: a family checklist",
+        "checklist": [
+          {
+            "title": "Preferences",
+            "text": "Identify location, farewell and burial or cremation preference."
+          },
+          {
+            "title": "Quote",
+            "text": "Request date, provider, inclusions and tax-inclusive total."
+          },
+          {
+            "title": "Duplicates",
+            "text": "Mark included items so they are not added again."
+          },
+          {
+            "title": "Cemetery",
+            "text": "Separate service, rights of use, duration and other charges."
+          },
+          {
+            "title": "Transport",
+            "text": "Define origin, destination and any repatriation need."
+          },
+          {
+            "title": "Policy",
+            "text": "Check insured people, service capital and assistance telephone."
+          },
+          {
+            "title": "Payment type",
+            "text": "Review premium and update rules, not just the first payment."
+          },
+          {
+            "title": "Decisions",
+            "text": "Keep questions and confirmations where the family can find them."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Are the Madrid amounts the price of a funeral in Spain?",
+            "a": "No. They are specific line items in one 2026 tariff excluding VAT. A complete quote depends on location, services, inclusions and conditions."
+          },
+          {
+            "q": "Does a level premium mean I always pay the same?",
+            "a": "That cannot be assumed without the contract. Levelling mortality risk does not necessarily remove contractual changes to service, capital or premium."
+          },
+          {
+            "q": "Are funeral and life insurance equivalent?",
+            "a": "No. Funeral insurance arranges or provides its service under its conditions; life insurance addresses an insured financial benefit, purpose and beneficiaries."
+          },
+          {
+            "q": "Does single premium automatically include repatriation?",
+            "a": "No. Check the product and benefits. The Ocaso summary reviewed distinguishes options and does not support automatically transferring them between premium types."
+          }
+        ],
+        "closingTitle": "Discuss the next step with VPI",
+        "closing": "We can help review payment type, service and benefits, including single-premium options where appropriate. You do not need to send your estimate’s figures or family details through this guide’s contact links."
+      }
+    },
+    "occupation": {
+      "es": {
+        "category": "VIVIENDA Y GARANTÍAS",
+        "title": "Cómo proteger tu vivienda frente a la ocupación ilegal: qué cubre realmente un seguro de hogar.",
+        "subtitle": "Una garantía de defensa jurídica, una ayuda de alojamiento y la reparación de daños responden a necesidades diferentes. Aprende a leerlas sin confundir sus límites.",
+        "metaTitle": "Seguro de hogar y ocupación ilegal: garantías y límites | VPI",
+        "metaDescription": "Compara defensa jurídica, alojamiento, suministros y daños frente a ocupación ilegal. Condiciones verificadas de ASISA Hogar y una herramienta para revisar dos ofertas.",
+        "imageAlt": "Ilustración de una vivienda, llaves y documentos de protección patrimonial",
+        "imageCredit": "VPI · Ilustración editorial original; no representa personas ni instalaciones reales.",
+        "quick": "Un seguro no garantiza recuperar una vivienda en un plazo determinado. Puede incorporar garantías específicas para reclamar, afrontar ciertos gastos o reparar daños, siempre con los requisitos de la modalidad contratada. La ocupación sin título, un conflicto de alquiler y el impago no son intercambiables.",
+        "note": "Fuentes revisadas el 9 de diciembre de 2026. Las ofertas y procedimientos concretos requieren su documentación aplicable.",
+        "sections": [
+          {
+            "id": "situaciones",
+            "title": "Primero identifica qué situación cubre el contrato",
+            "paragraphs": [
+              "El Código Penal diferencia la entrada o permanencia contra la voluntad del morador en una morada, artículo 202, de la ocupación sin autorización de un inmueble que no constituye morada, artículo 245. La calificación depende de los hechos, no solo de que el inmueble sea primera o segunda residencia.",
+              "Un arrendatario que deja de pagar o permanece tras un conflicto contractual no equivale automáticamente a una ocupación sin título inicial. El condicionado ASISA Hogar Propietario revisado excluye de esta garantía las ocupaciones con título previo, aunque haya expirado. La protección de alquiler debe estudiarse separadamente.",
+              "Ante una situación real, utiliza los canales policiales y judiciales y conserva la documentación. No intentes recuperar la vivienda mediante coacciones, entrada forzada o cortes de suministros. No existe en esta guía una promesa de desalojo automático ni una regla universal de cuarenta y ocho horas."
+            ],
+            "sources": ["f4-criminal-law", "f4-home-contract"]
+          },
+          {
+            "id": "comparar",
+            "title": "Cuatro necesidades que no debes sumar como una indemnización",
+            "paragraphs": [
+              "La defensa o reclamación jurídica financia o presta actuaciones sujetas a su alcance. El alojamiento alternativo responde a gastos y circunstancias diferentes; los suministros tienen otro límite. Los daños al edificio y a los bienes necesitan su propia cobertura, prueba y valoración.",
+              "La tabla resume el condicionado público ASISA Hogar Propietario WAFR01G0001, versión 2, páginas 47–50. Es una garantía de contratación expresa en las condiciones particulares, no una prestación universal de ASISA Hogar. Confirma la versión y modalidad de tu propuesta antes de utilizar estos importes."
+            ],
+            "sources": ["f4-home-contract", "f4-home-product"]
+          },
+          {
+            "id": "condiciones",
+            "title": "Qué activa las ayudas y qué debes acreditar",
+            "paragraphs": [
+              "Para el alojamiento alternativo, el condicionado se refiere a vivienda habitual y exige, entre otros requisitos, ocupación posterior al inicio de cobertura, denuncia y demanda presentada y admitida. Deben justificarse los gastos. El máximo de 700 euros mensuales durante seis meses no es una entrega automática de 4.200 euros.",
+              "Los suministros se limitan a 100 euros mensuales durante un máximo de seis meses bajo sus condiciones: procedimiento judicial, ocupación de al menos un mes y acreditación de facturas abonadas. No se debe trasladar esta garantía sin comprobar su supuesto, ni interpretar que cubre cualquier deuda vinculada al inmueble.",
+              "Para actos vandálicos, el documento distingue continente, con límite de 6.000 euros, y contenido, con 1.200 euros, y una franquicia de 300 euros por siniestro. Exige recuperación de la vivienda y acreditación del estado anterior; para el continente contempla además una ocupación mínima de un mes. Revisa cada apartado y la valoración del daño; no sumes capitales como un pago asegurado.",
+              "Una vivienda vacacional o en alquiler no hereda las prestaciones específicas de alojamiento de una vivienda habitual. Declara el uso real, periodos de desocupación y cambios de destino. Una póliza comunitaria tampoco sustituye automáticamente la protección de los bienes o los intereses particulares del propietario."
+            ],
+            "sources": ["f4-home-contract"]
+          },
+          {
+            "id": "documentacion",
+            "title": "Un expediente documental útil antes y después del siniestro",
+            "paragraphs": [
+              "Antes de contratar, guarda título o documento que acredite tu interés, uso declarado, condiciones generales y particulares, garantías elegidas y recibos. Un inventario y fotografías fechadas de conservación ayudan a documentar el estado previo sin publicar información de seguridad de la vivienda.",
+              "Si detectas una posible ocupación, comunícala a la autoridad y a la aseguradora por sus canales, solicita instrucciones y conserva número de incidencia, denuncia y comunicaciones. La Ley de Contrato de Seguro establece como regla general siete días desde el conocimiento del siniestro para comunicarlo, salvo plazo más amplio pactado; no esperes a agotar ese margen para pedir ayuda.",
+              "Pregunta quién designa profesionales, cómo funcionan la libre elección y sus límites, qué autorizaciones se necesitan antes de incurrir en gastos y qué justificantes debes aportar. No contrates actuaciones suponiendo que cualquier factura será reembolsable."
+            ],
+            "sources": ["f4-insurance-law", "f4-home-contract"]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Dos ejemplos hipotéticos para leer una oferta",
+            "paragraphs": [
+              "Vivienda habitual ocupada sin título: una familia necesita alojamiento y reclamación. Debe comprobar que la opción figure contratada, el momento del hecho y los requisitos de denuncia, demanda y gastos. El capital jurídico no se convierte en presupuesto libre para el alquiler.",
+              "Piso alquilado con impago: el propietario compara una garantía de ocupación con un seguro de alquiler. El antecedente de un contrato de arrendamiento impide tratarlos como el mismo supuesto. Debe preguntar por impago, defensa arrendaticia y daños en su producto específico."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Compara dos garantías, incluidas las dudas",
+            "paragraphs": [
+              "Introduce el uso de la vivienda y marca cada prestación como incluida, excluida o pendiente de confirmar. Añade límites, duración, franquicias y requisitos solo si los conoces. El comparador mantiene los conceptos separados: no suma indemnizaciones ni clasifica la oferta con mayor capital como la mejor."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Preguntas para llevar al mediador",
+            "paragraphs": [
+              "Pide una respuesta vinculada al apartado del condicionado y a las condiciones particulares de la propuesta. Una frase comercial puede describir la garantía, pero no sustituye sus requisitos."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Una comparación para utilizar",
+        "tableHeaders": [
+          "Garantía opcional ASISA Hogar Propietario",
+          "Referencia verificada",
+          "Condición que conviene leer"
+        ],
+        "tableRows": [
+          [
+            "Reclamación por ocupación ilegal",
+            "6.000 €",
+            "Alcance de reclamación y supuesto sin título previo."
+          ],
+          [
+            "Alojamiento alternativo",
+            "700 €/mes · máximo seis meses",
+            "Vivienda habitual; requisitos procesales y gastos justificados."
+          ],
+          [
+            "Suministros",
+            "100 €/mes · máximo seis meses",
+            "Ocupación mínima, procedimiento y facturas bajo condicionado."
+          ],
+          [
+            "Actos vandálicos",
+            "Continente 6.000 €; contenido 1.200 €",
+            "Franquicia de 300 €/siniestro y requisitos propios."
+          ]
+        ],
+        "copyQuestions": [
+          "¿Figura esta garantía expresamente contratada en las condiciones particulares?",
+          "¿Qué definición y exclusiones se aplican si hubo un contrato de alquiler?",
+          "¿Qué actuaciones jurídicas, profesionales y libre elección cubre?",
+          "¿Qué exige para alojamiento y se limita a vivienda habitual?",
+          "¿Cómo se acreditan suministros y desde qué momento computan?",
+          "¿Qué límites, franquicias y prueba del estado previo rigen para daños?",
+          "¿Qué debo comunicar y autorizar antes de contratar servicios?"
+        ],
+        "checklistTitle": "Checklist de garantías y documentación",
+        "pdfTitle": "Comparar protección frente a ocupación: checklist",
+        "checklist": [
+          {
+            "title": "Uso real",
+            "text": "Declara vivienda habitual, vacacional o alquiler."
+          },
+          {
+            "title": "Opción",
+            "text": "Comprueba contratación expresa y versión del condicionado."
+          },
+          {
+            "title": "Situación",
+            "text": "Distingue ocupación sin título de conflicto arrendaticio."
+          },
+          {
+            "title": "Defensa",
+            "text": "Anota alcance, capital y elección de profesionales."
+          },
+          {
+            "title": "Ayudas",
+            "text": "Separa alojamiento y suministros con sus requisitos."
+          },
+          {
+            "title": "Daños",
+            "text": "Comprueba continente, contenido, franquicias y prueba previa."
+          },
+          {
+            "title": "Documentos",
+            "text": "Guarda póliza, recibos, inventario y comunicaciones."
+          },
+          {
+            "title": "Siniestro",
+            "text": "Solicita el protocolo y evita gastos sin autorización."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Toda póliza de hogar incluye ocupación?",
+            "a": "No. La garantía del condicionado ASISA revisado requiere contratación expresa en condiciones particulares. Otros productos y versiones pueden tener otro alcance."
+          },
+          {
+            "q": "¿Se suman todos los límites como indemnización?",
+            "a": "No. Cada apartado tiene finalidad, requisitos y límites. Algunos responden a gastos justificados o actuaciones concretas."
+          },
+          {
+            "q": "¿Protege igual una segunda residencia?",
+            "a": "No debe asumirse. El alojamiento alternativo citado está vinculado a vivienda habitual y requisitos específicos."
+          },
+          {
+            "q": "¿Cubre el impago de mi inquilino?",
+            "a": "No se puede deducir de esta garantía. El condicionado distingue ocupación sin título previo y conflictos derivados de un título anterior."
+          }
+        ],
+        "closingTitle": "Consulta el siguiente paso con VPI",
+        "closing": "Podemos ayudarte a revisar el uso de tu vivienda, las garantías contratadas y las diferencias entre propuestas. Solicita orientación sobre hogar sin enviar escrituras, direcciones particulares ni documentación del siniestro mediante este comparador."
+      },
+      "en": {
+        "category": "PROPERTY AND GUARANTEES",
+        "title": "How to Protect Your Spanish Property Against Illegal Occupation.",
+        "subtitle": "Legal expenses, temporary accommodation and repairs address different needs. Read each benefit without mistaking separate limits for a guaranteed payout.",
+        "metaTitle": "Illegal occupation cover in Spanish home insurance | VPI",
+        "metaDescription": "Compare legal expenses, accommodation, utilities and damage cover. Verified ASISA Hogar conditions and a tool to compare two guarantees without adding their limits.",
+        "imageAlt": "Illustration of a home, keys and property protection documents",
+        "imageCredit": "VPI · Original editorial illustration; not real people or premises.",
+        "quick": "Insurance cannot guarantee recovery of a property within a particular time. Specific options may help with legal action, certain expenses or damage, subject to the contracted terms. Unauthorised occupation, a tenancy dispute and unpaid rent are different situations.",
+        "note": "Sources reviewed 9 December 2026. Individual offers and official procedures require their applicable documents.",
+        "sections": [
+          {
+            "id": "situaciones",
+            "title": "Identify the event the policy actually covers",
+            "paragraphs": [
+              "Article 202 of Spain’s Criminal Code addresses entering or remaining in someone’s dwelling against the occupier’s wishes; article 245 addresses unauthorised occupation of property that is not a dwelling. Legal classification depends on the facts, rather than simply whether a property is a main or second home.",
+              "A tenant who stops paying or remains after a contractual dispute is not automatically equivalent to an occupier who never had a legal basis to enter. The ASISA Hogar Propietario wording reviewed excludes occupation with a prior legal title, even if it has expired, from this guarantee. Rental protection needs a separate assessment.",
+              "In a real incident, use police and judicial channels and preserve evidence. Do not attempt recovery through coercion, forced entry or cutting utilities. This guide makes no promise of automatic eviction or a universal forty-eight-hour rule."
+            ],
+            "sources": ["f4-criminal-law", "f4-home-contract"]
+          },
+          {
+            "id": "comparar",
+            "title": "Separate needs, rather than a total insured payout",
+            "paragraphs": [
+              "Legal defence or claims support pays for or provides defined legal work. Alternative accommodation addresses different expenses; utilities have their own limit. Damage to the building and belongings needs its own cover, evidence and assessment.",
+              "The table summarises the public ASISA Hogar Propietario wording WAFR01G0001, version 2, pages 47–50. This is an option that must be expressly included in the policy schedule, not a universal ASISA home benefit. Confirm the wording and product version for your offer before relying on these amounts."
+            ],
+            "sources": ["f4-home-contract", "f4-home-product"]
+          },
+          {
+            "id": "condiciones",
+            "title": "Read the triggers and supporting evidence",
+            "paragraphs": [
+              "The accommodation benefit concerns a main home and requires, among other conditions, occupation beginning after cover starts, a police report and a court claim filed and admitted. Expenses must be evidenced. A ceiling of €700 a month for six months is not an automatic €4,200 payment.",
+              "Utilities are limited to €100 monthly for up to six months under their conditions, including judicial proceedings, occupation lasting at least one month and evidence of paid bills. Do not assume the benefit covers any debt associated with the property.",
+              "For vandalism, the wording separates building cover, limited to €6,000, from contents, limited to €1,200, and specifies a €300 excess per claim. Recovery of the property and evidence of its previous condition are required; the building provision also requires occupation lasting at least one month. Read each provision and the damage assessment rules rather than adding the limits into a promised payment.",
+              "A holiday or rental property does not automatically receive accommodation benefits specific to a main home. Declare actual use, unoccupied periods and changes. A community building policy also does not automatically replace cover for an individual owner’s belongings or interests."
+            ],
+            "sources": ["f4-home-contract"]
+          },
+          {
+            "id": "documentacion",
+            "title": "Build a useful evidence file",
+            "paragraphs": [
+              "Before contracting, retain evidence of your interest in the property, declared use, general terms, policy schedule, selected options and receipts. An inventory and dated photographs help document the previous condition without publishing security information about your home.",
+              "If you discover possible occupation, contact the authorities and insurer through their channels, ask for instructions and preserve the incident number, report and correspondence. Spain’s Insurance Contract Act generally requires notification within seven days of becoming aware of a claim, unless a longer period is agreed. Ask for help promptly rather than waiting until that limit.",
+              "Check who appoints professionals, any right to choose your own lawyer and the associated limit, authorisation before spending and required receipts. Do not assume every independently commissioned service will be reimbursed."
+            ],
+            "sources": ["f4-insurance-law", "f4-home-contract"]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Two hypothetical examples",
+            "paragraphs": [
+              "Main home occupied without permission: a family needs accommodation and legal assistance. They must check the option is contracted, when the event occurred and the report, court claim and expense requirements. The legal limit is not a general rental budget.",
+              "Rented flat with unpaid rent: an owner compares occupation cover with rental insurance. A previous tenancy agreement means these are not the same event. They need specific answers on unpaid rent, tenancy proceedings and damage under their own product."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Compare two guarantees, including unanswered questions",
+            "paragraphs": [
+              "Select property use and mark each benefit included, excluded or unconfirmed. Enter limits, duration, excesses and requirements only where known. The comparison keeps concepts separate; it neither totals compensation nor ranks the largest limit as the best offer."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Questions for the adviser",
+            "paragraphs": [
+              "Ask for answers tied to the wording and schedule of your proposed policy. A marketing statement can introduce a benefit but does not replace its conditions."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "A comparison to use",
+        "tableHeaders": [
+          "ASISA Hogar Propietario optional benefit",
+          "Verified reference",
+          "Condition to check"
+        ],
+        "tableRows": [
+          [
+            "Legal claim for illegal occupation",
+            "€6,000",
+            "Defined legal scope and occupation without prior title."
+          ],
+          [
+            "Alternative accommodation",
+            "€700/month · up to six months",
+            "Main home; procedural requirements and evidenced expenses."
+          ],
+          [
+            "Utilities",
+            "€100/month · up to six months",
+            "Minimum occupation period, proceedings and bills under the wording."
+          ],
+          [
+            "Vandalism",
+            "Building €6,000; contents €1,200",
+            "€300 excess per claim and separate requirements."
+          ]
+        ],
+        "copyQuestions": [
+          "Is the option expressly included in my policy schedule?",
+          "Which definition and exclusions apply if there was a tenancy?",
+          "Which legal work, professionals and choice of lawyer are covered?",
+          "What triggers accommodation cover, and is it restricted to a main home?",
+          "What evidence is needed for utilities and when does the period start?",
+          "Which damage limits, excesses and prior-condition evidence apply?",
+          "What must I notify or obtain approval for before commissioning services?"
+        ],
+        "checklistTitle": "Guarantee and evidence checklist",
+        "pdfTitle": "Comparing illegal occupation cover: your checklist",
+        "checklist": [
+          {
+            "title": "Actual use",
+            "text": "Declare main home, holiday use or rental."
+          },
+          {
+            "title": "Option",
+            "text": "Check express inclusion and wording version."
+          },
+          {
+            "title": "Situation",
+            "text": "Separate occupation without prior title from tenancy disputes."
+          },
+          {
+            "title": "Legal support",
+            "text": "Record scope, limit and appointment rules."
+          },
+          {
+            "title": "Expenses",
+            "text": "Keep accommodation and utilities requirements separate."
+          },
+          {
+            "title": "Damage",
+            "text": "Check building, contents, excesses and prior-condition evidence."
+          },
+          {
+            "title": "Evidence",
+            "text": "Retain terms, receipts, inventory and correspondence."
+          },
+          {
+            "title": "Claim",
+            "text": "Request the protocol and obtain spending approval."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Does every home policy include occupation cover?",
+            "a": "No. The ASISA wording reviewed requires an express option in the schedule. Other products and versions may differ."
+          },
+          {
+            "q": "Can I add all the limits into an expected payout?",
+            "a": "No. Each benefit has a purpose, conditions and limits; some concern evidenced expenses or defined legal work."
+          },
+          {
+            "q": "Does it work the same way for a second home?",
+            "a": "Do not assume so. The accommodation benefit cited is tied to a main home and specific requirements."
+          },
+          {
+            "q": "Does it pay my tenant’s unpaid rent?",
+            "a": "That cannot be inferred. The wording separates occupation without prior title from disputes involving a previous legal title."
+          }
+        ],
+        "closingTitle": "Discuss the next step with VPI",
+        "closing": "We can help review your property’s use, contracted options and differences between offers. Ask about home insurance without sending deeds, a private address or claim documents through this comparator."
+      }
+    },
+    "latam": {
+      "es": {
+        "category": "DEL PROYECTO A LA LLEGADA",
+        "title": "Estudiar en España desde Latinoamérica en 2027: guía de preparación y llegada.",
+        "subtitle": "De la primera admisión al viaje: organiza documentos, presupuesto y seguro desde tu demarcación consular, sin confundir una oferta publicada con una convocatoria confirmada.",
+        "metaTitle": "Estudiar en España desde Latinoamérica en 2027 | VPI",
+        "metaDescription": "Prepara admisión, apostillas, visado, seguro y llegada desde Perú, Colombia, México, Ecuador, Argentina o Chile. Planificador y checklist con fuentes consulares.",
+        "imageAlt": "Ilustración de una maleta, libros y una ruta de preparación de estudios",
+        "imageCredit": "VPI · Ilustración editorial original; no representa personas ni instalaciones reales.",
+        "quick": "Empieza por comprobar qué formación has elegido, quién la imparte y qué procedimiento corresponde a su duración y naturaleza. Después identifica el consulado competente por tu residencia. Las páginas oficiales de seis países ayudan a preparar la documentación; ninguna lista nacional sustituye la de tu oficina y fecha de solicitud.",
+        "note": "Fuentes revisadas el 9 de diciembre de 2026. Las ofertas y procedimientos concretos requieren su documentación aplicable.",
+        "sections": [
+          {
+            "id": "orden",
+            "title": "Un orden de trabajo que evita pagar dos veces",
+            "paragraphs": [
+              "Primero confirma programa, centro, naturaleza de la enseñanza, modalidad, duración, fechas y admisión. La formación universitaria, la FP oficial, los estudios privados y los cursos de idiomas no tienen idéntico reconocimiento ni encajan automáticamente en los mismos supuestos de extranjería. La guía de qué estudiar enlazada al final ayuda a comparar opciones antes de esta etapa.",
+              "Pide al centro una explicación escrita de matrícula, documentación que emite, coste completo y devoluciones si no puedes viajar o no obtienes autorización. No presupongas que una reserva reembolsable, una admisión y una matrícula definitiva significan lo mismo.",
+              "Identifica después la vía y el órgano competente. El Reglamento de Extranjería distingue actividades y condiciones; no basta con que una academia utilice la palabra visado. Esta guía organiza una solicitud desde origen: no propone entrar como turista para eludir los requisitos de estancia por estudios."
+            ],
+            "sources": ["f4-immigration"]
+          },
+          {
+            "id": "comparar",
+            "title": "Documentos: qué acredita cada uno",
+            "paragraphs": [
+              "Una apostilla o legalización acredita la autenticidad formal del documento en su ámbito, no su equivalencia académica ni la admisión. Una traducción permite utilizar un documento en otro idioma; no sustituye la legalización exigible. La homologación, convalidación o acreditación de acceso responde a otra cuestión y depende de los estudios.",
+              "Las autoridades educativas explican los procedimientos de títulos no universitarios y los requisitos de legalización y traducción. Para acceso universitario, UNEDasiss ofrece información específica por sistema educativo y universidad. Pregunta al destinatario qué trámite necesita antes de pagar por uno que no corresponde.",
+              "Comprueba expedición, vigencia y forma de entrega de cada documento en la lista consular aplicable. Antecedentes penales y certificado médico no se exigen de idéntica manera para cualquier duración o persona. No tramites documentos sensibles sin confirmar el requisito y el momento oportuno."
+            ],
+            "sources": [
+              "f4-education-documents",
+              "f4-education-recognition",
+              "f4-unedasiss"
+            ]
+          },
+          {
+            "id": "consulados",
+            "title": "Seis puntos de partida, no seis listas universales",
+            "paragraphs": [
+              "Perú: la página de Lima permite revisar la documentación y el sistema de cita publicados. No utilices excepciones temporales o instrucciones de años anteriores como si siguieran abiertas. Confirma la residencia en su demarcación y la forma actual de presentación.",
+              "Colombia: consulta la ficha de Bogotá y separa los pasos del visado en origen de las gestiones posteriores ante las autoridades españolas. La admisión académica no sustituye la comprobación de medios, seguro y documentación exigibles.",
+              "México: identifica la oficina competente según tu lugar de residencia y la prueba de residencia en la demarcación. No conviertas los documentos de una oficina en exigencias idénticas para todo el país ni para todas las nacionalidades que residen allí.",
+              "Ecuador: Quito y Guayaquil tienen oficinas y canales propios. Elige por demarcación competente y comprueba su ficha, cita y eventual proveedor de recepción. No presupongas que un procedimiento anunciado para Guayaquil sirve automáticamente en Quito.",
+              "Argentina: la ficha de Buenos Aires es un punto de partida para esa demarcación; confirma las instrucciones de apostilla y documentos académicos y personales que correspondan. Otras oficinas pueden tener canales de presentación diferentes.",
+              "Chile: consulta Santiago de Chile para su ámbito y comprueba cómo documentar financiación, seguro y, cuando proceda, traducciones. El importe y la prueba de medios deben contrastarse con el requisito vigente y la situación de la solicitud, no con un presupuesto de vida orientativo.",
+              "Las fichas consultadas recogen reglas de antelación y excepciones. El planificador de esta guía solo recibe un mes previsto: por eso genera recordatorios mensuales de preparación y enlaza la fuente, sin inventar una fecha administrativa exacta. Revisa las instrucciones vigentes antes de reservar cita o viaje."
+            ],
+            "sources": [
+              "f4-consulate-pe",
+              "f4-consulate-co",
+              "f4-consulate-mx",
+              "f4-consulate-ec",
+              "f4-consulate-quito",
+              "f4-consulate-ar",
+              "f4-consulate-cl"
+            ]
+          },
+          {
+            "id": "centros",
+            "title": "Dos ejemplos para seguir investigando con nuestros colaboradores",
+            "paragraphs": [
+              "VPI colabora con KORS Academy y Albali Centros. Podemos facilitar una primera orientación y el contacto; también puedes consultar directamente sus webs. No enviamos tus datos automáticamente a los centros.",
+              "En el catálogo publicado, KORS presenta Logística Comercial, relacionado con organización comercial y logística. Albali publica un Máster Profesional en Instalaciones Eléctricas de Baja Tensión e Instalaciones Solares Fotovoltaicas, vinculado a instalaciones eléctricas y energía solar. Las fichas siguientes permiten revisar contenidos y datos publicados.",
+              "Son ejemplos de oferta disponible para consulta, comprobados el 9 de diciembre de 2026; no convocatorias 2027 confirmadas. La denominación de un programa privado no acredita por sí sola un título oficial, habilitación profesional ni elegibilidad para estudios o arraigo socioformativo. Confirma fecha, sede, modalidad, admisión y encaje del procedimiento antes de pagar."
+            ],
+            "sources": ["f4-education-kors", "f4-education-albali"]
+          },
+          {
+            "id": "presupuesto",
+            "title": "Presupuesto, seguro y alojamiento: tres comprobaciones distintas",
+            "paragraphs": [
+              "Organiza gastos únicos —matrícula, documentación, viaje y posible depósito— y recurrentes —alojamiento, comida, transporte y otros—. Un depósito recuperable sigue siendo una necesidad inicial de liquidez. La calculadora educativa ya publicada permite trabajar con tus propios importes, sin presentar su total como prueba migratoria de medios económicos.",
+              "Para el seguro, compara las fechas de formación, solicitud y viaje con el periodo exigido y la documentación que emite la aseguradora. Un seguro de viaje no equivale automáticamente a una póliza de asistencia sanitaria adecuada para estudios. Revisa copagos, carencias, exclusiones y la cobertura exigida en tu procedimiento.",
+              "En el canal migratorio de VPI, ASISA Health Residents requiere su propia documentación y aceptación. Adeslas se estudia para renovaciones de ese tipo, no como una primera contratación migratoria disponible por defecto. No contrates una modalidad ordinaria solo porque su cuota sea menor sin verificar su finalidad.",
+              "Para alojamiento, confirma identidad del proveedor, condiciones de reserva, duración y cancelación antes de adelantar dinero. Conserva justificantes y evita comprometer un viaje no modificable antes de conocer la resolución y las fechas efectivas."
+            ],
+            "sources": ["f4-immigration", "f4-asisa-residents"]
+          },
+          {
+            "id": "llegada",
+            "title": "Después de llegar: no confundas visado, autorización y tarjeta",
+            "paragraphs": [
+              "Revisa la resolución y tu documentación para saber las actuaciones posteriores y sus plazos. La TIE documenta una situación autorizada cuando corresponde; la cita o la tarjeta no sustituyen por sí mismas la autorización. Las obligaciones dependen de la duración y del supuesto.",
+              "Confirma incorporación al centro, domicilio y gestiones de identificación aplicables, y comprueba que puedes utilizar tu seguro: cuadro médico, tarjeta o acreditación, autorizaciones y teléfono de asistencia. Guarda certificados, recibos y fechas para una futura prórroga.",
+              "Si cambia la fecha académica o se retrasa el viaje, pregunta al centro y a la aseguradora por escrito antes de dar por modificadas matrícula o póliza. Mantén un calendario compartido de tareas sin publicar documentos personales ni enviarlos mediante esta herramienta."
+            ],
+            "sources": ["f4-immigration"]
+          },
+          {
+            "id": "herramienta",
+            "title": "Tu cronología de preparación",
+            "paragraphs": [
+              "Elige el país u oficina de referencia, si ya has elegido formación, tu mes previsto de inicio y la fase actual. Obtendrás tareas ordenadas y fuentes oficiales. Los meses indicados son recordatorios recomendados, no plazos de presentación, resolución ni garantía de admisión."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Preguntas para el centro y para tu propuesta de seguro",
+            "paragraphs": [
+              "Puedes copiar estas preguntas y adaptarlas. Envía documentos personales únicamente por el canal seguro que te indique el destinatario, cuando sean necesarios. Los enlaces de contacto de esta guía no incorporan tus selecciones."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Una comparación para utilizar",
+        "tableHeaders": [
+          "Documento o gestión",
+          "Qué debes comprobar",
+          "Qué no sustituye"
+        ],
+        "tableRows": [
+          [
+            "Admisión o matrícula",
+            "Programa, fechas, modalidad, documentos y devolución.",
+            "No garantiza visado ni autorización."
+          ],
+          [
+            "Apostilla o legalización",
+            "País emisor, destinatario y requisitos aplicables.",
+            "No equivale a homologación académica."
+          ],
+          [
+            "Traducción",
+            "Idioma, forma y profesional admitidos.",
+            "No reemplaza la autenticación exigible."
+          ],
+          [
+            "Seguro y certificado",
+            "Periodo, cobertura y documento de tu procedimiento.",
+            "No equivale automáticamente a seguro de viaje."
+          ],
+          [
+            "Alojamiento y presupuesto",
+            "Coste completo, cancelación y liquidez inicial.",
+            "No acredita por sí solo medios administrativos."
+          ]
+        ],
+        "copyQuestions": [
+          "¿Qué reconocimiento tiene el programa y quién expide el diploma?",
+          "¿Qué fechas, modalidad y sede están confirmadas para mi convocatoria?",
+          "¿Qué documento de admisión o matrícula recibiré y cuándo?",
+          "¿Cuál es el coste completo y qué devolución existe si no puedo viajar?",
+          "¿Qué apostilla, traducción o reconocimiento necesita este documento?",
+          "¿Qué periodo y cobertura debe reflejar mi certificado de seguro?",
+          "¿Qué gestiones debo realizar después de llegar según mi autorización?"
+        ],
+        "checklistTitle": "Checklist antes de estudiar en España",
+        "pdfTitle": "De Latinoamérica a España: checklist de estudios",
+        "checklist": [
+          {
+            "title": "Formación",
+            "text": "Confirma programa, reconocimiento, sede y convocatoria."
+          },
+          {
+            "title": "Oficina",
+            "text": "Identifica demarcación y ficha consular vigentes."
+          },
+          {
+            "title": "Documentos",
+            "text": "Separa apostilla, traducción y reconocimiento académico."
+          },
+          {
+            "title": "Dinero",
+            "text": "Distingue presupuesto personal y prueba administrativa de medios."
+          },
+          {
+            "title": "Seguro",
+            "text": "Verifica periodo, cobertura, aceptación y certificado."
+          },
+          {
+            "title": "Alojamiento",
+            "text": "Lee reserva, duración, pagos y cancelaciones."
+          },
+          {
+            "title": "Viaje",
+            "text": "Coordina resolución, fechas académicas y póliza."
+          },
+          {
+            "title": "Llegada",
+            "text": "Anota actuaciones posteriores y continuidad documental."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Todos los países tienen la misma lista?",
+            "a": "No. Importan la oficina competente, residencia, duración, formación y circunstancias. Consulta su ficha actual antes de presentar."
+          },
+          {
+            "q": "¿Un curso privado permite obtener autorización?",
+            "a": "No automáticamente. Hay que comprobar la naturaleza de la formación, centro y condiciones del procedimiento aplicable."
+          },
+          {
+            "q": "¿Están confirmadas las convocatorias 2027 de los ejemplos?",
+            "a": "No se presentan como confirmadas. Los ejemplos pertenecen al catálogo publicado; debes verificar fechas y plazas con el centro."
+          },
+          {
+            "q": "¿El planificador calcula mi plazo legal?",
+            "a": "No. Solo genera recordatorios mensuales orientativos y enlaza la fuente competente. No evalúa elegibilidad ni ajusta plazos oficiales."
+          }
+        ],
+        "closingTitle": "Consulta el siguiente paso con VPI",
+        "closing": "Podemos orientarte sobre opciones educativas y preparar una consulta de seguro acorde con tu finalidad. Puedes visitar directamente a los centros o contactar con VPI; no se envían automáticamente datos a colaboradores."
+      },
+      "en": {
+        "category": "FROM PLANNING TO ARRIVAL",
+        "title": "Studying in Spain From Latin America in 2027: A Preparation Guide.",
+        "subtitle": "Turn an initial course shortlist into a document, funding and arrival plan. Start with the consulate responsible for where you live, rather than a universal country checklist.",
+        "metaTitle": "Studying in Spain From Latin America in 2027 | VPI",
+        "metaDescription": "Plan admission, legalisation, insurance and arrival from Peru, Colombia, Mexico, Ecuador, Argentina or Chile. Official consular links, a planner and a free checklist.",
+        "imageAlt": "Illustration of luggage, books and a route for preparing to study",
+        "imageCredit": "VPI · Original editorial illustration; not real people or premises.",
+        "quick": "First establish the course, provider and route appropriate to its nature and duration. Then identify the Spanish consular office responsible for your place of residence. The official pages for six countries are starting points, rather than a single list that applies to everyone from Latin America.",
+        "note": "Sources reviewed 9 December 2026. Individual offers and official procedures require their applicable documents.",
+        "sections": [
+          {
+            "id": "orden",
+            "title": "An order of work that avoids paying twice",
+            "paragraphs": [
+              "Confirm the programme, provider, type of qualification, delivery method, duration, dates and admission. University degrees, official vocational education, private training and language courses do not all have the same recognition or automatically qualify under the same immigration provisions. The linked course-selection guide helps with the earlier comparison stage.",
+              "Ask for written enrolment terms, the documents issued, full cost and refunds if you cannot travel or obtain authorisation. A refundable reservation, an admission offer and completed enrolment may represent different commitments.",
+              "Identify the applicable route and authority next. Spain’s Immigration Regulation distinguishes activities and conditions; a school using the word visa is not enough. This guide concerns preparation from abroad. It does not suggest entering as a tourist to bypass study-stay requirements."
+            ],
+            "sources": ["f4-immigration"]
+          },
+          {
+            "id": "comparar",
+            "title": "Documents: understand what each step establishes",
+            "paragraphs": [
+              "An apostille or legalisation authenticates a document within its scope; it does not establish academic equivalence or admission. A translation makes a document usable in another language but does not replace required authentication. Recognition, credit transfer or university entrance accreditation addresses a separate question, depending on the studies.",
+              "Spain’s education ministry explains non-university qualification procedures and legalisation and translation requirements. UNEDasiss provides university-entry information by education system and university. Ask the receiving institution which process it needs before paying for the wrong one.",
+              "Check issue date, validity and presentation format against your consular list. Criminal record and medical certificates are not required identically for every duration or person. Confirm the requirement and timing before arranging sensitive documents."
+            ],
+            "sources": [
+              "f4-education-documents",
+              "f4-education-recognition",
+              "f4-unedasiss"
+            ]
+          },
+          {
+            "id": "consulados",
+            "title": "Six starting points, rather than universal national rules",
+            "paragraphs": [
+              "Peru: the Lima page sets out its published documents and appointment arrangements. Do not rely on temporary exceptions or instructions from previous years. Confirm residence within its district and the current submission route.",
+              "Colombia: consult Bogotá and separate the visa application abroad from steps involving Spanish authorities after arrival. Academic admission does not replace evidence of funding, insurance or other applicable requirements.",
+              "Mexico: identify the responsible office for your residence and its evidence of consular-district residence. One office’s documents are not automatically identical throughout Mexico or for every nationality living there.",
+              "Ecuador: Quito and Guayaquil have separate offices and channels. Select the competent district and verify its current page, appointments and any application reception provider. Instructions for Guayaquil do not automatically apply in Quito.",
+              "Argentina: Buenos Aires is a starting point for its district; check apostille instructions and the academic and personal documents applicable to you. Other offices may use different submission channels.",
+              "Chile: consult Santiago de Chile for its scope and check funding, insurance and any translation evidence. Administrative financial requirements must be verified for the application; a personal living-cost estimate is not a substitute.",
+              "The pages reviewed include advance-application rules and exceptions. This planner receives only an intended month, so it produces monthly preparation reminders and links to the competent source rather than inventing an exact administrative deadline. Check current instructions before arranging appointments or travel."
+            ],
+            "sources": [
+              "f4-consulate-pe",
+              "f4-consulate-co",
+              "f4-consulate-mx",
+              "f4-consulate-ec",
+              "f4-consulate-quito",
+              "f4-consulate-ar",
+              "f4-consulate-cl"
+            ]
+          },
+          {
+            "id": "centros",
+            "title": "Two published programme examples from our collaborators",
+            "paragraphs": [
+              "VPI collaborates with KORS Academy and Albali Centros. We can provide initial guidance and help establish contact, or you can visit their official websites directly. We do not automatically send your information to the centres.",
+              "KORS publishes Logística Comercial, a commercial logistics programme. Albali publishes Máster Profesional en Instalaciones Eléctricas de Baja Tensión e Instalaciones Solares Fotovoltaicas, covering low-voltage electrical and solar photovoltaic installations. The programme cards link to published content and details.",
+              "These are catalogue examples checked on 9 December 2026, not confirmed 2027 intakes. A private programme’s name does not itself establish an official qualification, professional authorisation or eligibility for a study stay or Spain’s socio-training residence route. Confirm dates, location, delivery, admission and the relevant procedure before paying."
+            ],
+            "sources": ["f4-education-kors", "f4-education-albali"]
+          },
+          {
+            "id": "presupuesto",
+            "title": "Funding, insurance and accommodation are separate checks",
+            "paragraphs": [
+              "Separate one-off costs such as tuition, documents, travel and deposits from recurring housing, food and transport. A refundable deposit still requires initial cash. The existing educational budget calculator lets you use your own amounts; its total does not prove sufficient means for immigration.",
+              "Compare course, application and travel dates with the insurance period and documents required. Travel insurance is not automatically equivalent to health cover appropriate for a study stay. Check copayments, waiting periods, exclusions and the actual procedure’s cover requirements.",
+              "In VPI’s immigration channel, ASISA Health Residents has its own documents and acceptance process. Adeslas is considered for renewals of that kind, rather than a default first immigration-policy option. Do not select ordinary health cover solely because its premium is lower without checking its intended purpose.",
+              "For accommodation, verify the provider, reservation, duration and cancellation terms before advancing money. Retain receipts and avoid committing to inflexible travel before knowing the decision and effective dates."
+            ],
+            "sources": ["f4-immigration", "f4-asisa-residents"]
+          },
+          {
+            "id": "llegada",
+            "title": "After arrival: visa, authorisation and identity card are different",
+            "paragraphs": [
+              "Read your decision and documents to identify any subsequent steps and deadlines. A TIE is the foreign national identity card documenting an authorised position where applicable. An appointment or card does not independently replace the underlying authorisation; obligations depend on the duration and route.",
+              "Confirm joining arrangements with the centre, your address and applicable identification steps. Check that you can use your insurance: provider network, membership evidence, authorisations and assistance number. Retain certificates, receipts and dates for a possible extension.",
+              "If the course or journey changes, ask the provider and insurer in writing before assuming enrolment or policy dates have changed. Keep a task calendar without publishing personal documents or sending them through this tool."
+            ],
+            "sources": ["f4-immigration"]
+          },
+          {
+            "id": "herramienta",
+            "title": "Your preparation timeline",
+            "paragraphs": [
+              "Select a country or office reference, whether you have chosen a programme, the intended start month and your current stage. You receive ordered tasks and official links. These months are recommended planning reminders, not submission or decision deadlines or a guarantee of admission."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Questions for the centre and your insurance enquiry",
+            "paragraphs": [
+              "Copy and adapt these questions. Send personal documents only through the secure channel the recipient specifies when needed. This guide’s contact links do not include your selections."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "A comparison to use",
+        "tableHeaders": [
+          "Document or step",
+          "What to check",
+          "What it does not replace"
+        ],
+        "tableRows": [
+          [
+            "Admission or enrolment",
+            "Programme, dates, delivery, documents and refunds.",
+            "No guarantee of visa or authorisation."
+          ],
+          [
+            "Apostille or legalisation",
+            "Issuing country, recipient and applicable rules.",
+            "Not academic recognition."
+          ],
+          [
+            "Translation",
+            "Accepted language, form and translator.",
+            "Not required authentication."
+          ],
+          [
+            "Insurance and certificate",
+            "Period, cover and document for your procedure.",
+            "Not automatically equivalent to travel insurance."
+          ],
+          [
+            "Housing and budget",
+            "Full cost, cancellation and initial liquidity.",
+            "Not proof of administrative financial means."
+          ]
+        ],
+        "copyQuestions": [
+          "What recognition does the programme have, and who issues the award?",
+          "Which intake dates, venue and delivery method are confirmed?",
+          "Which admission or enrolment document will I receive, and when?",
+          "What is the full cost and refund position if I cannot travel?",
+          "Which apostille, translation or recognition does this document need?",
+          "Which period and cover must my insurance certificate show?",
+          "What must I do after arrival under my authorisation?"
+        ],
+        "checklistTitle": "Checklist before studying in Spain",
+        "pdfTitle": "From Latin America to Spain: your study checklist",
+        "checklist": [
+          {
+            "title": "Programme",
+            "text": "Confirm recognition, venue and intake."
+          },
+          {
+            "title": "Office",
+            "text": "Identify the competent district and current consular page."
+          },
+          {
+            "title": "Documents",
+            "text": "Separate authentication, translation and academic recognition."
+          },
+          {
+            "title": "Funding",
+            "text": "Separate a personal budget from administrative evidence of means."
+          },
+          {
+            "title": "Insurance",
+            "text": "Check period, cover, acceptance and certificate."
+          },
+          {
+            "title": "Housing",
+            "text": "Read reservations, duration, payments and cancellation terms."
+          },
+          {
+            "title": "Travel",
+            "text": "Coordinate the decision, course and policy dates."
+          },
+          {
+            "title": "Arrival",
+            "text": "Record subsequent steps and document continuity."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Does every country use the same list?",
+            "a": "No. The responsible office, residence, duration, course and individual circumstances matter. Read its current page before applying."
+          },
+          {
+            "q": "Does a private course qualify for authorisation?",
+            "a": "Not automatically. The provider, nature of training and applicable route must be checked."
+          },
+          {
+            "q": "Are the example programmes’ 2027 intakes confirmed?",
+            "a": "They are not presented as confirmed. These are published catalogue examples; check dates and places directly."
+          },
+          {
+            "q": "Does the planner calculate my legal deadline?",
+            "a": "No. It generates recommended monthly reminders and links to the competent source. It neither assesses eligibility nor adjusts official deadlines."
+          }
+        ],
+        "closingTitle": "Discuss the next step with VPI",
+        "closing": "We can help discuss educational options and health insurance appropriate to your purpose. You can visit the centres directly or contact VPI; your details are not automatically sent to collaborators."
+      }
+    }
+  }
+}

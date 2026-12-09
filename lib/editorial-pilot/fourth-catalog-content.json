@@ -1,0 +1,212 @@
+{
+  "passport": {
+    "es": {
+      "title": "¿Puedo contratar un seguro médico en España solo con mi pasaporte? Guía para extranjeros sin NIE.",
+      "metaTitle": "Seguro médico con pasaporte y sin NIE en España | VPI",
+      "metaDescription": "¿Ya vives en España y buscas asistencia privada? Conoce qué revisar para solicitar seguro con pasaporte, las coberturas y tus posibles derechos sanitarios públicos.",
+      "imageAlt": "Ilustración editorial de una carpeta de identificación sin datos y una puerta abierta a la asistencia médica",
+      "excerpt": "Tu salud no tiene por qué esperar a tus papeles. Podemos estudiar opciones de asistencia privada según la modalidad, tu documentación y los criterios de aceptación.",
+      "image": "/editorial-pilot/assets/passport-hero.webp",
+      "sections": [
+        {
+          "heading": "Primero, asistencia médica; después, el producto",
+          "content": [
+            "Sí: puedes consultar a VPI opciones de contratación con pasaporte aunque todavía no tengas NIE o residencia autorizada. Primero distinguimos qué asistencia buscas y qué documentación admite la modalidad. La propuesta y su aceptación deben confirmarse; no todos los productos aceptan los mismos documentos."
+          ]
+        }
+      ],
+      "tips": [
+        "Sí: puedes consultar a VPI opciones de contratación con pasaporte aunque todavía no tengas NIE o residencia autorizada. Primero distinguimos qué asistencia buscas y qué documentación admite la modalidad. La propuesta y su aceptación deben confirmarse; no todos los productos aceptan los mismos documentos."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "Can You Get Health Insurance in Spain With Just a Passport? A Guide for Foreigners Without a NIE.",
+      "metaTitle": "Health insurance with a passport and no NIE in Spain | VPI",
+      "metaDescription": "Already living in Spain and looking for private care? Understand passport-based enquiries, cover options and possible public healthcare rights.",
+      "imageAlt": "Editorial illustration of an unlabelled identity folder and an open doorway to medical care",
+      "excerpt": "Your health does not have to wait for your paperwork. We can explore private care options subject to the product, your documents and acceptance criteria.",
+      "image": "/editorial-pilot/assets/passport-hero.webp",
+      "sections": [
+        {
+          "heading": "Start with the care you need, then choose the product",
+          "content": [
+            "Yes: you can ask VPI to explore insurance options using a passport even if you do not yet have a NIE or an authorised residence status. We first establish the care you need and the documents the product accepts. A proposal and its acceptance must be confirmed; document requirements differ between products."
+          ]
+        }
+      ],
+      "tips": [
+        "Yes: you can ask VPI to explore insurance options using a passport even if you do not yet have a NIE or an authorised residence status. We first establish the care you need and the documents the product accepts. A proposal and its acceptance must be confirmed; document requirements differ between products."
+      ],
+      "faqs": []
+    }
+  },
+  "sports": {
+    "es": {
+      "title": "Seguros de accidentes para deportistas y clubes deportivos en España.",
+      "metaTitle": "Seguro de accidentes deportivos y clubes en España | VPI",
+      "metaDescription": "Guía para deportistas y clubes de karate, taekwondo, aikido y judo: accidentes, seguro federativo, responsabilidad civil y un orientador de necesidades.",
+      "imageAlt": "Ilustración de un tatami, cinturones y material de entrenamiento, sin representar un club real",
+      "excerpt": "Una licencia, un seguro médico y la responsabilidad civil responden a riesgos distintos. Prepara la protección de tu dojo, escuela o práctica individual sin dar coberturas por supuestas.",
+      "image": "/editorial-pilot/assets/sports-hero.webp",
+      "sections": [
+        {
+          "heading": "Las tres capas de protección que un club debe distinguir",
+          "content": [
+            "Antes de pedir un precio, identifica disciplina, actividad, participantes y territorio. La asistencia por un accidente, una indemnización por secuelas y la responsabilidad frente a terceros son garantías diferentes. Una sola póliza puede reunir varias, pero hay que comprobarlas por separado."
+          ]
+        }
+      ],
+      "tips": [
+        "Antes de pedir un precio, identifica disciplina, actividad, participantes y territorio. La asistencia por un accidente, una indemnización por secuelas y la responsabilidad frente a terceros son garantías diferentes. Una sola póliza puede reunir varias, pero hay que comprobarlas por separado."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "Sports Accident Insurance in Spain: A Guide for Athletes and Clubs.",
+      "metaTitle": "Sports accident insurance for athletes and clubs in Spain | VPI",
+      "metaDescription": "A practical guide for karate, taekwondo, aikido and judo clubs: accident cover, federation insurance, liability and a local needs planner.",
+      "imageAlt": "Illustration of a training mat, belts and equipment, without depicting a real club",
+      "excerpt": "A federation licence, health insurance and liability cover address different risks. Prepare protection for your dojo, school or individual activity without assuming cover.",
+      "image": "/editorial-pilot/assets/sports-hero.webp",
+      "sections": [
+        {
+          "heading": "Three layers of protection a club should distinguish",
+          "content": [
+            "Before requesting a price, identify the discipline, activity, participants and territory. Accident treatment, compensation for lasting injury and liability to other people are different benefits. A policy may combine them, but each must be checked separately."
+          ]
+        }
+      ],
+      "tips": [
+        "Before requesting a price, identify the discipline, activity, participants and territory. Accident treatment, compensation for lasting injury and liability to other people are different benefits. A policy may combine them, but each must be checked separately."
+      ],
+      "faqs": []
+    }
+  },
+  "funeral": {
+    "es": {
+      "title": "¿Cuánto cuesta un fallecimiento en España? Cómo preparar la protección de tu familia.",
+      "metaTitle": "Gastos funerarios en España: presupuesto y decesos | VPI",
+      "metaDescription": "Prepara un presupuesto funerario sin duplicar partidas. Tarifas municipales identificadas, modalidades de decesos y estimador local con checklist gratuita.",
+      "imageAlt": "Ilustración serena de flores y un cuaderno para organizar decisiones familiares",
+      "excerpt": "Organiza los gastos por servicios, identifica lo que ya está incluido y compara la protección con calma. Un presupuesto claro ayuda más que una media sin contexto.",
+      "image": "/editorial-pilot/assets/funeral-hero.webp",
+      "sections": [
+        {
+          "heading": "Qué puede formar parte del presupuesto",
+          "content": [
+            "No hay un único coste de funeral aplicable a toda España. Importan la localidad, los servicios elegidos, el traslado y lo que incluya cada paquete. Pide un presupuesto desglosado y compara su total con el alcance del capital de servicio de la póliza, si existe."
+          ]
+        }
+      ],
+      "tips": [
+        "No hay un único coste de funeral aplicable a toda España. Importan la localidad, los servicios elegidos, el traslado y lo que incluya cada paquete. Pide un presupuesto desglosado y compara su total con el alcance del capital de servicio de la póliza, si existe."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "How Much Does a Funeral Cost in Spain? A Practical Planning Guide.",
+      "metaTitle": "Funeral costs in Spain: planning and insurance | VPI",
+      "metaDescription": "Build a funeral budget without duplicate items. Identified municipal prices, funeral insurance payment types and a private local estimator with a free checklist.",
+      "imageAlt": "Quiet illustration of flowers and a notebook for family planning",
+      "excerpt": "Organise expenses by service, identify what is already included and compare protection calmly. An itemised quote is more useful than an average without context.",
+      "image": "/editorial-pilot/assets/funeral-hero.webp",
+      "sections": [
+        {
+          "heading": "What may be part of the budget",
+          "content": [
+            "There is no single funeral cost that applies throughout Spain. Location, chosen services, transport and package inclusions matter. Request an itemised quote and compare its total with the scope of any policy’s service capital."
+          ]
+        }
+      ],
+      "tips": [
+        "There is no single funeral cost that applies throughout Spain. Location, chosen services, transport and package inclusions matter. Request an itemised quote and compare its total with the scope of any policy’s service capital."
+      ],
+      "faqs": []
+    }
+  },
+  "occupation": {
+    "es": {
+      "title": "Cómo proteger tu vivienda frente a la ocupación ilegal: qué cubre realmente un seguro de hogar.",
+      "metaTitle": "Seguro de hogar y ocupación ilegal: garantías y límites | VPI",
+      "metaDescription": "Compara defensa jurídica, alojamiento, suministros y daños frente a ocupación ilegal. Condiciones verificadas de ASISA Hogar y una herramienta para revisar dos ofertas.",
+      "imageAlt": "Ilustración de una vivienda, llaves y documentos de protección patrimonial",
+      "excerpt": "Una garantía de defensa jurídica, una ayuda de alojamiento y la reparación de daños responden a necesidades diferentes. Aprende a leerlas sin confundir sus límites.",
+      "image": "/editorial-pilot/assets/occupation-hero.webp",
+      "sections": [
+        {
+          "heading": "Primero identifica qué situación cubre el contrato",
+          "content": [
+            "Un seguro no garantiza recuperar una vivienda en un plazo determinado. Puede incorporar garantías específicas para reclamar, afrontar ciertos gastos o reparar daños, siempre con los requisitos de la modalidad contratada. La ocupación sin título, un conflicto de alquiler y el impago no son intercambiables."
+          ]
+        }
+      ],
+      "tips": [
+        "Un seguro no garantiza recuperar una vivienda en un plazo determinado. Puede incorporar garantías específicas para reclamar, afrontar ciertos gastos o reparar daños, siempre con los requisitos de la modalidad contratada. La ocupación sin título, un conflicto de alquiler y el impago no son intercambiables."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "How to Protect Your Spanish Property Against Illegal Occupation.",
+      "metaTitle": "Illegal occupation cover in Spanish home insurance | VPI",
+      "metaDescription": "Compare legal expenses, accommodation, utilities and damage cover. Verified ASISA Hogar conditions and a tool to compare two guarantees without adding their limits.",
+      "imageAlt": "Illustration of a home, keys and property protection documents",
+      "excerpt": "Legal expenses, temporary accommodation and repairs address different needs. Read each benefit without mistaking separate limits for a guaranteed payout.",
+      "image": "/editorial-pilot/assets/occupation-hero.webp",
+      "sections": [
+        {
+          "heading": "Identify the event the policy actually covers",
+          "content": [
+            "Insurance cannot guarantee recovery of a property within a particular time. Specific options may help with legal action, certain expenses or damage, subject to the contracted terms. Unauthorised occupation, a tenancy dispute and unpaid rent are different situations."
+          ]
+        }
+      ],
+      "tips": [
+        "Insurance cannot guarantee recovery of a property within a particular time. Specific options may help with legal action, certain expenses or damage, subject to the contracted terms. Unauthorised occupation, a tenancy dispute and unpaid rent are different situations."
+      ],
+      "faqs": []
+    }
+  },
+  "latam": {
+    "es": {
+      "title": "Estudiar en España desde Latinoamérica en 2027: guía de preparación y llegada.",
+      "metaTitle": "Estudiar en España desde Latinoamérica en 2027 | VPI",
+      "metaDescription": "Prepara admisión, apostillas, visado, seguro y llegada desde Perú, Colombia, México, Ecuador, Argentina o Chile. Planificador y checklist con fuentes consulares.",
+      "imageAlt": "Ilustración de una maleta, libros y una ruta de preparación de estudios",
+      "excerpt": "De la primera admisión al viaje: organiza documentos, presupuesto y seguro desde tu demarcación consular, sin confundir una oferta publicada con una convocatoria confirmada.",
+      "image": "/editorial-pilot/assets/latam-hero.webp",
+      "sections": [
+        {
+          "heading": "Un orden de trabajo que evita pagar dos veces",
+          "content": [
+            "Empieza por comprobar qué formación has elegido, quién la imparte y qué procedimiento corresponde a su duración y naturaleza. Después identifica el consulado competente por tu residencia. Las páginas oficiales de seis países ayudan a preparar la documentación; ninguna lista nacional sustituye la de tu oficina y fecha de solicitud."
+          ]
+        }
+      ],
+      "tips": [
+        "Empieza por comprobar qué formación has elegido, quién la imparte y qué procedimiento corresponde a su duración y naturaleza. Después identifica el consulado competente por tu residencia. Las páginas oficiales de seis países ayudan a preparar la documentación; ninguna lista nacional sustituye la de tu oficina y fecha de solicitud."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "Studying in Spain From Latin America in 2027: A Preparation Guide.",
+      "metaTitle": "Studying in Spain From Latin America in 2027 | VPI",
+      "metaDescription": "Plan admission, legalisation, insurance and arrival from Peru, Colombia, Mexico, Ecuador, Argentina or Chile. Official consular links, a planner and a free checklist.",
+      "imageAlt": "Illustration of luggage, books and a route for preparing to study",
+      "excerpt": "Turn an initial course shortlist into a document, funding and arrival plan. Start with the consulate responsible for where you live, rather than a universal country checklist.",
+      "image": "/editorial-pilot/assets/latam-hero.webp",
+      "sections": [
+        {
+          "heading": "An order of work that avoids paying twice",
+          "content": [
+            "First establish the course, provider and route appropriate to its nature and duration. Then identify the Spanish consular office responsible for your place of residence. The official pages for six countries are starting points, rather than a single list that applies to everyone from Latin America."
+          ]
+        }
+      ],
+      "tips": [
+        "First establish the course, provider and route appropriate to its nature and duration. Then identify the Spanish consular office responsible for your place of residence. The official pages for six countries are starting points, rather than a single list that applies to everyone from Latin America."
+      ],
+      "faqs": []
+    }
+  }
+}
