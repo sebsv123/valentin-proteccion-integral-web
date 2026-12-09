@@ -39,7 +39,7 @@ VPI_EDITORIAL_PILOT_PREVIEW=1 npm run start -- --hostname 127.0.0.1 --port 3186
 VPI_QA_BASE=http://127.0.0.1:3186 VPI_QA_MODULES=/ruta/qa VPI_AXE_PATH=/ruta/axe.min.js npm run test:editorial-third:browser
 ```
 
-La CI remota de la PR ejecuta los comandos de su workflow sobre el SHA mostrado por GitHub. Su conclusión debe consultarse en los checks de la PR; no se reutiliza el estado verde de las PR anteriores como validación de esta rama.
+La CI instala poppler-utils en el runner para ejecutar pdfinfo/pdftotext; no se añade una dependencia de aplicación. La primera ejecución detectó la ausencia de esa herramienta en Ubuntu y se corrigió el entorno, manteniendo las comprobaciones PDF. La CI remota de la PR ejecuta los comandos de su workflow sobre el SHA mostrado por GitHub. Su conclusión debe consultarse en los checks de la PR; no se reutiliza el estado verde de las PR anteriores como validación de esta rama.
 
 ## Límites
 
