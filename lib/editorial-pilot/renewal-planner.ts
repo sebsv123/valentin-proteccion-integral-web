@@ -36,29 +36,29 @@ export const renewalSources = {
   other: 'https://www.inclusion.gob.es/web/migraciones/tipos-de-autorizacion',
   tie: 'https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/regimen-general/tarjeta-de-identidad-de-extranjero/',
 };
-export function civilDate(raw: string): Date | null {
-  if (
-    !/^\d{4}-\d{2}-\d{2}$/.test(raw) ||
-    raw < '1900-01-01' ||
-    raw > '2200-12-31'
-  )
-    return null;
+/** Derived reminders may cross the supported input range at a year boundary. */
+function calendarDate(raw: string): Date | null {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(raw) || raw < '0001-01-01') return null;
   const date = new Date(raw + 'T12:00:00.000Z');
   return Number.isFinite(date.getTime()) &&
     date.toISOString().slice(0, 10) === raw
     ? date
     : null;
 }
+export function civilDate(raw: string): Date | null {
+  if (raw < '1900-01-01' || raw > '2200-12-31') return null;
+  return calendarDate(raw);
+}
 const iso = (date: Date) => date.toISOString().slice(0, 10);
 export function addCivilDays(raw: string, days: number) {
-  const date = civilDate(raw);
+  const date = calendarDate(raw);
   if (!date || !Number.isInteger(days))
     throw Error('Invalid civil date/day count');
   date.setUTCDate(date.getUTCDate() + days);
   return iso(date);
 }
 export function addCivilMonths(raw: string, months: number) {
-  const date = civilDate(raw);
+  const date = calendarDate(raw);
   if (!date || !Number.isInteger(months))
     throw Error('Invalid civil date/month count');
   const day = date.getUTCDate();

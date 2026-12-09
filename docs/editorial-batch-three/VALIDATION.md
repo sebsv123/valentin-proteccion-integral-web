@@ -5,7 +5,7 @@ Resultados de la implementación en modo protegido. No publicación ni prueba de
 ## Técnica y regresiones
 
 - TypeScript, lint y build de producción correctos. Node local26.14, objetivo de repositorio/CI24.
-- 891 pruebas editoriales correctas: las719 anteriores más172 de cálculo/calendario/manifiesto. decision-tools.test.ts cubre igualdad, primas invertidas, topes, ausencia/multiplicidad de equilibrio, costes fuera de límite, límite por persona, céntimos, vacíos/cero/negativos/inválidos/extremos, brecha de vida/deuda/capital vinculado y calendario civil/bisiestos/ICS. third-release.test.ts verifica cohorte fija y fechas anteriores.
+- 893 pruebas editoriales correctas: las719 anteriores más174 de cálculo/calendario/manifiesto. decision-tools.test.ts cubre igualdad, primas invertidas, topes, ausencia/multiplicidad de equilibrio, costes fuera de límite, límite por persona, céntimos, vacíos/cero/negativos/inválidos/extremos, brecha de vida/deuda/capital vinculado y calendario civil/bisiestos/ICS. third-release.test.ts verifica cohorte fija y fechas anteriores.
 - Regresiones existentes de ISFAS, importes, LCP/fuentes, metadata, seguridad, leads en contexto test, formularios, Blueprint y correo: unit-regression-results.json. Nunca se activa entrega real de leads.
 - HTML renderizado existente: rendered-regression-results.json. Identidad social, extranjeros ES/EN, Blueprint y editorial publicados correctos.
 - Nuevas rutas: rendered-results.json.23 accesos cerrados en modo Vercel/producción incluso con flag de preview,12 HTML de revisión (6rutas×navegador/WhatsApp),15 recursos aprobados y10 páginas anteriores con fechas preservadas. Canonical/hreflang, noindex de revisión, OG/TwitterHTTPS1200×630 y sin identidad antigua o revisión humana atribuida.
@@ -46,3 +46,5 @@ La CI instala poppler-utils en el runner para ejecutar pdfinfo/pdftotext; no se 
 Search Console: intervalo final06/09–05/12, consulta reciente incompleta05–08/12 y URL Inspection documentados en AUDIT.md. No se infiere rendimiento de días o impresiones aislados. Algunas descargas oficiales devuelven403 al cliente HTTP automatizado; lectura del documento oficial verificada por herramienta web, registrada sin ocultar el403. No se ha comprobado recepción de email ni purgado caché de WhatsApp.
 
 Las recomendaciones son informativas, no revisión profesional humana acreditada. Ventanas administrativas como fechas base civiles sin ajuste de festivos/localidad, alcance explícito en artículo/herramienta. Disponibilidad de producto por canal, condiciones particulares y documentos de un futuro expediente requieren confirmación del caso antes de contratar o presentar.
+
+Se añadieron regresiones de exportación ICS en los extremos del intervalo de entrada1900–2200: los recordatorios derivados pueden cruzar al año anterior/siguiente sin invalidar la descarga; el límite de entrada no se relaja. Ambos calendarios extremos se importaron también con el parser independiente.

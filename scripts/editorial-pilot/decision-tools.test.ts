@@ -351,3 +351,26 @@ test('UTF8 folding preserves accented characters at 75-byte boundary', () => {
   for (const line of folded.split('\r\n'))
     assert(new TextEncoder().encode(line).length <= 75);
 });
+
+test('reminders crossing accepted input-year boundaries still export valid civil-date ICS', () => {
+  for (const authorisationEnd of ['1900-01-01', '2200-12-31']) {
+    const result = planRenewal(
+      { ...base, authorisationEnd, policyEnd: authorisationEnd },
+      '2026-12-09',
+    ).result;
+    assert(result);
+    const ics = renewalCalendar(result.milestones, 'en', '2026-12-09');
+    assert.equal((ics.match(/BEGIN:VEVENT/g) || []).length, 2);
+    assert(!ics.includes('Invalid'));
+  }
+  assert.equal(addCivilDays('1899-10-03', 1), '1899-10-04');
+});
+test('planner input bounds remain distinct from derived calendar dates', () => {
+  for (const date of ['1899-12-31', '2201-01-01']) {
+    assert.equal(civilDate(date), null);
+    assert.equal(
+      planRenewal({ ...base, authorisationEnd: date }, '2026-12-09').result,
+      null,
+    );
+  }
+});
