@@ -1,0 +1,359 @@
+{
+  "browser": "153.0.8010.12",
+  "renewalCombinations": 240,
+  "pages": [
+    {
+      "id": "copays",
+      "locale": "es",
+      "device": "desktop"
+    },
+    {
+      "id": "copays",
+      "locale": "es",
+      "device": "tablet"
+    },
+    {
+      "id": "copays",
+      "locale": "es",
+      "device": "mobile"
+    },
+    {
+      "id": "life",
+      "locale": "es",
+      "device": "desktop"
+    },
+    {
+      "id": "life",
+      "locale": "es",
+      "device": "tablet"
+    },
+    {
+      "id": "life",
+      "locale": "es",
+      "device": "mobile"
+    },
+    {
+      "id": "renewal",
+      "locale": "es",
+      "device": "desktop"
+    },
+    {
+      "id": "renewal",
+      "locale": "es",
+      "device": "tablet"
+    },
+    {
+      "id": "renewal",
+      "locale": "es",
+      "device": "mobile"
+    },
+    {
+      "id": "copays",
+      "locale": "en",
+      "device": "desktop"
+    },
+    {
+      "id": "copays",
+      "locale": "en",
+      "device": "tablet"
+    },
+    {
+      "id": "copays",
+      "locale": "en",
+      "device": "mobile"
+    },
+    {
+      "id": "life",
+      "locale": "en",
+      "device": "desktop"
+    },
+    {
+      "id": "life",
+      "locale": "en",
+      "device": "tablet"
+    },
+    {
+      "id": "life",
+      "locale": "en",
+      "device": "mobile"
+    },
+    {
+      "id": "renewal",
+      "locale": "en",
+      "device": "desktop"
+    },
+    {
+      "id": "renewal",
+      "locale": "en",
+      "device": "tablet"
+    },
+    {
+      "id": "renewal",
+      "locale": "en",
+      "device": "mobile"
+    }
+  ],
+  "toolStates": [
+    {
+      "id": "copays",
+      "locale": "es"
+    },
+    {
+      "id": "life",
+      "locale": "es"
+    },
+    {
+      "id": "renewal",
+      "locale": "es"
+    },
+    {
+      "id": "copays",
+      "locale": "en"
+    },
+    {
+      "id": "life",
+      "locale": "en"
+    },
+    {
+      "id": "renewal",
+      "locale": "en"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "copays",
+      "locale": "es",
+      "pages": 2
+    },
+    {
+      "id": "life",
+      "locale": "es",
+      "pages": 2
+    },
+    {
+      "id": "renewal",
+      "locale": "es",
+      "pages": 2
+    },
+    {
+      "id": "copays",
+      "locale": "en",
+      "pages": 2
+    },
+    {
+      "id": "life",
+      "locale": "en",
+      "pages": 2
+    },
+    {
+      "id": "renewal",
+      "locale": "en",
+      "pages": 2
+    }
+  ],
+  "print": [
+    {
+      "id": "copays",
+      "locale": "es",
+      "pages": 2,
+      "resultOnly": true
+    },
+    {
+      "id": "life",
+      "locale": "es",
+      "pages": 1,
+      "resultOnly": true
+    },
+    {
+      "id": "renewal",
+      "locale": "es",
+      "pages": 2,
+      "resultOnly": true
+    },
+    {
+      "id": "copays",
+      "locale": "en",
+      "pages": 2,
+      "resultOnly": true
+    },
+    {
+      "id": "life",
+      "locale": "en",
+      "pages": 1,
+      "resultOnly": true
+    },
+    {
+      "id": "renewal",
+      "locale": "en",
+      "pages": 2,
+      "resultOnly": true
+    }
+  ],
+  "a11y": [
+    {
+      "id": "copays",
+      "locale": "es",
+      "violations": 0
+    },
+    {
+      "id": "life",
+      "locale": "es",
+      "violations": 0
+    },
+    {
+      "id": "renewal",
+      "locale": "es",
+      "violations": 0
+    },
+    {
+      "id": "copays",
+      "locale": "en",
+      "violations": 0
+    },
+    {
+      "id": "life",
+      "locale": "en",
+      "violations": 0
+    },
+    {
+      "id": "renewal",
+      "locale": "en",
+      "violations": 0
+    }
+  ],
+  "errors": [],
+  "writes": [],
+  "copy": 6,
+  "calendar": [
+    {
+      "locale": "es",
+      "file": "docs/editorial-batch-three/print/reminders-es.ics",
+      "events": 2
+    },
+    {
+      "locale": "en",
+      "file": "docs/editorial-batch-three/print/reminders-en.ics",
+      "events": 2
+    }
+  ],
+  "noJs": [
+    {
+      "id": "copays",
+      "locale": "es",
+      "readable": true
+    },
+    {
+      "id": "life",
+      "locale": "es",
+      "readable": true
+    },
+    {
+      "id": "renewal",
+      "locale": "es",
+      "readable": true
+    },
+    {
+      "id": "copays",
+      "locale": "en",
+      "readable": true
+    },
+    {
+      "id": "life",
+      "locale": "en",
+      "readable": true
+    },
+    {
+      "id": "renewal",
+      "locale": "en",
+      "readable": true
+    }
+  ],
+  "privacy": [
+    {
+      "id": "copays",
+      "locale": "es",
+      "noAnswerOrGenericEvents": true,
+      "consent": "accepted"
+    },
+    {
+      "id": "life",
+      "locale": "es",
+      "noAnswerOrGenericEvents": true,
+      "consent": "accepted"
+    },
+    {
+      "id": "renewal",
+      "locale": "es",
+      "noAnswerOrGenericEvents": true,
+      "consent": "accepted"
+    },
+    {
+      "id": "copays",
+      "locale": "en",
+      "noAnswerOrGenericEvents": true,
+      "consent": "accepted"
+    },
+    {
+      "id": "life",
+      "locale": "en",
+      "noAnswerOrGenericEvents": true,
+      "consent": "accepted"
+    },
+    {
+      "id": "renewal",
+      "locale": "en",
+      "noAnswerOrGenericEvents": true,
+      "consent": "accepted"
+    }
+  ],
+  "cases": [
+    {
+      "id": "copays",
+      "locale": "es",
+      "invalid": 5,
+      "decimal": true,
+      "detailed": true,
+      "graph": true
+    },
+    {
+      "id": "life",
+      "locale": "es",
+      "positiveGap": true,
+      "zeroHorizon": true,
+      "loanClipping": true,
+      "debtDoubleCountingGuard": true
+    },
+    {
+      "id": "renewal",
+      "locale": "es",
+      "chronology": true,
+      "civilMonths": true,
+      "scopeSeparated": true,
+      "calendarLocal": true
+    },
+    {
+      "id": "copays",
+      "locale": "en",
+      "invalid": 5,
+      "decimal": true,
+      "detailed": true,
+      "graph": true
+    },
+    {
+      "id": "life",
+      "locale": "en",
+      "positiveGap": true,
+      "zeroHorizon": true,
+      "loanClipping": true,
+      "debtDoubleCountingGuard": true
+    },
+    {
+      "id": "renewal",
+      "locale": "en",
+      "chronology": true,
+      "civilMonths": true,
+      "scopeSeparated": true,
+      "calendarLocal": true
+    }
+  ]
+}

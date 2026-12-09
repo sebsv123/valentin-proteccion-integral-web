@@ -1,0 +1,47 @@
+{
+  "startDate": "2026-09-06",
+  "endDate": "2026-12-05",
+  "dataState": "final",
+  "rowCount": 826,
+  "hasMore": false,
+  "siteUrl": "sc-domain:valentinproteccionintegral.com",
+  "dimensions": [
+    "query",
+    "page"
+  ],
+  "filters": "None; topic filters applied locally. Long personal-context query redacted.",
+  "copays": [
+    {
+      "keys": [
+        "mejor seguro médico sin copago ocu",
+        "https://valentinproteccionintegral.com/blog/mejor-seguro-salud-autonomos-madrid"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 21
+    },
+    {
+      "keys": [
+        "[long personal-context query omitted]",
+        "https://valentinproteccionintegral.com/seguros/salud/senior"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "seguros de salud con copago",
+        "https://valentinproteccionintegral.com/seguros/salud"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 91
+    }
+  ],
+  "lifeCapital": [],
+  "residencyRenewal": []
+}

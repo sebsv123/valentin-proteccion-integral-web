@@ -1,0 +1,22 @@
+[
+  {
+    "file": "reminders-es.ics",
+    "parser": "icalendar",
+    "version": "7.3.3",
+    "events": 2,
+    "allDay": true,
+    "roundTripImport": true,
+    "attendees": false,
+    "automaticSync": false
+  },
+  {
+    "file": "reminders-en.ics",
+    "parser": "icalendar",
+    "version": "7.3.3",
+    "events": 2,
+    "allDay": true,
+    "roundTripImport": true,
+    "attendees": false,
+    "automaticSync": false
+  }
+]

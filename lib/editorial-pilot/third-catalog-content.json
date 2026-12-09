@@ -1,0 +1,128 @@
+{
+  "copays": {
+    "es": {
+      "title": "Seguro médico con o sin copagos: ¿cuándo compensa cada uno?",
+      "metaTitle": "Seguro médico con o sin copagos: compara costes | VPI",
+      "metaDescription": "Compara dos ofertas con un simulador local: primas, actos, topes individuales, escenarios y puntos de equilibrio. Ejemplos y checklist gratuita.",
+      "imageAlt": "Calculadora y cuaderno sobre una mesa de trabajo para organizar un presupuesto",
+      "excerpt": "Compara prima y uso previsto, separa lo que queda fuera del tope y mira la cobertura antes de elegir.",
+      "image": "/editorial-pilot/assets/copays-hero.webp",
+      "sections": [
+        {
+          "heading": "Cuatro importes que conviene separar",
+          "content": [
+            "Suma la prima anual y los copagos previstos de cada oferta, aplicando el límite solo donde corresponda. Después compara la protección: un menor coste no compensa una prestación necesaria que no está cubierta."
+          ]
+        }
+      ],
+      "tips": [
+        "Suma la prima anual y los copagos previstos de cada oferta, aplicando el límite solo donde corresponda. Después compara la protección: un menor coste no compensa una prestación necesaria que no está cubierta."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "Health Insurance With or Without Copayments in Spain: Which Costs Less?",
+      "metaTitle": "Health Insurance Copayment Cost Comparison in Spain | VPI",
+      "metaDescription": "Compare two quotes locally: premiums, medical acts, individual caps, scenarios and break-even points. Worked examples and a free checklist.",
+      "imageAlt": "Calculator and notebook on a work desk for planning a budget",
+      "excerpt": "Compare premiums and expected use, isolate costs outside the cap, and check the cover before choosing.",
+      "image": "/editorial-pilot/assets/copays-hero.webp",
+      "sections": [
+        {
+          "heading": "Four different costs to keep apart",
+          "content": [
+            "Add each offer’s annual premium and expected copayments, applying a cap only to eligible charges. Then compare protection: a lower total cannot make an excluded service meet your needs."
+          ]
+        }
+      ],
+      "tips": [
+        "Add each offer’s annual premium and expected copayments, applying a cap only to eligible charges. Then compare protection: a lower total cannot make an excluded service meet your needs."
+      ],
+      "faqs": []
+    }
+  },
+  "life": {
+    "es": {
+      "title": "¿Cuánto capital necesitas en tu seguro de vida? Calcula la protección de tu familia.",
+      "metaTitle": "Calcula el capital de tu seguro de vida | VPI",
+      "metaDescription": "Estima la brecha de protección familiar con déficit de ingresos, deudas y recursos disponibles. Calculadora local, horizontes y checklist gratuita.",
+      "imageAlt": "Personas conversando en el patio de una vivienda, escena ilustrativa de convivencia",
+      "excerpt": "Parte del dinero que faltaría en casa y de los recursos realmente disponibles, sin contar dos veces la hipoteca.",
+      "image": "/editorial-pilot/assets/life-hero.webp",
+      "sections": [
+        {
+          "heading": "Empieza por el presupuesto que quedaría",
+          "content": [
+            "El capital útil depende de la brecha económica que quieres cubrir. Suma ingresos que faltarían, deudas que cancelarías y necesidades puntuales; resta solo recursos líquidos y seguros realmente aplicables a esas necesidades."
+          ]
+        }
+      ],
+      "tips": [
+        "El capital útil depende de la brecha económica que quieres cubrir. Suma ingresos que faltarían, deudas que cancelarías y necesidades puntuales; resta solo recursos líquidos y seguros realmente aplicables a esas necesidades."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "How Much Life Insurance Cover Do You Need in Spain?",
+      "metaTitle": "Calculate Your Life Insurance Cover in Spain | VPI",
+      "metaDescription": "Estimate your family protection gap from income shortfall, debts and available resources. Local calculator, time horizons and a free checklist.",
+      "imageAlt": "People talking on a home patio, an illustrative scene of life together",
+      "excerpt": "Start with the income your household would lose and the resources it could actually use, without counting the mortgage twice.",
+      "image": "/editorial-pilot/assets/life-hero.webp",
+      "sections": [
+        {
+          "heading": "Start with the household budget that would remain",
+          "content": [
+            "Useful cover starts with the financial gap you want to protect. Add the household income shortfall, debts to clear and one-off needs, then subtract only liquid resources and insurance genuinely available for those purposes."
+          ]
+        }
+      ],
+      "tips": [
+        "Useful cover starts with the financial gap you want to protect. Add the household income shortfall, debts to clear and one-off needs, then subtract only liquid resources and insurance genuinely available for those purposes."
+      ],
+      "faqs": []
+    }
+  },
+  "renewal": {
+    "es": {
+      "title": "Renovar tu residencia en España: cómo revisar tu seguro médico.",
+      "metaTitle": "Renovar residencia y revisar seguro médico | VPI",
+      "metaDescription": "Planifica la renovación o prórroga: seguro, documentación y calendario civil. Plazos diferenciados, recordatorios ICS locales y checklist gratuita.",
+      "imageAlt": "Dos personas revisando documentación sobre una mesa",
+      "excerpt": "Ordena las fechas de autorización, contrato y certificado para preparar la documentación y mantener la asistencia.",
+      "image": "/editorial-pilot/assets/renewal-hero.webp",
+      "sections": [
+        {
+          "heading": "Primero identifica qué se renueva",
+          "content": [
+            "Revisa tres fechas por separado: autorización, periodo contractual del seguro y documentación exigida. Renovar un permiso no renueva automáticamente tu póliza, y recibir una nueva tarjeta TIE no sustituye la resolución que autoriza tu estancia o residencia."
+          ]
+        }
+      ],
+      "tips": [
+        "Revisa tres fechas por separado: autorización, periodo contractual del seguro y documentación exigida. Renovar un permiso no renueva automáticamente tu póliza, y recibir una nueva tarjeta TIE no sustituye la resolución que autoriza tu estancia o residencia."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "Renewing Your Spanish Residency: How to Review Your Health Insurance.",
+      "metaTitle": "Spanish Residency Renewal and Health Insurance | VPI",
+      "metaDescription": "Plan your renewal or study extension with a civil-date calendar. Separate deadlines, local ICS reminders and a free documentation checklist.",
+      "imageAlt": "Two people reviewing documents together at a table",
+      "excerpt": "Separate the dates on your authorisation, insurance contract and certificate so you can prepare documents and maintain care.",
+      "image": "/editorial-pilot/assets/renewal-hero.webp",
+      "sections": [
+        {
+          "heading": "Identify what is actually being renewed",
+          "content": [
+            "Keep three dates separate: your authorisation, the insurance contract period and the documentation required. Renewing a permit does not automatically renew a policy, and a new TIE card is not the decision authorising your stay or residence."
+          ]
+        }
+      ],
+      "tips": [
+        "Keep three dates separate: your authorisation, the insurance contract period and the documentation required. Renewing a permit does not automatically renew a policy, and a new TIE card is not the decision authorising your stay or residence."
+      ],
+      "faqs": []
+    }
+  }
+}

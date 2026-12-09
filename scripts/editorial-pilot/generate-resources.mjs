@@ -1,3 +1,4 @@
+import { decisionWorksheet } from './decision-worksheets.mjs';
 import { siteConfig } from '../../lib/site-config.ts';
 import { batchQuestions } from '../../lib/editorial-pilot/batch-questions.ts';
 /** Reproducible A4 PDFs and social cards. Playwright is a QA-only external installation. */
@@ -8,9 +9,15 @@ import sharp from 'sharp';
 const require = createRequire(`${process.env.VPI_QA_MODULES}/package.json`);
 const { chromium } = require('playwright');
 const root = new URL('../../', import.meta.url);
-const { articles, sources } = JSON.parse(
+const originalData = JSON.parse(
   readFileSync(new URL('lib/editorial-pilot/articles.json', root)),
 );
+const thirdData = JSON.parse(
+  readFileSync(new URL('lib/editorial-pilot/third-articles.json', root)),
+);
+const articles = { ...originalData.articles, ...thirdData.articles };
+const sources = [...originalData.sources, ...thirdData.sources];
+const thirdIds = ['copays', 'life', 'renewal'];
 const asset = (name) =>
   fileURLToPath(new URL(`content/editorial-pilot/assets/${name}`, root));
 const b64 = (path) => readFileSync(new URL(path, root)).toString('base64');
@@ -39,28 +46,45 @@ try {
       const post = articles[id][locale],
         en = locale === 'en';
       const photo = `data:image/webp;base64,${readFileSync(asset(`${id}-hero.webp`)).toString('base64')}`;
-      const reviewDay = ['senior', 'property', 'corporate'].includes(id)
+      const reviewDay = [
+        'senior',
+        'property',
+        'corporate',
+        ...thirdIds,
+      ].includes(id)
         ? '8'
         : '4';
-      const headline = ['senior', 'property', 'corporate'].includes(id)
+      const headline = thirdIds.includes(id)
         ? {
-            senior: en
-              ? 'Health insurance in Spain after 70'
-              : 'Seguro médico en España después de los 70',
-            property: en
-              ? 'Protect your new home in Spain'
-              : 'Protege tu nueva vivienda en España',
-            corporate: en
-              ? 'Health insurance for your team in Spain'
-              : 'Seguro médico para tu equipo en España',
+            copays: en
+              ? 'Copayments: compare the annual cost'
+              : 'Copagos: compara el coste anual',
+            life: en
+              ? 'Plan your family’s financial protection'
+              : 'Calcula la protección de tu familia',
+            renewal: en
+              ? 'Residency renewal: organise your cover'
+              : 'Renueva con tu seguro en orden',
           }[id]
-        : id === 'insurance'
-          ? en
-            ? 'Health insurance before moving to Spain'
-            : 'Tu seguro médico antes de mudarte a España'
-          : en
-            ? 'What to study in Spain · 2027'
-            : 'Qué estudiar en España · 2027';
+        : ['senior', 'property', 'corporate'].includes(id)
+          ? {
+              senior: en
+                ? 'Health insurance in Spain after 70'
+                : 'Seguro médico en España después de los 70',
+              property: en
+                ? 'Protect your new home in Spain'
+                : 'Protege tu nueva vivienda en España',
+              corporate: en
+                ? 'Health insurance for your team in Spain'
+                : 'Seguro médico para tu equipo en España',
+            }[id]
+          : id === 'insurance'
+            ? en
+              ? 'Health insurance before moving to Spain'
+              : 'Tu seguro médico antes de mudarte a España'
+            : en
+              ? 'What to study in Spain · 2027'
+              : 'Qué estudiar en España · 2027';
       await page.setContent(
         `<meta charset="utf-8"><style>${font}*{box-sizing:border-box}body{margin:0;color:#0b2e6b;background:#f8fafc}.photo{height:384px;background:url('${photo}') center 46%/cover}.copy{height:246px;padding:27px 55px;display:flex;gap:35px;align-items:center}img{width:128px;height:80px}h1{font:700 49px/1.12 Playfair;margin:0 0 16px;max-width:850px}p{font:600 16px Montserrat;margin:0}</style><div class="photo"></div><div class="copy"><img src="${symbol}" alt=""><div><h1>${esc(headline)}</h1><p>Valentín Protección Integral</p></div></div>`,
       );
@@ -70,7 +94,7 @@ try {
         .jpeg({ quality: 87 })
         .toFile(asset(`${id}-${locale}-social.jpg`));
       const selectedSources = sources.filter((s) =>
-        ['senior', 'property', 'corporate'].includes(id)
+        ['senior', 'property', 'corporate', ...thirdIds].includes(id)
           ? post.sections.some((section) => section.sources.includes(s.id))
           : id === 'insurance'
             ? ['contract', 'dip', 'migration'].includes(s.id)
@@ -140,6 +164,8 @@ try {
             '',
           )}</ul><p>${en ? 'Use only fields relevant to your circumstances. This sheet does not confirm insurance acceptance, immigration eligibility or tax savings.' : 'Completa solo los campos que correspondan a tu situación. Esta hoja no acredita admisión al seguro, elegibilidad migratoria ni ahorro fiscal.'}</p>`;
       }
+      if (thirdIds.includes(id))
+        worksheet = decisionWorksheet(id, post, locale, esc);
       const fieldLabel =
         {
           senior: en
@@ -147,6 +173,15 @@ try {
             : 'Cobertura actual / siguiente paso',
           property: en ? 'Property / intended use' : 'Vivienda / uso previsto',
           corporate: en ? 'Company / group' : 'Empresa / colectivo',
+          copays: en
+            ? 'Quotes and comparable period'
+            : 'Presupuestos y periodo comparable',
+          life: en
+            ? 'Protection purpose and horizon'
+            : 'Objetivo de protección y horizonte',
+          renewal: en
+            ? 'Procedure and next action'
+            : 'Procedimiento y siguiente acción',
         }[id] ||
         (en
           ? 'Procedure / provider / programme'
@@ -168,7 +203,11 @@ try {
 writeFileSync(
   new URL(
     process.env.VPI_EDITORIAL_RESOURCE_IDS
-      ? 'docs/editorial-batch-two/RESOURCE-BUILD.txt'
+      ? process.env.VPI_EDITORIAL_RESOURCE_IDS.split(',').every((id) =>
+          thirdIds.includes(id),
+        )
+        ? 'docs/editorial-batch-three/RESOURCE-BUILD.txt'
+        : 'docs/editorial-batch-two/RESOURCE-BUILD.txt'
       : 'docs/editorial-pilot/RESOURCE-BUILD.txt',
     root,
   ),

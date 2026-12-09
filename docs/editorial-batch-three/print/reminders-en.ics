@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VPI//Preparation reminders//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vpi-prepare90-2028-01-01@valentinproteccionintegral.com
+DTSTAMP:20261208T120000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Prepare your insurance documents
+DESCRIPTION:Optional planning reminder. Not a legal or contractual deadline
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:vpi-review60-2028-01-31@valentinproteccionintegral.com
+DTSTAMP:20261208T120000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:Review cover continuity
+DESCRIPTION:Optional planning reminder. Not a legal or contractual deadline
+ .
+END:VEVENT
+END:VCALENDAR

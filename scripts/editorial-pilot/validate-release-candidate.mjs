@@ -19,6 +19,21 @@ import { setTimeout as delay } from 'node:timers/promises';
 import assert from 'node:assert/strict';
 import sharp from 'sharp';
 import { pilotPath, pilotAsset } from '../../lib/editorial-pilot/registry.ts';
+const thirdIds = ['copays', 'life', 'renewal'];
+const thirdPaths = thirdIds.flatMap((id) =>
+  ['es', 'en'].map((l) => pilotPath(id, l)),
+);
+const thirdAssets = thirdIds.flatMap((id) => [
+  pilotAsset(`${id}-hero.webp`),
+  ...['es', 'en'].flatMap((l) => [
+    pilotAsset(`${id}-${l}.pdf`),
+    pilotAsset(`${id}-${l}-social.jpg`),
+  ]),
+]);
+const originalThird = readFileSync(
+  'lib/editorial-pilot/third-release.json',
+  'utf8',
+);
 const protectedBatchIds = ['senior', 'property', 'corporate'];
 const protectedBatchPaths = protectedBatchIds.flatMap((id) =>
   ['es', 'en'].map((l) => pilotPath(id, l)),
@@ -164,6 +179,11 @@ try {
       recursive: true,
     });
   }
+  execFileSync(
+    process.execPath,
+    ['scripts/editorial-pilot/prepare-third-publication.mjs', '--review'],
+    { cwd: dir, env, stdio: 'pipe' },
+  );
   // Always start the isolated scenario with the second cohort closed, regardless of the approved branch state.
   execFileSync(
     process.execPath,
@@ -348,7 +368,9 @@ try {
   await server.close();
   server = null;
   // Stage both batches in the isolated copy. The first publication date must never change.
-  const batchStamp = new Date(Date.now() - 1000).toISOString();
+  const batchStamp =
+    JSON.parse(originalBatch).publishedAt ??
+    new Date(Date.now() - 1000).toISOString();
   execFileSync(
     process.execPath,
     [
@@ -485,6 +507,142 @@ try {
     assert.equal((await fetch(server.base + path)).status, 404);
   await server.close();
   server = null;
+  // Stage and rebuild only the third cohort in the isolated copy. Both previous dates survive.
+  const thirdStamp = new Date(Date.now() - 1000).toISOString();
+  execFileSync(
+    process.execPath,
+    [
+      'scripts/editorial-pilot/prepare-third-publication.mjs',
+      '--publish-at',
+      thirdStamp,
+    ],
+    { cwd: dir, env, stdio: 'pipe' },
+  );
+  build('third batch activation');
+  scan(join(dir, '.next/static'));
+  server = await start();
+  async function checkEarlierCohorts() {
+    await checkFirstBatchRetained();
+    for (const route of protectedBatchPaths) {
+      const response = await fetch(server.base + route);
+      assert.equal(response.status, 200, route);
+      assert(
+        (await response.text()).includes(`"datePublished":"${batchStamp}"`),
+        'Second original date changed',
+      );
+    }
+    for (const path of [...routes, ...protectedBatchPaths]) {
+      const html = await (await fetch(server.base + path)).text();
+      assert(
+        html.includes('mailto:contacto@valentinproteccionintegral.com'),
+        'Global email lost',
+      );
+    }
+    const previousAssets = [
+      ...protectedBatchAssets,
+      ...['insurance', 'study'].flatMap((id) => [
+        pilotAsset(`${id}-hero.webp`),
+        pilotAsset(`${id}-es.pdf`),
+        pilotAsset(`${id}-en.pdf`),
+        pilotAsset(`${id}-es-social.jpg`),
+        pilotAsset(`${id}-en-social.jpg`),
+      ]),
+    ];
+    for (const path of previousAssets)
+      assert.equal((await fetch(server.base + path)).status, 200, path);
+  }
+  await checkEarlierCohorts();
+  report.thirdPages = 0;
+  report.thirdAssets = 0;
+  for (const id of thirdIds)
+    for (const locale of ['es', 'en'])
+      for (const ua of ['VPI-browser-QA', 'WhatsApp/2.24.0']) {
+        const path = pilotPath(id, locale),
+          response = await fetch(server.base + path + '?partner=blueprint', {
+            headers: { 'user-agent': ua },
+          });
+        assert.equal(response.status, 200, path);
+        const html = await response.text(),
+          head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1];
+        assert(head);
+        assert.deepEqual(metas(head, 'og:image'), [
+          'https://valentinproteccionintegral.com' +
+            pilotAsset(`${id}-${locale}-social.jpg`),
+        ]);
+        assert.deepEqual(metas(head, 'twitter:image'), metas(head, 'og:image'));
+        assert.deepEqual(metas(head, 'og:image:width'), ['1200']);
+        assert.deepEqual(metas(head, 'og:image:height'), ['630']);
+        assert(
+          metas(head, 'robots').some(
+            (v) => v.includes('index') && !v.includes('noindex'),
+          ),
+        );
+        assert(html.includes(`"datePublished":"${thirdStamp}"`));
+        assert(!html.includes('/og-image.png'));
+        assert(!html.includes('professional review pending'));
+        assert(!html.includes('reviewedBy'));
+        assert(
+          html.includes(
+            `rel="canonical" href="https://valentinproteccionintegral.com${path}"`,
+          ),
+        );
+        for (const l of ['es', 'en'])
+          assert(
+            html.includes(
+              `hrefLang="${l}" href="https://valentinproteccionintegral.com${pilotPath(id, l)}"`,
+            ),
+          );
+        report.thirdPages++;
+      }
+  for (const path of thirdAssets) {
+    assert.equal((await fetch(server.base + path)).status, 200, path);
+    report.thirdAssets++;
+  }
+  for (const path of ['/sitemap.xml', '/blog', '/en/blog']) {
+    const html = await (await fetch(server.base + path)).text();
+    for (const route of [
+      ...routes,
+      ...protectedBatchPaths,
+      ...thirdPaths,
+    ].filter(
+      (r) =>
+        path === '/sitemap.xml' ||
+        (path === '/en/blog' ? r.startsWith('/en/') : !r.startsWith('/en/')),
+    ))
+      assert(html.includes(route), `${path}: ${route}`);
+    assert(!html.includes(canary));
+  }
+  for (const path of [
+    '/blog/future-editorial-draft',
+    '/editorial-pilot/assets/future-es.pdf',
+  ])
+    assert.equal((await fetch(server.base + path)).status, 404, path);
+  await server.close();
+  server = null;
+  execFileSync(
+    process.execPath,
+    ['scripts/editorial-pilot/prepare-third-publication.mjs', '--review'],
+    { cwd: dir, env, stdio: 'pipe' },
+  );
+  build('third batch rollback');
+  server = await start();
+  await checkEarlierCohorts();
+  for (const path of [...thirdPaths, ...thirdAssets])
+    assert.equal((await fetch(server.base + path)).status, 404, path);
+  for (const path of ['/sitemap.xml', '/blog', '/en/blog']) {
+    const html = await (await fetch(server.base + path)).text();
+    for (const route of thirdPaths)
+      assert(!html.includes(route), 'Third rollback discovery');
+    for (const route of [...routes, ...protectedBatchPaths].filter(
+      (r) =>
+        path === '/sitemap.xml' ||
+        (path === '/en/blog' ? r.startsWith('/en/') : !r.startsWith('/en/')),
+    ))
+      assert(html.includes(route), 'Earlier discovery lost');
+  }
+  report.thirdRollbackPreservesBoth = true;
+  await server.close();
+  server = null;
   // Rebuild a second-batch-only rollback; first-batch routes, assets, discovery and dates remain live.
   execFileSync(
     process.execPath,
@@ -548,7 +706,7 @@ try {
     original;
   assert(report.branchManifestUnchanged);
   writeFileSync(
-    join(root, 'docs/editorial-batch-two/release-candidate-results.json'),
+    join(root, 'docs/editorial-batch-three/release-candidate-results.json'),
     JSON.stringify(report, null, 2) + '\n',
   );
   console.log(
@@ -557,6 +715,10 @@ try {
   );
 } finally {
   await server?.close();
+  assert.equal(
+    readFileSync(join(root, 'lib/editorial-pilot/third-release.json'), 'utf8'),
+    originalThird,
+  );
   assert.equal(
     readFileSync(join(root, 'lib/editorial-pilot/batch-release.json'), 'utf8'),
     originalBatch,

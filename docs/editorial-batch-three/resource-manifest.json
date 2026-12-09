@@ -1,0 +1,77 @@
+[
+  {
+    "file": "content/editorial-pilot/assets/copays-hero.webp",
+    "bytes": 48846,
+    "sha256": "c48a9a4c7106d286fbb01dc76482b23f3a34700e58092508d281c12ec5d2f04e"
+  },
+  {
+    "file": "content/editorial-pilot/assets/copays-es-social.jpg",
+    "bytes": 64242,
+    "sha256": "c1c220757bdabc36dd7705a1e32f14fe66d16ce7db876e920bb73208f1267cd3"
+  },
+  {
+    "file": "content/editorial-pilot/assets/copays-es.pdf",
+    "bytes": 181795,
+    "sha256": "b1d702134caa4e5565d1d656308e0e33cba0baffaeadbebcec588cfdb30c5fa1"
+  },
+  {
+    "file": "content/editorial-pilot/assets/copays-en-social.jpg",
+    "bytes": 66387,
+    "sha256": "480057e7bf3b5444d87c94fd9e5e319982e2454d35a1f912094c81f94ffd41f7"
+  },
+  {
+    "file": "content/editorial-pilot/assets/copays-en.pdf",
+    "bytes": 174724,
+    "sha256": "b9da6ece62c7e59d0fdffab1cee5a89b97ea233122a79dbec523e5449fee458e"
+  },
+  {
+    "file": "content/editorial-pilot/assets/life-hero.webp",
+    "bytes": 300156,
+    "sha256": "df8f65f70d8a2af777de4225d752833fea86f0315f994abd3bc4b93ed1764849"
+  },
+  {
+    "file": "content/editorial-pilot/assets/life-es-social.jpg",
+    "bytes": 139577,
+    "sha256": "76b0ee12806384ff70ec6d5ad1c7250778fd227711adda46878b07fbaae98e93"
+  },
+  {
+    "file": "content/editorial-pilot/assets/life-es.pdf",
+    "bytes": 181628,
+    "sha256": "a590baaf9059969859d71d477d682589185bd1782c481917e0bd69e1b03d08ad"
+  },
+  {
+    "file": "content/editorial-pilot/assets/life-en-social.jpg",
+    "bytes": 141816,
+    "sha256": "083171679c02b05b5fc60771f6a6b46e5efddc128a4387e537d0e8afcb1e9e8e"
+  },
+  {
+    "file": "content/editorial-pilot/assets/life-en.pdf",
+    "bytes": 173446,
+    "sha256": "fc9ba71fab4fb7f38b01bc96ef909f010216a9fad8fe1a201b918bb405896567"
+  },
+  {
+    "file": "content/editorial-pilot/assets/renewal-hero.webp",
+    "bytes": 73616,
+    "sha256": "84e26efc4734fc5b21720080eefa6c94b6514cc93661e0ea8aebc13e4f6cb72b"
+  },
+  {
+    "file": "content/editorial-pilot/assets/renewal-es-social.jpg",
+    "bytes": 73466,
+    "sha256": "517125ed01d31f180342333bc0b312f3dca98b5933ba402ef257b858ac31a962"
+  },
+  {
+    "file": "content/editorial-pilot/assets/renewal-es.pdf",
+    "bytes": 184780,
+    "sha256": "44a5c484c72f110408db471e05d6215dff4389d8b33ebcb0f94dd7b435ffeb0c"
+  },
+  {
+    "file": "content/editorial-pilot/assets/renewal-en-social.jpg",
+    "bytes": 77942,
+    "sha256": "3f9df46744462c98450a139b30ab54be3cc8b6ce87f3ef472db8704880f3b561"
+  },
+  {
+    "file": "content/editorial-pilot/assets/renewal-en.pdf",
+    "bytes": 171904,
+    "sha256": "5c9f21eac619cbce350ada2ef7e1bef473a0a894efb1288391401320e5f77250"
+  }
+]

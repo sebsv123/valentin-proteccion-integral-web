@@ -1,0 +1,2 @@
+# Preserve the RFC 5545 CRLF samples produced by the third-cohort browser QA.
+docs/editorial-batch-three/print/*.ics -text whitespace=cr-at-eol

@@ -1,0 +1,170 @@
+{
+  "base": "0e4982c743bb31e17dc758cde227ff4dc4bbfe3d",
+  "files": [
+    {
+      "file": "content/editorial-pilot/assets/insurance-en-social.jpg",
+      "sha256": "d5d3f199fb5ff286daf3fa69b54fb282a6960744c779dcdc5d711c718df5f2a4",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/insurance-en.pdf",
+      "sha256": "37842086f5e678d571f79ee6e3b7b18c551add59c2f0fc9cdbaeed66e06e53af",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/insurance-es-social.jpg",
+      "sha256": "419e9f132427cd482d7ec9c17bb01a95df273b5693637cf151f68453adb89b66",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/insurance-es.pdf",
+      "sha256": "a4253ae727493c48863fe3a6da62479bec818239b9774c1755ceb57215f0e7aa",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/insurance-hero.webp",
+      "sha256": "ec6a16f65661b176899fa3b26365d1b255cc20771d6ec34127bce466515437bb",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/study-en-social.jpg",
+      "sha256": "6e78ce2a4fe7777a22416e032ddc03e860daa498ad2834cf53e9ece719469786",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/study-en.pdf",
+      "sha256": "a3b4666d4520227a3b5507abd66f747ce28d7e3acd6e047746bbaa2d6433ab50",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/study-es-social.jpg",
+      "sha256": "b798676f1e1e888f398c0b970212b51afed3f456d9dfa6fe878a7ef48a47a7b0",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/study-es.pdf",
+      "sha256": "f8c2e3315a5aa4f71d747a67e3ec655ec18ed70e39ed56d95e784a769bf78122",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/study-hero.webp",
+      "sha256": "34431ba722964952dcb3dd701d3010ab9cae1edd799a5f598cb3982083056ce9",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/senior-en-social.jpg",
+      "sha256": "86c15fc87cdbdc3ed954273005e2a3ad01fd8814023610cd5ae187d7d4744579",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/senior-en.pdf",
+      "sha256": "c7d071bc40c280dc5c72ece85f7353dd104ef3bff1854b9461f2d107d6423ce4",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/senior-es-social.jpg",
+      "sha256": "c666c9725f91c862f7160e22da4ac1c9023b4d0d72d21bb16de0c48b491dd146",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/senior-es.pdf",
+      "sha256": "53cbe0ac3f1860b7b595e07e5e63cd96f3933bcb25468bee08ee04a54f591178",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/senior-hero.webp",
+      "sha256": "b69f6dd810a18b23fc493acb65dc09ced29880a6028481d53d73dbfd86bd28b9",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/property-en-social.jpg",
+      "sha256": "1d3d873d02d2d2910d3a957b5c96d4612d5e53201df14994d66a8982bafc54cd",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/property-en.pdf",
+      "sha256": "3461abd44bf9d1e13fa4428f372d7a00d775c2ce6e5dafa5f5460c299b5e52e1",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/property-es-social.jpg",
+      "sha256": "d90f1a9b7a94153e8fa64ae0409b26c7b654eb890e00d2423d209e2c49663385",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/property-es.pdf",
+      "sha256": "716b049f92bb150d9f38de63b5fea17729dfa47aef2cbda84dd89b220c8992f9",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/property-hero.webp",
+      "sha256": "56f61a20825ffe26072feabcf169d374ab176278b84a77871b2c640293015815",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/corporate-en-social.jpg",
+      "sha256": "62be213b7a3e3a35ed2f1d368c6f4a69ae9d3df3640fcef8186738135f77fc81",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/corporate-en.pdf",
+      "sha256": "db3190d52da4cf7cd045cdd27797e55fb21cbef55cd6d3fea30255760e93c109",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/corporate-es-social.jpg",
+      "sha256": "302c32cc8247f638796e3c396262a0113e905bafffd9966944fd04e2a78e6f15",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/corporate-es.pdf",
+      "sha256": "878972528daa2649be9e853042bdce8c28cbf9399c8d7f977c4048b8773baf6f",
+      "unchanged": true
+    },
+    {
+      "file": "content/editorial-pilot/assets/corporate-hero.webp",
+      "sha256": "50ae0dd7866a39c993a8949d5d3b1481520574f5c2973e86a900a0f7f95c6be7",
+      "unchanged": true
+    },
+    {
+      "file": "lib/editorial-pilot/release.json",
+      "sha256": "df6e267240a72fb545433a1df0ecf1e45c3d9af1a7cbb53ac087d89abdf4ebb9",
+      "unchanged": true
+    },
+    {
+      "file": "lib/editorial-pilot/batch-release.json",
+      "sha256": "1f20f1025a62bb00a12640908cd1adb9cb0ff6b323e1dc6498aeda3b95966a9d",
+      "unchanged": true
+    },
+    {
+      "file": "lib/editorial-pilot/articles.json",
+      "sha256": "97e0c3cc3542eab4307e2be92b18926cf9bfd0535ae40b74b36a0730f934fbb5",
+      "unchanged": true
+    },
+    {
+      "file": "components/email-contact.tsx",
+      "sha256": "9922a96db2cf96ad4f02cfb450898b577bde38434627b8db5899eace7f796a00",
+      "unchanged": true
+    },
+    {
+      "file": "lib/email-contact.ts",
+      "sha256": "3fade5739ecd12cef25a10f1a447fcba52b3e719436dfa6965ce4b81e09d78ec",
+      "unchanged": true
+    },
+    {
+      "file": "components/header.tsx",
+      "sha256": "943b22bccdee08fb59df6432f19ff9c01feb2f37070ff4ddd544b62ea44838d4",
+      "unchanged": true
+    },
+    {
+      "file": "components/footer.tsx",
+      "sha256": "41c9b18e8e3edba14d6ed678230e230f4d6b09dd9e9615b085a1cd596ab663e4",
+      "unchanged": true
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "4a7f93ede9d4164cde89ba8f74d2c19bfb095af9374ec3c396cc2f46b3e048df",
+      "unchanged": true
+    }
+  ]
+}

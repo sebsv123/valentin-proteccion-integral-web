@@ -1,3 +1,10 @@
+import { CopayComparator } from '@/components/editorial-pilot/copay-comparator';
+import { LifeCalculator } from '@/components/editorial-pilot/life-calculator';
+import { RenewalPlanner } from '@/components/editorial-pilot/renewal-planner';
+import {
+  ProtectionDiagram,
+  RenewalTimeline,
+} from '@/components/editorial-pilot/decision-editorial';
 import { batchQuestions } from './batch-questions';
 import { BusinessBudgetCalculator } from '@/components/editorial-pilot/business-budget-calculator';
 import { EmailContact } from '@/components/email-contact';
@@ -42,6 +49,7 @@ import {
 import { pilotPreviewEnabled } from './preview';
 import styles from '@/components/editorial-pilot/pilot.module.css';
 const domain = 'https://valentinproteccionintegral.com';
+const decisionIds = ['copays', 'life', 'renewal'];
 export type PilotRouteProps = {
   params: Promise<{ locale?: string }>;
   searchParams: Promise<{ partner?: string | string[] }>;
@@ -228,7 +236,13 @@ export async function renderPilot(
                   ))}
                   <li>
                     <a
-                      href={id === 'corporate' ? '#presupuesto' : '#orientador'}
+                      href={
+                        decisionIds.includes(id)
+                          ? '#decision-tool'
+                          : id === 'corporate'
+                            ? '#presupuesto'
+                            : '#orientador'
+                      }
                     >
                       {id === 'corporate'
                         ? en
@@ -279,7 +293,14 @@ export async function renderPilot(
                   )}
                   {((id === 'study' && index === 0) ||
                     (id === 'insurance' && section.id === 'viaje-o-salud') ||
-                    (['senior', 'property', 'corporate'].includes(id) &&
+                    ([
+                      'senior',
+                      'property',
+                      'corporate',
+                      'copays',
+                      'life',
+                      'renewal',
+                    ].includes(id) &&
                       section.id === 'comparar')) &&
                     p.tableRows &&
                     p.tableHeaders &&
@@ -288,6 +309,39 @@ export async function renderPilot(
                         title={p.tableTitle}
                         headers={p.tableHeaders}
                         rows={p.tableRows}
+                      />
+                    )}
+                  {id === 'life' && section.id === 'necesidades' && (
+                    <ProtectionDiagram locale={locale} />
+                  )}
+                  {id === 'renewal' && section.id === 'tramite' && (
+                    <RenewalTimeline locale={locale} />
+                  )}
+                  {((id === 'copays' && section.id === 'simulador') ||
+                    (id === 'life' && section.id === 'calculadora') ||
+                    (id === 'renewal' && section.id === 'planificador')) && (
+                    <div id="decision-tool">
+                      {id === 'copays' ? (
+                        <CopayComparator locale={locale} />
+                      ) : id === 'life' ? (
+                        <LifeCalculator locale={locale} />
+                      ) : (
+                        <RenewalPlanner locale={locale} />
+                      )}
+                    </div>
+                  )}
+                  {p.copyQuestions &&
+                    ((id === 'copays' && section.id === 'proteccion') ||
+                      (id === 'life' && section.id === 'revisar') ||
+                      (id === 'renewal' && section.id === 'documentos')) && (
+                      <CopyQuestions
+                        locale={locale}
+                        title={
+                          en
+                            ? 'Questions to copy before discussing your options'
+                            : 'Preguntas para copiar antes de consultar opciones'
+                        }
+                        items={p.copyQuestions}
                       />
                     )}
                   {id === 'study' && section.id === 'centros' && (
@@ -432,7 +486,14 @@ export async function renderPilot(
               <section className={styles.closing}>
                 <h2>{p.closingTitle}</h2>
                 <p>{p.closing}</p>
-                {['senior', 'property', 'corporate'].includes(id) && (
+                {[
+                  'senior',
+                  'property',
+                  'corporate',
+                  'copays',
+                  'life',
+                  'renewal',
+                ].includes(id) && (
                   <>
                     <EmailContact
                       locale={locale}
@@ -469,30 +530,46 @@ export async function renderPilot(
                   event="contact_insurance"
                   className={styles.primary}
                   href={
-                    id === 'corporate'
+                    id === 'copays'
                       ? en
-                        ? '/en/business/health-insurance'
-                        : '/empresas/salud'
-                      : id === 'property'
+                        ? '/en/insurance/health'
+                        : '/seguros/salud'
+                      : id === 'life'
                         ? en
                           ? '/en/contact'
                           : '/contacto'
-                        : en
-                          ? '/en/foreigners'
-                          : '/extranjeros'
+                        : id === 'corporate'
+                          ? en
+                            ? '/en/business/health-insurance'
+                            : '/empresas/salud'
+                          : id === 'property'
+                            ? en
+                              ? '/en/contact'
+                              : '/contacto'
+                            : en
+                              ? '/en/foreigners'
+                              : '/extranjeros'
                   }
                 >
-                  {id === 'corporate'
+                  {id === 'copays'
                     ? en
-                      ? 'Request a company proposal'
-                      : 'Solicitar propuesta empresarial'
-                    : id === 'property'
+                      ? 'Discuss my health insurance quotes'
+                      : 'Consultar mis presupuestos de salud'
+                    : id === 'life'
                       ? en
-                        ? 'Ask about home insurance'
-                        : 'Consultar seguro de hogar'
-                      : en
-                        ? 'Prepare an insurance enquiry'
-                        : 'Preparar mi consulta de seguro'}{' '}
+                        ? 'Ask about family protection'
+                        : 'Consultar protección familiar'
+                      : id === 'corporate'
+                        ? en
+                          ? 'Request a company proposal'
+                          : 'Solicitar propuesta empresarial'
+                        : id === 'property'
+                          ? en
+                            ? 'Ask about home insurance'
+                            : 'Consultar seguro de hogar'
+                          : en
+                            ? 'Prepare an insurance enquiry'
+                            : 'Preparar mi consulta de seguro'}{' '}
                   →
                 </PilotTrackedLink>
               </section>
@@ -500,7 +577,14 @@ export async function renderPilot(
                 <h2>{en ? 'Sources and review' : 'Fuentes y revisión'}</h2>
                 <p>
                   {en ? 'Sources checked on' : 'Fuentes consultadas el'} {date}.{' '}
-                  {['senior', 'property', 'corporate'].includes(id)
+                  {[
+                    'senior',
+                    'property',
+                    'corporate',
+                    'copays',
+                    'life',
+                    'renewal',
+                  ].includes(id)
                     ? en
                       ? 'Public information and terms can change. Compare the applicable offer, contract and official rules before making a decision.'
                       : 'La información pública y las condiciones pueden cambiar. Contrasta la oferta, el contrato y las normas aplicables antes de decidir.'
@@ -529,45 +613,85 @@ export async function renderPilot(
                 <h3>
                   {en ? 'Keep preparing' : 'Sigue preparando tu decisión'}
                 </h3>
-                <Link
-                  href={pilotPath(
-                    id === 'insurance' ? 'study' : 'insurance',
-                    locale,
-                  )}
-                >
-                  {
-                    getPilotArticle(
-                      id === 'insurance' ? 'study' : 'insurance',
-                      locale,
-                    ).title
-                  }{' '}
-                  →
-                </Link>
-                <Link
-                  href={
-                    en
-                      ? '/en/visa-health-insurance/student-visa'
-                      : '/visados/seguro-medico/estudios'
-                  }
-                >
-                  {en
-                    ? 'Health insurance requirements for study applications'
-                    : 'Requisitos del seguro para estudios'}{' '}
-                  →
-                </Link>
-                <Link
-                  href={
-                    en
-                      ? '/en/visa-health-insurance/non-lucrative-residence'
-                      : '/visados/seguro-medico/residencia-no-lucrativa'
-                  }
-                >
-                  {en
-                    ? 'Health insurance for non-lucrative residence'
-                    : 'Seguro para residencia no lucrativa'}{' '}
-                  →
-                </Link>
-                {en && (
+                {id === 'life' ? (
+                  <>
+                    <Link
+                      href={
+                        en
+                          ? '/en/blog/types-of-life-insurance'
+                          : '/blog/tipos-de-seguros-de-vida'
+                      }
+                    >
+                      {en
+                        ? 'Types of life insurance: risk, savings and purpose'
+                        : 'Tipos de seguros de vida: riesgo, ahorro y finalidad'}{' '}
+                      →
+                    </Link>
+                    <Link
+                      href={
+                        en
+                          ? '/en/blog/life-insurance-cover-guide'
+                          : '/blog/seguro-de-vida-riesgo-que-es'
+                      }
+                    >
+                      {en
+                        ? 'Understanding term life insurance'
+                        : 'Qué es un seguro de vida riesgo'}{' '}
+                      →
+                    </Link>
+                  </>
+                ) : (
+                  <>
+                    <Link
+                      href={pilotPath(
+                        id === 'insurance' ? 'study' : 'insurance',
+                        locale,
+                      )}
+                    >
+                      {
+                        getPilotArticle(
+                          id === 'insurance' ? 'study' : 'insurance',
+                          locale,
+                        ).title
+                      }{' '}
+                      →
+                    </Link>
+                    <Link
+                      href={
+                        en
+                          ? '/en/visa-health-insurance/student-visa'
+                          : '/visados/seguro-medico/estudios'
+                      }
+                    >
+                      {en
+                        ? 'Health insurance requirements for study applications'
+                        : 'Requisitos del seguro para estudios'}{' '}
+                      →
+                    </Link>
+                    <Link
+                      href={
+                        en
+                          ? '/en/visa-health-insurance/non-lucrative-residence'
+                          : '/visados/seguro-medico/residencia-no-lucrativa'
+                      }
+                    >
+                      {en
+                        ? 'Health insurance for non-lucrative residence'
+                        : 'Seguro para residencia no lucrativa'}{' '}
+                      →
+                    </Link>
+                  </>
+                )}
+                {(['copays', 'life', 'renewal'] as const)
+                  .filter(
+                    (related) => related !== id && isPilotPublished(related),
+                  )
+                  .map((related) => (
+                    <Link key={related} href={pilotPath(related, locale)}>
+                      {getPilotArticle(related, locale).title} →
+                    </Link>
+                  ))}
+                {en && id !== 'life' && (
                   <Link href="/en/blog/moving-usa-spain-documents-insurance">
                     Moving from the USA: organising the document sequence →
                   </Link>

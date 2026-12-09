@@ -33,11 +33,13 @@
     "test:blueprint:rendered": "node scripts/validate-blueprint-rendered.mjs",
     "test:blueprint:editorial": "node scripts/validate-blueprint-editorial.mjs",
     "test:email-contact": "node --test scripts/email-contact.test.ts",
-    "test:editorial-pilot": "node --test scripts/editorial-pilot/recommendations.test.ts scripts/editorial-pilot/budget.test.ts scripts/editorial-pilot/release.test.ts scripts/editorial-pilot/batch-two.test.ts scripts/editorial-pilot/batch-release.test.ts",
+    "test:editorial-pilot": "node --test scripts/editorial-pilot/recommendations.test.ts scripts/editorial-pilot/budget.test.ts scripts/editorial-pilot/release.test.ts scripts/editorial-pilot/batch-two.test.ts scripts/editorial-pilot/batch-release.test.ts scripts/editorial-pilot/decision-tools.test.ts scripts/editorial-pilot/third-release.test.ts",
     "test:editorial-pilot:rendered": "node scripts/editorial-pilot/validate-rendered.mjs",
     "preview:editorial-pilot": "VPI_EDITORIAL_PILOT_PREVIEW=1 next start --hostname 127.0.0.1 --port 3173",
     "test:editorial-release": "node scripts/editorial-pilot/validate-release-candidate.mjs",
-    "test:editorial-batch:rendered": "node scripts/editorial-pilot/validate-batch-two-rendered.mjs"
+    "test:editorial-batch:rendered": "node scripts/editorial-pilot/validate-batch-two-rendered.mjs",
+    "test:editorial-third:rendered": "node scripts/editorial-pilot/validate-third-rendered.mjs",
+    "test:editorial-third:browser": "node scripts/editorial-pilot/review-decision-tools.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",

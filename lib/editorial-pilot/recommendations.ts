@@ -96,7 +96,13 @@ export function recommend(
   answers: PilotAnswers,
   partners?: readonly EducationPartner[],
 ) {
-  if (id === 'corporate') return null;
+  if (
+    id === 'corporate' ||
+    id === 'copays' ||
+    id === 'life' ||
+    id === 'renewal'
+  )
+    return null;
   if (id === 'senior' || id === 'property') {
     const r = recommendBatch(id, locale, answers);
     return r
