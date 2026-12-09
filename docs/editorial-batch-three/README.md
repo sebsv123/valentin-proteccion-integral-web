@@ -16,16 +16,13 @@ Estas direcciones requieren el servidor local de revisión. No son previews exte
 - [Validación y reproducción](VALIDATION.md), [navegador](browser-results.json), [HTML y guard](rendered-results.json), [activación/reversión](release-candidate-results.json), [preservación exacta](preservation-results.json), [importación ICS](calendar-import-results.json).
 - [Evaluación razonada de las seis versiones](EVALUATION.md): copagos88/100, vida87/100 y renovación87/100, por idioma. No implica revisión profesional humana o aprobación de publicación.
 
-## Capturas completas
+## Galería privada de revisión
 
-| Artículo | Escritorio | Tablet | Móvil | Herramienta |
-|---|---|---|---|---|
-| Copagos ES | [Ver](screenshots/desktop-copays-es.jpg) | [Ver](screenshots/tablet-copays-es.jpg) | [Ver](screenshots/mobile-copays-es.jpg) | [Ver](screenshots/tool-copays-es.png) |
-| Copagos EN | [Ver](screenshots/desktop-copays-en.jpg) | [Ver](screenshots/tablet-copays-en.jpg) | [Ver](screenshots/mobile-copays-en.jpg) | [Ver](screenshots/tool-copays-en.png) |
-| Vida ES | [Ver](screenshots/desktop-life-es.jpg) | [Ver](screenshots/tablet-life-es.jpg) | [Ver](screenshots/mobile-life-es.jpg) | [Ver](screenshots/tool-life-es.png) |
-| Vida EN | [Ver](screenshots/desktop-life-en.jpg) | [Ver](screenshots/tablet-life-en.jpg) | [Ver](screenshots/mobile-life-en.jpg) | [Ver](screenshots/tool-life-en.png) |
-| Renovación ES | [Ver](screenshots/desktop-renewal-es.jpg) | [Ver](screenshots/tablet-renewal-es.jpg) | [Ver](screenshots/mobile-renewal-es.jpg) | [Ver](screenshots/tool-renewal-es.png) |
-| Renovación EN | [Ver](screenshots/desktop-renewal-en.jpg) | [Ver](screenshots/tablet-renewal-en.jpg) | [Ver](screenshots/mobile-renewal-en.jpg) | [Ver](screenshots/tool-renewal-en.png) |
+[Abre la galería privada en ChatGPT Pages](https://chatgpt.com/space/page_340a893e104881919b352693d405a6d5), con la cuenta propietaria de Sebastián. Contiene 26 capturas: las seis publicaciones completas en escritorio, tablet y móvil; cuatro resultados de copagos/vida; y cuatro resultados del planificador en escritorio y móvil, ES/EN.
+
+Los anteriores enlaces relativos devolvían 404 porque `screenshots/` estaba excluido localmente de Git y las imágenes nunca se incluyeron en el commit. Se han retirado esos enlaces. El repositorio es público: las capturas se conservan en la galería privada, sin acceso público ni permisos heredados o colaboradores añadidos. El enlace por sí solo no concede acceso.
+
+[Revisión visual final del 9 de diciembre de 2026](VISUAL_REVIEW.md): doce vistas nuevas de escritorio/móvil sobre el código aprobado `27eb3ffe32771aeb0cb8a7b82a59d9d562c924e3`, y comprobación de los avisos de fechas base del planificador en ambos idiomas. Las seis capturas de tablet proceden de la revisión anterior del mismo código. Se verificó la lectura autorizada de las 26 imágenes desde Pages.
 
 ## Confirmaciones para VPI
 
