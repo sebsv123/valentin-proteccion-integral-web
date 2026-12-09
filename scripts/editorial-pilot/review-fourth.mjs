@@ -227,7 +227,7 @@ try {
       }
       await page.locator('[data-fourth-result]').screenshot({
         path: `${dir}/${id}-${locale}-result.png`,
-        style: 'header:has(nav){visibility:hidden!important}',
+        style: 'header[data-header-state]{opacity:0!important}',
       });
       report.toolStates.push({ id, locale });
       await page
@@ -243,7 +243,7 @@ try {
         await page.setViewportSize({ width, height: 900 });
         await page.locator('#fourth-tool').screenshot({
           path: `${dir}/${id}-${locale}-tool-${width}.png`,
-          style: 'header:has(nav){visibility:hidden!important}',
+          style: 'header[data-header-state]{opacity:0!important}',
         });
       }
       // Exercise actual print rendering with the existing isolated print-root mechanism.
