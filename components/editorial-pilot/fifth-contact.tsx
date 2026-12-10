@@ -62,8 +62,8 @@ export function FifthContact({
           href={
             id === "landlord"
               ? en
-                ? "/en/insurance/home-insurance"
-                : "/seguros/hogar"
+                ? "/en/contact"
+                : "/contacto"
               : id === "mortgage" || id === "single"
                 ? en
                   ? "/en/contact"

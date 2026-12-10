@@ -78,6 +78,18 @@ try {
         await page.setViewportSize({ width, height: 900 });
         await page.goto(base + pilotPath(id, locale) + "?partner=blueprint");
         await page.locator("#fifth-tool").waitFor();
+        for (const href of await page
+          .locator('[data-fifth-contact] a[href^="/"]')
+          .evaluateAll((anchors) =>
+            anchors.map((a) => a.getAttribute("href")),
+          )) {
+          const response = await context.request.get(new URL(href, base).href);
+          assert.equal(
+            response.status(),
+            200,
+            `Broken contextual contact link: ${href}`,
+          );
+        }
         await page.screenshot({
           path: `${out}/${id}-${locale}-${view}.png`,
           fullPage: true,
