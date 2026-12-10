@@ -1,0 +1,68 @@
+{
+  "states": [
+    {
+      "centre": false,
+      "fifth": false,
+      "oldRoutes": 26,
+      "toolsInCentre": 0,
+      "passed": true
+    },
+    {
+      "centre": true,
+      "fifth": false,
+      "oldRoutes": 26,
+      "toolsInCentre": 14,
+      "passed": true
+    },
+    {
+      "centre": true,
+      "fifth": true,
+      "oldRoutes": 26,
+      "toolsInCentre": 20,
+      "passed": true
+    },
+    {
+      "centre": false,
+      "fifth": true,
+      "oldRoutes": 26,
+      "toolsInCentre": 0,
+      "passed": true
+    },
+    {
+      "centre": false,
+      "fifth": false,
+      "oldRoutes": 26,
+      "toolsInCentre": 0,
+      "passed": true
+    },
+    {
+      "centre": false,
+      "fifth": true,
+      "oldRoutes": 26,
+      "toolsInCentre": 0,
+      "passed": true
+    },
+    {
+      "centre": true,
+      "fifth": true,
+      "oldRoutes": 26,
+      "toolsInCentre": 20,
+      "passed": true
+    },
+    {
+      "centre": true,
+      "fifth": false,
+      "oldRoutes": 26,
+      "toolsInCentre": 14,
+      "passed": true
+    },
+    {
+      "centre": false,
+      "fifth": false,
+      "oldRoutes": 26,
+      "toolsInCentre": 0,
+      "passed": true
+    }
+  ],
+  "priorManifestsPreserved": true
+}

@@ -1,3 +1,6 @@
+import { FifthTool } from '@/components/editorial-pilot/fifth-tools';
+import { FifthContact } from '@/components/editorial-pilot/fifth-contact';
+import { isFifthArticle } from './release';
 import { FourthTool } from '@/components/editorial-pilot/fourth-tools';
 import { FourthContact } from '@/components/editorial-pilot/fourth-contact';
 import {
@@ -301,6 +304,8 @@ export async function renderPilot(
                       ))}
                     </p>
                   )}
+                  {isFifthArticle(id) && section.id === 'herramienta' && <FifthTool id={id} locale={locale}/>}
+                  {isFifthArticle(id) && section.id === 'preguntas' && p.copyQuestions && <CopyQuestions locale={locale} title={en?'Questions you can copy':'Preguntas que puedes copiar'} items={p.copyQuestions}/>}
                   {isFourthArticle(id) && section.id === 'herramienta' && (
                     <FourthTool id={id} locale={locale} />
                   )}
@@ -528,7 +533,7 @@ export async function renderPilot(
               <section className={styles.closing}>
                 <h2>{p.closingTitle}</h2>
                 <p>{p.closing}</p>
-                {isFourthArticle(id) ? (
+                {isFifthArticle(id) ? <FifthContact id={id} locale={locale}/> : isFourthArticle(id) ? (
                   <FourthContact id={id} locale={locale} />
                 ) : (
                   <>
@@ -662,7 +667,7 @@ export async function renderPilot(
                 <h3>
                   {en ? 'Keep preparing' : 'Sigue preparando tu decisión'}
                 </h3>
-                {isFourthArticle(id) ? (
+                {isFifthArticle(id) ? <><Link href={pilotPath(id==='mortgage'?'life':id==='single'?'funeral':id==='landlord'?'property':'insurance',locale)}>{en?'Explore the related practical guide':'Consultar la guía práctica relacionada'} →</Link><FifthContact id={id} locale={locale}/></> : isFourthArticle(id) ? (
                   <FourthRelated id={id} locale={locale} />
                 ) : id === 'life' ? (
                   <>

@@ -1,14 +1,25 @@
+import fifthData from './fifth-articles.json' with { type: 'json' };
 import 'server-only';
-import data from './articles.json';
-import thirdData from './third-articles.json';
-import fourthData from './fourth-articles.json';
+import data from './articles.json' with { type: 'json' };
+import thirdData from './third-articles.json' with { type: 'json' };
+import fourthData from './fourth-articles.json' with { type: 'json' };
 const articles = {
   ...data.articles,
   ...thirdData.articles,
   ...fourthData.articles,
+  ...fifthData.articles,
 };
 import type { PilotId, PilotLocale } from './registry';
+export type EditorialToolDescriptor = {
+  id: string;
+  anchor: string;
+  name: string;
+  description: string;
+  categories: string[];
+  keywords: string[];
+};
 export type PilotArticle = {
+  tools?: EditorialToolDescriptor[];
   copyQuestions?: string[];
   category: string;
   title: string;
@@ -43,4 +54,5 @@ export const pilotSources = [
   ...data.sources,
   ...thirdData.sources,
   ...fourthData.sources,
+  ...fifthData.sources,
 ];

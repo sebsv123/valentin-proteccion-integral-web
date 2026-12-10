@@ -1,0 +1,1962 @@
+{
+  "articles": {
+    "mortgage": {
+      "es": {
+        "category": "Decisiones y protección",
+        "title": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca.",
+        "subtitle": "Compara primas, intereses y protección con y sin bonificación. La cuota mensual por sí sola no explica el coste de cambiar.",
+        "metaTitle": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca. | VPI",
+        "metaDescription": "Compara primas, intereses y protección con y sin bonificación. La cuota mensual por sí sola no explica el coste de cambiar.",
+        "imageAlt": "Ilustración editorial de ¿compensa sacar el seguro de vida de tu banco? calcula el ahorro real de tu hipoteca.",
+        "imageCredit": "Ilustración original VPI. No representa clientes ni instalaciones reales.",
+        "quick": "Puede compensar, pero necesitas comparar coberturas equivalentes y el coste conjunto de préstamo y seguro. Primero aclara si la bonificación puede cambiar legalmente; después calcula ambos escenarios.",
+        "note": "Fuentes comprobadas el 10 de diciembre de 2026. La propuesta individual requiere verificar producto, documentación y aceptación.",
+        "sections": [
+          {
+            "id": "derechos",
+            "title": "La primera pregunta no es cuánto ahorras, sino qué puede cambiar",
+            "paragraphs": [
+              "Una póliza exigida para garantizar el préstamo no es lo mismo que un producto combinado voluntario. El artículo 17.3 de la Ley 5/2019 obliga a aceptar alternativas equivalentes en el supuesto que regula, sin cobrar su análisis ni empeorar las condiciones del préstamo. No des por perdida una bonificación solo por cambiar de aseguradora.",
+              "La ley entró en vigor el 16 de junio de 2019. Su disposición transitoria primera excluye con carácter general los contratos previos y contempla excepciones, incluidas novaciones y subrogaciones posteriores. Revisa fecha, FEIN, escritura y finalidad del seguro. Si el banco anuncia una penalización, pide la cláusula y su fundamento por escrito antes de introducirla como hipótesis en el simulador."
+            ],
+            "sources": [
+              "fifth-mortgage-law"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "Compara protección antes de comparar primas",
+            "paragraphs": [
+              "Dos pólizas con el mismo capital inicial pueden divergir pronto: una mantiene el capital y otra lo reduce con la deuda. Distingue fallecimiento de incapacidad; las definiciones, profesiones, exclusiones y condiciones de aceptación pueden ser distintas. Una oferta barata que todavía no está aceptada no sustituye a una póliza en vigor.",
+              "Identifica cuánto cobraría el banco y qué quedaría para la familia. Si hay dos prestatarios, comprueba los porcentajes asegurados y si la deuda se cancela totalmente o solo en parte. El capital para el banco no debe contarse otra vez como dinero libre para los beneficiarios."
+            ],
+            "sources": [
+              "fifth-bde"
+            ]
+          },
+          {
+            "id": "numeros",
+            "title": "Cuota, desembolso y coste económico son cosas diferentes",
+            "paragraphs": [
+              "La cuota devuelve capital y paga intereses. El capital amortizado reduce tu deuda; no es un gasto de seguro. En un horizonte de cinco años compara intereses, primas imputadas al periodo y costes adicionales, además del dinero efectivamente desembolsado y el saldo pendiente.",
+              "Ejemplo hipotético reproducible: con 120.000 € pendientes, 120 meses y TIN cero, la cuota es 1.000 €. Si ambas pólizas mantienen el tipo y cuestan 600 y 250 € anuales, la diferencia del primer año es 350 €, sin otros costes. Con bonificación perdida, añade la diferencia de intereses, no toda la diferencia de cuotas. El simulador calcula ambos préstamos mes a mes.",
+              "Las primas actuales no son una predicción para diez años. Puedes indicar aumentos hipotéticos distintos. En tipos variables o mixtos el TIN constante representa un escenario, no una previsión de euríbor. La prima anual se considera pagada al comienzo de cada año; para un plazo parcial se muestra también su imputación proporcional, sin prometer un extorno."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Calcula los dos escenarios sin decidir todavía una cancelación",
+            "paragraphs": [
+              "Introduce el saldo y plazo reales, y primas comparables anuales. El equilibrio es la prima alternativa inicial que iguala el coste económico del horizonte bajo la evolución seleccionada. Puede no existir una prima no negativa que compense la pérdida de intereses y costes. No es una autorización del banco ni una recomendación automática de producto."
+            ],
+            "sources": []
+          },
+          {
+            "id": "cambio",
+            "title": "Cómo preparar un cambio sin dejar la garantía descubierta",
+            "paragraphs": [
+              "Pide propuesta aceptada, fecha de efecto y aceptación de equivalencia antes de cursar la baja. Comprueba en la póliza cómo y cuándo puede oponerse el tomador a la prórroga. El artículo 22 de la Ley de Contrato de Seguro contempla un preaviso de al menos un mes, con la salvedad de compatibilidad para vida: no lo conviertas en una regla universal de cancelación inmediata.",
+              "Si existe prima única financiada, separa seguro y financiación: un eventual extorno no cancela por sí solo el capital del préstamo que la financió. El Banco de España describe devolución proporcional de prima no consumida al cancelar la hipoteca, salvo previsión contractual distinta. Cambiar solo el seguro requiere revisar el supuesto concreto; no incorpores un reembolso supuesto al ahorro."
+            ],
+            "sources": [
+              "fifth-lcs",
+              "fifth-bde"
+            ]
+          },
+          {
+            "id": "preguntas",
+            "title": "Preguntas para el banco y el mediador",
+            "paragraphs": [
+              "Lleva la respuesta del banco junto a ambos contratos. Un intermediario de crédito inmobiliario puede utilizar el cálculo para explicar los dos escenarios, manteniendo separada la validación jurídica de la comparación económica."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Qué documento resuelve cada duda",
+        "tableHeaders": [
+          "Comprobación",
+          "Documento",
+          "Qué contrastar"
+        ],
+        "tableRows": [
+          [
+            "Garantía y bonificación",
+            "FEIN y escritura",
+            "Equivalencia, cláusula y ámbito legal"
+          ],
+          [
+            "Protección personal",
+            "Pólizas y oferta aceptada",
+            "Capital, incapacidad, exclusiones y beneficiarios"
+          ],
+          [
+            "Prima única",
+            "Recibo y financiación",
+            "Periodo cubierto, deuda y posible extorno"
+          ]
+        ],
+        "checklistTitle": "Tu checklist antes de decidir",
+        "pdfTitle": "Checklist: ¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca.",
+        "checklist": [
+          {
+            "title": "FEIN y escritura",
+            "text": "Anota fecha, tipo y condiciones de bonificación."
+          },
+          {
+            "title": "Equivalencia",
+            "text": "Pide respuesta documentada sin asumir pérdida de bonificación."
+          },
+          {
+            "title": "Coberturas",
+            "text": "Contrasta fallecimiento, incapacidad, capital y beneficiarios."
+          },
+          {
+            "title": "Aceptación",
+            "text": "Confirma condiciones y fecha antes de dar de baja."
+          },
+          {
+            "title": "Primas y costes",
+            "text": "Separa importes pagados, imputados, financiación y extornos no confirmados."
+          },
+          {
+            "title": "Preaviso",
+            "text": "Guarda acuse de recepción de cada comunicación."
+          }
+        ],
+        "copyQuestions": [
+          "¿Qué cláusula y norma permiten modificar la bonificación en mi caso?",
+          "¿La alternativa cumple las condiciones y prestaciones equivalentes?",
+          "¿Qué capital recibe el banco y qué capital recibe la familia?",
+          "¿Qué plazo y procedimiento de baja se aplican y qué extorno está confirmado?"
+        ],
+        "faq": [
+          {
+            "q": "¿Todos los seguros del banco son más caros?",
+            "a": "No. Compara protección equivalente y coste del préstamo completo, con tus documentos y cifras."
+          },
+          {
+            "q": "¿El simulador decide si pierdo bonificación?",
+            "a": "No. Calcula ambos escenarios para que puedas contrastarlos con la situación jurídica y contractual."
+          }
+        ],
+        "closingTitle": "Prepara una propuesta que puedas entender",
+        "closing": "Podemos revisar contigo las condiciones y organizar los siguientes pasos. Contacta con VPI por correo o WhatsApp; no necesitas compartir las respuestas de la herramienta.",
+        "tools": [
+          {
+            "id": "mortgage-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca.",
+            "description": "Compara primas, intereses y protección con y sin bonificación. La cuota mensual por sí sola no explica el coste de cambiar.",
+            "categories": [
+              "mortgage",
+              "life"
+            ],
+            "keywords": [
+              "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca.",
+              "Compara primas, intereses y protección con y sin bonificación. La cuota mensual por sí sola no explica el coste de cambiar."
+            ]
+          }
+        ]
+      },
+      "en": {
+        "category": "Decisions and protection",
+        "title": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?",
+        "subtitle": "Compare premiums, interest and protection with and without a mortgage discount. A monthly payment alone does not explain the cost of switching.",
+        "metaTitle": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank? | VPI",
+        "metaDescription": "Compare premiums, interest and protection with and without a mortgage discount. A monthly payment alone does not explain the cost of switching.",
+        "imageAlt": "Original editorial illustration for is it worth switching your mortgage life insurance away from your bank?",
+        "imageCredit": "Original VPI illustration; not a depiction of actual clients or premises.",
+        "quick": "It can be worthwhile, but compare equivalent cover and the combined loan and insurance cost. First establish whether a discount can lawfully change; then calculate both scenarios.",
+        "note": "Sources checked on 10 December 2026. Any individual proposal requires product, documentation and acceptance checks.",
+        "sections": [
+          {
+            "id": "derechos",
+            "title": "First establish which terms can change",
+            "paragraphs": [
+              "Insurance required to secure a loan differs from a voluntary combined product. Article 17.3 of Law 5/2019 protects equivalent alternatives in the circumstances it regulates: assessing them must not attract a charge or worsen the loan terms. Do not assume changing insurer automatically means losing a discount.",
+              "The law took effect on 16 June 2019. Its first transitional provision generally excludes earlier loans, with exceptions including later modifications and subrogations. Check the loan date, FEIN personalised offer, deed and insurance purpose. If the bank proposes removing a discount, request the clause and legal basis before treating that as a simulator assumption."
+            ],
+            "sources": [
+              "fifth-mortgage-law"
+            ]
+          },
+          {
+            "id": "comparar",
+            "title": "Compare protection before premiums",
+            "paragraphs": [
+              "Policies with the same initial sum insured can soon diverge: one may keep it constant while another reduces it with the loan balance. Separate death from disability benefits; definitions, occupations, exclusions and acceptance terms may differ. An unaccepted cheaper quote does not replace active cover.",
+              "Establish how much the bank would receive and what remains for the family. For joint borrowers, check the insured proportions and whether a claim clears all or part of the debt. Money allocated to the bank must not also be counted as freely available family protection."
+            ],
+            "sources": [
+              "fifth-bde"
+            ]
+          },
+          {
+            "id": "numeros",
+            "title": "Payment, cash outflow and economic cost differ",
+            "paragraphs": [
+              "Each instalment repays principal and pays interest. Principal repayment reduces your debt; it is not an insurance expense. Over a five-year horizon compare interest, premiums allocated to that period and other costs, alongside actual cash paid and the remaining balance.",
+              "Reproducible hypothetical example: €120,000 outstanding over 120 months at zero interest gives a €1,000 payment. If both policies preserve that rate and cost €600 and €250 annually, the first-year difference is €350 before other costs. If a discount is lost, add the interest difference, rather than treating the entire payment difference as a cost. The simulator calculates both loans month by month.",
+              "Today’s premiums are not a ten-year forecast. You can enter different hypothetical annual increases. For variable or mixed mortgages, a constant nominal rate is a scenario, not an Euribor prediction. Annual premiums are treated as paid at the start of each policy year; a partial horizon also shows proportional allocation, without implying a refund entitlement."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Calculate both scenarios before cancelling anything",
+            "paragraphs": [
+              "Enter the actual balance and remaining term with comparable annual premiums. Break-even is the initial alternative premium that matches economic cost over the horizon under the selected increase assumptions. There may be no non-negative premium that offsets additional interest and costs. This is neither bank approval nor an automatic product recommendation."
+            ],
+            "sources": []
+          },
+          {
+            "id": "cambio",
+            "title": "How to switch without leaving a gap",
+            "paragraphs": [
+              "Obtain an accepted proposal, effective date and confirmation of equivalence before ending cover. Check the policy’s procedure and timing for opposing renewal. Article 22 of the Insurance Contract Act provides for at least one month’s notice by the policyholder, subject to compatibility with life-insurance rules: this is not a universal immediate cancellation right.",
+              "Where a single premium was financed, separate the insurance from its funding: a possible refund does not itself cancel the loan principal used to finance it. Banco de España describes a proportional refund of unused premium when the mortgage is repaid, unless the contract provides otherwise. Replacing only the insurance needs its own assessment; do not build an assumed refund into savings."
+            ],
+            "sources": [
+              "fifth-lcs",
+              "fifth-bde"
+            ]
+          },
+          {
+            "id": "preguntas",
+            "title": "Questions for the bank and insurance adviser",
+            "paragraphs": [
+              "Bring the bank’s response and both contracts. A mortgage intermediary can use the calculation to explain the two scenarios while keeping legal validation separate from the economic comparison."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Which document answers each question",
+        "tableHeaders": [
+          "Check",
+          "Document",
+          "Compare"
+        ],
+        "tableRows": [
+          [
+            "Security and discount",
+            "FEIN and deed",
+            "Equivalence, clause and legal scope"
+          ],
+          [
+            "Personal protection",
+            "Policies and accepted offer",
+            "Capital, disability, exclusions and beneficiaries"
+          ],
+          [
+            "Single premium",
+            "Receipt and funding",
+            "Cover period, debt and possible refund"
+          ]
+        ],
+        "checklistTitle": "Your checklist before deciding",
+        "pdfTitle": "Checklist: Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?",
+        "checklist": [
+          {
+            "title": "FEIN and deed",
+            "text": "Record date, rate and discount terms."
+          },
+          {
+            "title": "Equivalence",
+            "text": "Obtain a documented response without assuming a discount is lost."
+          },
+          {
+            "title": "Cover",
+            "text": "Compare death, disability, capital and beneficiaries."
+          },
+          {
+            "title": "Acceptance",
+            "text": "Confirm terms and start date before ending cover."
+          },
+          {
+            "title": "Premiums and costs",
+            "text": "Separate paid and allocated premiums, funding and unconfirmed refunds."
+          },
+          {
+            "title": "Notice",
+            "text": "Keep acknowledgements for communications."
+          }
+        ],
+        "copyQuestions": [
+          "Which clause and rule permit a discount change in my case?",
+          "Does the alternative provide equivalent conditions and benefits?",
+          "How much goes to the bank and how much to the family?",
+          "Which ending procedure and notice apply, and which refund is confirmed?"
+        ],
+        "faq": [
+          {
+            "q": "Are bank policies always more expensive?",
+            "a": "No. Compare equivalent protection and the full loan cost using your documents and figures."
+          },
+          {
+            "q": "Does the simulator decide whether I lose a discount?",
+            "a": "No. It calculates both scenarios for comparison with the legal and contractual position."
+          }
+        ],
+        "closingTitle": "Prepare a proposal you can understand",
+        "closing": "We can work through the terms with you and organise the next steps. Contact VPI by email or WhatsApp; you do not need to share your tool entries.",
+        "tools": [
+          {
+            "id": "mortgage-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?",
+            "description": "Compare premiums, interest and protection with and without a mortgage discount. A monthly payment alone does not explain the cost of switching.",
+            "categories": [
+              "mortgage",
+              "life"
+            ],
+            "keywords": [
+              "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?",
+              "Compare premiums, interest and protection with and without a mortgage discount. A monthly payment alone does not explain the cost of switching."
+            ]
+          }
+        ]
+      }
+    },
+    "return": {
+      "es": {
+        "category": "Decisiones y protección",
+        "title": "Volver a vivir en España después de años en el extranjero: cómo organizar tu cobertura médica.",
+        "subtitle": "Organiza el reconocimiento público, la póliza anterior y las fechas de tu familia para regresar sin dar por resuelta una cobertura pendiente.",
+        "metaTitle": "Volver a vivir en España después de años en el extranjero: cómo organizar tu cobertura médica. | VPI",
+        "metaDescription": "Organiza el reconocimiento público, la póliza anterior y las fechas de tu familia para regresar sin dar por resuelta una cobertura pendiente.",
+        "imageAlt": "Ilustración editorial de volver a vivir en españa después de años en el extranjero",
+        "imageCredit": "Ilustración original VPI. No representa clientes ni instalaciones reales.",
+        "quick": "Antes de cancelar tu seguro extranjero, identifica qué asistencia tendrás en España desde el día del regreso. La vía pública, una cobertura exportable y una póliza privada son comprobaciones separadas.",
+        "note": "Fuentes comprobadas el 10 de diciembre de 2026. La propuesta individual requiere verificar producto, documentación y aceptación.",
+        "sections": [
+          {
+            "id": "publica",
+            "title": "Empieza por reconocer la vía pública que te corresponde",
+            "paragraphs": [
+              "Regresar con nacionalidad española no significa que la tarjeta sanitaria antigua esté operativa ni que todos los familiares tengan ya reconocido el mismo derecho. El INSS comprueba los requisitos en su ámbito; después, el servicio autonómico gestiona el acceso y la tarjeta. Conserva la resolución o documento de derecho, no solo el empadronamiento.",
+              "El portal de Seguridad Social distingue nacionalidad y residencia habitual, derechos derivados de trabajo o pensión y normas internacionales. También contempla supuestos específicos para españoles de origen retornados y familiares sin cobertura por otra vía. Si no eres español de origen o tu familia tiene otra situación, no traslades automáticamente ese supuesto a todos: identifica la vía aplicable."
+            ],
+            "sources": [
+              "fifth-inss",
+              "fifth-return-guide"
+            ]
+          },
+          {
+            "id": "exportable",
+            "title": "Comprueba qué puedes traer contigo",
+            "paragraphs": [
+              "Desde UE, EEE o Suiza puede intervenir la coordinación de Seguridad Social. Cuando proceda, el documento S1 permite registrar asistencia a cargo del organismo competente; no lo emite cualquier aseguradora privada. La tarjeta sanitaria europea está pensada para estancias temporales y no resuelve por sí sola el traslado permanente.",
+              "Desde otros países, comprueba el contenido sanitario del convenio aplicable. Un acuerdo de pensiones no implica necesariamente cobertura médica exportable. Pide al organismo de procedencia el documento y las fechas, y al INSS cómo registrarlo. Guarda los originales y presenta documentos solo por canales oficiales o seguros."
+            ],
+            "sources": [
+              "fifth-eu"
+            ]
+          },
+          {
+            "id": "poliza",
+            "title": "Una póliza internacional puede cambiar al cambiar tu residencia",
+            "paragraphs": [
+              "La póliza que funcionaba en Londres, Bogotá o Dubái puede exigir notificar la nueva residencia, cambiar zona de cobertura o terminar al desaparecer la condición de expatriado. Pregunta si mantiene asistencia ordinaria en España, hospitalización, cuadro médico, reembolso y autorizaciones. No confundas una cobertura de visitas temporales a España con cobertura de residencia habitual.",
+              "Si estudias una póliza española, entrega la historia de aseguramiento que se solicite: producto anterior, garantías, fechas y certificado de continuidad. La posible supresión de carencias debe aceptarse por escrito para el producto concreto. No equivale a cubrir enfermedades preexistentes ni elimina la obligación de contestar el cuestionario que corresponda con exactitud."
+            ],
+            "sources": [
+              "fifth-lcs"
+            ]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Tres regresos que necesitan planes distintos",
+            "paragraphs": [
+              "Ejemplo hipotético: una persona pensionista regresa desde la UE y puede solicitar S1. Su primer paso es confirmar organismo competente y registro, no comprar un seguro para demostrar un derecho público que todavía no ha comprobado. Puede valorar asistencia privada adicional por sus preferencias, separándola de la cobertura pública.",
+              "Ejemplo hipotético: una familia regresa con póliza internacional que finaliza al cambiar de residencia. Necesita confirmación de último día y aceptación de la alternativa para cada miembro. Un certificado de antigüedad ayuda a estudiar opciones, pero no garantiza conservar exclusiones, prima o carencias. Si los familiares llegan en fechas distintas, prepara una línea temporal para cada uno."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Pon las fechas del regreso y la cobertura en el mismo calendario",
+            "paragraphs": [
+              "El planificador organiza tareas recomendadas 60 y 30 días antes del regreso y una comprobación al llegar. Son recordatorios, no plazos administrativos ni obligaciones legales. Si la fecha ya pasó, úsalo como lista de pendientes; no esperes al siguiente hito para resolver una discontinuidad."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Qué pedir antes de confirmar la transición",
+            "paragraphs": [
+              "Prepara una carpeta con documento de derecho público cuando exista, certificado de seguro anterior, fechas por persona y respuesta sobre continuidad. VPI puede estudiar opciones privadas para complementar o reorganizar la asistencia, sin determinar derechos públicos ni garantizar admisión."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Tres comprobaciones independientes",
+        "tableHeaders": [
+          "Vía",
+          "Qué aporta",
+          "Documento clave"
+        ],
+        "tableRows": [
+          [
+            "Pública",
+            "Acceso conforme a derecho reconocido",
+            "Reconocimiento y tarjeta"
+          ],
+          [
+            "Exportable",
+            "Registro conforme a coordinación o convenio",
+            "S1 u otro documento aplicable"
+          ],
+          [
+            "Privada",
+            "Garantías del producto aceptado",
+            "Póliza y fecha de efecto"
+          ]
+        ],
+        "checklistTitle": "Tu checklist antes de decidir",
+        "pdfTitle": "Checklist: Volver a vivir en España después de años en el extranjero",
+        "checklist": [
+          {
+            "title": "Vía pública",
+            "text": "Comprueba INSS y gestión autonómica de tarjeta."
+          },
+          {
+            "title": "Cobertura anterior",
+            "text": "Pregunta qué cambia al fijar residencia en España."
+          },
+          {
+            "title": "Fechas",
+            "text": "Anota último día e inicio confirmado por persona."
+          },
+          {
+            "title": "Antigüedad",
+            "text": "Solicita certificado; no presupongas supresión de carencias."
+          },
+          {
+            "title": "Familia",
+            "text": "Comprueba inclusión y documentos individualmente."
+          },
+          {
+            "title": "Acceso asistencial",
+            "text": "Identifica centros, teléfonos y autorizaciones."
+          }
+        ],
+        "copyQuestions": [
+          "¿Mi póliza sigue en vigor al residir en España y hasta qué día?",
+          "¿Qué certificado de antigüedad podéis emitir?",
+          "¿Qué carencias se eliminan por escrito y qué exclusiones permanecen?",
+          "¿Qué documentación necesita cada familiar para su vía pública o privada?"
+        ],
+        "faq": [
+          {
+            "q": "¿Mi seguro extranjero elimina todas las carencias?",
+            "a": "No. Depende de producto, garantías anteriores, continuidad y aceptación documentada."
+          },
+          {
+            "q": "¿Necesito seguro privado para volver?",
+            "a": "No existe una respuesta universal. Primero comprueba tu derecho público o exportable; valora la asistencia privada por separado."
+          }
+        ],
+        "closingTitle": "Prepara una propuesta que puedas entender",
+        "closing": "Podemos revisar contigo las condiciones y organizar los siguientes pasos. Contacta con VPI por correo o WhatsApp; no necesitas compartir las respuestas de la herramienta.",
+        "tools": [
+          {
+            "id": "return-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "Volver a vivir en España después de años en el extranjero",
+            "description": "Organiza el reconocimiento público, la póliza anterior y las fechas de tu familia para regresar sin dar por resuelta una cobertura pendiente.",
+            "categories": [
+              "health",
+              "foreigners"
+            ],
+            "keywords": [
+              "Volver a vivir en España después de años en el extranjero: cómo organizar tu cobertura médica.",
+              "Organiza el reconocimiento público, la póliza anterior y las fechas de tu familia para regresar sin dar por resuelta una cobertura pendiente."
+            ]
+          }
+        ]
+      },
+      "en": {
+        "category": "Decisions and protection",
+        "title": "Moving Back to Spain: How to Arrange Your Healthcare Cover.",
+        "subtitle": "Coordinate public entitlement, your previous policy and family dates without assuming pending cover is already active.",
+        "metaTitle": "Moving Back to Spain: How to Arrange Your Healthcare Cover. | VPI",
+        "metaDescription": "Coordinate public entitlement, your previous policy and family dates without assuming pending cover is already active.",
+        "imageAlt": "Original editorial illustration for moving back to spain",
+        "imageCredit": "Original VPI illustration; not a depiction of actual clients or premises.",
+        "quick": "Before cancelling insurance abroad, establish what healthcare you will have in Spain from your return date. Public entitlement, exportable cover and private insurance need separate checks.",
+        "note": "Sources checked on 10 December 2026. Any individual proposal requires product, documentation and acceptance checks.",
+        "sections": [
+          {
+            "id": "publica",
+            "title": "Start with the applicable public healthcare route",
+            "paragraphs": [
+              "Returning as a Spanish national does not mean an old health card is active or that every relative has the same recognised entitlement. INSS checks the applicable conditions within its remit; the regional health service then arranges access and the health card. Keep the entitlement document rather than relying solely on municipal registration.",
+              "Social Security distinguishes nationality and habitual residence, employment or pension-based entitlement and international rules. It also describes specific routes for returning Spanish nationals of origin and relatives without cover through another route. If that is not your situation, do not automatically apply it to the whole household: identify the relevant route."
+            ],
+            "sources": [
+              "fifth-inss",
+              "fifth-return-guide"
+            ]
+          },
+          {
+            "id": "exportable",
+            "title": "Check which existing cover can follow you",
+            "paragraphs": [
+              "EU, EEA or Swiss social-security coordination may apply. Where relevant, an S1 allows healthcare registration at the competent institution’s expense; it is not issued by any private insurer. An EHIC is intended for temporary stays and does not by itself settle arrangements for a permanent move.",
+              "For other countries, check whether the applicable agreement actually includes healthcare. A pension agreement does not necessarily export medical cover. Ask the previous country’s institution for the relevant document and dates, and INSS how to register it. Keep originals and use official or secure channels to submit documents."
+            ],
+            "sources": [
+              "fifth-eu"
+            ]
+          },
+          {
+            "id": "poliza",
+            "title": "An international policy may change when your residence changes",
+            "paragraphs": [
+              "A policy that worked in London, Bogotá or Dubai may require notification of a new residence, a territory change or an end to expatriate status. Ask about routine care in Spain, hospital cover, provider access, reimbursement and approvals. Cover for temporary visits to Spain is different from cover while living here.",
+              "For a Spanish policy, provide the requested insurance history: previous product, benefits, dates and continuity certificate. Any waiting-period waiver must be accepted in writing for the specific product. It does not mean pre-existing conditions are covered or remove the need to answer the applicable health questionnaire accurately."
+            ],
+            "sources": [
+              "fifth-lcs"
+            ]
+          },
+          {
+            "id": "ejemplos",
+            "title": "Three returns that need different plans",
+            "paragraphs": [
+              "Hypothetical example: a pensioner returning from the EU may be able to request an S1. The first step is to confirm the competent institution and registration, rather than buying a policy to prove an unchecked public entitlement. Additional private care can be considered separately according to preferences.",
+              "Hypothetical example: a family returns with international insurance that ends on a residence change. It needs confirmation of the last covered day and acceptance of replacement cover for each person. An insurance-history certificate helps explore options but does not guarantee unchanged exclusions, premiums or waiting periods. If arrivals differ, draw up a timeline for each person."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Put return and cover dates on the same timeline",
+            "paragraphs": [
+              "The planner organises suggested tasks 60 and 30 days before return and a check on arrival. These are reminders, not administrative deadlines or legal duties. If your return date has passed, use them as outstanding tasks rather than waiting for the next milestone to address a gap."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "What to ask before confirming the transition",
+            "paragraphs": [
+              "Keep any public-entitlement document, previous-insurance certificate, dates for each person and the continuity response together. VPI can explore private options to supplement or reorganise healthcare without deciding public entitlement or guaranteeing acceptance."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Three separate checks",
+        "tableHeaders": [
+          "Route",
+          "Purpose",
+          "Key document"
+        ],
+        "tableRows": [
+          [
+            "Public",
+            "Access under recognised entitlement",
+            "Entitlement decision and health card"
+          ],
+          [
+            "Exportable",
+            "Registration under coordination or agreement",
+            "S1 or applicable document"
+          ],
+          [
+            "Private",
+            "Accepted product benefits",
+            "Policy and effective date"
+          ]
+        ],
+        "checklistTitle": "Your checklist before deciding",
+        "pdfTitle": "Checklist: Moving Back to Spain",
+        "checklist": [
+          {
+            "title": "Public route",
+            "text": "Check INSS entitlement and regional card arrangements."
+          },
+          {
+            "title": "Previous cover",
+            "text": "Ask what changes when you become resident in Spain."
+          },
+          {
+            "title": "Dates",
+            "text": "Record last covered day and confirmed start for each person."
+          },
+          {
+            "title": "Insurance history",
+            "text": "Request a certificate; do not assume waiting periods are waived."
+          },
+          {
+            "title": "Family",
+            "text": "Check inclusion and documents individually."
+          },
+          {
+            "title": "Access to care",
+            "text": "Identify providers, telephone numbers and approvals."
+          }
+        ],
+        "copyQuestions": [
+          "Does my policy continue when I live in Spain, and until which day?",
+          "Which insurance-history certificate can you issue?",
+          "Which waiting periods are waived in writing, and which exclusions remain?",
+          "Which documents does each family member need for public or private cover?"
+        ],
+        "faq": [
+          {
+            "q": "Does overseas insurance remove all waiting periods?",
+            "a": "No. It depends on the product, previous benefits, continuity and documented acceptance."
+          },
+          {
+            "q": "Must I buy private insurance to return?",
+            "a": "There is no universal answer. Check public or exportable entitlement first, then consider private care separately."
+          }
+        ],
+        "closingTitle": "Prepare a proposal you can understand",
+        "closing": "We can work through the terms with you and organise the next steps. Contact VPI by email or WhatsApp; you do not need to share your tool entries.",
+        "tools": [
+          {
+            "id": "return-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "Moving Back to Spain",
+            "description": "Coordinate public entitlement, your previous policy and family dates without assuming pending cover is already active.",
+            "categories": [
+              "health",
+              "foreigners"
+            ],
+            "keywords": [
+              "Moving Back to Spain: How to Arrange Your Healthcare Cover.",
+              "Coordinate public entitlement, your previous policy and family dates without assuming pending cover is already active."
+            ]
+          }
+        ]
+      }
+    },
+    "job": {
+      "es": {
+        "category": "Decisiones y protección",
+        "title": "¿Qué pasa con tu seguro médico cuando cambias de empresa?",
+        "subtitle": "Prepara el final del colectivo, una posible opción individual y la nueva cobertura sin confundir antigüedad, carencias y preexistencias.",
+        "metaTitle": "¿Qué pasa con tu seguro médico cuando cambias de empresa? | VPI",
+        "metaDescription": "Prepara el final del colectivo, una posible opción individual y la nueva cobertura sin confundir antigüedad, carencias y preexistencias.",
+        "imageAlt": "Ilustración editorial de ¿qué pasa con tu seguro médico cuando cambias de empresa?",
+        "imageCredit": "Ilustración original VPI. No representa clientes ni instalaciones reales.",
+        "quick": "El seguro de empresa puede terminar en una fecha distinta a tu último día de trabajo. Pide a RRHH confirmación escrita y estudia la transición antes de asumir que una nueva póliza conservará las condiciones.",
+        "note": "Fuentes comprobadas el 10 de diciembre de 2026. La propuesta individual requiere verificar producto, documentación y aceptación.",
+        "sections": [
+          {
+            "id": "fechas",
+            "title": "La fecha importante es la última de cobertura",
+            "paragraphs": [
+              "Revisa quién figura como tomador: empresa, asociación o tú mismo. Si la empresa es tomadora de un colectivo, tu salida depende de sus condiciones y de la comunicación de baja. Que una tarjeta siga apareciendo en una aplicación no acredita que una asistencia posterior esté cubierta. Pide fecha y hora de finalización, personas afectadas y canal de comprobación.",
+              "Si el seguro es individual y solo lo paga o subvenciona la empresa, cambiar de empleo no equivale automáticamente a extinguir la póliza. Identifica quién asume los recibos siguientes y cómo se actualiza el pagador. Una excedencia o suspensión tampoco tiene por qué seguir las mismas reglas que una baja definitiva."
+            ],
+            "sources": [
+              "fifth-lcs"
+            ]
+          },
+          {
+            "id": "opciones",
+            "title": "Tres caminos que debes contrastar por separado",
+            "paragraphs": [
+              "Puedes estudiar la incorporación al colectivo de la nueva empresa, una opción individual ofrecida por la aseguradora anterior o una contratación individual distinta. Ninguna debe darse por activa sin aceptación y fecha de efecto. Una posibilidad comercial de continuidad no es un derecho universal de conversión ni garantiza conservar prima y garantías.",
+              "Pide las condiciones de la opción individual antes de que venza el plazo ofrecido: quién puede solicitarla, familiares admitidos, cuestionario, documentación de antigüedad y garantías. En la nueva empresa pregunta si hay fecha de incorporación, periodos de espera o un plazo de alta específico. No presupongas que los procedimientos de dos colectivos son iguales."
+            ],
+            "sources": []
+          },
+          {
+            "id": "carencias",
+            "title": "Antigüedad, carencias y preexistencias no son sinónimos",
+            "paragraphs": [
+              "Una carencia retrasa el acceso a una garantía desde el efecto de la póliza. Una exclusión por preexistencia puede dejar fuera un riesgo identificado aunque ya haya transcurrido tiempo. Un certificado de antigüedad acredita fechas y, si las especifica, coberturas: no transforma por sí solo la aceptación de una nueva póliza.",
+              "Si te ofrecen eliminar carencias, pide el alcance por escrito: garantías concretas, personas y condiciones de continuidad. Pregunta además por exclusiones y autorizaciones ya emitidas. No introduzcas datos médicos en el planificador ni los envíes a RRHH; usa el canal seguro que indique la aseguradora para cualquier cuestionario necesario."
+            ],
+            "sources": [
+              "fifth-lcs"
+            ]
+          },
+          {
+            "id": "familia",
+            "title": "Una baja puede afectar a toda la familia",
+            "paragraphs": [
+              "Ejemplo hipotético: cambias de empresa el día 15, el colectivo anterior termina el 31 y el nuevo empieza el mes siguiente. Comprueba esa continuidad por escrito y para cada familiar. Si la nueva empresa no incorpora a la pareja, su solución debe organizarse aparte aunque tu cobertura no tenga intervalo.",
+              "El final de una póliza privada no equivale a perder automáticamente la asistencia pública. Verifica tu derecho y el de tus beneficiarios con los organismos competentes, especialmente si cambia tu afiliación o residencia. La tarjeta pública y la privada no acreditan las mismas prestaciones ni acceso a los mismos profesionales."
+            ],
+            "sources": [
+              "fifth-inss"
+            ]
+          },
+          {
+            "id": "herramienta",
+            "title": "Prepara tu transición con fechas y documentos",
+            "paragraphs": [
+              "El orientador propone tareas 30 y 7 días antes del final previsto y una comprobación ese día. Son recordatorios civiles orientativos, sin ajuste de festivos y sin cálculo de plazos contractuales. Si no conoces la fecha exacta, pídela primero a RRHH; una estimación no sustituye su confirmación."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Una checklist también útil para RRHH",
+            "paragraphs": [
+              "RRHH puede facilitar producto y aseguradora, personas incluidas, último día, certificado, contacto de continuidad y documentación de la nueva alta. No necesita recopilar historias médicas para ayudarte con esas gestiones. Conserva las respuestas con fecha y evita tramitar una cancelación precipitada."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Documentos para el cambio",
+        "tableHeaders": [
+          "Origen",
+          "Qué pedir",
+          "Qué no demuestra por sí solo"
+        ],
+        "tableRows": [
+          [
+            "RRHH actual",
+            "Fecha final y certificado",
+            "Nueva admisión"
+          ],
+          [
+            "Aseguradora nueva",
+            "Aceptación, efecto y condiciones",
+            "Misma cobertura que antes"
+          ],
+          [
+            "RRHH nueva",
+            "Alta propia y familiares",
+            "Inclusión de todos los dependientes"
+          ]
+        ],
+        "checklistTitle": "Tu checklist antes de decidir",
+        "pdfTitle": "Checklist: ¿Qué pasa con tu seguro médico cuando cambias de empresa?",
+        "checklist": [
+          {
+            "title": "Tomador",
+            "text": "Identifica contrato colectivo o individual."
+          },
+          {
+            "title": "Fecha final",
+            "text": "Pide confirmación para cada asegurado."
+          },
+          {
+            "title": "Continuidad",
+            "text": "Solicita opción, plazo y condiciones."
+          },
+          {
+            "title": "Carencias",
+            "text": "Separa cualquier dispensa de las exclusiones."
+          },
+          {
+            "title": "Familiares",
+            "text": "Confirma quién cambia y quién queda fuera."
+          },
+          {
+            "title": "Red médica",
+            "text": "Revisa profesionales y autorizaciones nuevas."
+          }
+        ],
+        "copyQuestions": [
+          "¿Cuál es el último día y hora de cobertura de cada persona?",
+          "¿Existe opción individual y hasta cuándo puedo solicitarla?",
+          "¿Qué certificado de antigüedad y garantías podéis emitir?",
+          "¿Qué cuestionario, carencias y exclusiones aplica la nueva póliza?"
+        ],
+        "faq": [
+          {
+            "q": "¿Se conserva automáticamente la antigüedad?",
+            "a": "No. Su efecto depende del nuevo contrato y de la aceptación documentada."
+          },
+          {
+            "q": "¿Debo cancelar el seguro al comunicar mi baja laboral?",
+            "a": "Primero identifica tomador, fecha efectiva y alternativa. No confundas la comunicación laboral con la baja del contrato de seguro."
+          }
+        ],
+        "closingTitle": "Prepara una propuesta que puedas entender",
+        "closing": "Podemos revisar contigo las condiciones y organizar los siguientes pasos. Contacta con VPI por correo o WhatsApp; no necesitas compartir las respuestas de la herramienta.",
+        "tools": [
+          {
+            "id": "job-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "¿Qué pasa con tu seguro médico cuando cambias de empresa?",
+            "description": "Prepara el final del colectivo, una posible opción individual y la nueva cobertura sin confundir antigüedad, carencias y preexistencias.",
+            "categories": [
+              "health",
+              "business"
+            ],
+            "keywords": [
+              "¿Qué pasa con tu seguro médico cuando cambias de empresa?",
+              "Prepara el final del colectivo, una posible opción individual y la nueva cobertura sin confundir antigüedad, carencias y preexistencias."
+            ]
+          }
+        ]
+      },
+      "en": {
+        "category": "Decisions and protection",
+        "title": "What Happens to Your Health Insurance When You Change Jobs in Spain?",
+        "subtitle": "Plan the end of group membership, a possible individual option and new cover without confusing insurance history, waiting periods and pre-existing conditions.",
+        "metaTitle": "What Happens to Your Health Insurance When You Change Jobs in Spain? | VPI",
+        "metaDescription": "Plan the end of group membership, a possible individual option and new cover without confusing insurance history, waiting periods and pre-existing conditions.",
+        "imageAlt": "Original editorial illustration for what happens to your health insurance when you change jobs in spain?",
+        "imageCredit": "Original VPI illustration; not a depiction of actual clients or premises.",
+        "quick": "Employer cover may end on a different date from your last working day. Get written confirmation from HR and plan the transition before assuming a new policy preserves the same terms.",
+        "note": "Sources checked on 10 December 2026. Any individual proposal requires product, documentation and acceptance checks.",
+        "sections": [
+          {
+            "id": "fechas",
+            "title": "The critical date is when cover actually ends",
+            "paragraphs": [
+              "Check the policyholder: your employer, an association or you personally. Leaving an employer group depends on its terms and removal notification. A card remaining visible in an app does not prove a later appointment is covered. Ask for the ending date and time, affected people and a way to verify status.",
+              "If your policy is individual and the employer merely pays or subsidises it, changing jobs does not automatically end the contract. Establish who pays subsequent premiums and how the payer changes. Leave or suspension may also follow different rules from permanent departure."
+            ],
+            "sources": [
+              "fifth-lcs"
+            ]
+          },
+          {
+            "id": "opciones",
+            "title": "Three routes to investigate separately",
+            "paragraphs": [
+              "Possible routes include a new employer’s group, an individual option from the former insurer or a different individual contract. None should be treated as active without acceptance and a start date. A commercial continuation option is not a universal conversion right or a guarantee of unchanged premiums and benefits.",
+              "Request individual-option terms before any offered application deadline: who can apply, eligible dependants, questionnaire, insurance-history evidence and benefits. Ask the new employer about enrolment dates, waiting periods and any joining window. Do not assume two employer schemes use the same procedures."
+            ],
+            "sources": []
+          },
+          {
+            "id": "carencias",
+            "title": "Insurance history, waiting periods and pre-existing conditions differ",
+            "paragraphs": [
+              "A waiting period delays access to a benefit after the policy starts. A pre-existing-condition exclusion can remove a specified risk even after time has passed. An insurance-history certificate establishes dates and any benefits it specifies; it does not by itself determine acceptance of a new policy.",
+              "If a waiting-period waiver is offered, obtain its scope in writing: benefits, people and continuity conditions. Ask separately about exclusions and existing approvals. Do not enter medical information in the planner or send it to HR; use the insurer’s secure channel for any required questionnaire."
+            ],
+            "sources": [
+              "fifth-lcs"
+            ]
+          },
+          {
+            "id": "familia",
+            "title": "Ending membership can affect the whole household",
+            "paragraphs": [
+              "Hypothetical example: you change employer on the 15th, the old scheme ends on the 31st and the new one begins next month. Confirm that continuity in writing for each relative. If the new employer does not enrol your partner, their cover must be arranged separately even if yours has no gap.",
+              "Ending private insurance does not automatically mean losing public healthcare. Verify your entitlement and dependant status with the competent bodies, particularly if social-security registration or residence changes. Public and private cards do not establish the same benefits or provider access."
+            ],
+            "sources": [
+              "fifth-inss"
+            ]
+          },
+          {
+            "id": "herramienta",
+            "title": "Prepare your transition with dates and documents",
+            "paragraphs": [
+              "The tool suggests tasks 30 and 7 days before the expected ending date and a check on that day. These are civil-calendar planning reminders, without public-holiday adjustments or calculated contractual deadlines. If you do not know the exact date, ask HR first; an estimate does not replace confirmation."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "A checklist HR teams can use too",
+            "paragraphs": [
+              "HR can supply the product and insurer, enrolled people, last covered day, certificate, continuation contact and joining documents. It does not need to collect medical histories to help with those tasks. Keep dated responses and avoid premature cancellation."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Documents for the transition",
+        "tableHeaders": [
+          "From",
+          "Request",
+          "Does not itself establish"
+        ],
+        "tableRows": [
+          [
+            "Current HR",
+            "End date and certificate",
+            "New acceptance"
+          ],
+          [
+            "New insurer",
+            "Acceptance, start and terms",
+            "Identical cover"
+          ],
+          [
+            "New HR",
+            "Enrolment for you and relatives",
+            "All dependants included"
+          ]
+        ],
+        "checklistTitle": "Your checklist before deciding",
+        "pdfTitle": "Checklist: What Happens to Your Health Insurance When You Change Jobs in Spain?",
+        "checklist": [
+          {
+            "title": "Policyholder",
+            "text": "Identify group or individual contract."
+          },
+          {
+            "title": "End date",
+            "text": "Obtain confirmation for each insured person."
+          },
+          {
+            "title": "Continuation",
+            "text": "Request option, deadline and terms."
+          },
+          {
+            "title": "Waiting periods",
+            "text": "Separate any waiver from exclusions."
+          },
+          {
+            "title": "Dependants",
+            "text": "Confirm who moves and who is not included."
+          },
+          {
+            "title": "Provider network",
+            "text": "Check clinicians and new authorisations."
+          }
+        ],
+        "copyQuestions": [
+          "What is the final covered date and time for each person?",
+          "Is an individual option offered, and what is its application deadline?",
+          "Which insurance-history and benefits certificate can you issue?",
+          "Which questionnaire, waiting periods and exclusions apply to the new policy?"
+        ],
+        "faq": [
+          {
+            "q": "Is my insurance history automatically carried over?",
+            "a": "No. Its effect depends on the new contract and documented acceptance."
+          },
+          {
+            "q": "Should I cancel insurance when I give notice at work?",
+            "a": "First identify the policyholder, effective ending date and alternative. Employment notice and ending an insurance contract are different actions."
+          }
+        ],
+        "closingTitle": "Prepare a proposal you can understand",
+        "closing": "We can work through the terms with you and organise the next steps. Contact VPI by email or WhatsApp; you do not need to share your tool entries.",
+        "tools": [
+          {
+            "id": "job-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "What Happens to Your Health Insurance When You Change Jobs in Spain?",
+            "description": "Plan the end of group membership, a possible individual option and new cover without confusing insurance history, waiting periods and pre-existing conditions.",
+            "categories": [
+              "health",
+              "business"
+            ],
+            "keywords": [
+              "What Happens to Your Health Insurance When You Change Jobs in Spain?",
+              "Plan the end of group membership, a possible individual option and new cover without confusing insurance history, waiting periods and pre-existing conditions."
+            ]
+          }
+        ]
+      }
+    },
+    "international": {
+      "es": {
+        "category": "Decisiones y protección",
+        "title": "Seguro médico internacional para expatriados y sus familias: qué debes comparar.",
+        "subtitle": "Compara territorio, asistencia ordinaria, hospitalización, límites y continuidad. Un porcentaje de reembolso no cuenta toda la historia.",
+        "metaTitle": "Seguro médico internacional para expatriados y sus familias: qué debes comparar. | VPI",
+        "metaDescription": "Compara territorio, asistencia ordinaria, hospitalización, límites y continuidad. Un porcentaje de reembolso no cuenta toda la historia.",
+        "imageAlt": "Ilustración editorial de seguro médico internacional para expatriados y sus familias",
+        "imageCredit": "Ilustración original VPI. No representa clientes ni instalaciones reales.",
+        "quick": "Para vivir fuera de tu país, comprueba que la póliza cubre residencia y asistencia ordinaria en los países necesarios. La asistencia de urgencia durante un viaje no equivale a un seguro internacional de larga duración.",
+        "note": "Fuentes comprobadas el 10 de diciembre de 2026. La propuesta individual requiere verificar producto, documentación y aceptación.",
+        "sections": [
+          {
+            "id": "mapa",
+            "title": "Dibuja tu mapa de residencia y atención",
+            "paragraphs": [
+              "La primera comparación es geográfica: dónde resides, dónde trabajas y adónde viajas. Una zona mundial puede excluir Estados Unidos, limitar ciertos países o aplicar otra prima al residir allí. Pide la zona exacta, el tratamiento de visitas temporales y qué ocurre si la familia cambia de país durante la anualidad.",
+              "Después separa atención rutinaria y hechos imprevistos. Necesitar una consulta programada mientras vives fuera no es igual que sufrir una urgencia durante un desplazamiento. Un límite alto para urgencias no convierte esa póliza en una solución para todas las necesidades sanitarias de la familia."
+            ],
+            "sources": []
+          },
+          {
+            "id": "modalidades",
+            "title": "Seis conceptos que suelen mezclarse",
+            "paragraphs": [
+              "El seguro médico nacional organiza asistencia en un país y puede añadir asistencia en viaje limitada. El seguro de viaje responde a desplazamientos y riesgos descritos, no necesariamente a residencia. Un seguro de reembolso permite recuperar gastos elegibles bajo sus reglas, pero su porcentaje no define por sí solo países, hospitalización ni duración de estancia.",
+              "La cobertura para viajes laborales puede depender de que estés en misión de trabajo. Una póliza internacional de larga estancia debe contrastarse para la residencia prevista. Evacuación médica es traslado asistencial según criterio y organización del contrato; repatriación puede referirse a otro servicio. No elijas solo por ver ambas palabras en un folleto."
+            ],
+            "sources": []
+          },
+          {
+            "id": "asisa",
+            "title": "Qué acredita la gama pública ASISA y qué queda por confirmar",
+            "paragraphs": [
+              "La web oficial distingue ASISA Internacional Básico, Ampliado e Integral para trabajadores que se desplazan al extranjero, además de variantes para estudiantes. Describe diferencias entre atención por hechos súbitos y servicios de la modalidad Integral. Es una gama distinta de Health Residents para extranjeros en España y de Integral Pymes, cuyo reembolso extranjero no convierte al producto en una póliza de expatriación.",
+              "La ficha de Integral publica documentación precontractual y contractual y condiciones de entrada y permanencia específicas. Esa existencia pública no confirma que VPI pueda tramitar cualquier país, perfil o modalidad por su canal. Podemos estudiar la oportunidad, previa confirmación de producto, territorio, documentación y aceptación. No se publican tarifas de ejemplo como ofertas individuales.",
+              "El condicionado ASISA Internacional 2026 describe asistencia sanitaria en España y asistencia en viaje prolongada por residencia temporal en el extranjero por trabajo. Esa estructura concreta no se presenta como admisión mundial indefinida: debe encajar con tu desplazamiento y la modalidad elegida."
+            ],
+            "sources": [
+              "fifth-asisa-international"
+            ]
+          },
+          {
+            "id": "letra",
+            "title": "Cómo leer el límite y el reembolso",
+            "paragraphs": [
+              "Busca si el límite anual es por persona o póliza y qué sublímites consumen ese capital. Una franquicia anual no es igual que una franquicia por acto o siniestro. Pregunta si se resta antes o después del porcentaje, qué gasto se considera razonable y habitual y si hay pagos directos al hospital. Sin esas reglas no puedes calcular un reembolso fiable.",
+              "Ejemplo hipotético de lectura, no de cobertura: dos ofertas anuncian un 80 %. Una aplica franquicia anual y otra por siniestro. Aunque el porcentaje sea idéntico, la cantidad a tu cargo puede diferir en varias consultas. No supongas que una factura de 1.000 € genera 800 € de reembolso: primero hacen falta elegibilidad, autorizaciones, franquicia y sublímites."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Compara dos ofertas sin convertir límites en promesas",
+            "paragraphs": [
+              "El comparador conserva los datos solo en tu navegador y muestra una matriz de condiciones introducidas. Marca como pendiente aquello que todavía no está confirmado. No calcula indemnizaciones de tratamientos ni clasifica una aseguradora como mejor: te ayuda a detectar qué pregunta falta por resolver."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Organiza la continuidad antes de un nuevo destino",
+            "paragraphs": [
+              "Para una familia o empresa con personal desplazado, prepara fechas por persona, próximas mudanzas y contacto de autorizaciones. Confirma la renovación, la edad de permanencia y el retorno al país de origen. Una ampliación de territorio o una vuelta definitiva puede necesitar aceptación o un producto distinto; no canceles hasta tener la transición documentada."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Compara finalidad, no solo nombres",
+        "tableHeaders": [
+          "Modalidad",
+          "Uso que debes acreditar",
+          "Riesgo de confusión"
+        ],
+        "tableRows": [
+          [
+            "Nacional + asistencia en viaje",
+            "Viajes dentro de límites",
+            "No acredita residencia mundial"
+          ],
+          [
+            "Reembolso",
+            "Gasto elegible bajo reglas",
+            "Porcentaje no equivale a pago neto"
+          ],
+          [
+            "Internacional prolongado",
+            "Residencia y asistencia necesarias",
+            "Territorio y continuidad siguen siendo específicos"
+          ]
+        ],
+        "checklistTitle": "Tu checklist antes de decidir",
+        "pdfTitle": "Checklist: Seguro médico internacional para expatriados y sus familias",
+        "checklist": [
+          {
+            "title": "Territorio",
+            "text": "Incluye residencia, viajes y exclusiones geográficas."
+          },
+          {
+            "title": "Asistencia",
+            "text": "Separa consultas, hospitalización y urgencias."
+          },
+          {
+            "title": "Límites",
+            "text": "Comprueba capital por persona, sublímites y franquicias."
+          },
+          {
+            "title": "Gestión",
+            "text": "Identifica autorizaciones, pagos directos y reclamación."
+          },
+          {
+            "title": "Traslados",
+            "text": "Distingue evacuación médica y repatriación."
+          },
+          {
+            "title": "Continuidad",
+            "text": "Pregunta por cambio de país y regreso definitivo."
+          }
+        ],
+        "copyQuestions": [
+          "¿Mi residencia y todos mis destinos están incluidos, también Estados Unidos si lo necesito?",
+          "¿La franquicia se aplica por año, persona o siniestro y antes o después del porcentaje?",
+          "¿Qué autorizaciones y pagos directos puedo utilizar?",
+          "¿Qué cambia al regresar o mudarme a otro país?"
+        ],
+        "faq": [
+          {
+            "q": "¿Reembolso extranjero equivale a seguro expatriado?",
+            "a": "No. Revisa residencia admitida, territorio, duración, finalidad y garantías del producto."
+          },
+          {
+            "q": "¿VPI garantiza tramitar cualquier destino?",
+            "a": "No. La disponibilidad de canal y la propuesta requieren confirmación del caso y producto."
+          }
+        ],
+        "closingTitle": "Prepara una propuesta que puedas entender",
+        "closing": "Podemos revisar contigo las condiciones y organizar los siguientes pasos. Contacta con VPI por correo o WhatsApp; no necesitas compartir las respuestas de la herramienta.",
+        "tools": [
+          {
+            "id": "international-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "Seguro médico internacional para expatriados y sus familias",
+            "description": "Compara territorio, asistencia ordinaria, hospitalización, límites y continuidad. Un porcentaje de reembolso no cuenta toda la historia.",
+            "categories": [
+              "health",
+              "business",
+              "foreigners"
+            ],
+            "keywords": [
+              "Seguro médico internacional para expatriados y sus familias: qué debes comparar.",
+              "Compara territorio, asistencia ordinaria, hospitalización, límites y continuidad. Un porcentaje de reembolso no cuenta toda la historia."
+            ]
+          }
+        ]
+      },
+      "en": {
+        "category": "Decisions and protection",
+        "title": "International Health Insurance for Expats and Their Families.",
+        "subtitle": "Compare territory, routine care, hospital treatment, limits and continuity. A reimbursement percentage does not tell the whole story.",
+        "metaTitle": "International Health Insurance for Expats and Their Families. | VPI",
+        "metaDescription": "Compare territory, routine care, hospital treatment, limits and continuity. A reimbursement percentage does not tell the whole story.",
+        "imageAlt": "Original editorial illustration for international health insurance for expats and their families.",
+        "imageCredit": "Original VPI illustration; not a depiction of actual clients or premises.",
+        "quick": "When living abroad, check that the policy covers residence and routine care in the countries you need. Emergency assistance on a trip is not equivalent to long-term international health insurance.",
+        "note": "Sources checked on 10 December 2026. Any individual proposal requires product, documentation and acceptance checks.",
+        "sections": [
+          {
+            "id": "mapa",
+            "title": "Map where you live and receive care",
+            "paragraphs": [
+              "Start with geography: where you live, work and travel. A worldwide zone may exclude the US, limit certain countries or charge differently for residence there. Request the exact zone, treatment of temporary visits and what happens if the household moves country during the policy year.",
+              "Then distinguish routine care from unexpected events. A planned appointment while living abroad differs from an emergency during a trip. A high emergency limit does not turn that policy into a solution for every family healthcare need."
+            ],
+            "sources": []
+          },
+          {
+            "id": "modalidades",
+            "title": "Six concepts that are often confused",
+            "paragraphs": [
+              "Domestic health insurance organises care in one country and may add limited travel assistance. Travel insurance responds to specified trips and risks, not necessarily residence abroad. Reimbursement insurance repays eligible costs under its rules, but the percentage alone does not establish countries, hospital benefits or permitted stay length.",
+              "Business-travel cover may depend on being on an assignment. A long-stay international policy must be checked against the intended residence. Medical evacuation is a clinical transfer under the contract’s criteria and arrangements; repatriation can describe a different service. Do not select cover merely because both words appear in a brochure."
+            ],
+            "sources": []
+          },
+          {
+            "id": "asisa",
+            "title": "What ASISA’s public range establishes and what still needs confirmation",
+            "paragraphs": [
+              "ASISA’s official site distinguishes Internacional Básico, Ampliado and Integral for workers going abroad, plus student variants. It describes differences between sudden-event care and Integral services. This is separate from Health Residents for foreigners in Spain and from Integral Pymes: overseas reimbursement does not turn a company policy into expatriate insurance.",
+              "The Integral page supplies pre-contractual and contractual documents with specific entry and continued-membership conditions. Public availability does not confirm that VPI can arrange every country, profile or variant through its channel. We can explore the option subject to product, territory, documentation and acceptance confirmation. Example tariffs are not presented as individual offers.",
+              "The ASISA Internacional 2026 terms describe healthcare in Spain and extended travel assistance for temporary residence abroad for work. That specific structure is not presented as indefinite worldwide acceptance: it must fit your assignment and selected variant."
+            ],
+            "sources": [
+              "fifth-asisa-international"
+            ]
+          },
+          {
+            "id": "letra",
+            "title": "How to read limits and reimbursement",
+            "paragraphs": [
+              "Check whether the annual limit applies per person or policy and which sublimits consume it. An annual deductible differs from one per treatment or claim. Ask whether it is deducted before or after the percentage, which costs count as reasonable and customary, and whether hospitals can be paid directly. Without those rules you cannot reliably calculate reimbursement.",
+              "Hypothetical reading example, not a coverage promise: two offers advertise 80%. One has an annual deductible and the other a deductible per claim. Even with the same percentage, your contribution across several visits can differ. Do not assume a €1,000 bill produces an €800 reimbursement: eligibility, approvals, deductible and sublimits must be established first."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Compare two offers without treating limits as promises",
+            "paragraphs": [
+              "The comparator keeps entries in your browser and displays a matrix of the terms you enter. Mark unconfirmed items as pending. It does not calculate treatment payouts or rank insurers; it helps identify unanswered questions."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Plan continuity before the next destination",
+            "paragraphs": [
+              "For a family or employer with staff abroad, prepare dates for each person, future moves and the authorisations contact. Confirm renewal, continued-membership age conditions and return to the home country. A territory extension or permanent return may require acceptance or a different product; do not cancel before documenting the transition."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Compare purpose, not just product names",
+        "tableHeaders": [
+          "Type",
+          "Purpose to establish",
+          "Common confusion"
+        ],
+        "tableRows": [
+          [
+            "Domestic + travel assistance",
+            "Trips within limits",
+            "Does not establish worldwide residence cover"
+          ],
+          [
+            "Reimbursement",
+            "Eligible expense under terms",
+            "Percentage is not net payout"
+          ],
+          [
+            "Long-term international",
+            "Required residence and care",
+            "Territory and continuity remain product-specific"
+          ]
+        ],
+        "checklistTitle": "Your checklist before deciding",
+        "pdfTitle": "Checklist: International Health Insurance for Expats and Their Families.",
+        "checklist": [
+          {
+            "title": "Territory",
+            "text": "Include residence, travel and geographical exclusions."
+          },
+          {
+            "title": "Care",
+            "text": "Separate outpatient, hospital and emergency care."
+          },
+          {
+            "title": "Limits",
+            "text": "Check per-person capital, sublimits and deductibles."
+          },
+          {
+            "title": "Administration",
+            "text": "Identify approvals, direct billing and claims."
+          },
+          {
+            "title": "Transfers",
+            "text": "Distinguish evacuation and repatriation."
+          },
+          {
+            "title": "Continuity",
+            "text": "Ask about moving country and permanent return."
+          }
+        ],
+        "copyQuestions": [
+          "Are my residence and destinations included, including the US if needed?",
+          "Is the deductible per year, person or claim, and before or after the percentage?",
+          "Which approvals and direct-payment arrangements are available?",
+          "What changes when I return or move to another country?"
+        ],
+        "faq": [
+          {
+            "q": "Does overseas reimbursement equal expatriate insurance?",
+            "a": "No. Check accepted residence, territory, duration, purpose and benefits."
+          },
+          {
+            "q": "Does VPI guarantee cover for every destination?",
+            "a": "No. Channel availability and any proposal require confirmation for the case and product."
+          }
+        ],
+        "closingTitle": "Prepare a proposal you can understand",
+        "closing": "We can work through the terms with you and organise the next steps. Contact VPI by email or WhatsApp; you do not need to share your tool entries.",
+        "tools": [
+          {
+            "id": "international-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "International Health Insurance for Expats and Their Families.",
+            "description": "Compare territory, routine care, hospital treatment, limits and continuity. A reimbursement percentage does not tell the whole story.",
+            "categories": [
+              "health",
+              "business",
+              "foreigners"
+            ],
+            "keywords": [
+              "International Health Insurance for Expats and Their Families.",
+              "Compare territory, routine care, hospital treatment, limits and continuity. A reimbursement percentage does not tell the whole story."
+            ]
+          }
+        ]
+      }
+    },
+    "single": {
+      "es": {
+        "category": "Decisiones y protección",
+        "title": "Seguro de decesos de prima única: cómo funciona y cuándo puede interesar.",
+        "subtitle": "Compara el pago principal, complementos, capital de servicio y liquidez familiar sin convertir un cruce de costes en una recomendación automática.",
+        "metaTitle": "Seguro de decesos de prima única: cómo funciona y cuándo puede interesar. | VPI",
+        "metaDescription": "Compara el pago principal, complementos, capital de servicio y liquidez familiar sin convertir un cruce de costes en una recomendación automática.",
+        "imageAlt": "Ilustración editorial de seguro de decesos de prima única",
+        "imageCredit": "Ilustración original VPI. No representa clientes ni instalaciones reales.",
+        "quick": "Una prima única concentra el pago de determinadas garantías. No significa necesariamente que nunca haya pagos posteriores: revisa complementos, actualizaciones y condiciones de la póliza concreta.",
+        "note": "Fuentes comprobadas el 10 de diciembre de 2026. La propuesta individual requiere verificar producto, documentación y aceptación.",
+        "sections": [
+          {
+            "id": "conceptos",
+            "title": "Qué estás pagando cuando contratas decesos",
+            "paragraphs": [
+              "Decesos organiza o presta el servicio definido por la póliza, con su capital y condiciones. Vida cubre un capital asegurado para los beneficiarios según el siniestro previsto. Reservar fondos aporta liquidez propia, pero no contrata por sí solo organización funeraria, traslados o gestiones. Son decisiones distintas, aunque puedan complementarse.",
+              "En la prima natural influye la edad en la evolución prevista; la nivelada busca una distribución más estable del riesgo, sin que eso signifique un recibo inmutable. La mixta combina esquemas según el contrato. La única concentra el pago principal. En todas, identifica qué actualización de servicios, impuestos o garantías puede afectar a los pagos."
+            ],
+            "sources": [
+              "fifth-lcs"
+            ]
+          },
+          {
+            "id": "ocaso",
+            "title": "Qué dice el condicionado público actual de Ocaso Senior",
+            "paragraphs": [
+              "Las condiciones generales Ocaso Decesos Senior 05/26 diferencian las garantías de sepelio y traslado hasta domicilio, de prima única, de Asistencia Legal, Asistencia en Viaje y Servicio de Salud. En las bases del contrato, apartado 4, estas últimas se giran por un periodo inicial de diez años y después por anualidades. No las presentes como complementos gratuitos de por vida.",
+              "El mismo documento regula duración hasta el fallecimiento y ausencia de valores de rescate. Esto no es una cuenta de ahorro recuperable a voluntad. La oferta individual debe concretar garantías elegidas, capital, primas, carencias y condiciones de admisión. El manual comercial histórico de abril de 2023 no acredita precios de hoy ni se utiliza aquí como tarifa."
+            ],
+            "sources": [
+              "fifth-ocaso"
+            ]
+          },
+          {
+            "id": "familia",
+            "title": "Capital de servicio y dinero disponible son preguntas distintas",
+            "paragraphs": [
+              "Comprueba qué servicio se ha valorado, en qué localidad y cómo se actualiza. Un capital más alto no describe por sí solo calidad, traslados o servicios incluidos. Pregunta qué ocurre si el servicio cuesta menos o supera el capital y qué comunicaciones debe realizar la familia antes de contratar servicios por su cuenta.",
+              "Antes de destinar una cantidad importante a una prima única, separa el fondo de emergencia familiar y otras necesidades previsibles. Mantener fondos reservados conserva liquidez, pero exige decidir quién puede acceder a ellos y organizar el servicio. Contratar seguro puede aportar organización contractual; no elimina la necesidad de leer exclusiones o conservar la documentación accesible."
+            ],
+            "sources": []
+          },
+          {
+            "id": "ejemplo",
+            "title": "Una comparación numérica que no necesita predecir la vida",
+            "paragraphs": [
+              "Ejemplo hipotético: 5.000 € de prima única frente a 360 € anuales constantes, sin complementos. A diez años los desembolsos serían 5.000 y 3.600 €; a quince, 5.000 y 5.400 €. El primer cierre anual que supera 5.000 € sería el año 14. Esto solo compara pagos: no estima cuándo ocurrirá un fallecimiento ni equipara capitales o servicios.",
+              "Si introduces aumentos, son hipótesis elegidas, no previsiones de inflación funeraria o tarifa de una aseguradora. La herramienta mantiene constantes los complementos anuales introducidos. Si tu oferta los cobra solo durante algunos años o por un periodo inicial conjunto, calcula el escenario aplicable con el mediador; no conviertas la simplificación del modelo en condición contractual."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Compara desembolsos y conserva las diferencias de cobertura",
+            "paragraphs": [
+              "Los campos empiezan vacíos. Puedes cargar voluntariamente un ejemplo identificado como hipotético y modificarlo. El gráfico y la tabla muestran cada cierre anual. Si no hay cruce durante el horizonte, el resultado lo indica sin inventar uno; si ya hay igualdad al primer año, tampoco implica que una modalidad sea mejor."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Qué debe quedar claro antes del pago",
+            "paragraphs": [
+              "Pide propuesta y documentación previa con el desglose de prima principal, complementos y posibles pagos futuros. Si se ofrece fraccionamiento, comprueba calendario, recargos y efecto de impago: fraccionar no convierte necesariamente el contrato en anual renovable. No decidas solo por la cuota inicial ni por un cruce de desembolsos."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Qué comparar entre modalidades",
+        "tableHeaders": [
+          "Concepto",
+          "Prima única",
+          "Prima periódica"
+        ],
+        "tableRows": [
+          [
+            "Liquidez inicial",
+            "Mayor pago principal",
+            "Pagos repartidos"
+          ],
+          [
+            "Actualizaciones",
+            "Leer capital y complementos",
+            "Leer evolución y recibos"
+          ],
+          [
+            "Decisión",
+            "Servicio, liquidez y condiciones",
+            "Servicio, sostenibilidad y condiciones"
+          ]
+        ],
+        "checklistTitle": "Tu checklist antes de decidir",
+        "pdfTitle": "Checklist: Seguro de decesos de prima única",
+        "checklist": [
+          {
+            "title": "Servicio",
+            "text": "Comprueba localidad, prestaciones y capital."
+          },
+          {
+            "title": "Pago principal",
+            "text": "Separa prima de gastos o complementos."
+          },
+          {
+            "title": "Pagos futuros",
+            "text": "Anota duración, actualizaciones y renovación de complementos."
+          },
+          {
+            "title": "Liquidez",
+            "text": "Reserva recursos para otras necesidades familiares."
+          },
+          {
+            "title": "Admisión",
+            "text": "Comprueba requisitos y carencias del producto ofrecido."
+          },
+          {
+            "title": "Documentación",
+            "text": "Explica a la familia cómo activar el servicio."
+          }
+        ],
+        "copyQuestions": [
+          "¿Qué garantías pago con prima única y cuáles tienen pagos posteriores?",
+          "¿Cómo se actualizan servicio y capital y qué coste podría añadirse?",
+          "¿Qué valor de rescate, devolución o cancelación contempla exactamente el contrato?",
+          "¿Qué debe hacer mi familia antes de contratar servicios por su cuenta?"
+        ],
+        "faq": [
+          {
+            "q": "¿El cruce de costes indica qué seguro debo elegir?",
+            "a": "No. No mide duración de vida, diferencias de garantías, liquidez ni aceptación."
+          },
+          {
+            "q": "¿Prima única significa cero pagos posteriores?",
+            "a": "No necesariamente. Comprueba qué garantías cubre ese pago y la duración de los complementos."
+          }
+        ],
+        "closingTitle": "Prepara una propuesta que puedas entender",
+        "closing": "Podemos revisar contigo las condiciones y organizar los siguientes pasos. Contacta con VPI por correo o WhatsApp; no necesitas compartir las respuestas de la herramienta.",
+        "tools": [
+          {
+            "id": "single-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "Seguro de decesos de prima única",
+            "description": "Compara el pago principal, complementos, capital de servicio y liquidez familiar sin convertir un cruce de costes en una recomendación automática.",
+            "categories": [
+              "funeral"
+            ],
+            "keywords": [
+              "Seguro de decesos de prima única: cómo funciona y cuándo puede interesar.",
+              "Compara el pago principal, complementos, capital de servicio y liquidez familiar sin convertir un cruce de costes en una recomendación automática."
+            ]
+          }
+        ]
+      },
+      "en": {
+        "category": "Decisions and protection",
+        "title": "Single-Premium Funeral Insurance in Spain: How Does It Work?",
+        "subtitle": "Compare the main payment, extras, service capital and family liquidity without treating a cost crossing as an automatic recommendation.",
+        "metaTitle": "Single-Premium Funeral Insurance in Spain: How Does It Work? | VPI",
+        "metaDescription": "Compare the main payment, extras, service capital and family liquidity without treating a cost crossing as an automatic recommendation.",
+        "imageAlt": "Original editorial illustration for single-premium funeral insurance in spain",
+        "imageCredit": "Original VPI illustration; not a depiction of actual clients or premises.",
+        "quick": "A single premium brings payment for specified benefits together. It does not necessarily mean there will never be further payments: check extras, updates and the specific policy terms.",
+        "note": "Sources checked on 10 December 2026. Any individual proposal requires product, documentation and acceptance checks.",
+        "sections": [
+          {
+            "id": "conceptos",
+            "title": "What you pay for with funeral insurance",
+            "paragraphs": [
+              "Funeral insurance arranges or provides the service defined by the policy, subject to its service capital and terms. Life insurance pays an insured amount to beneficiaries for a covered event. Reserved savings provide your own liquidity but do not themselves arrange a funeral, transfers or administration. These decisions can complement each other but are different.",
+              "A natural premium reflects age in its expected progression; a level premium spreads risk more evenly, without necessarily making the bill immutable. Mixed arrangements combine structures under the contract. A single premium concentrates the main payment. For each, identify service, tax or benefit updates that can affect payments."
+            ],
+            "sources": [
+              "fifth-lcs"
+            ]
+          },
+          {
+            "id": "ocaso",
+            "title": "What the current public Ocaso Senior terms say",
+            "paragraphs": [
+              "The public Ocaso Decesos Senior terms dated 05/26 distinguish single-premium funeral and transfer-to-home benefits from Legal Assistance, Travel Assistance and Health Service. Under section 4 of the contract basis, the latter are charged for an initial ten-year period and then annually. They should not be described as free lifetime extras.",
+              "The same document provides for duration until death and no surrender values. This is not a savings account that can be withdrawn at will. An individual offer must specify selected benefits, capital, premiums, waiting periods and acceptance conditions. The historic April 2023 sales manual is not evidence of current prices and is not used as a tariff here."
+            ],
+            "sources": [
+              "fifth-ocaso"
+            ]
+          },
+          {
+            "id": "familia",
+            "title": "Service capital and available cash are different questions",
+            "paragraphs": [
+              "Check the valued service, location and update mechanism. A higher capital alone does not describe service quality, transfers or included assistance. Ask what happens if the service costs less or more than the insured amount and what the family must do before commissioning services independently.",
+              "Before committing a substantial sum to a single premium, separate the household emergency fund and foreseeable needs. Reserved savings preserve liquidity but require decisions about access and arranging the service. Insurance can provide contractual organisation; it does not remove the need to read exclusions and keep documents accessible."
+            ],
+            "sources": []
+          },
+          {
+            "id": "ejemplo",
+            "title": "A numerical comparison without predicting lifespan",
+            "paragraphs": [
+              "Hypothetical example: a €5,000 single premium versus a constant €360 annual premium, without extras. Over ten years payments would be €5,000 and €3,600; over fifteen, €5,000 and €5,400. The first whole-year total above €5,000 is year 14. This compares payments only: it neither estimates death timing nor makes capital or services equivalent.",
+              "Any increases you enter are chosen assumptions, not forecasts of funeral inflation or insurer tariffs. The tool holds entered annual extras constant. If an offer charges extras only for certain years or as an initial bundled period, review that payment schedule with your adviser; the model’s simplification is not a policy term."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Compare payments while preserving coverage differences",
+            "paragraphs": [
+              "Fields start empty. You can voluntarily load a labelled hypothetical example and change it. The chart and table show each year-end total. If no crossing occurs within the horizon, the result says so rather than inventing one; equality in the first year does not make one option better."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "What must be clear before payment",
+            "paragraphs": [
+              "Request the proposal and pre-contractual documents with the main premium, extras and possible later payments itemised. If instalments are offered, check the schedule, charges and consequences of non-payment: instalments do not necessarily make the contract annual renewable. Do not decide solely on the initial payment or a crossing of accumulated totals."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "What to compare between payment types",
+        "tableHeaders": [
+          "Item",
+          "Single premium",
+          "Periodic premium"
+        ],
+        "tableRows": [
+          [
+            "Initial liquidity",
+            "Larger main payment",
+            "Spread payments"
+          ],
+          [
+            "Updates",
+            "Check capital and extras",
+            "Check increases and bills"
+          ],
+          [
+            "Decision",
+            "Service, liquidity and terms",
+            "Service, affordability and terms"
+          ]
+        ],
+        "checklistTitle": "Your checklist before deciding",
+        "pdfTitle": "Checklist: Single-Premium Funeral Insurance in Spain",
+        "checklist": [
+          {
+            "title": "Service",
+            "text": "Check location, services and capital."
+          },
+          {
+            "title": "Main payment",
+            "text": "Separate the main premium and extras."
+          },
+          {
+            "title": "Future payments",
+            "text": "Record duration, updates and renewal of extras."
+          },
+          {
+            "title": "Liquidity",
+            "text": "Keep resources for other household needs."
+          },
+          {
+            "title": "Acceptance",
+            "text": "Check the offered product’s requirements and waiting periods."
+          },
+          {
+            "title": "Documents",
+            "text": "Tell relatives how to request the service."
+          }
+        ],
+        "copyQuestions": [
+          "Which benefits use a single premium and which need later payments?",
+          "How are service and capital updated, and what could add cost?",
+          "What exact surrender, refund or cancellation terms does the contract provide?",
+          "What should my family do before commissioning services independently?"
+        ],
+        "faq": [
+          {
+            "q": "Does a cost crossing tell me which policy to choose?",
+            "a": "No. It does not measure lifespan, benefit differences, liquidity or acceptance."
+          },
+          {
+            "q": "Does single premium mean no later payments?",
+            "a": "Not necessarily. Check which benefits that payment covers and the duration of extras."
+          }
+        ],
+        "closingTitle": "Prepare a proposal you can understand",
+        "closing": "We can work through the terms with you and organise the next steps. Contact VPI by email or WhatsApp; you do not need to share your tool entries.",
+        "tools": [
+          {
+            "id": "single-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "Single-Premium Funeral Insurance in Spain",
+            "description": "Compare the main payment, extras, service capital and family liquidity without treating a cost crossing as an automatic recommendation.",
+            "categories": [
+              "funeral"
+            ],
+            "keywords": [
+              "Single-Premium Funeral Insurance in Spain: How Does It Work?",
+              "Compare the main payment, extras, service capital and family liquidity without treating a cost crossing as an automatic recommendation."
+            ]
+          }
+        ]
+      }
+    },
+    "landlord": {
+      "es": {
+        "category": "Decisiones y protección",
+        "title": "Cómo asegurar una vivienda que tienes alquilada: guía para propietarios.",
+        "subtitle": "Separa daños, responsabilidad, rentas e impago según el uso real de la vivienda y la modalidad contratada.",
+        "metaTitle": "Cómo asegurar una vivienda que tienes alquilada: guía para propietarios. | VPI",
+        "metaDescription": "Separa daños, responsabilidad, rentas e impago según el uso real de la vivienda y la modalidad contratada.",
+        "imageAlt": "Ilustración editorial de cómo asegurar una vivienda que tienes alquilada",
+        "imageCredit": "Ilustración original VPI. No representa clientes ni instalaciones reales.",
+        "quick": "El seguro debe conocer que alquilas la vivienda. Comunidad, propietario e inquilino protegen intereses distintos; una póliza de hogar genérica no acredita por sí sola impago, daños del arrendatario o uso turístico.",
+        "note": "Fuentes comprobadas el 10 de diciembre de 2026. La propuesta individual requiere verificar producto, documentación y aceptación.",
+        "sections": [
+          {
+            "id": "intereses",
+            "title": "Tres seguros pueden convivir sin cubrir lo mismo",
+            "paragraphs": [
+              "El continente corresponde a la construcción y elementos fijos según la definición de póliza. Para el contenido del propietario, inventaría sus muebles y electrodomésticos, no todos los bienes del inquilino. El seguro de comunidad puede cubrir elementos comunes y determinadas partes privativas, pero hay que leer capitales, franquicias y exclusiones antes de descontarlo de tus necesidades.",
+              "La responsabilidad del propietario, la del inquilino y la de la comunidad tampoco son intercambiables. Si una fuga daña el piso inferior, interesa el origen, mantenimiento y responsabilidad, además de la cobertura de reparación del propio daño. Guardar contrato, inventario y comunicaciones ayuda a documentar el caso sin prometer que cualquier fuga esté asegurada."
+            ],
+            "sources": [
+              "fifth-lcs"
+            ]
+          },
+          {
+            "id": "rentas",
+            "title": "Impago y pérdida de alquiler son garantías distintas",
+            "paragraphs": [
+              "Impago de rentas responde al incumplimiento del arrendatario en los supuestos aceptados por su garantía. Pérdida de alquiler puede referirse a rentas que no se perciben por inhabitabilidad tras un siniestro cubierto. Defensa jurídica paga o gestiona actuaciones dentro de límites y condiciones; no sustituye automáticamente ninguna de las dos rentas.",
+              "Ocupación sin título, un contrato con rentas impagadas y un conflicto con antiguo inquilino no son el mismo supuesto. No elijas una cobertura por su nombre comercial: pide el hecho activador, documentación, franquicia, meses máximos y exclusiones de cada cláusula. No sumes sus límites como si fueran una indemnización segura."
+            ],
+            "sources": []
+          },
+          {
+            "id": "modalidades",
+            "title": "Casero y Casero Blindado: qué está publicado y qué debes pedir",
+            "paragraphs": [
+              "La página pública ASISA Hogar para Caseros presenta dos modalidades específicas. Describe Casero para protección del inmueble y responsabilidad, y Casero Blindado con protección más amplia vinculada a rentas y defensa. Su FAQ trata defensa por desahucio y reclamación de rentas, además de determinados supuestos de ocupación. Esto acredita la existencia de las modalidades, no los límites de una oferta individual.",
+              "La propuesta exige comprobar las garantías particulares, el uso admitido y la disponibilidad por el canal VPI. No se trasladan a Casero los importes o servicios de Propietario ni se supone que Casero básico incluye todo lo de Blindado.",
+              "El condicionado público unificado de 2026 reserva las garantías adicionales al Pack Casero Blindado expresamente contratado. El abono de rentas impagadas se regula como adelanto sujeto a requisitos y posible devolución, no como renta garantizada automática. En su apartado de límites y exclusiones figuran tres meses de carencia en conflictos de contrato y exclusión de alquileres de temporada para esa garantía. Por tanto, no trasladamos esta protección a cualquier alquiler temporal o turístico. Los importes y condiciones de tu oferta deben cotejarse con las condiciones particulares."
+            ],
+            "sources": [
+              "fifth-asisa-landlord",
+              "fifth-asisa-casero-terms"
+            ]
+          },
+          {
+            "id": "uso",
+            "title": "Declara el alquiler y los periodos sin ocupación",
+            "paragraphs": [
+              "Alquiler de vivienda habitual, temporal y turístico pueden tener admisión y exclusiones diferentes. Explica el uso real antes de contratar y comunica cambios durante la póliza. Un contrato residencial no acredita que una actividad turística esté aceptada, ni la disponibilidad de una plataforma demuestra que el seguro la cubra.",
+              "Pregunta por límites de desocupación y medidas exigidas: revisión de instalaciones, cierre de agua, vigilancia o condiciones de robo cuando proceda. El desgaste, falta de mantenimiento y daño intencionado no se presumen cubiertos por compartir la palabra daños. Documenta el estado al entregar y recuperar llaves, sin subir fotografías o datos de terceros al orientador."
+            ],
+            "sources": []
+          },
+          {
+            "id": "ejemplos",
+            "title": "Dos situaciones para distinguir lo que necesitas",
+            "paragraphs": [
+              "Ejemplo hipotético: un incendio cubierto obliga a reparar la vivienda durante varios meses. La cobertura de rentas por inhabitabilidad puede ser relevante si está contratada y concurren sus condiciones. No es lo mismo que un inquilino que deja de pagar en una vivienda habitable; para ese segundo supuesto necesitas revisar la garantía de impago y su aceptación.",
+              "Ejemplo hipotético: entregas un piso amueblado para un alquiler temporal. El inventario permite separar tus bienes de los del inquilino, pero no prueba por sí solo que los daños malintencionados estén cubiertos. Contrasta uso temporal, prueba de daño, franquicia y exclusiones antes de valorar esa garantía como protección efectiva."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Crea tu matriz de protección",
+            "paragraphs": [
+              "El orientador adapta las comprobaciones al alquiler, mobiliario, desocupación y prioridades. No evalúa solvencia ni pide documentos de inquilinos. Su resultado es una lista para revisar contratos y solicitar propuesta, no una valoración vinculante del riesgo ni un certificado de cumplimiento."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "Qué llevar a la consulta de hogar",
+            "paragraphs": [
+              "Prepara uso declarado, contrato sin datos personales innecesarios, inventario propio y resumen de póliza de comunidad. Solicita presupuesto con garantías identificadas y fechas. La disponibilidad de modalidad y cualquier selección del riesgo deben confirmarse por el canal seguro correspondiente, nunca con documentos de terceros en esta herramienta."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Quién protege qué interés",
+        "tableHeaders": [
+          "Póliza",
+          "Interés habitual que comprobar",
+          "No asumir"
+        ],
+        "tableRows": [
+          [
+            "Comunidad",
+            "Elementos y responsabilidad comunitarios",
+            "Contenido y rentas del propietario"
+          ],
+          [
+            "Propietario arrendador",
+            "Inmueble, bienes propios y responsabilidad declarada",
+            "Impago o turismo sin cláusula"
+          ],
+          [
+            "Inquilino",
+            "Sus bienes y responsabilidad contratada",
+            "Que sustituya tu protección patrimonial"
+          ]
+        ],
+        "checklistTitle": "Tu checklist antes de decidir",
+        "pdfTitle": "Checklist: Cómo asegurar una vivienda que tienes alquilada",
+        "checklist": [
+          {
+            "title": "Uso real",
+            "text": "Declara habitual, temporal o turístico."
+          },
+          {
+            "title": "Capitales",
+            "text": "Separa reconstrucción, bienes propios y comunidad."
+          },
+          {
+            "title": "Rentas",
+            "text": "Separa impago y pérdida por siniestro; en Blindado verifica adelanto, devolución y exclusión de temporada."
+          },
+          {
+            "title": "Vacíos",
+            "text": "Comprueba duración y medidas exigidas."
+          },
+          {
+            "title": "Daños",
+            "text": "Identifica mantenimiento, vandalismo y franquicias."
+          },
+          {
+            "title": "Cláusulas",
+            "text": "Guarda DIP, condicionado y garantías seleccionadas."
+          }
+        ],
+        "copyQuestions": [
+          "¿Está aceptado mi tipo exacto de alquiler y su desocupación?",
+          "¿Qué cláusula cubre daños del arrendatario y con qué exclusiones?",
+          "¿Impago y pérdida de rentas por siniestro están contratados por separado?",
+          "¿Qué aporta mi póliza frente a comunidad e inquilino?"
+        ],
+        "faq": [
+          {
+            "q": "¿Casero incluye todo lo de Propietario?",
+            "a": "No se puede asumir. Cada modalidad tiene garantías y condiciones propias."
+          },
+          {
+            "q": "¿La herramienta evalúa a mi inquilino?",
+            "a": "No. No pide identidad, ingresos ni documentos de terceros."
+          }
+        ],
+        "closingTitle": "Prepara una propuesta que puedas entender",
+        "closing": "Podemos revisar contigo las condiciones y organizar los siguientes pasos. Contacta con VPI por correo o WhatsApp; no necesitas compartir las respuestas de la herramienta.",
+        "tools": [
+          {
+            "id": "landlord-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "Cómo asegurar una vivienda que tienes alquilada",
+            "description": "Separa daños, responsabilidad, rentas e impago según el uso real de la vivienda y la modalidad contratada.",
+            "categories": [
+              "home"
+            ],
+            "keywords": [
+              "Cómo asegurar una vivienda que tienes alquilada: guía para propietarios.",
+              "Separa daños, responsabilidad, rentas e impago según el uso real de la vivienda y la modalidad contratada."
+            ]
+          }
+        ]
+      },
+      "en": {
+        "category": "Decisions and protection",
+        "title": "Landlord Insurance in Spain: How to Protect Your Rental Property.",
+        "subtitle": "Separate damage, liability, rental loss and unpaid rent according to the property’s actual use and selected cover.",
+        "metaTitle": "Landlord Insurance in Spain: How to Protect Your Rental Property. | VPI",
+        "metaDescription": "Separate damage, liability, rental loss and unpaid rent according to the property’s actual use and selected cover.",
+        "imageAlt": "Original editorial illustration for landlord insurance in spain",
+        "imageCredit": "Original VPI illustration; not a depiction of actual clients or premises.",
+        "quick": "The insurer needs to know that the property is let. The building association, landlord and tenant protect different interests; a generic home policy does not itself establish cover for unpaid rent, tenant damage or holiday letting.",
+        "note": "Sources checked on 10 December 2026. Any individual proposal requires product, documentation and acceptance checks.",
+        "sections": [
+          {
+            "id": "intereses",
+            "title": "Three policies can coexist without covering the same risks",
+            "paragraphs": [
+              "Building cover concerns the structure and fixed elements as defined in the policy. For landlord contents, inventory your furniture and appliances rather than all of the tenant’s belongings. Communal insurance may cover shared areas and some private elements, but read its sums insured, deductibles and exclusions before subtracting it from your needs.",
+              "Landlord, tenant and building-association liabilities are not interchangeable. If a leak damages the flat below, the cause, maintenance and liability matter alongside cover for repairing the damage itself. Keeping the lease, inventory and communications helps document a claim without promising that every leak is insured."
+            ],
+            "sources": [
+              "fifth-lcs"
+            ]
+          },
+          {
+            "id": "rentas",
+            "title": "Unpaid rent and loss of rent are different benefits",
+            "paragraphs": [
+              "Unpaid-rent protection responds to tenant default within the accepted guarantee. Loss of rent may concern income unavailable because insured damage makes the property uninhabitable. Legal protection pays for or manages specified proceedings within limits; it does not automatically replace either income benefit.",
+              "Occupation without title, unpaid rent under a lease and a dispute with a former tenant are different circumstances. Do not select cover by a commercial label: request each clause’s trigger, evidence, excess, maximum months and exclusions. Do not add limits together as if they were a guaranteed payment."
+            ],
+            "sources": []
+          },
+          {
+            "id": "modalidades",
+            "title": "Casero and Casero Blindado: published scope and documents to request",
+            "paragraphs": [
+              "ASISA’s public landlord page presents two specific variants. It describes Casero for property and liability protection and Casero Blindado with broader rental-income and legal protection. Its FAQ covers eviction and rent-recovery assistance as well as certain occupation circumstances. This establishes that the variants exist, not the limits of an individual offer.",
+              "An individual proposal requires checking the selected benefits, accepted use and VPI channel availability. Owner-occupier limits or services are not transferred to Casero, and basic Casero is not assumed to include all Blindado benefits.",
+              "The public unified 2026 terms reserve additional benefits to the expressly selected Casero Blindado pack. Unpaid rent is handled as an advance subject to requirements and possible repayment, rather than automatically guaranteed rental income. Its limits and exclusions include a three-month waiting period for contractual disputes and exclude seasonal lettings for that benefit. We therefore do not extend this protection to all temporary or tourist lets. The amounts and terms of your offer must be checked against the policy schedule."
+            ],
+            "sources": [
+              "fifth-asisa-landlord",
+              "fifth-asisa-casero-terms"
+            ]
+          },
+          {
+            "id": "uso",
+            "title": "Declare the letting type and vacancy periods",
+            "paragraphs": [
+              "Main-home, temporary and holiday lets may have different acceptance terms and exclusions. Explain the actual use before buying and notify changes during the policy. A residential contract does not establish acceptance of tourist activity, and availability on a booking platform says nothing about insurance cover.",
+              "Ask about vacancy limits and required precautions, such as installation checks, water shut-off, supervision or theft conditions where relevant. Wear, poor maintenance and intentional damage are not presumed covered simply because they are all damage. Document condition at handover and return without uploading tenant information or photographs to the tool."
+            ],
+            "sources": []
+          },
+          {
+            "id": "ejemplos",
+            "title": "Two situations that clarify protection needs",
+            "paragraphs": [
+              "Hypothetical example: an insured fire requires several months of repairs. Loss-of-rent cover for uninhabitability may be relevant if selected and its conditions are met. That differs from a tenant who stops paying in a habitable property; the latter needs review of unpaid-rent protection and acceptance.",
+              "Hypothetical example: you let a furnished flat temporarily. An inventory separates your belongings from the tenant’s but does not itself prove malicious-damage cover. Check temporary use, evidence, deductible and exclusions before relying on that benefit."
+            ],
+            "sources": []
+          },
+          {
+            "id": "herramienta",
+            "title": "Build your protection matrix",
+            "paragraphs": [
+              "The tool adapts checks to letting type, furniture, vacancy and priorities. It does not assess creditworthiness or request tenant documents. Its result helps review contracts and request a proposal; it is not binding risk assessment or a compliance certificate."
+            ],
+            "sources": []
+          },
+          {
+            "id": "preguntas",
+            "title": "What to bring to a landlord-insurance enquiry",
+            "paragraphs": [
+              "Prepare the declared use, lease without unnecessary personal details, your inventory and a communal-policy summary. Request an itemised proposal and dates. Product availability and any risk selection must be confirmed through the appropriate secure channel, never by entering third-party documents into this tool."
+            ],
+            "sources": []
+          }
+        ],
+        "tableTitle": "Whose interest is protected",
+        "tableHeaders": [
+          "Policy",
+          "Interest to check",
+          "Do not assume"
+        ],
+        "tableRows": [
+          [
+            "Building association",
+            "Communal elements and liability",
+            "Landlord’s contents and rent"
+          ],
+          [
+            "Landlord",
+            "Property, own contents and declared liability",
+            "Unpaid rent or holiday use without a clause"
+          ],
+          [
+            "Tenant",
+            "Own belongings and selected liability",
+            "That it replaces your property protection"
+          ]
+        ],
+        "checklistTitle": "Your checklist before deciding",
+        "pdfTitle": "Checklist: Landlord Insurance in Spain",
+        "checklist": [
+          {
+            "title": "Actual use",
+            "text": "Declare main-home, temporary or holiday letting."
+          },
+          {
+            "title": "Sums insured",
+            "text": "Separate rebuilding value, your contents and communal cover."
+          },
+          {
+            "title": "Rent",
+            "text": "Separate default and loss after damage; for Blindado check advance payments, repayment and seasonal-let exclusion."
+          },
+          {
+            "title": "Vacancy",
+            "text": "Check duration limits and required precautions."
+          },
+          {
+            "title": "Damage",
+            "text": "Identify maintenance exclusions, vandalism and deductibles."
+          },
+          {
+            "title": "Clauses",
+            "text": "Keep the product document, terms and selected benefits."
+          }
+        ],
+        "copyQuestions": [
+          "Is my exact letting type and vacancy pattern accepted?",
+          "Which clause covers tenant damage and with which exclusions?",
+          "Are unpaid rent and loss of rent after damage separately selected?",
+          "What does my policy add alongside communal and tenant insurance?"
+        ],
+        "faq": [
+          {
+            "q": "Does Casero include all owner-occupier benefits?",
+            "a": "That cannot be assumed. Each variant has its own benefits and terms."
+          },
+          {
+            "q": "Does the tool assess my tenant?",
+            "a": "No. It requests no tenant identity, income or documents."
+          }
+        ],
+        "closingTitle": "Prepare a proposal you can understand",
+        "closing": "We can work through the terms with you and organise the next steps. Contact VPI by email or WhatsApp; you do not need to share your tool entries.",
+        "tools": [
+          {
+            "id": "landlord-fifth-tool",
+            "anchor": "fifth-tool",
+            "name": "Landlord Insurance in Spain",
+            "description": "Separate damage, liability, rental loss and unpaid rent according to the property’s actual use and selected cover.",
+            "categories": [
+              "home"
+            ],
+            "keywords": [
+              "Landlord Insurance in Spain: How to Protect Your Rental Property.",
+              "Separate damage, liability, rental loss and unpaid rent according to the property’s actual use and selected cover."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "fifth-mortgage-law",
+      "es": "Ley 5/2019: artículo 17 y disposición transitoria primera",
+      "en": "Law 5/2019: article 17 and transitional scope",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814"
+    },
+    {
+      "id": "fifth-bde",
+      "es": "Banco de España: seguros hipotecarios",
+      "en": "Banco de España: mortgage insurance",
+      "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/financiacion/hipotecas/guia-textual/primerospasoscon/Seguros_hipotecarios.html"
+    },
+    {
+      "id": "fifth-lcs",
+      "es": "Ley de Contrato de Seguro: contrato, declaración y duración",
+      "en": "Insurance Contract Act: contract, declaration and duration",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501"
+    },
+    {
+      "id": "fifth-inss",
+      "es": "Seguridad Social: titulares y requisitos sanitarios",
+      "en": "Social Security: healthcare entitlement and requirements",
+      "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10938/30476/177505"
+    },
+    {
+      "id": "fifth-return-guide",
+      "es": "Ministerio de Inclusión: guía del retorno",
+      "en": "Ministry of Inclusion: return guide",
+      "url": "https://www.inclusion.gob.es/documents/d/ciudadania/guia-del-retorno-2025-1"
+    },
+    {
+      "id": "fifth-eu",
+      "es": "Unión Europea: cobertura sanitaria al vivir en otro país",
+      "en": "European Union: healthcare when living abroad",
+      "url": "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_es.htm"
+    },
+    {
+      "id": "fifth-asisa-international",
+      "es": "ASISA Internacional Integral: ficha y documentación",
+      "en": "ASISA Internacional Integral: product page and documents",
+      "url": "https://www.asisa.es/seguros-medicos/seguros-medicos-internacionales/integral"
+    },
+    {
+      "id": "fifth-ocaso",
+      "es": "Ocaso Decesos Senior: condiciones generales 05/26",
+      "en": "Ocaso Decesos Senior: general terms 05/26",
+      "url": "https://www.ocaso.es/documents/d/ocaso/condiciones-generales-del-seguro-ocaso-decesos-senior.pdf"
+    },
+    {
+      "id": "fifth-asisa-landlord",
+      "es": "ASISA Hogar Caseros: modalidades y alcance publicado",
+      "en": "ASISA landlord insurance: published variants and scope",
+      "url": "https://www.asisa.es/seguros-de-hogar/caseros"
+    },
+    {
+      "id": "fifth-asisa-casero-terms",
+      "es": "ASISA Casero 2026: condicionado, Pack Blindado y rentas",
+      "en": "ASISA Casero 2026: terms, Blindado pack and rent",
+      "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/caseros/CCGG-ASISA-HOGAR-Casero-unificado-2026.pdf"
+    }
+  ]
+}

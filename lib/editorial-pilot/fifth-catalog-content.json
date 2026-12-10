@@ -1,0 +1,254 @@
+{
+  "mortgage": {
+    "es": {
+      "title": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca.",
+      "excerpt": "Compara primas, intereses y protección con y sin bonificación. La cuota mensual por sí sola no explica el coste de cambiar.",
+      "image": "/editorial-pilot/assets/mortgage-hero.webp",
+      "imageAlt": "Ilustración editorial de ¿compensa sacar el seguro de vida de tu banco? calcula el ahorro real de tu hipoteca.",
+      "metaTitle": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca. | VPI",
+      "metaDescription": "Compara primas, intereses y protección con y sin bonificación. La cuota mensual por sí sola no explica el coste de cambiar.",
+      "sections": [
+        {
+          "heading": "La primera pregunta no es cuánto ahorras, sino qué puede cambiar",
+          "content": [
+            "Puede compensar, pero necesitas comparar coberturas equivalentes y el coste conjunto de préstamo y seguro. Primero aclara si la bonificación puede cambiar legalmente; después calcula ambos escenarios."
+          ]
+        }
+      ],
+      "tips": [
+        "Anota fecha, tipo y condiciones de bonificación."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?",
+      "excerpt": "Compare premiums, interest and protection with and without a mortgage discount. A monthly payment alone does not explain the cost of switching.",
+      "image": "/editorial-pilot/assets/mortgage-hero.webp",
+      "imageAlt": "Original editorial illustration for is it worth switching your mortgage life insurance away from your bank?",
+      "metaTitle": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank? | VPI",
+      "metaDescription": "Compare premiums, interest and protection with and without a mortgage discount. A monthly payment alone does not explain the cost of switching.",
+      "sections": [
+        {
+          "heading": "First establish which terms can change",
+          "content": [
+            "It can be worthwhile, but compare equivalent cover and the combined loan and insurance cost. First establish whether a discount can lawfully change; then calculate both scenarios."
+          ]
+        }
+      ],
+      "tips": [
+        "Record date, rate and discount terms."
+      ],
+      "faqs": []
+    }
+  },
+  "return": {
+    "es": {
+      "title": "Volver a vivir en España después de años en el extranjero: cómo organizar tu cobertura médica.",
+      "excerpt": "Organiza el reconocimiento público, la póliza anterior y las fechas de tu familia para regresar sin dar por resuelta una cobertura pendiente.",
+      "image": "/editorial-pilot/assets/return-hero.webp",
+      "imageAlt": "Ilustración editorial de volver a vivir en españa después de años en el extranjero",
+      "metaTitle": "Volver a vivir en España después de años en el extranjero: cómo organizar tu cobertura médica. | VPI",
+      "metaDescription": "Organiza el reconocimiento público, la póliza anterior y las fechas de tu familia para regresar sin dar por resuelta una cobertura pendiente.",
+      "sections": [
+        {
+          "heading": "Empieza por reconocer la vía pública que te corresponde",
+          "content": [
+            "Antes de cancelar tu seguro extranjero, identifica qué asistencia tendrás en España desde el día del regreso. La vía pública, una cobertura exportable y una póliza privada son comprobaciones separadas."
+          ]
+        }
+      ],
+      "tips": [
+        "Comprueba INSS y gestión autonómica de tarjeta."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "Moving Back to Spain: How to Arrange Your Healthcare Cover.",
+      "excerpt": "Coordinate public entitlement, your previous policy and family dates without assuming pending cover is already active.",
+      "image": "/editorial-pilot/assets/return-hero.webp",
+      "imageAlt": "Original editorial illustration for moving back to spain",
+      "metaTitle": "Moving Back to Spain: How to Arrange Your Healthcare Cover. | VPI",
+      "metaDescription": "Coordinate public entitlement, your previous policy and family dates without assuming pending cover is already active.",
+      "sections": [
+        {
+          "heading": "Start with the applicable public healthcare route",
+          "content": [
+            "Before cancelling insurance abroad, establish what healthcare you will have in Spain from your return date. Public entitlement, exportable cover and private insurance need separate checks."
+          ]
+        }
+      ],
+      "tips": [
+        "Check INSS entitlement and regional card arrangements."
+      ],
+      "faqs": []
+    }
+  },
+  "job": {
+    "es": {
+      "title": "¿Qué pasa con tu seguro médico cuando cambias de empresa?",
+      "excerpt": "Prepara el final del colectivo, una posible opción individual y la nueva cobertura sin confundir antigüedad, carencias y preexistencias.",
+      "image": "/editorial-pilot/assets/job-hero.webp",
+      "imageAlt": "Ilustración editorial de ¿qué pasa con tu seguro médico cuando cambias de empresa?",
+      "metaTitle": "¿Qué pasa con tu seguro médico cuando cambias de empresa? | VPI",
+      "metaDescription": "Prepara el final del colectivo, una posible opción individual y la nueva cobertura sin confundir antigüedad, carencias y preexistencias.",
+      "sections": [
+        {
+          "heading": "La fecha importante es la última de cobertura",
+          "content": [
+            "El seguro de empresa puede terminar en una fecha distinta a tu último día de trabajo. Pide a RRHH confirmación escrita y estudia la transición antes de asumir que una nueva póliza conservará las condiciones."
+          ]
+        }
+      ],
+      "tips": [
+        "Identifica contrato colectivo o individual."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "What Happens to Your Health Insurance When You Change Jobs in Spain?",
+      "excerpt": "Plan the end of group membership, a possible individual option and new cover without confusing insurance history, waiting periods and pre-existing conditions.",
+      "image": "/editorial-pilot/assets/job-hero.webp",
+      "imageAlt": "Original editorial illustration for what happens to your health insurance when you change jobs in spain?",
+      "metaTitle": "What Happens to Your Health Insurance When You Change Jobs in Spain? | VPI",
+      "metaDescription": "Plan the end of group membership, a possible individual option and new cover without confusing insurance history, waiting periods and pre-existing conditions.",
+      "sections": [
+        {
+          "heading": "The critical date is when cover actually ends",
+          "content": [
+            "Employer cover may end on a different date from your last working day. Get written confirmation from HR and plan the transition before assuming a new policy preserves the same terms."
+          ]
+        }
+      ],
+      "tips": [
+        "Identify group or individual contract."
+      ],
+      "faqs": []
+    }
+  },
+  "international": {
+    "es": {
+      "title": "Seguro médico internacional para expatriados y sus familias: qué debes comparar.",
+      "excerpt": "Compara territorio, asistencia ordinaria, hospitalización, límites y continuidad. Un porcentaje de reembolso no cuenta toda la historia.",
+      "image": "/editorial-pilot/assets/international-hero.webp",
+      "imageAlt": "Ilustración editorial de seguro médico internacional para expatriados y sus familias",
+      "metaTitle": "Seguro médico internacional para expatriados y sus familias: qué debes comparar. | VPI",
+      "metaDescription": "Compara territorio, asistencia ordinaria, hospitalización, límites y continuidad. Un porcentaje de reembolso no cuenta toda la historia.",
+      "sections": [
+        {
+          "heading": "Dibuja tu mapa de residencia y atención",
+          "content": [
+            "Para vivir fuera de tu país, comprueba que la póliza cubre residencia y asistencia ordinaria en los países necesarios. La asistencia de urgencia durante un viaje no equivale a un seguro internacional de larga duración."
+          ]
+        }
+      ],
+      "tips": [
+        "Incluye residencia, viajes y exclusiones geográficas."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "International Health Insurance for Expats and Their Families.",
+      "excerpt": "Compare territory, routine care, hospital treatment, limits and continuity. A reimbursement percentage does not tell the whole story.",
+      "image": "/editorial-pilot/assets/international-hero.webp",
+      "imageAlt": "Original editorial illustration for international health insurance for expats and their families.",
+      "metaTitle": "International Health Insurance for Expats and Their Families. | VPI",
+      "metaDescription": "Compare territory, routine care, hospital treatment, limits and continuity. A reimbursement percentage does not tell the whole story.",
+      "sections": [
+        {
+          "heading": "Map where you live and receive care",
+          "content": [
+            "When living abroad, check that the policy covers residence and routine care in the countries you need. Emergency assistance on a trip is not equivalent to long-term international health insurance."
+          ]
+        }
+      ],
+      "tips": [
+        "Include residence, travel and geographical exclusions."
+      ],
+      "faqs": []
+    }
+  },
+  "single": {
+    "es": {
+      "title": "Seguro de decesos de prima única: cómo funciona y cuándo puede interesar.",
+      "excerpt": "Compara el pago principal, complementos, capital de servicio y liquidez familiar sin convertir un cruce de costes en una recomendación automática.",
+      "image": "/editorial-pilot/assets/single-hero.webp",
+      "imageAlt": "Ilustración editorial de seguro de decesos de prima única",
+      "metaTitle": "Seguro de decesos de prima única: cómo funciona y cuándo puede interesar. | VPI",
+      "metaDescription": "Compara el pago principal, complementos, capital de servicio y liquidez familiar sin convertir un cruce de costes en una recomendación automática.",
+      "sections": [
+        {
+          "heading": "Qué estás pagando cuando contratas decesos",
+          "content": [
+            "Una prima única concentra el pago de determinadas garantías. No significa necesariamente que nunca haya pagos posteriores: revisa complementos, actualizaciones y condiciones de la póliza concreta."
+          ]
+        }
+      ],
+      "tips": [
+        "Comprueba localidad, prestaciones y capital."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "Single-Premium Funeral Insurance in Spain: How Does It Work?",
+      "excerpt": "Compare the main payment, extras, service capital and family liquidity without treating a cost crossing as an automatic recommendation.",
+      "image": "/editorial-pilot/assets/single-hero.webp",
+      "imageAlt": "Original editorial illustration for single-premium funeral insurance in spain",
+      "metaTitle": "Single-Premium Funeral Insurance in Spain: How Does It Work? | VPI",
+      "metaDescription": "Compare the main payment, extras, service capital and family liquidity without treating a cost crossing as an automatic recommendation.",
+      "sections": [
+        {
+          "heading": "What you pay for with funeral insurance",
+          "content": [
+            "A single premium brings payment for specified benefits together. It does not necessarily mean there will never be further payments: check extras, updates and the specific policy terms."
+          ]
+        }
+      ],
+      "tips": [
+        "Check location, services and capital."
+      ],
+      "faqs": []
+    }
+  },
+  "landlord": {
+    "es": {
+      "title": "Cómo asegurar una vivienda que tienes alquilada: guía para propietarios.",
+      "excerpt": "Separa daños, responsabilidad, rentas e impago según el uso real de la vivienda y la modalidad contratada.",
+      "image": "/editorial-pilot/assets/landlord-hero.webp",
+      "imageAlt": "Ilustración editorial de cómo asegurar una vivienda que tienes alquilada",
+      "metaTitle": "Cómo asegurar una vivienda que tienes alquilada: guía para propietarios. | VPI",
+      "metaDescription": "Separa daños, responsabilidad, rentas e impago según el uso real de la vivienda y la modalidad contratada.",
+      "sections": [
+        {
+          "heading": "Tres seguros pueden convivir sin cubrir lo mismo",
+          "content": [
+            "El seguro debe conocer que alquilas la vivienda. Comunidad, propietario e inquilino protegen intereses distintos; una póliza de hogar genérica no acredita por sí sola impago, daños del arrendatario o uso turístico."
+          ]
+        }
+      ],
+      "tips": [
+        "Declara habitual, temporal o turístico."
+      ],
+      "faqs": []
+    },
+    "en": {
+      "title": "Landlord Insurance in Spain: How to Protect Your Rental Property.",
+      "excerpt": "Separate damage, liability, rental loss and unpaid rent according to the property’s actual use and selected cover.",
+      "image": "/editorial-pilot/assets/landlord-hero.webp",
+      "imageAlt": "Original editorial illustration for landlord insurance in spain",
+      "metaTitle": "Landlord Insurance in Spain: How to Protect Your Rental Property. | VPI",
+      "metaDescription": "Separate damage, liability, rental loss and unpaid rent according to the property’s actual use and selected cover.",
+      "sections": [
+        {
+          "heading": "Three policies can coexist without covering the same risks",
+          "content": [
+            "The insurer needs to know that the property is let. The building association, landlord and tenant protect different interests; a generic home policy does not itself establish cover for unpaid rent, tenant damage or holiday letting."
+          ]
+        }
+      ],
+      "tips": [
+        "Declare main-home, temporary or holiday letting."
+      ],
+      "faqs": []
+    }
+  }
+}
