@@ -382,7 +382,7 @@ export function mortgageSchedule(
 }
 function premiums(annual: number, growth: number, months: number) {
   let paid = 0;
-  let allocatedTwelfths = 0n;
+  let allocatedTwelfths = BigInt(0);
   for (let firstMonth = 0; firstMonth < months; firstMonth += 12) {
     const year = firstMonth / 12;
     const premium = Math.round(annual * Math.pow(1 + growth / 100, year));
@@ -393,7 +393,7 @@ function premiums(annual: number, growth: number, months: number) {
       BigInt(premium) * BigInt(Math.min(12, months - firstMonth));
   }
   // Round once, half up: never sum fractional cents in floating point.
-  return { paid, accrued: Number((allocatedTwelfths + 6n) / 12n) };
+  return { paid, accrued: Number((allocatedTwelfths + BigInt(6)) / BigInt(12)) };
 }
 /** Largest whole-cent initial annual premium whose allocated cost does not exceed the budget. */
 function premiumThreshold(available: number, growth: number, months: number) {

@@ -248,7 +248,7 @@ test("partial-year premiums round half a cent up using exact integer twelfths", 
     ["0.03", "6", 2],
     ["0.01", "5", 0],
     ["0.01", "7", 1],
-  ]) {
+  ] as const) {
     const result = compareMortgage({
       ...mortgage,
       currentPremium: annual,
