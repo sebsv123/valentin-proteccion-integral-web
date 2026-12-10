@@ -240,3 +240,23 @@ test("matches independent Python Decimal 50-digit monetary fixtures exactly", as
       expected,
     );
 });
+
+test("partial-year premiums round half a cent up using exact integer twelfths", () => {
+  for (const [annual, months, expected] of [
+    ["0.01", "6", 1],
+    ["0.01", "18", 2],
+    ["0.03", "6", 2],
+    ["0.01", "5", 0],
+    ["0.01", "7", 1],
+  ]) {
+    const result = compareMortgage({
+      ...mortgage,
+      currentPremium: annual,
+      alternativePremium: "0",
+      months,
+      horizon: "term",
+    }).result!;
+    assert.equal(result.currentPremium.accrued, expected);
+    assert.equal(result.scenarios[0].saving, expected);
+  }
+});
