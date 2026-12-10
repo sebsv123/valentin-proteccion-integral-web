@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "locale": "es",
+      "view": "desktop",
+      "tools": 14
+    },
+    {
+      "locale": "es",
+      "view": "compact",
+      "tools": 14
+    },
+    {
+      "locale": "es",
+      "view": "tablet",
+      "tools": 14
+    },
+    {
+      "locale": "es",
+      "view": "mobile",
+      "tools": 14
+    },
+    {
+      "locale": "en",
+      "view": "desktop",
+      "tools": 14
+    },
+    {
+      "locale": "en",
+      "view": "compact",
+      "tools": 14
+    },
+    {
+      "locale": "en",
+      "view": "tablet",
+      "tools": 14
+    },
+    {
+      "locale": "en",
+      "view": "mobile",
+      "tools": 14
+    }
+  ],
+  "errors": [],
+  "writes": []
+}

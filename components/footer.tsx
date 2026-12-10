@@ -1,3 +1,4 @@
+import { toolsPublicationDate, toolsPath } from '@/lib/tools-centre/release';
 import { EmailContact } from '@/components/email-contact';
 import { withBlueprintReferral, blueprintWhatsAppMessage, type BlueprintPartner } from '@/lib/blueprint-referral';
 import { getForeignersIntakePath } from '@/lib/foreigners-intake';
@@ -21,6 +22,7 @@ export function Footer({ healthVariant = false, partner }: { healthVariant?: boo
   return (
     <footer className="mt-20 border-t border-[var(--border)] bg-white/92">
       <div className="container-shell py-14">
+        {toolsPublicationDate() && <p className="mb-6"><Link className="font-semibold underline" href={withBlueprintReferral(toolsPath(isEnglish ? "en" : "es"), partner)}>{isEnglish ? "Tools: calculate, compare and plan" : "Herramientas: calcula, compara y planifica"}</Link></p>}
         <div className="grid gap-8 xl:grid-cols-[1.35fr_1fr_1fr_1fr_1fr]">
           <div className="space-y-4">
             <div className="space-y-3">

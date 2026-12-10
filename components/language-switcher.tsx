@@ -9,9 +9,10 @@ import { productPathnames, unavailableLocalePathnames } from '@/lib/product-loca
 import { getBlogPostBySlug } from '@/lib/blog-catalog';
 import type { BlogLocale } from '@/lib/blog-catalog';
 
-const supportedPathnames = new Set(['/', '/blog', '/autonomos', '/contacto', '/extranjeros', '/extranjeros/alquileres', '/seguros', '/seguros/salud', '/seguros/salud-extranjeros', '/internacional', '/internacional/peru', '/internacional/australia', '/internacional/india', '/internacional/corea-del-sur', '/como-te-ayudamos', '/sobre-nosotros', '/opiniones', '/aviso-legal', '/privacidad', '/cookies', '/empresas', '/empresas/salud', '/empresas/ciberseguridad', '/para/autonomos', '/para/familias', '/para/jovenes-profesionales', '/para/seniors', ...Object.keys(productPathnames)]);
+const supportedPathnames = new Set(['/herramientas', '/', '/blog', '/autonomos', '/contacto', '/extranjeros', '/extranjeros/alquileres', '/seguros', '/seguros/salud', '/seguros/salud-extranjeros', '/internacional', '/internacional/peru', '/internacional/australia', '/internacional/india', '/internacional/corea-del-sur', '/como-te-ayudamos', '/sobre-nosotros', '/opiniones', '/aviso-legal', '/privacidad', '/cookies', '/empresas', '/empresas/salud', '/empresas/ciberseguridad', '/para/autonomos', '/para/familias', '/para/jovenes-profesionales', '/para/seniors', ...Object.keys(productPathnames)]);
 
 const localizedPathToInternal: Record<string, string> = {
+  '/tools': '/herramientas',
   '/insurance': '/seguros',
   '/insurance/health': '/seguros/salud',
   '/insurance/health/foreigners': '/seguros/salud-extranjeros',
@@ -62,6 +63,7 @@ export function LanguageSwitcher({ tone = 'dark', appearance = 'pill' }: { tone?
   // hard loads and client navigation so route-pair mapping cannot fall back to
   // the language home page.
   const effectivePathname = toInternalPath(pathname);
+  if (effectivePathname === '/herramientas') return <a className={controlClassName} href={withBlueprintReferral(locale === 'es' ? '/en/tools' : '/herramientas', partner)}>{locale === 'es' ? 'EN' : 'ES'}</a>;
   const localeUnavailable = (unavailableLocalePathnames[locale] as readonly string[]).includes(effectivePathname);
   const blogSlug = effectivePathname.startsWith('/blog/') ? effectivePathname.slice('/blog/'.length) : undefined;
   const blogPost = blogSlug ? getBlogPostBySlug(locale, blogSlug) : undefined;
