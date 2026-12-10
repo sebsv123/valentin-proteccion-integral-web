@@ -1,0 +1,250 @@
+[
+  {
+    "id": "public-health-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-5714",
+    "label": "RD 180/2026, artículos 2–4",
+    "checkedAt": "2026-12-09",
+    "scope": "Public healthcare recognition; special protection for asylum applicants; no universal exclusion from NHS."
+  },
+  {
+    "id": "public-health-ministry",
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/AccesoUsuariosCS/accesoUniversalSP.htm",
+    "label": "Sanidad · acceso universal",
+    "checkedAt": "2026-12-09",
+    "scope": "Conditions, provisional entitlement and regional procedure; not a promise of immediate private admission."
+  },
+  {
+    "id": "madrid-health",
+    "url": "https://sede.comunidad.madrid/prestacion-social/asistencia-sanitaria-extranjeros-dase",
+    "label": "Madrid · DASE",
+    "checkedAt": "2026-12-09",
+    "scope": "Regional example; do not make Madrid paperwork universal."
+  },
+  {
+    "id": "immigration",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+    "label": "RD 1155/2024 consolidado",
+    "checkedAt": "2026-12-09",
+    "scope": "Article 126 general cumulative conditions; time during asylum processing not counted; extraordinary 2026 routes had filing deadline 30 June 2026, expired on review date."
+  },
+  {
+    "id": "identity",
+    "url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/regimen-general/documentacion-de-las-personas-extranjeras/",
+    "label": "Interior · documentación",
+    "checkedAt": "2026-12-09",
+    "scope": "Passport, NIE, TIE and authorization distinct; public identification guidance not insurance underwriting evidence."
+  },
+  {
+    "id": "insurance-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+    "label": "Ley de Contrato de Seguro",
+    "checkedAt": "2026-12-09",
+    "scope": "Questionnaire, information, conditions, loss notification, life/death service distinction. Notice periods apply by contract/Act, not automatic acceptance."
+  },
+  {
+    "id": "asisa-esencial",
+    "url": "https://www.asisa.es/seguros-medicos/esencial",
+    "label": "ASISA Esencial",
+    "checkedAt": "2026-12-09",
+    "scope": "Ambulatory example; no general hospital care. Admission by VPI channel with passport remains to confirm."
+  },
+  {
+    "id": "asisa-completa",
+    "url": "https://www.asisa.es/seguros-medicos/completa-plus-plus",
+    "label": "ASISA Completa ++",
+    "checkedAt": "2026-12-09",
+    "scope": "Full-health example with copayments; no inference of passport/channel admission."
+  },
+  {
+    "id": "asisa-residents",
+    "url": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+    "label": "ASISA Health Residents",
+    "checkedAt": "2026-12-09",
+    "scope": "Separate immigration-oriented product; never automatic quote for everyone without NIE."
+  },
+  {
+    "id": "adeslas-identification",
+    "url": "https://www.segurcaixaadeslas.es/info-registro",
+    "label": "Adeslas · identificación",
+    "checkedAt": "2026-12-09",
+    "scope": "Passport accepted for customer identification online; this is NOT proof of first-contract passport acceptance."
+  },
+  {
+    "id": "sports-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-24430",
+    "label": "Ley 39/2022, artículo 23",
+    "checkedAt": "2026-12-09",
+    "scope": "Federated athletes in official national competition; covers relevant sport and training; do not extend state duty to every hobby club."
+  },
+  {
+    "id": "sports-minimum",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-16129",
+    "label": "RD 849/1993",
+    "checkedAt": "2026-12-09",
+    "scope": "Minimum sports insurance benefits, own statutory scope; not proof of a commercial martial arts acceptance."
+  },
+  {
+    "id": "sports-madrid",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8733",
+    "label": "Ley 15/1994 Madrid",
+    "checkedAt": "2026-12-09",
+    "scope": "Regional federation/affiliation insurance; check specific region and discipline, not universal club obligations."
+  },
+  {
+    "id": "asisa-sports",
+    "url": "https://www.asisa.es/deportivas-escolares/accidentes-deportivos",
+    "label": "ASISA · accidentes deportivos",
+    "checkedAt": "2026-12-09",
+    "scope": "Published distinctions Real Decreto vs tailored sports; traumatic accidental injury vs non-traumatic lesions; concerted network and authorization; no automatic cover for combat/competition."
+  },
+  {
+    "id": "funeral-tariffs",
+    "url": "https://sfmadrid.es/sites/default/files/cssnk_transparency_portal_files/Tarifas%20SFM%202026.pdf",
+    "label": "SFM Madrid · tarifas 2026",
+    "checkedAt": "2026-12-09",
+    "scope": "Amounts excluding VAT, effective 1 Jan 2026; cremation 580.16, standard wake room 633.04, inhumation in niche 301.48; these are line items, not whole funeral quotes."
+  },
+  {
+    "id": "funeral-information",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-13057",
+    "label": "RD 1060/2015 · información de decesos",
+    "checkedAt": "2026-12-09",
+    "scope": "Article 125 insurance product information: natural, level, mixed and single premium; not level total-price guarantee."
+  },
+  {
+    "id": "ocaso-dip",
+    "url": "https://www.ocaso.es/documents/d/ocaso/documento-de-informacion-del-producto-de-seguro-ocaso-decesos.pdf",
+    "label": "OCASO Decesos · DIP 05/26",
+    "checkedAt": "2026-12-09",
+    "scope": "Public summary not internal manual. Single-premium travel/transfer optional; repatriation listed as periodic optional. Not all benefits in every product."
+  },
+  {
+    "id": "home-contract",
+    "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/propietarios/CCGG-WAFR01G0001-Hogar-Propietario-v2.pdf",
+    "label": "ASISA Hogar Propietarios v2 · pp.47–50",
+    "checkedAt": "2026-12-09",
+    "scope": "Express option; no previous title; legal claim6000, main-home alternative accommodation700/month six months, utilities100/month six months with conditions. Separate vandalism limits/deductibles. No automatic payout/eviction."
+  },
+  {
+    "id": "home-product",
+    "url": "https://www.asisa.es/seguros-de-hogar/propietarios",
+    "label": "ASISA Hogar · propietarios",
+    "checkedAt": "2026-12-09",
+    "scope": "Product context, not replacement for particular terms."
+  },
+  {
+    "id": "criminal-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+    "label": "Código Penal · artículos 202 y 245",
+    "checkedAt": "2026-12-09",
+    "scope": "Dwelling trespass vs occupation of non-dwelling premises; legal classification is case-specific, not automatic from absence or hours."
+  },
+  {
+    "id": "education-kors",
+    "url": "https://korsacademy.com/",
+    "label": "KORS Academy · catálogo oficial",
+    "checkedAt": "2026-12-09",
+    "scope": "Current published offer; 2027 dates not established."
+  },
+  {
+    "id": "education-albali",
+    "url": "https://albalicentros.com/",
+    "label": "Albali Centros · catálogo oficial",
+    "checkedAt": "2026-12-09",
+    "scope": "Current published offer; private programme label not guarantee of academic recognition or immigration eligibility."
+  },
+  {
+    "id": "consulate-pe",
+    "url": "https://www.exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "label": "Exteriores · estudios · Perú",
+    "checkedAt": "2026-12-09",
+    "scope": "Consular demarcation and local documents matter; country selection is not nationality-based eligibility. Confirm residence-based competence and latest forms."
+  },
+  {
+    "id": "consulate-co",
+    "url": "https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "label": "Exteriores · estudios · Colombia",
+    "checkedAt": "2026-12-09",
+    "scope": "Consular demarcation and local documents matter; country selection is not nationality-based eligibility. Confirm residence-based competence and latest forms."
+  },
+  {
+    "id": "consulate-mx",
+    "url": "https://www.exteriores.gob.es/Embajadas/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "label": "Exteriores · estudios · México",
+    "checkedAt": "2026-12-09",
+    "scope": "Consular demarcation and local documents matter; country selection is not nationality-based eligibility. Confirm residence-based competence and latest forms."
+  },
+  {
+    "id": "consulate-ec",
+    "url": "https://www.exteriores.gob.es/Consulados/guayaquil/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Ecuador&scd=149&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "label": "Exteriores · estudios · Ecuador (Guayaquil)",
+    "checkedAt": "2026-12-09",
+    "scope": "Consular demarcation and local documents matter; country selection is not nationality-based eligibility. Confirm residence-based competence and latest forms. This page is Guayaquil; Quito has a different demarcation (scd234)."
+  },
+  {
+    "id": "consulate-ar",
+    "url": "https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "label": "Exteriores · estudios · Argentina",
+    "checkedAt": "2026-12-09",
+    "scope": "Consular demarcation and local documents matter; country selection is not nationality-based eligibility. Confirm residence-based competence and latest forms."
+  },
+  {
+    "id": "consulate-cl",
+    "url": "https://www.exteriores.gob.es/Consulados/santiagodechile/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Chile&scd=260&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "label": "Exteriores · estudios · Chile",
+    "checkedAt": "2026-12-09",
+    "scope": "Consular demarcation and local documents matter; country selection is not nationality-based eligibility. Confirm residence-based competence and latest forms."
+  },
+  {
+    "id": "consulate-quito",
+    "url": "https://www.exteriores.gob.es/Consulados/quito/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Ecuador&scd=234&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "label": "Exteriores · estudios · Ecuador (Quito)",
+    "checkedAt": "2026-12-09",
+    "scope": "Separate consular demarcation; use residence-based competence."
+  },
+  {
+    "id": "education-documents",
+    "url": "https://www.educacionfpydeportes.gob.es/mc/convalidacion-homologacion/convalidacion-no-universitaria/solicitud/legalizacion-traduccion.html",
+    "label": "Educación · legalización y traducción",
+    "labelEn": "Education ministry · legalisation and translation",
+    "checkedAt": "2026-12-09",
+    "scope": "Documents and educational recognition are separate from admission and immigration."
+  },
+  {
+    "id": "education-recognition",
+    "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/051270/ficha/051270.html",
+    "label": "Educación · homologación no universitaria",
+    "labelEn": "Education ministry · non-university recognition",
+    "checkedAt": "2026-12-09",
+    "scope": "Documents and educational recognition are separate from admission and immigration."
+  },
+  {
+    "id": "unedasiss",
+    "url": "https://unedasiss.uned.es/faqs",
+    "label": "UNEDasiss · acceso universitario",
+    "labelEn": "UNEDasiss · university entrance",
+    "checkedAt": "2026-12-09",
+    "scope": "Documents and educational recognition are separate from admission and immigration."
+  },
+  {
+    "id": "ocaso-assistance",
+    "url": "https://www.ocaso.es/atencion-cliente/siniestros/decesos",
+    "label": "OCASO · asistencia por fallecimiento",
+    "checkedAt": "2026-12-09",
+    "scope": "Immediate in-person specialist assistance and coordination; no response-time guarantee."
+  },
+  {
+    "id": "ocaso-senior",
+    "url": "https://www.ocaso.es/seguros/decesos-prima-unica",
+    "label": "OCASO · Decesos Senior",
+    "checkedAt": "2026-12-09",
+    "scope": "Currently marketed for over-70s; target audience is not guaranteed individual acceptance."
+  },
+  {
+    "id": "ocaso-senior-terms",
+    "url": "https://www.ocaso.es/documents/d/ocaso/condiciones-generales-del-seguro-ocaso-decesos-senior.pdf",
+    "label": "OCASO · Senior CCGG 05/26",
+    "checkedAt": "2026-12-09",
+    "scope": "Burial/cremation; single premium for funeral expenses/home transfer; optional legal, travel and health services have own payment/duration (Contract bases, section 4, p. 36)."
+  }
+]

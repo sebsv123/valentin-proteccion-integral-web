@@ -1,0 +1,296 @@
+[
+  {
+    "id": "public-health-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-5714",
+    "status": 200,
+    "bytes": 100591,
+    "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-5714",
+    "checkedAt": "2026-12-09T16:08:51.058456+00:00"
+  },
+  {
+    "id": "public-health-ministry",
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/AccesoUsuariosCS/accesoUniversalSP.htm",
+    "status": 200,
+    "bytes": 33150,
+    "finalUrl": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/AccesoUsuariosCS/accesoUniversalSP.htm",
+    "checkedAt": "2026-12-09T16:08:51.200305+00:00"
+  },
+  {
+    "id": "madrid-health",
+    "url": "https://sede.comunidad.madrid/prestacion-social/asistencia-sanitaria-extranjeros-dase",
+    "status": 200,
+    "bytes": 86826,
+    "finalUrl": "https://sede.comunidad.madrid/prestacion-social/asistencia-sanitaria-extranjeros-dase",
+    "checkedAt": "2026-12-09T16:08:52.351505+00:00"
+  },
+  {
+    "id": "immigration",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+    "status": 200,
+    "bytes": 1043745,
+    "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+    "checkedAt": "2026-12-09T16:08:51.119594+00:00"
+  },
+  {
+    "id": "identity",
+    "url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/regimen-general/documentacion-de-las-personas-extranjeras/",
+    "status": 403,
+    "limitation": "HTTP Error 403: Forbidden",
+    "checkedAt": "2026-12-09T16:08:51.030852+00:00"
+  },
+  {
+    "id": "insurance-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+    "status": 200,
+    "bytes": 382017,
+    "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501",
+    "checkedAt": "2026-12-09T16:08:51.058859+00:00"
+  },
+  {
+    "id": "asisa-esencial",
+    "url": "https://www.asisa.es/seguros-medicos/esencial",
+    "status": 200,
+    "bytes": 212931,
+    "finalUrl": "https://www.asisa.es/seguros-medicos/esencial",
+    "checkedAt": "2026-12-09T16:08:51.681242+00:00"
+  },
+  {
+    "id": "asisa-completa",
+    "url": "https://www.asisa.es/seguros-medicos/completa-plus-plus",
+    "status": 200,
+    "bytes": 218992,
+    "finalUrl": "https://www.asisa.es/seguros-medicos/completa-plus-plus",
+    "checkedAt": "2026-12-09T16:08:51.704729+00:00"
+  },
+  {
+    "id": "asisa-residents",
+    "url": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+    "status": 200,
+    "bytes": 214427,
+    "finalUrl": "https://www.asisa.es/seguros-medicos/extranjeros/residencia",
+    "checkedAt": "2026-12-09T16:08:51.776871+00:00"
+  },
+  {
+    "id": "adeslas-identification",
+    "url": "https://www.segurcaixaadeslas.es/info-registro",
+    "status": 403,
+    "limitation": "HTTP Error 403: Forbidden",
+    "checkedAt": "2026-12-09T16:08:51.174735+00:00"
+  },
+  {
+    "id": "sports-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-24430",
+    "status": 200,
+    "bytes": 494375,
+    "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-24430",
+    "checkedAt": "2026-12-09T16:08:51.128730+00:00"
+  },
+  {
+    "id": "sports-minimum",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-16129",
+    "status": 200,
+    "bytes": 43199,
+    "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-16129",
+    "checkedAt": "2026-12-09T16:08:51.166984+00:00"
+  },
+  {
+    "id": "sports-madrid",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8733",
+    "status": 200,
+    "bytes": 191785,
+    "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8733",
+    "checkedAt": "2026-12-09T16:08:51.185133+00:00"
+  },
+  {
+    "id": "asisa-sports",
+    "url": "https://www.asisa.es/deportivas-escolares/accidentes-deportivos",
+    "status": 200,
+    "bytes": 105799,
+    "finalUrl": "https://www.asisa.es/deportivas-escolares/accidentes-deportivos",
+    "checkedAt": "2026-12-09T16:08:51.616879+00:00"
+  },
+  {
+    "id": "funeral-tariffs",
+    "url": "https://sfmadrid.es/sites/default/files/cssnk_transparency_portal_files/Tarifas%20SFM%202026.pdf",
+    "status": 200,
+    "bytes": 292394,
+    "finalUrl": "https://sfmadrid.es/sites/default/files/cssnk_transparency_portal_files/Tarifas%20SFM%202026.pdf",
+    "checkedAt": "2026-12-09T16:08:51.392891+00:00"
+  },
+  {
+    "id": "funeral-information",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-13057",
+    "status": 200,
+    "bytes": 1142852,
+    "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-13057",
+    "checkedAt": "2026-12-09T16:08:52.970764+00:00"
+  },
+  {
+    "id": "ocaso-dip",
+    "url": "https://www.ocaso.es/documents/d/ocaso/documento-de-informacion-del-producto-de-seguro-ocaso-decesos.pdf",
+    "status": 200,
+    "bytes": 133608,
+    "finalUrl": "https://www.ocaso.es/documents/d/ocaso/documento-de-informacion-del-producto-de-seguro-ocaso-decesos.pdf",
+    "checkedAt": "2026-12-09T16:08:51.378675+00:00"
+  },
+  {
+    "id": "home-contract",
+    "url": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/propietarios/CCGG-WAFR01G0001-Hogar-Propietario-v2.pdf",
+    "status": 200,
+    "bytes": 1706261,
+    "finalUrl": "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/propietarios/CCGG-WAFR01G0001-Hogar-Propietario-v2.pdf",
+    "checkedAt": "2026-12-09T16:08:51.467551+00:00"
+  },
+  {
+    "id": "home-product",
+    "url": "https://www.asisa.es/seguros-de-hogar/propietarios",
+    "status": 200,
+    "bytes": 249423,
+    "finalUrl": "https://www.asisa.es/seguros-de-hogar/propietarios",
+    "checkedAt": "2026-12-09T16:08:52.283716+00:00"
+  },
+  {
+    "id": "criminal-law",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+    "status": 200,
+    "bytes": 2926564,
+    "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+    "checkedAt": "2026-12-09T16:08:51.616036+00:00"
+  },
+  {
+    "id": "education-kors",
+    "url": "https://korsacademy.com/",
+    "status": 200,
+    "bytes": 359404,
+    "finalUrl": "https://korsacademy.com/",
+    "checkedAt": "2026-12-09T16:08:54.185483+00:00"
+  },
+  {
+    "id": "education-albali",
+    "url": "https://albalicentros.com/",
+    "status": 200,
+    "bytes": 435193,
+    "finalUrl": "https://albalicentros.com/",
+    "checkedAt": "2026-12-09T16:08:51.797362+00:00"
+  },
+  {
+    "id": "consulate-pe",
+    "url": "https://www.exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "status": 200,
+    "bytes": 161838,
+    "finalUrl": "https://www.exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "checkedAt": "2026-12-09T16:08:55.570723+00:00"
+  },
+  {
+    "id": "consulate-co",
+    "url": "https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "status": 200,
+    "bytes": 184776,
+    "finalUrl": "https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "checkedAt": "2026-12-09T16:08:55.640851+00:00"
+  },
+  {
+    "id": "consulate-mx",
+    "url": "https://www.exteriores.gob.es/Embajadas/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "status": 200,
+    "bytes": 178505,
+    "finalUrl": "https://www.exteriores.gob.es/Embajadas/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "checkedAt": "2026-12-09T16:08:55.702818+00:00"
+  },
+  {
+    "id": "consulate-ec",
+    "url": "https://www.exteriores.gob.es/Consulados/guayaquil/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Ecuador&scd=149&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "status": 200,
+    "bytes": 147254,
+    "finalUrl": "https://www.exteriores.gob.es/Consulados/guayaquil/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Ecuador&scd=149&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "checkedAt": "2026-12-09T16:08:51.839182+00:00"
+  },
+  {
+    "id": "consulate-ar",
+    "url": "https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "status": 200,
+    "bytes": 182620,
+    "finalUrl": "https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "checkedAt": "2026-12-09T16:08:54.169414+00:00"
+  },
+  {
+    "id": "consulate-cl",
+    "url": "https://www.exteriores.gob.es/Consulados/santiagodechile/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Chile&scd=260&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "status": 200,
+    "bytes": 153396,
+    "finalUrl": "https://www.exteriores.gob.es/Consulados/santiagodechile/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Chile&scd=260&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "checkedAt": "2026-12-09T16:08:52.327633+00:00"
+  },
+  {
+    "id": "consulate-quito",
+    "url": "https://www.exteriores.gob.es/Consulados/quito/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Ecuador&scd=234&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "status": 200,
+    "bytes": 173407,
+    "finalUrl": "https://www.exteriores.gob.es/Consulados/quito/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Ecuador&scd=234&scs=Visados+Nacionales+-+Visado+de+estudios",
+    "checkedAt": "2026-12-09T16:08:54.466150+00:00"
+  },
+  {
+    "id": "education-documents",
+    "url": "https://www.educacionfpydeportes.gob.es/mc/convalidacion-homologacion/convalidacion-no-universitaria/solicitud/legalizacion-traduccion.html",
+    "status": 200,
+    "bytes": 24826,
+    "finalUrl": "https://www.educacionfpydeportes.gob.es/mc/convalidacion-homologacion/convalidacion-no-universitaria/solicitud/legalizacion-traduccion.html",
+    "checkedAt": "2026-12-09T16:08:52.690337+00:00"
+  },
+  {
+    "id": "education-recognition",
+    "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/051270/ficha/051270.html",
+    "status": 200,
+    "bytes": 105260,
+    "finalUrl": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/051270/ficha/051270.html",
+    "checkedAt": "2026-12-09T16:08:52.814274+00:00"
+  },
+  {
+    "id": "unedasiss",
+    "url": "https://unedasiss.uned.es/faqs",
+    "status": 200,
+    "bytes": 145109,
+    "finalUrl": "https://unedasiss.uned.es/faqs",
+    "checkedAt": "2026-12-09T16:08:53.010885+00:00"
+  },
+  {
+    "id": "kors-programme",
+    "url": "https://korsacademy.com/carrito/cursos-visado-estancia-estudios/logistica-comercial/",
+    "status": 200,
+    "bytes": 335125,
+    "finalUrl": "https://korsacademy.com/carrito/cursos-visado-estancia-estudios/logistica-comercial/",
+    "checkedAt": "2026-12-09T16:08:54.514552+00:00"
+  },
+  {
+    "id": "albali-programme",
+    "url": "https://albalicentros.com/master-profesional/electricidad/",
+    "status": 200,
+    "bytes": 436115,
+    "finalUrl": "https://albalicentros.com/master-profesional/electricidad/",
+    "checkedAt": "2026-12-09T16:08:53.120424+00:00"
+  },
+  {
+    "id": "ocaso-assistance",
+    "url": "https://www.ocaso.es/atencion-cliente/siniestros/decesos",
+    "status": 200,
+    "bytes": 509232,
+    "finalUrl": "https://www.ocaso.es/atencion-cliente/siniestros/decesos",
+    "checkedAt": "2026-12-09T18:28:38.066460+00:00"
+  },
+  {
+    "id": "ocaso-senior",
+    "url": "https://www.ocaso.es/seguros/decesos-prima-unica",
+    "status": 200,
+    "bytes": 601934,
+    "finalUrl": "https://www.ocaso.es/seguros/decesos-prima-unica",
+    "checkedAt": "2026-12-09T18:28:38.502732+00:00"
+  },
+  {
+    "id": "ocaso-senior-terms",
+    "url": "https://www.ocaso.es/documents/d/ocaso/condiciones-generales-del-seguro-ocaso-decesos-senior.pdf",
+    "status": 200,
+    "bytes": 795729,
+    "finalUrl": "https://www.ocaso.es/documents/d/ocaso/condiciones-generales-del-seguro-ocaso-decesos-senior.pdf",
+    "checkedAt": "2026-12-09T18:28:38.686667+00:00"
+  }
+]

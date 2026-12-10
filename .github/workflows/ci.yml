@@ -81,6 +81,9 @@ jobs:
       - name: Isolated editorial publication candidate and rebuilt rollback
         run: npm run test:editorial-release
 
+      - name: Fourth cohort protected review, isolated activation and rollback
+        run: npm run test:editorial-fourth:rendered
+
       - name: Corporate social metadata and brand regression
         run: npm run test:social:rendered
 

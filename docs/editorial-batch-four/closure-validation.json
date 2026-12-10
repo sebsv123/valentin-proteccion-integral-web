@@ -1,0 +1,31 @@
+{
+  "approvedBase": "ba81c97fa10218db48a46e4206edaa0a9806f11f",
+  "changedArticlePairs": [
+    "passport",
+    "funeral"
+  ],
+  "otherArticlePairsUnchanged": [
+    "sports",
+    "occupation",
+    "latam"
+  ],
+  "priorProtectedFiles": 54,
+  "priorFilesUnchanged": true,
+  "publicHealthAndImmigrationSectionsUnchanged": true,
+  "internalManualsAccessedByCodex": false,
+  "internalConfirmation": "References supplied directly by VPI; ASISA 2026 PDF pp. 159/161 for identification, separate Premium eligibility scope. Ocaso historical sales manual not treated as current terms.",
+  "publicOcasoSourcesChecked": 3,
+  "updatedPdfs": 4,
+  "a4PagesPerPdf": 2,
+  "editorialTestsPassed": 3600,
+  "browserOrienterCombinations": 2672,
+  "browserAdditionalGuaranteeCases": 162,
+  "browserViews": 30,
+  "browserPageErrors": 0,
+  "browserNetworkWrites": 0,
+  "publicationManifest": "review",
+  "publishedAt": null,
+  "mergeOrDeploymentPerformed": false,
+  "remoteCi": "See final head and successful run in PR #32",
+  "sourcePointer": "Ocaso Senior 05/26: Bases del contrato, apartado 4, página impresa 36"
+}

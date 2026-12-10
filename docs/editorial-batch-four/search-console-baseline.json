@@ -1,0 +1,299 @@
+{
+  "retrievedAt": "2026-12-09",
+  "siteUrl": "sc-domain:valentinproteccionintegral.com",
+  "startDate": "2026-09-07",
+  "endDate": "2026-12-06",
+  "dimensions": [
+    "query",
+    "page"
+  ],
+  "rowCount": 815,
+  "hasMore": false,
+  "filters": [],
+  "dataState": "final",
+  "type": "web",
+  "rowLimit": 1000,
+  "clusters": {
+    "passport": {
+      "rows": 6,
+      "clicks": 0,
+      "impressionsByQueryPage": 22,
+      "sample": [
+        {
+          "keys": [
+            "cómo contratar la luz sin nie en españa",
+            "https://valentinproteccionintegral.com/extranjeros"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 81
+        },
+        {
+          "keys": [
+            "qu seguro de viaje cubre la prdida o robo del pasaporte en el extranjero?",
+            "https://valentinproteccionintegral.com/seguros/viaje"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "keys": [
+            "seguro de salud para extranjeros con pasaporte",
+            "https://valentinproteccionintegral.com/seguros/salud-extranjeros"
+          ],
+          "clicks": 0,
+          "impressions": 12,
+          "ctr": 0,
+          "position": 80
+        },
+        {
+          "keys": [
+            "seguro de salud para extranjeros con pasaporte",
+            "https://valentinproteccionintegral.com/visados/seguro-medico"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 6.5
+        },
+        {
+          "keys": [
+            "seguro medico con pasaporte",
+            "https://valentinproteccionintegral.com/visados/seguro-medico"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 95
+        },
+        {
+          "keys": [
+            "¿qué seguro de viaje cubre la pérdida o robo del pasaporte en el extranjero?",
+            "https://valentinproteccionintegral.com/seguros/viaje"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 9.8
+        }
+      ]
+    },
+    "sports": {
+      "rows": 1,
+      "clicks": 0,
+      "impressionsByQueryPage": 1,
+      "sample": [
+        {
+          "keys": [
+            "padre, 47 años, dos hijos de 15 y 17 que compiten en fútbol. busco el seguro que mejor cubra urgencias deportivas los fines de semana, fisio ilimitada y psicología para adolescentes, sin copagos que disparen el gasto mensual.",
+            "https://valentinproteccionintegral.com/seguros/salud/senior"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        }
+      ]
+    },
+    "funeral": {
+      "rows": 84,
+      "clicks": 0,
+      "impressionsByQueryPage": 1555,
+      "sample": [
+        {
+          "keys": [
+            "aseguradora de decesos madrid",
+            "https://valentinproteccionintegral.com/para/seniors"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 4
+        },
+        {
+          "keys": [
+            "aseguradora de decesos madrid",
+            "https://valentinproteccionintegral.com/seguros/accidentes-decesos"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 32
+        },
+        {
+          "keys": [
+            "aseguradora de decesos madrid",
+            "https://valentinproteccionintegral.com/seguros/decesos"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "keys": [
+            "aseguradoras de decesos",
+            "https://valentinproteccionintegral.com/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 3
+        },
+        {
+          "keys": [
+            "aseguradoras de decesos en madrid",
+            "https://valentinproteccionintegral.com/seguros/accidentes-decesos"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 33.5
+        },
+        {
+          "keys": [
+            "aseguradoras de decesos en madrid",
+            "https://valentinproteccionintegral.com/seguros/decesos"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 18.5
+        },
+        {
+          "keys": [
+            "aseguradoras de decesos madrid",
+            "https://valentinproteccionintegral.com/seguros/decesos"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 13
+        },
+        {
+          "keys": [
+            "aseguradoras decesos",
+            "https://valentinproteccionintegral.com/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "keys": [
+            "aseguradoras decesos en madrid",
+            "https://valentinproteccionintegral.com/para/seniors"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 4.5
+        },
+        {
+          "keys": [
+            "aseguradoras decesos en madrid",
+            "https://valentinproteccionintegral.com/seguros/accidentes-decesos"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 28
+        },
+        {
+          "keys": [
+            "aseguradoras decesos en madrid",
+            "https://valentinproteccionintegral.com/seguros/decesos"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 19
+        },
+        {
+          "keys": [
+            "aseguradoras decesos madrid",
+            "https://valentinproteccionintegral.com/para/seniors"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "keys": [
+            "aseguradoras decesos madrid",
+            "https://valentinproteccionintegral.com/seguros/accidentes-decesos"
+          ],
+          "clicks": 0,
+          "impressions": 56,
+          "ctr": 0,
+          "position": 71.4
+        },
+        {
+          "keys": [
+            "aseguradoras decesos madrid",
+            "https://valentinproteccionintegral.com/seguros/decesos"
+          ],
+          "clicks": 0,
+          "impressions": 64,
+          "ctr": 0,
+          "position": 20.3
+        },
+        {
+          "keys": [
+            "aseguradoras decesos madrid",
+            "https://valentinproteccionintegral.com/seguros/decesos/familias"
+          ],
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 69.3
+        }
+      ]
+    },
+    "occupation": {
+      "rows": 0,
+      "clicks": 0,
+      "impressionsByQueryPage": 0,
+      "sample": []
+    },
+    "latam": {
+      "rows": 2,
+      "clicks": 2,
+      "impressionsByQueryPage": 44,
+      "sample": [
+        {
+          "keys": [
+            "vip global peru",
+            "https://valentinproteccionintegral.com/internacional/peru"
+          ],
+          "clicks": 2,
+          "impressions": 43,
+          "ctr": 0.0465,
+          "position": 4.8
+        },
+        {
+          "keys": [
+            "seguro médico para viajar a españa desde colombia",
+            "https://valentinproteccionintegral.com/visados/seguro-medico"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 50
+        }
+      ]
+    }
+  },
+  "limits": [
+    "GSC dates in Pacific Time; last three days excluded.",
+    "No ranking claims outside this actual GSC sample.",
+    "Overlapping query/page impressions cannot be treated as unique people or summed across clusters.",
+    "New batches published 8/9 December have no finalized observation window here.",
+    "No new tool collection or write to Search Console."
+  ]
+}

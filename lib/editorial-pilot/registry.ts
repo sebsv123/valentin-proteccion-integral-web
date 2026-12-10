@@ -7,9 +7,34 @@ export type PilotId =
   | 'corporate'
   | 'copays'
   | 'life'
-  | 'renewal';
+  | 'renewal'
+  | 'passport'
+  | 'sports'
+  | 'funeral'
+  | 'occupation'
+  | 'latam';
 export const pilotReviewed = '2026-12-04';
 export const pilotRegistry = {
+  passport: {
+    es: 'seguro-medico-con-pasaporte-sin-nie',
+    en: 'health-insurance-spain-passport-without-nie',
+  },
+  sports: {
+    es: 'seguro-accidentes-deportistas-clubes',
+    en: 'sports-accident-insurance-athletes-clubs-spain',
+  },
+  funeral: {
+    es: 'cuanto-cuesta-funeral-espana',
+    en: 'funeral-costs-spain-planning-guide',
+  },
+  occupation: {
+    es: 'seguro-hogar-ocupacion-ilegal',
+    en: 'home-insurance-illegal-occupation-spain',
+  },
+  latam: {
+    es: 'estudiar-espana-desde-latinoamerica',
+    en: 'studying-spain-from-latin-america',
+  },
   copays: {
     es: 'seguro-medico-con-o-sin-copagos',
     en: 'health-insurance-with-or-without-copayments-spain',
@@ -57,6 +82,10 @@ export function pilotLanguageTarget(pathname: string, locale: PilotLocale) {
 export const pilotAsset = (name: string) => `/editorial-pilot/assets/${name}`;
 
 export const pilotReviewedFor = (id: PilotId) =>
-  ['senior', 'property', 'corporate', 'copays', 'life', 'renewal'].includes(id)
-    ? '2026-12-08'
-    : pilotReviewed;
+  ['passport', 'sports', 'funeral', 'occupation', 'latam'].includes(id)
+    ? '2026-12-09'
+    : ['senior', 'property', 'corporate', 'copays', 'life', 'renewal'].includes(
+          id,
+        )
+      ? '2026-12-08'
+      : pilotReviewed;

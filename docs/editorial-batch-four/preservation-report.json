@@ -1,0 +1,277 @@
+{
+  "base": "4f7a92612157d7096e0f6afa47ffb154116873b8",
+  "checkedFiles": 54,
+  "allUnchanged": true,
+  "files": [
+    {
+      "path": "content/editorial-pilot/assets/copays-en-social.jpg",
+      "sha256": "480057e7bf3b5444d87c94fd9e5e319982e2454d35a1f912094c81f94ffd41f7",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/copays-en.pdf",
+      "sha256": "b9da6ece62c7e59d0fdffab1cee5a89b97ea233122a79dbec523e5449fee458e",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/copays-es-social.jpg",
+      "sha256": "c1c220757bdabc36dd7705a1e32f14fe66d16ce7db876e920bb73208f1267cd3",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/copays-es.pdf",
+      "sha256": "b1d702134caa4e5565d1d656308e0e33cba0baffaeadbebcec588cfdb30c5fa1",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/copays-hero.webp",
+      "sha256": "c48a9a4c7106d286fbb01dc76482b23f3a34700e58092508d281c12ec5d2f04e",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/corporate-en-social.jpg",
+      "sha256": "62be213b7a3e3a35ed2f1d368c6f4a69ae9d3df3640fcef8186738135f77fc81",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/corporate-en.pdf",
+      "sha256": "db3190d52da4cf7cd045cdd27797e55fb21cbef55cd6d3fea30255760e93c109",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/corporate-es-social.jpg",
+      "sha256": "302c32cc8247f638796e3c396262a0113e905bafffd9966944fd04e2a78e6f15",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/corporate-es.pdf",
+      "sha256": "878972528daa2649be9e853042bdce8c28cbf9399c8d7f977c4048b8773baf6f",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/corporate-hero.webp",
+      "sha256": "50ae0dd7866a39c993a8949d5d3b1481520574f5c2973e86a900a0f7f95c6be7",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/insurance-en-social.jpg",
+      "sha256": "d5d3f199fb5ff286daf3fa69b54fb282a6960744c779dcdc5d711c718df5f2a4",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/insurance-en.pdf",
+      "sha256": "37842086f5e678d571f79ee6e3b7b18c551add59c2f0fc9cdbaeed66e06e53af",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/insurance-es-social.jpg",
+      "sha256": "419e9f132427cd482d7ec9c17bb01a95df273b5693637cf151f68453adb89b66",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/insurance-es.pdf",
+      "sha256": "a4253ae727493c48863fe3a6da62479bec818239b9774c1755ceb57215f0e7aa",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/insurance-hero.webp",
+      "sha256": "ec6a16f65661b176899fa3b26365d1b255cc20771d6ec34127bce466515437bb",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/life-en-social.jpg",
+      "sha256": "083171679c02b05b5fc60771f6a6b46e5efddc128a4387e537d0e8afcb1e9e8e",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/life-en.pdf",
+      "sha256": "fc9ba71fab4fb7f38b01bc96ef909f010216a9fad8fe1a201b918bb405896567",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/life-es-social.jpg",
+      "sha256": "76b0ee12806384ff70ec6d5ad1c7250778fd227711adda46878b07fbaae98e93",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/life-es.pdf",
+      "sha256": "a590baaf9059969859d71d477d682589185bd1782c481917e0bd69e1b03d08ad",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/life-hero.webp",
+      "sha256": "df8f65f70d8a2af777de4225d752833fea86f0315f994abd3bc4b93ed1764849",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/property-en-social.jpg",
+      "sha256": "1d3d873d02d2d2910d3a957b5c96d4612d5e53201df14994d66a8982bafc54cd",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/property-en.pdf",
+      "sha256": "3461abd44bf9d1e13fa4428f372d7a00d775c2ce6e5dafa5f5460c299b5e52e1",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/property-es-social.jpg",
+      "sha256": "d90f1a9b7a94153e8fa64ae0409b26c7b654eb890e00d2423d209e2c49663385",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/property-es.pdf",
+      "sha256": "716b049f92bb150d9f38de63b5fea17729dfa47aef2cbda84dd89b220c8992f9",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/property-hero.webp",
+      "sha256": "56f61a20825ffe26072feabcf169d374ab176278b84a77871b2c640293015815",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/renewal-en-social.jpg",
+      "sha256": "3f9df46744462c98450a139b30ab54be3cc8b6ce87f3ef472db8704880f3b561",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/renewal-en.pdf",
+      "sha256": "5c9f21eac619cbce350ada2ef7e1bef473a0a894efb1288391401320e5f77250",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/renewal-es-social.jpg",
+      "sha256": "517125ed01d31f180342333bc0b312f3dca98b5933ba402ef257b858ac31a962",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/renewal-es.pdf",
+      "sha256": "44a5c484c72f110408db471e05d6215dff4389d8b33ebcb0f94dd7b435ffeb0c",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/renewal-hero.webp",
+      "sha256": "84e26efc4734fc5b21720080eefa6c94b6514cc93661e0ea8aebc13e4f6cb72b",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/senior-en-social.jpg",
+      "sha256": "86c15fc87cdbdc3ed954273005e2a3ad01fd8814023610cd5ae187d7d4744579",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/senior-en.pdf",
+      "sha256": "c7d071bc40c280dc5c72ece85f7353dd104ef3bff1854b9461f2d107d6423ce4",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/senior-es-social.jpg",
+      "sha256": "c666c9725f91c862f7160e22da4ac1c9023b4d0d72d21bb16de0c48b491dd146",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/senior-es.pdf",
+      "sha256": "53cbe0ac3f1860b7b595e07e5e63cd96f3933bcb25468bee08ee04a54f591178",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/senior-hero.webp",
+      "sha256": "b69f6dd810a18b23fc493acb65dc09ced29880a6028481d53d73dbfd86bd28b9",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/study-en-social.jpg",
+      "sha256": "6e78ce2a4fe7777a22416e032ddc03e860daa498ad2834cf53e9ece719469786",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/study-en.pdf",
+      "sha256": "a3b4666d4520227a3b5507abd66f747ce28d7e3acd6e047746bbaa2d6433ab50",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/study-es-social.jpg",
+      "sha256": "b798676f1e1e888f398c0b970212b51afed3f456d9dfa6fe878a7ef48a47a7b0",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/study-es.pdf",
+      "sha256": "f8c2e3315a5aa4f71d747a67e3ec655ec18ed70e39ed56d95e784a769bf78122",
+      "unchanged": true
+    },
+    {
+      "path": "content/editorial-pilot/assets/study-hero.webp",
+      "sha256": "34431ba722964952dcb3dd701d3010ab9cae1edd799a5f598cb3982083056ce9",
+      "unchanged": true
+    },
+    {
+      "path": "lib/editorial-pilot/release.json",
+      "sha256": "df6e267240a72fb545433a1df0ecf1e45c3d9af1a7cbb53ac087d89abdf4ebb9",
+      "unchanged": true
+    },
+    {
+      "path": "lib/editorial-pilot/batch-release.json",
+      "sha256": "1f20f1025a62bb00a12640908cd1adb9cb0ff6b323e1dc6498aeda3b95966a9d",
+      "unchanged": true
+    },
+    {
+      "path": "lib/editorial-pilot/third-release.json",
+      "sha256": "46db0790f018479269065efe1de801a5aa728b4f4f7cc8b1f3ed1e4d2b2cb8fb",
+      "unchanged": true
+    },
+    {
+      "path": "lib/editorial-pilot/articles.json",
+      "sha256": "97e0c3cc3542eab4307e2be92b18926cf9bfd0535ae40b74b36a0730f934fbb5",
+      "unchanged": true
+    },
+    {
+      "path": "lib/editorial-pilot/third-articles.json",
+      "sha256": "5c42cfe1e54f3c777fe9b42d84402b3e27c650834601e95fe37a240394d7f180",
+      "unchanged": true
+    },
+    {
+      "path": "lib/editorial-pilot/programmes.json",
+      "sha256": "9726518c846f74ebc60c93d88b9d51a931be8a3d712797774d17de41e180d61c",
+      "unchanged": true
+    },
+    {
+      "path": "lib/editorial-pilot/partners.ts",
+      "sha256": "90c60ee21f6d74ae76973444c01b343feb6992c75098c2bb914c315230a7a225",
+      "unchanged": true
+    },
+    {
+      "path": "lib/editorial-pilot/decision-money.ts",
+      "sha256": "e309a498417c6970205af869a24799ca590cb41f8a8420eac33b2588eb8fbb68",
+      "unchanged": true
+    },
+    {
+      "path": "lib/editorial-pilot/renewal-planner.ts",
+      "sha256": "99e505b47a91e5fb96986e0799b51ba878a06b32ec4494925d7cbf3754c6a3da",
+      "unchanged": true
+    },
+    {
+      "path": "lib/site-config.ts",
+      "sha256": "2e36ba29c85926464dd8fe5cd84f2bf15c54ad6078f986d23d10a9dadd27be72",
+      "unchanged": true
+    },
+    {
+      "path": "lib/blueprint-referral.ts",
+      "sha256": "cde63e2bfa6b251bb0c0eeabd78155a59b6bc6e3be8cbe95388008e3d2ff4079",
+      "unchanged": true
+    },
+    {
+      "path": "components/email-contact.tsx",
+      "sha256": "9922a96db2cf96ad4f02cfb450898b577bde38434627b8db5899eace7f796a00",
+      "unchanged": true
+    },
+    {
+      "path": "components/extranjeros/blueprint-referral.tsx",
+      "sha256": "c6f3112b0c2e71026db2a4df360c2832c953687b166ba372b48e1ecb9a6aba4d",
+      "unchanged": true
+    },
+    {
+      "path": "docs/VPI_EDITORIAL_STANDARD.md",
+      "sha256": "a838f9b3e0cb2215590c4dcbe4e6261398c6966a8bc0492a8902f47fd32a15be",
+      "unchanged": true
+    }
+  ]
+}

@@ -1,3 +1,10 @@
+import { FourthTool } from '@/components/editorial-pilot/fourth-tools';
+import { FourthContact } from '@/components/editorial-pilot/fourth-contact';
+import {
+  FourthRelated,
+  FourthPublishedLinks,
+} from '@/components/editorial-pilot/fourth-related';
+import { isFourthArticle } from './release';
 import { CopayComparator } from '@/components/editorial-pilot/copay-comparator';
 import { LifeCalculator } from '@/components/editorial-pilot/life-calculator';
 import { RenewalPlanner } from '@/components/editorial-pilot/renewal-planner';
@@ -205,8 +212,8 @@ export async function renderPilot(
                 <Image
                   unoptimized
                   src={pilotAsset(`${id}-hero.webp`)}
-                  width={1600}
-                  height={1067}
+                  width={isFourthArticle(id) ? 1440 : 1600}
+                  height={isFourthArticle(id) ? 810 : 1067}
                   priority
                   sizes="(max-width:760px) 100vw, 48vw"
                   alt={p.imageAlt}
@@ -222,6 +229,7 @@ export async function renderPilot(
             </span>
             <p>{p.quick}</p>
           </div>
+          {id === 'passport' && <FourthContact id={id} locale={locale} />}
           <div className={styles.reading}>
             <aside className={styles.sidebar}>
               <nav aria-label={en ? 'On this page' : 'En este artículo'}>
@@ -237,11 +245,13 @@ export async function renderPilot(
                   <li>
                     <a
                       href={
-                        decisionIds.includes(id)
-                          ? '#decision-tool'
-                          : id === 'corporate'
-                            ? '#presupuesto'
-                            : '#orientador'
+                        isFourthArticle(id)
+                          ? '#fourth-tool'
+                          : decisionIds.includes(id)
+                            ? '#decision-tool'
+                            : id === 'corporate'
+                              ? '#presupuesto'
+                              : '#orientador'
                       }
                     >
                       {id === 'corporate'
@@ -291,7 +301,39 @@ export async function renderPilot(
                       ))}
                     </p>
                   )}
-                  {((id === 'study' && index === 0) ||
+                  {isFourthArticle(id) && section.id === 'herramienta' && (
+                    <FourthTool id={id} locale={locale} />
+                  )}
+                  {isFourthArticle(id) &&
+                    section.id === 'preguntas' &&
+                    p.copyQuestions && (
+                      <CopyQuestions
+                        locale={locale}
+                        title={
+                          en
+                            ? 'Questions you can copy'
+                            : 'Preguntas que puedes copiar'
+                        }
+                        items={p.copyQuestions}
+                      />
+                    )}
+                  {id === 'latam' && section.id === 'centros' && (
+                    <>
+                      <ProgrammeList
+                        articleId={id}
+                        checkedAt="2026-12-09"
+                        programmes={educationProgrammes.filter(
+                          (p) =>
+                            p.id === 'kors-logistica' ||
+                            p.id === 'albali-electricidad',
+                        )}
+                        locale={locale}
+                      />
+                      <FourthContact id={id} locale={locale} />
+                    </>
+                  )}
+                  {((isFourthArticle(id) && section.id === 'comparar') ||
+                    (id === 'study' && index === 0) ||
                     (id === 'insurance' && section.id === 'viaje-o-salud') ||
                     ([
                       'senior',
@@ -486,98 +528,105 @@ export async function renderPilot(
               <section className={styles.closing}>
                 <h2>{p.closingTitle}</h2>
                 <p>{p.closing}</p>
-                {[
-                  'senior',
-                  'property',
-                  'corporate',
-                  'copays',
-                  'life',
-                  'renewal',
-                ].includes(id) && (
+                {isFourthArticle(id) ? (
+                  <FourthContact id={id} locale={locale} />
+                ) : (
                   <>
-                    <EmailContact
-                      locale={locale}
-                      context={
-                        id === 'corporate'
-                          ? 'business'
-                          : id === 'property'
-                            ? 'home'
-                            : 'insurance'
-                      }
-                      partner={partner}
-                    />
+                    {[
+                      'senior',
+                      'property',
+                      'corporate',
+                      'copays',
+                      'life',
+                      'renewal',
+                    ].includes(id) && (
+                      <>
+                        <EmailContact
+                          locale={locale}
+                          context={
+                            id === 'corporate'
+                              ? 'business'
+                              : id === 'property'
+                                ? 'home'
+                                : 'insurance'
+                          }
+                          partner={partner}
+                        />
+                        <PilotTrackedLink
+                          id={id}
+                          locale={locale}
+                          event="contact_insurance"
+                          href={buildWhatsAppHref(
+                            (en
+                              ? `Hello, I am reading VPI’s guide: ${p.title}. I would like personalised guidance.`
+                              : `Hola, estoy leyendo la guía de VPI: ${p.title}. Me gustaría recibir asesoramiento.`) +
+                              (partner ? ' Blueprint Spain.' : ''),
+                          )}
+                        >
+                          {en
+                            ? 'Discuss this with VPI on WhatsApp'
+                            : 'Consultar esta guía con VPI por WhatsApp'}{' '}
+                          →
+                        </PilotTrackedLink>
+                      </>
+                    )}
                     <PilotTrackedLink
                       id={id}
                       locale={locale}
                       event="contact_insurance"
-                      href={buildWhatsAppHref(
-                        (en
-                          ? `Hello, I am reading VPI’s guide: ${p.title}. I would like personalised guidance.`
-                          : `Hola, estoy leyendo la guía de VPI: ${p.title}. Me gustaría recibir asesoramiento.`) +
-                          (partner ? ' Blueprint Spain.' : ''),
-                      )}
+                      className={styles.primary}
+                      href={
+                        id === 'copays'
+                          ? en
+                            ? '/en/insurance/health'
+                            : '/seguros/salud'
+                          : id === 'life'
+                            ? en
+                              ? '/en/contact'
+                              : '/contacto'
+                            : id === 'corporate'
+                              ? en
+                                ? '/en/business/health-insurance'
+                                : '/empresas/salud'
+                              : id === 'property'
+                                ? en
+                                  ? '/en/contact'
+                                  : '/contacto'
+                                : en
+                                  ? '/en/foreigners'
+                                  : '/extranjeros'
+                      }
                     >
-                      {en
-                        ? 'Discuss this with VPI on WhatsApp'
-                        : 'Consultar esta guía con VPI por WhatsApp'}{' '}
+                      {id === 'copays'
+                        ? en
+                          ? 'Discuss my health insurance quotes'
+                          : 'Consultar mis presupuestos de salud'
+                        : id === 'life'
+                          ? en
+                            ? 'Ask about family protection'
+                            : 'Consultar protección familiar'
+                          : id === 'corporate'
+                            ? en
+                              ? 'Request a company proposal'
+                              : 'Solicitar propuesta empresarial'
+                            : id === 'property'
+                              ? en
+                                ? 'Ask about home insurance'
+                                : 'Consultar seguro de hogar'
+                              : en
+                                ? 'Prepare an insurance enquiry'
+                                : 'Preparar mi consulta de seguro'}{' '}
                       →
                     </PilotTrackedLink>
                   </>
                 )}
-                <PilotTrackedLink
-                  id={id}
-                  locale={locale}
-                  event="contact_insurance"
-                  className={styles.primary}
-                  href={
-                    id === 'copays'
-                      ? en
-                        ? '/en/insurance/health'
-                        : '/seguros/salud'
-                      : id === 'life'
-                        ? en
-                          ? '/en/contact'
-                          : '/contacto'
-                        : id === 'corporate'
-                          ? en
-                            ? '/en/business/health-insurance'
-                            : '/empresas/salud'
-                          : id === 'property'
-                            ? en
-                              ? '/en/contact'
-                              : '/contacto'
-                            : en
-                              ? '/en/foreigners'
-                              : '/extranjeros'
-                  }
-                >
-                  {id === 'copays'
-                    ? en
-                      ? 'Discuss my health insurance quotes'
-                      : 'Consultar mis presupuestos de salud'
-                    : id === 'life'
-                      ? en
-                        ? 'Ask about family protection'
-                        : 'Consultar protección familiar'
-                      : id === 'corporate'
-                        ? en
-                          ? 'Request a company proposal'
-                          : 'Solicitar propuesta empresarial'
-                        : id === 'property'
-                          ? en
-                            ? 'Ask about home insurance'
-                            : 'Consultar seguro de hogar'
-                          : en
-                            ? 'Prepare an insurance enquiry'
-                            : 'Preparar mi consulta de seguro'}{' '}
-                  →
-                </PilotTrackedLink>
               </section>
               <section id="sources" className={styles.sources}>
                 <h2>{en ? 'Sources and review' : 'Fuentes y revisión'}</h2>
                 <p>
                   {en ? 'Sources checked on' : 'Fuentes consultadas el'} {date}.{' '}
-                  {[
+                  {isFourthArticle(id) ||
+                  [
                     'senior',
                     'property',
                     'corporate',
@@ -613,7 +662,9 @@ export async function renderPilot(
                 <h3>
                   {en ? 'Keep preparing' : 'Sigue preparando tu decisión'}
                 </h3>
-                {id === 'life' ? (
+                {isFourthArticle(id) ? (
+                  <FourthRelated id={id} locale={locale} />
+                ) : id === 'life' ? (
                   <>
                     <Link
                       href={
@@ -681,6 +732,9 @@ export async function renderPilot(
                       →
                     </Link>
                   </>
+                )}
+                {!isFourthArticle(id) && (
+                  <FourthPublishedLinks id={id} locale={locale} />
                 )}
                 {(['copays', 'life', 'renewal'] as const)
                   .filter(

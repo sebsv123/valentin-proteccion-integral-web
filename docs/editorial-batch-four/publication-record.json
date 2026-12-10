@@ -1,0 +1,35 @@
+{
+  "approvedCandidate": "d6fbe64cf1371de50f8e29291df405fc14fa7f60",
+  "authorization": "VPI explicitly authorised activation, merge and production publication of this cohort. No professional review is inferred.",
+  "activatedAt": "2026-12-10T11:38:43.875Z",
+  "priorDeployment": {
+    "verifiedAt": "2026-12-10T11:37:55.390096+00:00",
+    "projectId": "prj_znwM3Z2Lpq6BXqHfdFusgFzINYct",
+    "teamId": "team_wwWI6yBlRLHE2MtnFjEd0gSc",
+    "id": "dpl_92SvxmZrZqgCBxKr6n2xbsER2AtY",
+    "url": "https://valentin-proteccion-integral-4x14bkbpx-sebsv123s-projects.vercel.app",
+    "target": "production",
+    "state": "READY",
+    "aliases": [
+      "valentinproteccionintegral.com",
+      "www.valentinproteccionintegral.com",
+      "valentin-proteccion-integral-web.vercel.app",
+      "valentin-proteccion-integral-web-sebsv123s-projects.vercel.app",
+      "valentin-proteccion-integral-web-git-main-sebsv123s-projects.vercel.app"
+    ],
+    "commit": "4f7a92612157d7096e0f6afa47ffb154116873b8"
+  },
+  "cohort": "vpi-editorial-batch-four-2026",
+  "articles": [
+    "passport",
+    "sports",
+    "funeral",
+    "occupation",
+    "latam"
+  ],
+  "priorDatesPreserved": true,
+  "branchDeploymentBlockPreserved": true,
+  "scope": "Manifest activation only; no editorial or tool changes.",
+  "rollbackCommand": "vercel rollback https://valentin-proteccion-integral-4x14bkbpx-sebsv123s-projects.vercel.app --scope sebsv123s-projects --yes",
+  "productionVerification": "Production deployment ID, effective URLs and verification evidence are recorded in PR #32 after release. This file records the activation decision and pre-release rollback target."
+}

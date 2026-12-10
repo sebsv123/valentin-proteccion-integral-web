@@ -757,3 +757,6 @@
 .renewal {
   --paper: #edf3ee;
 }
+
+/* Fourth cohort: scoped editorial accents; previous articles unchanged. */
+.passport{--accent:#a75c36;--paper:#fff4ea}.sports{--accent:#18746c;--paper:#eaf6f3}.funeral{--accent:#735f6e;--paper:#f5f0f3}.occupation{--accent:#2f687a;--paper:#edf5f7}.latam{--accent:#8c6632;--paper:#fff8e9}

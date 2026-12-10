@@ -97,6 +97,11 @@ export function recommend(
   partners?: readonly EducationPartner[],
 ) {
   if (
+    id === 'passport' ||
+    id === 'sports' ||
+    id === 'funeral' ||
+    id === 'occupation' ||
+    id === 'latam' ||
     id === 'corporate' ||
     id === 'copays' ||
     id === 'life' ||

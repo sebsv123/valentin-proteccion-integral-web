@@ -1,0 +1,639 @@
+{
+  "browser": "153.0.8010.12",
+  "combinations": 2672,
+  "pages": [
+    {
+      "id": "passport",
+      "locale": "es",
+      "viewport": "desktop",
+      "path": "/blog/seguro-medico-con-pasaporte-sin-nie"
+    },
+    {
+      "id": "passport",
+      "locale": "es",
+      "viewport": "tablet",
+      "path": "/blog/seguro-medico-con-pasaporte-sin-nie"
+    },
+    {
+      "id": "passport",
+      "locale": "es",
+      "viewport": "mobile",
+      "path": "/blog/seguro-medico-con-pasaporte-sin-nie"
+    },
+    {
+      "id": "passport",
+      "locale": "en",
+      "viewport": "desktop",
+      "path": "/en/blog/health-insurance-spain-passport-without-nie"
+    },
+    {
+      "id": "passport",
+      "locale": "en",
+      "viewport": "tablet",
+      "path": "/en/blog/health-insurance-spain-passport-without-nie"
+    },
+    {
+      "id": "passport",
+      "locale": "en",
+      "viewport": "mobile",
+      "path": "/en/blog/health-insurance-spain-passport-without-nie"
+    },
+    {
+      "id": "sports",
+      "locale": "es",
+      "viewport": "desktop",
+      "path": "/blog/seguro-accidentes-deportistas-clubes"
+    },
+    {
+      "id": "sports",
+      "locale": "es",
+      "viewport": "tablet",
+      "path": "/blog/seguro-accidentes-deportistas-clubes"
+    },
+    {
+      "id": "sports",
+      "locale": "es",
+      "viewport": "mobile",
+      "path": "/blog/seguro-accidentes-deportistas-clubes"
+    },
+    {
+      "id": "sports",
+      "locale": "en",
+      "viewport": "desktop",
+      "path": "/en/blog/sports-accident-insurance-athletes-clubs-spain"
+    },
+    {
+      "id": "sports",
+      "locale": "en",
+      "viewport": "tablet",
+      "path": "/en/blog/sports-accident-insurance-athletes-clubs-spain"
+    },
+    {
+      "id": "sports",
+      "locale": "en",
+      "viewport": "mobile",
+      "path": "/en/blog/sports-accident-insurance-athletes-clubs-spain"
+    },
+    {
+      "id": "funeral",
+      "locale": "es",
+      "viewport": "desktop",
+      "path": "/blog/cuanto-cuesta-funeral-espana"
+    },
+    {
+      "id": "funeral",
+      "locale": "es",
+      "viewport": "tablet",
+      "path": "/blog/cuanto-cuesta-funeral-espana"
+    },
+    {
+      "id": "funeral",
+      "locale": "es",
+      "viewport": "mobile",
+      "path": "/blog/cuanto-cuesta-funeral-espana"
+    },
+    {
+      "id": "funeral",
+      "locale": "en",
+      "viewport": "desktop",
+      "path": "/en/blog/funeral-costs-spain-planning-guide"
+    },
+    {
+      "id": "funeral",
+      "locale": "en",
+      "viewport": "tablet",
+      "path": "/en/blog/funeral-costs-spain-planning-guide"
+    },
+    {
+      "id": "funeral",
+      "locale": "en",
+      "viewport": "mobile",
+      "path": "/en/blog/funeral-costs-spain-planning-guide"
+    },
+    {
+      "id": "occupation",
+      "locale": "es",
+      "viewport": "desktop",
+      "path": "/blog/seguro-hogar-ocupacion-ilegal"
+    },
+    {
+      "id": "occupation",
+      "locale": "es",
+      "viewport": "tablet",
+      "path": "/blog/seguro-hogar-ocupacion-ilegal"
+    },
+    {
+      "id": "occupation",
+      "locale": "es",
+      "viewport": "mobile",
+      "path": "/blog/seguro-hogar-ocupacion-ilegal"
+    },
+    {
+      "id": "occupation",
+      "locale": "en",
+      "viewport": "desktop",
+      "path": "/en/blog/home-insurance-illegal-occupation-spain"
+    },
+    {
+      "id": "occupation",
+      "locale": "en",
+      "viewport": "tablet",
+      "path": "/en/blog/home-insurance-illegal-occupation-spain"
+    },
+    {
+      "id": "occupation",
+      "locale": "en",
+      "viewport": "mobile",
+      "path": "/en/blog/home-insurance-illegal-occupation-spain"
+    },
+    {
+      "id": "latam",
+      "locale": "es",
+      "viewport": "desktop",
+      "path": "/blog/estudiar-espana-desde-latinoamerica"
+    },
+    {
+      "id": "latam",
+      "locale": "es",
+      "viewport": "tablet",
+      "path": "/blog/estudiar-espana-desde-latinoamerica"
+    },
+    {
+      "id": "latam",
+      "locale": "es",
+      "viewport": "mobile",
+      "path": "/blog/estudiar-espana-desde-latinoamerica"
+    },
+    {
+      "id": "latam",
+      "locale": "en",
+      "viewport": "desktop",
+      "path": "/en/blog/studying-spain-from-latin-america"
+    },
+    {
+      "id": "latam",
+      "locale": "en",
+      "viewport": "tablet",
+      "path": "/en/blog/studying-spain-from-latin-america"
+    },
+    {
+      "id": "latam",
+      "locale": "en",
+      "viewport": "mobile",
+      "path": "/en/blog/studying-spain-from-latin-america"
+    }
+  ],
+  "toolStates": [
+    {
+      "id": "passport",
+      "locale": "es"
+    },
+    {
+      "id": "passport",
+      "locale": "en"
+    },
+    {
+      "id": "sports",
+      "locale": "es"
+    },
+    {
+      "id": "sports",
+      "locale": "en"
+    },
+    {
+      "id": "funeral",
+      "locale": "es"
+    },
+    {
+      "id": "funeral",
+      "locale": "en"
+    },
+    {
+      "id": "occupation",
+      "locale": "es"
+    },
+    {
+      "id": "occupation",
+      "locale": "en"
+    },
+    {
+      "id": "latam",
+      "locale": "es"
+    },
+    {
+      "id": "latam",
+      "locale": "en"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "passport",
+      "locale": "es",
+      "bytes": 183376
+    },
+    {
+      "id": "passport",
+      "locale": "en",
+      "bytes": 176265
+    },
+    {
+      "id": "sports",
+      "locale": "es",
+      "bytes": 178276
+    },
+    {
+      "id": "sports",
+      "locale": "en",
+      "bytes": 169055
+    },
+    {
+      "id": "funeral",
+      "locale": "es",
+      "bytes": 183839
+    },
+    {
+      "id": "funeral",
+      "locale": "en",
+      "bytes": 173203
+    },
+    {
+      "id": "occupation",
+      "locale": "es",
+      "bytes": 181013
+    },
+    {
+      "id": "occupation",
+      "locale": "en",
+      "bytes": 169126
+    },
+    {
+      "id": "latam",
+      "locale": "es",
+      "bytes": 198509
+    },
+    {
+      "id": "latam",
+      "locale": "en",
+      "bytes": 183826
+    }
+  ],
+  "print": [
+    {
+      "id": "passport",
+      "locale": "es"
+    },
+    {
+      "id": "passport",
+      "locale": "en"
+    },
+    {
+      "id": "sports",
+      "locale": "es"
+    },
+    {
+      "id": "sports",
+      "locale": "en"
+    },
+    {
+      "id": "funeral",
+      "locale": "es"
+    },
+    {
+      "id": "funeral",
+      "locale": "en"
+    },
+    {
+      "id": "occupation",
+      "locale": "es"
+    },
+    {
+      "id": "occupation",
+      "locale": "en"
+    },
+    {
+      "id": "latam",
+      "locale": "es"
+    },
+    {
+      "id": "latam",
+      "locale": "en"
+    }
+  ],
+  "a11y": [
+    {
+      "id": "passport",
+      "locale": "es",
+      "violations": []
+    },
+    {
+      "id": "passport",
+      "locale": "en",
+      "violations": []
+    },
+    {
+      "id": "sports",
+      "locale": "es",
+      "violations": []
+    },
+    {
+      "id": "sports",
+      "locale": "en",
+      "violations": []
+    },
+    {
+      "id": "funeral",
+      "locale": "es",
+      "violations": []
+    },
+    {
+      "id": "funeral",
+      "locale": "en",
+      "violations": []
+    },
+    {
+      "id": "occupation",
+      "locale": "es",
+      "violations": []
+    },
+    {
+      "id": "occupation",
+      "locale": "en",
+      "violations": []
+    },
+    {
+      "id": "latam",
+      "locale": "es",
+      "violations": []
+    },
+    {
+      "id": "latam",
+      "locale": "en",
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "writes": [],
+  "copy": 10,
+  "noJs": [
+    {
+      "id": "passport",
+      "locale": "es"
+    },
+    {
+      "id": "passport",
+      "locale": "en"
+    },
+    {
+      "id": "sports",
+      "locale": "es"
+    },
+    {
+      "id": "sports",
+      "locale": "en"
+    },
+    {
+      "id": "funeral",
+      "locale": "es"
+    },
+    {
+      "id": "funeral",
+      "locale": "en"
+    },
+    {
+      "id": "occupation",
+      "locale": "es"
+    },
+    {
+      "id": "occupation",
+      "locale": "en"
+    },
+    {
+      "id": "latam",
+      "locale": "es"
+    },
+    {
+      "id": "latam",
+      "locale": "en"
+    }
+  ],
+  "privacy": [
+    {
+      "id": "passport",
+      "locale": "es",
+      "writes": 0
+    },
+    {
+      "id": "passport",
+      "locale": "en",
+      "writes": 0
+    },
+    {
+      "id": "sports",
+      "locale": "es",
+      "writes": 0
+    },
+    {
+      "id": "sports",
+      "locale": "en",
+      "writes": 0
+    },
+    {
+      "id": "funeral",
+      "locale": "es",
+      "writes": 0
+    },
+    {
+      "id": "funeral",
+      "locale": "en",
+      "writes": 0
+    },
+    {
+      "id": "occupation",
+      "locale": "es",
+      "writes": 0
+    },
+    {
+      "id": "occupation",
+      "locale": "en",
+      "writes": 0
+    },
+    {
+      "id": "latam",
+      "locale": "es",
+      "writes": 0
+    },
+    {
+      "id": "latam",
+      "locale": "en",
+      "writes": 0
+    }
+  ],
+  "cases": [
+    "funeral es hypothetical 2650",
+    "funeral en hypothetical 2650",
+    "occupation es separated accommodation",
+    "occupation es flat/main/included/included",
+    "occupation es flat/main/included/excluded",
+    "occupation es flat/main/included/unknown",
+    "occupation es flat/main/excluded/included",
+    "occupation es flat/main/excluded/excluded",
+    "occupation es flat/main/excluded/unknown",
+    "occupation es flat/main/unknown/included",
+    "occupation es flat/main/unknown/excluded",
+    "occupation es flat/main/unknown/unknown",
+    "occupation es flat/holiday/included/included",
+    "occupation es flat/holiday/included/excluded",
+    "occupation es flat/holiday/included/unknown",
+    "occupation es flat/holiday/excluded/included",
+    "occupation es flat/holiday/excluded/excluded",
+    "occupation es flat/holiday/excluded/unknown",
+    "occupation es flat/holiday/unknown/included",
+    "occupation es flat/holiday/unknown/excluded",
+    "occupation es flat/holiday/unknown/unknown",
+    "occupation es flat/rental/included/included",
+    "occupation es flat/rental/included/excluded",
+    "occupation es flat/rental/included/unknown",
+    "occupation es flat/rental/excluded/included",
+    "occupation es flat/rental/excluded/excluded",
+    "occupation es flat/rental/excluded/unknown",
+    "occupation es flat/rental/unknown/included",
+    "occupation es flat/rental/unknown/excluded",
+    "occupation es flat/rental/unknown/unknown",
+    "occupation es house/main/included/included",
+    "occupation es house/main/included/excluded",
+    "occupation es house/main/included/unknown",
+    "occupation es house/main/excluded/included",
+    "occupation es house/main/excluded/excluded",
+    "occupation es house/main/excluded/unknown",
+    "occupation es house/main/unknown/included",
+    "occupation es house/main/unknown/excluded",
+    "occupation es house/main/unknown/unknown",
+    "occupation es house/holiday/included/included",
+    "occupation es house/holiday/included/excluded",
+    "occupation es house/holiday/included/unknown",
+    "occupation es house/holiday/excluded/included",
+    "occupation es house/holiday/excluded/excluded",
+    "occupation es house/holiday/excluded/unknown",
+    "occupation es house/holiday/unknown/included",
+    "occupation es house/holiday/unknown/excluded",
+    "occupation es house/holiday/unknown/unknown",
+    "occupation es house/rental/included/included",
+    "occupation es house/rental/included/excluded",
+    "occupation es house/rental/included/unknown",
+    "occupation es house/rental/excluded/included",
+    "occupation es house/rental/excluded/excluded",
+    "occupation es house/rental/excluded/unknown",
+    "occupation es house/rental/unknown/included",
+    "occupation es house/rental/unknown/excluded",
+    "occupation es house/rental/unknown/unknown",
+    "occupation es other/main/included/included",
+    "occupation es other/main/included/excluded",
+    "occupation es other/main/included/unknown",
+    "occupation es other/main/excluded/included",
+    "occupation es other/main/excluded/excluded",
+    "occupation es other/main/excluded/unknown",
+    "occupation es other/main/unknown/included",
+    "occupation es other/main/unknown/excluded",
+    "occupation es other/main/unknown/unknown",
+    "occupation es other/holiday/included/included",
+    "occupation es other/holiday/included/excluded",
+    "occupation es other/holiday/included/unknown",
+    "occupation es other/holiday/excluded/included",
+    "occupation es other/holiday/excluded/excluded",
+    "occupation es other/holiday/excluded/unknown",
+    "occupation es other/holiday/unknown/included",
+    "occupation es other/holiday/unknown/excluded",
+    "occupation es other/holiday/unknown/unknown",
+    "occupation es other/rental/included/included",
+    "occupation es other/rental/included/excluded",
+    "occupation es other/rental/included/unknown",
+    "occupation es other/rental/excluded/included",
+    "occupation es other/rental/excluded/excluded",
+    "occupation es other/rental/excluded/unknown",
+    "occupation es other/rental/unknown/included",
+    "occupation es other/rental/unknown/excluded",
+    "occupation es other/rental/unknown/unknown",
+    "occupation en separated accommodation",
+    "occupation en flat/main/included/included",
+    "occupation en flat/main/included/excluded",
+    "occupation en flat/main/included/unknown",
+    "occupation en flat/main/excluded/included",
+    "occupation en flat/main/excluded/excluded",
+    "occupation en flat/main/excluded/unknown",
+    "occupation en flat/main/unknown/included",
+    "occupation en flat/main/unknown/excluded",
+    "occupation en flat/main/unknown/unknown",
+    "occupation en flat/holiday/included/included",
+    "occupation en flat/holiday/included/excluded",
+    "occupation en flat/holiday/included/unknown",
+    "occupation en flat/holiday/excluded/included",
+    "occupation en flat/holiday/excluded/excluded",
+    "occupation en flat/holiday/excluded/unknown",
+    "occupation en flat/holiday/unknown/included",
+    "occupation en flat/holiday/unknown/excluded",
+    "occupation en flat/holiday/unknown/unknown",
+    "occupation en flat/rental/included/included",
+    "occupation en flat/rental/included/excluded",
+    "occupation en flat/rental/included/unknown",
+    "occupation en flat/rental/excluded/included",
+    "occupation en flat/rental/excluded/excluded",
+    "occupation en flat/rental/excluded/unknown",
+    "occupation en flat/rental/unknown/included",
+    "occupation en flat/rental/unknown/excluded",
+    "occupation en flat/rental/unknown/unknown",
+    "occupation en house/main/included/included",
+    "occupation en house/main/included/excluded",
+    "occupation en house/main/included/unknown",
+    "occupation en house/main/excluded/included",
+    "occupation en house/main/excluded/excluded",
+    "occupation en house/main/excluded/unknown",
+    "occupation en house/main/unknown/included",
+    "occupation en house/main/unknown/excluded",
+    "occupation en house/main/unknown/unknown",
+    "occupation en house/holiday/included/included",
+    "occupation en house/holiday/included/excluded",
+    "occupation en house/holiday/included/unknown",
+    "occupation en house/holiday/excluded/included",
+    "occupation en house/holiday/excluded/excluded",
+    "occupation en house/holiday/excluded/unknown",
+    "occupation en house/holiday/unknown/included",
+    "occupation en house/holiday/unknown/excluded",
+    "occupation en house/holiday/unknown/unknown",
+    "occupation en house/rental/included/included",
+    "occupation en house/rental/included/excluded",
+    "occupation en house/rental/included/unknown",
+    "occupation en house/rental/excluded/included",
+    "occupation en house/rental/excluded/excluded",
+    "occupation en house/rental/excluded/unknown",
+    "occupation en house/rental/unknown/included",
+    "occupation en house/rental/unknown/excluded",
+    "occupation en house/rental/unknown/unknown",
+    "occupation en other/main/included/included",
+    "occupation en other/main/included/excluded",
+    "occupation en other/main/included/unknown",
+    "occupation en other/main/excluded/included",
+    "occupation en other/main/excluded/excluded",
+    "occupation en other/main/excluded/unknown",
+    "occupation en other/main/unknown/included",
+    "occupation en other/main/unknown/excluded",
+    "occupation en other/main/unknown/unknown",
+    "occupation en other/holiday/included/included",
+    "occupation en other/holiday/included/excluded",
+    "occupation en other/holiday/included/unknown",
+    "occupation en other/holiday/excluded/included",
+    "occupation en other/holiday/excluded/excluded",
+    "occupation en other/holiday/excluded/unknown",
+    "occupation en other/holiday/unknown/included",
+    "occupation en other/holiday/unknown/excluded",
+    "occupation en other/holiday/unknown/unknown",
+    "occupation en other/rental/included/included",
+    "occupation en other/rental/included/excluded",
+    "occupation en other/rental/included/unknown",
+    "occupation en other/rental/excluded/included",
+    "occupation en other/rental/excluded/excluded",
+    "occupation en other/rental/excluded/unknown",
+    "occupation en other/rental/unknown/included",
+    "occupation en other/rental/unknown/excluded",
+    "occupation en other/rental/unknown/unknown"
+  ]
+}

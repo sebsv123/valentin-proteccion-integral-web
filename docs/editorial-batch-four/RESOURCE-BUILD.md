@@ -1,0 +1,1 @@
+Generated ten A4 PDFs and ten 1200×630 social cards from localized content, official G2 and existing fonts. Sources reviewed 9 December 2026. Original illustrations: ASSETS.md. No external API or runtime dependency.
