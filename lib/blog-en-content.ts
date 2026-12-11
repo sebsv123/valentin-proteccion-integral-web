@@ -8,85 +8,58 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   ...blogEnglishBatch5,
   ...blogEnglishBatch6,
   "mejor-seguro-medico-calidad-precio-espana": {
-    "title": "What is the best quality-price health insurance in Spain? Honest Guide 2026",
-    "excerpt": "There is no single best health insurance. There is the best one for your age, your health, where you live and what you need to cover. Here is the guide that comparators cannot give you.",
-    "metaTitle": "Best quality-price medical insurance Spain 2026 | Valentine",
-    "metaDescription": "Are you looking for good-value health insurance in 2026? We review products and cover options that may fit families, self-employed people and individuals. Honest guide.",
-    "imageAlt": "Rosa Valentín advisor analyzing the best quality-price ratio in health insurance",
-    "sections": [
-      {
-        "heading": "The guide that comparators cannot give you",
-        "content": [
-          "If you have searched for \"best quality-price health insurance\" you will have seen a thousand rankings. The problem is that they compare generic profiles and charge a commission for hiring. My approach is different.",
-          "The value for money depends on variables that only you know: your age, your medical history, where you live and what coverages you are actually going to use.",
-          "In this article, I give you the best products on the market by profile and explain what to look for so you don't overpay or fall short in protection."
-        ]
-      },
-      {
-        "heading": "The best insurance policies by profile in 2026",
-        "content": [
-          "• Young and Healthy Profile: Insurers specializing in prevention may offer different modalities and co-payment structures; compare the actual premium and conditions for your profile.",
-          "• Families: Options with the largest medical networks in Spain are ideal due to their excellent pediatric care.",
-          "• Self-employed: Review expected use and policy conditions first; any tax treatment of the premium depends on direct estimation, current rules and your circumstances.",
-          "• Premium Coverage: Certain entities are unbeatable if you prioritize access to your own high-level centers and renowned specialists."
-        ]
-      },
-      {
-        "heading": "What the comparator price doesn't tell you",
-        "content": [
-          "The price you see on a comparator is a \"base rate\". The actual price you will pay depends on:",
-          "1. Health questionnaire: A pre-existing condition can increase the premium between 15% and 40%.",
-          "2. Location: Cheap insurance that does not have specialists near your home is not a good offer, it is a useless expense.",
-          "3. Technical fine print: Limits on physiotherapy sessions, exclusions of prostheses or long periods of time for maternity."
-        ]
-      },
-      {
-        "heading": "When the cheapest is expensive",
-        "content": [
-          "Choosing based on price alone has risks. A €20 policy that excludes your hypertension will force you to pay for cardiologists out of your pocket. At the end of the year, you will have spent more than taking out a €50 policy that would cover everything.",
-          "For the self-employed, keep the cover decision separate from any tax treatment: the applicable rule and its effect depend on the taxpayer's circumstances."
-        ]
-      },
-      {
-        "heading": "Conclusion: Look for honesty, not just offers",
-        "content": [
-          "The best insurance is the one that covers what you need when you need it. Before hiring, always check the medical chart of your province and declare everything in the health questionnaire to avoid legal unforeseen events."
-        ]
-      }
-    ],
-    "tips": [
-      "Take advantage of the \"free months\" promotions but pay attention to the permanence.",
-      "If you are self-employed, always indicate that the insurance is for your professional activity.",
-      "Compare the maximum annual copay limit: it is your financial peace of mind.",
-      "Do not cancel your current insurance until you have the new policy signed and accepted."
-    ],
-    "faqs": [
-      {
-        "question": "What is the best health insurance according to my profile?",
-        "answer": "It depends on you. Specialist options for young people, companies with a wide network for families and the self-employed, and entities with their own centers for those looking for a premium service."
-      },
-      {
-        "question": "How much does quality health insurance cost?",
-        "answer": "For an adult 35 years old, between €25 (with co-payment) and €65 (without co-payment). The price goes up with age and medical history."
-      },
-      {
-        "question": "Can the self-employed deduct health insurance?",
-        "answer": "Under direct estimation, Article 30.2.5.a) of the Spanish Personal Income Tax Act may cover premiums for the taxpayer, their spouse and children under 25 who live with them, subject to a €500 limit per eligible person, the €1,500 disability limit when applicable and the requirements. It is not an automatic refund."
-      },
-      {
-        "question": "Is it better with a copay or without a copay?",
-        "answer": "If you rarely go to the doctor, with a co-payment you save on the premium. If you have children or go often, no co-payment gives you peace of mind with a fixed budget."
-      },
-      {
-        "question": "What happens if I have a previous illness?",
-        "answer": "You must declare it. The company can accept you, apply a surcharge or exclude that condition. An advisor will help you find the one that best suits you."
-      },
-      {
-        "question": "Are there better prices outside of Madrid or Barcelona?",
-        "answer": "The prices are usually similar, but what changes is the medical network. Always check that there are specialists in your zip code."
-      }
-    ]
-  },
+  "title": "How to compare health insurance value in Spain",
+  "excerpt": "Compare benefits, the medical network, premiums and charges before choosing. Price and acceptance depend on the particular product and applicant.",
+  "metaTitle": "How to compare health insurance value in Spain | VPI",
+  "metaDescription": "Compare benefits, the medical network, premiums and charges before choosing. Price and acceptance depend on the particular product and applicant.",
+  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "sections": [
+    {
+      "heading": "Start with the care you need",
+      "content": [
+        "Compare equivalent benefits first: consultations and tests are not the same as hospital care, surgery or reimbursement. Note important doctors, centres, locations, expected use and the people needing cover. No one product is best for every household."
+      ]
+    },
+    {
+      "heading": "Compare the full cost",
+      "content": [
+        "Ask for the annual premium and the current copayment table for the same product. Test different usage levels and identify which charges count towards any limit and whether it applies per person. A lower premium does not guarantee a lower annual cost or suitable cover."
+      ]
+    },
+    {
+      "heading": "Acceptance, waiting periods and exclusions",
+      "content": [
+        "Answer the health questionnaire accurately. Depending on the product and risk, the decision may involve acceptance, specific terms, exclusions or refusal. There is no universal percentage surcharge for a pre-existing condition. Check the final terms in writing before assuming a need is covered."
+      ]
+    },
+    {
+      "heading": "Check the network and services",
+      "content": [
+        "Confirm the doctor, specialty, centre and policy: a hospital being listed does not mean every service there is covered. Check authorisations, session limits, prostheses, hospital benefits and waiting periods. A label such as “premium” does not establish the scope of cover."
+      ]
+    },
+    {
+      "heading": "Decide using comparable documents",
+      "content": [
+        "Keep the proposal, conditions, start date and renewal rules. VPI explains options available through its exclusive agents; it is not an independent whole-market ranking. You can use the existing copayment comparison tool before asking for guidance."
+      ]
+    }
+  ],
+  "tips": [
+    "Compare equivalent benefits.",
+    "Check annual costs and final acceptance."
+  ],
+  "faqs": [
+    {
+      "question": "Does a policy without copayments cover every cost?",
+      "answer": "No. It can still have exclusions, limits and services outside cover."
+    },
+    {
+      "question": "Is there a standard premium for a particular age?",
+      "answer": "No universal tariff is established here. Ask for a current quote and its conditions."
+    }
+  ]
+},
   "seguro-medico-privado-madrid": {
     "title": "What is the best private health insurance in Madrid? | Guide 2026",
     "excerpt": "Before taking out private health insurance in Madrid, read this. No marks, no pressure. We explain what to look at, how much it costs and how to choose wisely according to your situation.",
@@ -467,163 +440,100 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Yes you can, but not to anyone or at any time. We explain who can enter, how to do it, what happens with the price and what happens when someone has to be removed.",
   "metaTitle": "Add people to health insurance · Who can enter and how 2026",
   "metaDescription": "Do you want to include your partner, children or parents in your medical policy? We explain the requirements, deadlines, price changes and how to manage cancellations.",
-  "imageAlt": "Advisor Rosa Valentín explaining the management of a family health policy",
+  "imageAlt": "Illustrative family scene",
   "sections": [
     {
-      "heading": "Everything you need to know to manage your family insurance",
+      "heading": "Policyholder and insured people",
       "content": [
-        "The short answer is yes. But the useful answer is more nuanced: not to anyone, not at any time, and—something that almost no one explains—you also have to know when and how to remove someone.",
-        "This article explains who can be included, the key difference between policyholder and insured, and what processes to follow when the family changes due to separation or a child becoming independent."
+        "The policyholder enters into the contract; insured people receive cover. The Insurance Contract Act distinguishes their positions. This does not mean the policyholder “commands” while insured people have no rights. Changes follow the applicable procedure and terms."
       ]
     },
     {
-      "heading": "The key distinction: Policyholder vs. Insured",
+      "heading": "Who can be added",
       "content": [
-        "• Policyholder: This is the person who takes out, signs and pays for the policy. They are the contract holder and the only person authorised to add or remove insured people.",
-        "• Insured: This is the person whose health is covered. You can use the insurance, but you cannot manage it or cancel it yourself (key asymmetry in divorces).",
-        "Understanding that the policyholder has control and the insured has the right to use is essential to avoid situations where people continue to pay for people who should no longer be on the policy."
+        "Family relationship, residence, age and accepted documents depend on the product. There is no universal age-twenty-five or twenty-six cutoff for children or a common entry age for parents. Describe the household without sending personal documents through unsolicited channels."
       ]
     },
     {
-      "heading": "Who can you usually include?",
+      "heading": "What changes on enrolment",
       "content": [
-        "• Spouse or registered common-law partner: Requires family book or registration certificate.",
-        "• Minor and older dependent children: Normally up to 25-26 years of age if they do not have their own income.",
-        "• Parents or in-laws: Not all policies allow this; They usually require a maximum age (65-70 years) and an exhaustive health questionnaire.",
-        "• Cohabitants: Some companies accept people without family ties if they prove cohabitation through joint registration."
+        "Check the start date, premium, any questionnaire, waiting periods, exclusions and benefits. Another person’s time on the policy does not automatically remove terms for the new member. A discount for adding a third person is not guaranteed."
       ]
     },
     {
-      "heading": "How does it affect the price and waiting periods?",
+      "heading": "Separation, independence or a new policyholder",
       "content": [
-        "• Price: The premium increases for each insured according to their age and health. However, \"family discounts\" often make the joint policy cheaper than several individual ones.",
-        "• Waiting periods: The added person may enter with conditions or waiting periods of their own, even if the policyholder has been insured for years. Previous insurance may affect this only where the product and insurer allow it; request confirmation in writing."
+        "Check who can request each change, its effective date, payments and continuity for those affected. Divorce, a birthday or starting work does not automatically establish a required cancellation or policy change. Arrange continuity before ending cover."
       ]
     },
     {
-      "heading": "Manage withdrawal (The great forgotten)",
+      "heading": "Request and confirmation",
       "content": [
-        "• Divorce: The policyholder must request the ex-spouse's withdrawal in writing. Otherwise, you will continue to pay your premium indefinitely.",
-        "• Children becoming independent: When they reach the age limit or start working, their enrolment does not disappear on its own; the policyholder must manage it so the premium can be adjusted.",
-        "• Change of policyholder: If the policyholder wants to leave the policy but the rest continue, another adult must formally assume ownership of the contract."
+        "Ask for the documents, application channel, acceptance decision and final terms. Keep evidence and check every insured person and start date. VPI can explain the product and procedures within its own channel."
       ]
     }
   ],
   "tips": [
-    "Review your list of policyholders at each annual renewal.",
-    "Take advantage of family discounts: from the 3rd insured the savings are usually greater.",
-    "In divorce situations, the policyholder has the legal responsibility to update the policy.",
-    "Report any change of address: it affects the validity of the cohabitation certificates."
+    "Confirm each person’s start date and terms.",
+    "Do not assume universal ages or discounts."
   ],
   "faqs": [
     {
-      "question": "Can I include my partner if we are not married?",
-      "answer": "Yes, if you are a registered de facto couple. If you only live together, it depends on the company; some accept it with a joint registration certificate."
-    },
-    {
-      "question": "What happens if my son turns 26?",
-      "answer": "Normally you should leave the family policy and take out an individual policy. The policyholder must notify the company so that the receipt is updated."
-    },
-    {
-      "question": "Does the person I add have to undergo a medical examination?",
-      "answer": "You will have to fill out a health questionnaire. Depending on the answers, the company will accept the inclusion, apply exclusions or revise the premium."
-    },
-    {
-      "question": "Can I add someone at any time of the year?",
-      "answer": "Depends. Some companies only allow it on renewal, but life events (marriage, birth) usually open windows of immediate inclusion."
-    },
-    {
-      "question": "What is the difference between policyholder and insured?",
-      "answer": "The policyholder is the owner of the contract (pays and commands). The insured is the one who receives the medical care (uses the insurance)."
-    },
-    {
-      "question": "Can I include my parents if they are over 70 years old?",
-      "answer": "It is difficult in standard policies. It is usually more efficient to look for an individual policy designed specifically for the senior profile."
+      "question": "Can I add a relative of any age?",
+      "answer": "That depends on the product and acceptance. Request confirmation for each person."
     }
   ]
 },
   "seguros-salud-cubren-recien-nacidos": {
   "title": "Does health insurance cover newborns? Complete guide 2026",
-  "excerpt": "Is your baby covered from birth? It depends on when you notify, if the delivery was through insurance and what company you have. Everything explained without technicalities, with the deadlines that matter.",
+  "excerpt": "Check initial newborn cover, the application deadline and enrolment terms before the birth. Requirements depend on the policy.",
   "metaTitle": "Does health insurance cover newborns? Complete guide 2026",
-  "metaDescription": "Is your baby covered from birth? We resolve all doubts: enrolment deadlines, neonatal ICU coverage and enrolment without a medical questionnaire.",
-  "imageAlt": "Family protecting and caring for their newborn",
+  "metaDescription": "Check initial newborn cover, the application deadline and enrolment terms before the birth. Requirements depend on the policy.",
+  "imageAlt": "Illustrative image; it does not depict a VPI client case",
   "sections": [
     {
-      "heading": "Everything you need to know before (and after) your baby is born",
+      "heading": "Ask for the terms before the birth",
       "content": [
-        "When a baby is born, the list of urgent things is long. Enrolling your newborn in health insurance doesn't sound like something that can't wait, but it has a critical deadline.",
-        "If the enrolment is managed within that period (normally 15-30 days), the baby is added without a medical questionnaire and without waiting periods, even if they were born with complications.",
-        "This article explains what insurance covers from birth, how long automatic coverage lasts, and what happens in scenarios that no one usually tells you about."
+        "Initial newborn care and enrolment as an insured person are separate matters. Ask for the maternity/newborn clause, the insured parent’s requirements, the application deadline and the effect on health questionnaires, waiting periods and exclusions. There is no universal fifteen-to-thirty-day rule for every policy."
       ]
     },
     {
-      "heading": "Initial automatic coverage",
+      "heading": "Initial care and permanent enrolment",
       "content": [
-        "If the mother has maternity insurance and the birth is covered by the company, the baby usually has automatic provisional coverage:",
-        "• Duration: According to the company, it covers from the first 48 hours to the first 28-30 days of life.",
-        "• What it includes: While the baby is admitted with the mother, they are protected. When the mother is officially discharged, that provisional coverage ends.",
-        "Important: This period is a window to manage the formal inclusion process. It is not permanent coverage for the little one."
+        "Initial cover may depend on the birth being covered, the policy and the particular service. Check who is covered, for how long, for which care and whether authorisation is needed. Do not assume it ends when the mother is discharged or replaces permanent enrolment."
       ]
     },
     {
-      "heading": "The critical period for permanent enrolment",
+      "heading": "A public example with a defined scope",
       "content": [
-        "To request the applicable newborn terms, communicate the baby's enrolment within the period set by the insurer, often between 15 and 30 days from birth:",
-        "1. Inclusion without questionnaire: The insurer accepts the baby regardless of its health status at birth.",
-        "2. Check waiting periods: access to paediatrics, specialists and hospital care depends on the product and policy conditions.",
-        "If you miss the deadline: The baby will be treated as a \"new standard insured\", which involves filling out a health questionnaire and waiting for the usual waiting periods (months)."
+        "ASISA’s public pregnancy FAQ describes care during a newborn’s first thirty days in the circumstances stated there and recommends applying in the first few days to benefit from the waiting-period and questionnaire arrangements it describes. This is an example from that source, not a rule for every insurer or product. Confirm your own policy clause."
       ]
     },
     {
-      "heading": "What happens if the baby needs a neonatal intensive care unit?",
+      "heading": "Hospital care and a birth in the public system",
       "content": [
-        "It is the greatest anguish for parents. If the enrolment is completed on time and the delivery was private:",
-        "• Incubator and neonatal admission expenses may be covered under the mother's policy during the initial hospitalisation, subject to the policy's limits and terms.",
-        "• Once included in a policy, conditions detected at birth are handled according to the insurer's acceptance decision and the final policy terms.",
-        "If the birth was in public healthcare, consult the insurer or an insurance adviser: any favourable enrolment terms, waiting periods or exclusions must be confirmed for the product."
+        "For neonatal admission, check the benefit, limits and documents with the insurer and hospital without delaying urgent care. A public-system birth does not by itself establish whether private cover applies. Acceptance of every condition found at birth and lifelong cover are not guaranteed."
       ]
     },
     {
-      "heading": "How to include the baby step by step",
+      "heading": "Prepare the enrolment request",
       "content": [
-        "1. Call your insurer or use the online customer area as soon as you can after giving birth.",
-        "2. Bring the birth certificate or family book.",
-        "3. Choose between including it in your family policy (it is usually cheaper due to discounts) or taking out an individual policy for the baby.",
-        "4. Request written confirmation of the enrolment date, waiting periods and exclusions that apply."
+        "Before the birth, note the contact channel and required documents. Afterwards, submit the application as instructed, keep evidence and request the start date, premium and final terms in writing. Check paediatrics, hospital care, the medical network and any authorisations."
       ]
     }
   ],
   "tips": [
-    "Don't wait to leave the hospital to notify your insurance: the first days at home are chaotic.",
-    "Check if your policy has a maternity benefit before you get pregnant.",
-    "Choose a policy with a comprehensive pediatric medical plan: it will be the service you use the most.",
-    "24-hour pediatric telemedicine is a salvation for nighttime doubts in the first months."
+    "Check your product’s deadline before the birth.",
+    "Keep the application and enrolment confirmation."
   ],
   "faqs": [
     {
-      "question": "How long do I have to enrol the newborn?",
-      "answer": "Many products set a period after birth for requesting enrolment. The deadline and any waiting-period treatment depend on the insurer and policy, so request the applicable terms in writing."
+      "question": "Is enrolment guaranteed if I apply promptly?",
+      "answer": "It depends on the policy’s requirements and terms. Ask for written confirmation of the applicable arrangements."
     },
     {
-      "question": "Does insurance cover neonatal ICU?",
-      "answer": "Yes, it is usually covered under the mother's policy during the initial admission and the first month, if the birth was covered by private insurance."
-    },
-    {
-      "question": "Can I insure the baby if I don't have health insurance?",
-      "answer": "Yes, you can take out an individual policy for him, but he will have to pass a standard health questionnaire."
-    },
-    {
-      "question": "What happens if the birth was in a public hospital?",
-      "answer": "The initial automatic coverage is not activated. Some products may offer specific enrolment terms where a request is made in time, but the insurer must confirm the applicable waiting periods and exclusions."
-    },
-    {
-      "question": "What does elective pediatrics include?",
-      "answer": "Being able to choose the pediatrician you want within the medical team and have continuity: always the same professional taking care of your child."
-    },
-    {
-      "question": "Do I have to pay more for the baby from day 1?",
-      "answer": "Yes, once the registration is formalized, the bill will increase proportionally (there are usually discounts per family group)."
+      "question": "Is neonatal intensive care always covered?",
+      "answer": "There is no universal guarantee. Check the benefit, limits and authorisations for your policy."
     }
   ]
 },
@@ -632,14 +542,12 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Review health cover for self-employed professionals in Madrid and keep the insurance decision separate from any tax treatment, which depends on the applicable rules and your circumstances.",
   "metaTitle": "Self-Employed Health Insurance Madrid 2026 · Cover and Tax Scope",
   "metaDescription": "Review health cover for self-employed professionals and the possible treatment of premiums under direct estimation, current rules and individual circumstances.",
-  "imageAlt": "Self-employed in Madrid managing your business with the peace of mind of good health insurance",
+  "imageAlt": "Illustrative image; it does not depict a VPI client case",
   "sections": [
     {
-      "heading": "The self-employed in Madrid: The need for their own safety network",
+      "heading": "Health cover and income protection are separate decisions",
       "content": [
-        "Working on your own in a community as dynamic as Madrid is a constant challenge that requires excellent health. For the more than 400,000 self-employed workers who support Madrid's economy, from the liberal professional in La Castellana to the small business owner in Boadilla, time is literally money. An illness that prevents you from attending a meeting or taking care of business represents an immediate loss of income that Social Security barely compensates with minimum benefits and slow bureaucratic processes. Therefore, private health insurance in Madrid is not a luxury, but rather a fundamental risk management tool for any self-employed worker in 2026.",
-        "The public and private systems have different routes and conditions. For a self-employed person, the choice should go beyond the monthly premium: review the modality, medical network, waiting periods, co-payments and whether any temporary-disability cover is a separate product. Telemedicine and availability always depend on the policy.",
-        "Madrid has a broad healthcare offer, but it must be checked against the specific network and modality. As an insurance agent, I help self-employed professionals review the available conditions without presenting universal medical access or tax outcomes. This guide explains how to keep the health decision separate from any applicable tax review."
+        "If you are self-employed, check medical care, the network, waiting periods, authorisations and usage costs. If you want cover for income lost during time off work, ask about a specific benefit or product: medical insurance does not automatically pay a daily allowance."
       ]
     },
     {
@@ -651,19 +559,17 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
       ]
     },
     {
-      "heading": "Critical coverage for the professional: IT and digital health",
+      "heading": "Temporary incapacity and continuity",
       "content": [
-        "Beyond conventional medical assistance, a self-employed person in Madrid needs specific coverage that alleviates his or her contractual vulnerability. The most important is Temporary Disability (IT). Many health policies for the self-employed optionally offer daily compensation in case of sick leave or accident. This means that if you break your leg and cannot work for a month, the insurer will pay you an agreed daily amount (for example, 60 or 100 euros per day) regardless of what you receive from the Social Security mutual insurance company. In Madrid, where rental costs for premises and freelancers are high, this supplement is what keeps the business afloat during the recovery.",
-        "Digital health is the second pillar. In 2026, a self-employed person in Madrid may value video consultations, specialist chat and electronic prescriptions where the selected product includes them. These channels can help organise consultations without travel, but the service, availability and scope depend on the policy. Some insurers also include online psychology and nutrition; check the conditions before deciding.",
-        "Finally, we advise on waiting periods. A self-employed person who decides to take out insurance now should not have to wait months to have access to the services they need. We negotiate with companies to eliminate or reduce these waiting times if the client already came from another insurer, allowing a smooth transition. In Boadilla and Majadahonda, where many self-employed people have young families, we also focus on maternity and pediatric coverage, ensuring that the insurance not only covers the professional side, but is the total umbrella of peace of mind for your home in Madrid."
+        "If you arrange temporary-incapacity benefits, check the insured event, definition, schedule or eligible days, excess, waiting period, limits and exclusions. No daily payment is promised for every absence.",
+        "When changing insurer, ask in writing whether previous cover can be recognised, for which benefits and on what terms. Waiting periods and acceptance of pre-existing conditions are not automatically waived. Keep continuity until the new policy’s start and acceptance are confirmed."
       ]
     },
     {
-      "heading": "How much should a self-employed person pay for the best health in Madrid?",
+      "heading": "Compare the quote and renewal terms",
       "content": [
-        "The price of health insurance for the self-employed in Madrid depends on age, health questions, modality, area, co-payments and the product conditions. It can make sense to compare a co-payment and a no-co-payment modality according to expected use, without turning an indicative price into a universal promise.",
-        "The important thing when comparing prices in Madrid is not to be fooled by aggressive \"six months free\" offers that then apply disproportionate premium increases on the first renewal. In our technical consulting, we look at the \"level premium\" over the long term. We prefer to recommend companies that have a history of stability in their prices, allowing the self-employed from Boadilla or Madrid to budget their year without scares in the bank account. Health insurance is to be used when necessary, and the worst experience is having the price raised just when you have started to have a chronic health problem.",
-        "There is also reimbursement cover for self-employed professionals who want to review using eligible providers or centres outside the network. Eligibility, percentage, limits, geographic scope, documents and any advance payment depend on the policy. Tax treatment does not make insurance free: first check whether the cover fits, then review your tax case."
+        "Premiums depend on the product, applicant and acceptance terms. Compare annual costs, copayments and equivalent benefits, not just the first payment or a promotion. Check renewal and contract-change notices; long-term premium stability is not guaranteed.",
+        "For reimbursement cover, check eligible services, percentages, sublimits, territory and documents. Tax treatment does not make insurance free; consider it after checking the cover."
       ]
     },
     {
@@ -676,19 +582,18 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
     }
   ],
   "tips": [
-    "Make sure your insurance includes Temporary Disability coverage to protect your income if you can't work.",
-    "Take advantage of telemedicine: save hours of traveling around Madrid for routine consultations.",
-    "Consult the Spanish Tax Agency or a tax adviser about the treatment of health-insurance premiums under direct estimation; the limit is not an automatic refund.",
-    "Check if your policy has international agreements if you usually travel for business outside of Spain."
+    "Keep medical cover separate from income benefits.",
+    "Check continuity before changing insurer.",
+    "Review tax treatment with your tax adviser."
   ],
   "faqs": [
     {
-      "question": "Can I deduct the insurance if my partner also works with me?",
-      "answer": "The treatment depends on each taxpayer's situation, who pays the premium and the direct-estimation rule. The cited provision refers to the taxpayer, their spouse and children under 25 who live with them, subject to limits and requirements; confirm it with the Spanish Tax Agency or a tax adviser."
+      "question": "Can two people deduct the same premium?",
+      "answer": "Treatment depends on the payer, cover and tax rule. The same expense is not automatically deductible twice."
     },
     {
-      "question": "What happens to the insurance if I close my self-employed activity?",
-      "answer": "You will be able to maintain your health insurance by switching to an individual policy, although you will lose tax deductibility in your professional activity."
+      "question": "Can I keep cover if I stop being self-employed?",
+      "answer": "Ask the insurer whether the policy can continue or requires a new application, acceptance and terms. Review tax treatment separately."
     }
   ]
 },
@@ -1036,67 +941,58 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   ]
 },
   "seguro-perro-obligatorio-madrid": {
-  "title": "Mandatory dog ​​insurance in Madrid: what it covers and how much it costs in 2026",
-  "excerpt": "Do you have a dog in Madrid? The new law requires civil liability insurance for all breeds. We explain what coverage you need, what the regulations say and how to avoid fines.",
-  "metaTitle": "Mandatory Dog Insurance Madrid 2026 · Animal Welfare Law Guide",
-  "metaDescription": "Is dog insurance mandatory in Madrid? Yes, for all breeds. Discover the requirements of the Animal Welfare Law, civil liability coverage and 2026 prices.",
-  "imageAlt": "Happy dog ​​in a park in Madrid complying with mandatory insurance",
+  "title": "Dog liability insurance in Madrid: what to check",
+  "excerpt": "The local requirement, home-policy cover and a separate pet policy are different questions. Check limits, insured people and exclusions.",
+  "metaTitle": "Dog liability insurance in Madrid: what to check | VPI",
+  "metaDescription": "The local requirement, home-policy cover and a separate pet policy are different questions. Check limits, insured people and exclusions.",
+  "imageAlt": "Illustrative image; it does not depict a VPI client case",
   "sections": [
     {
-      "heading": "The new mandatory nature of dog insurance in Madrid and throughout Spain",
+      "heading": "The local rule is not a nationwide change introduced in 2026",
       "content": [
-        "The entry into force of the Law for the Protection of Animal Rights and Welfare has marked a before and after for all dog owners in the Community of Madrid. Until very recently, the obligation to take out civil liability insurance was limited exclusively to dogs classified as \"potentially dangerous.\" However, with the new legal framework of 2026, this requirement has been extended to all dogs, regardless of their breed, size or weight. This means that if you live in Madrid and have a dog, no matter how small or sociable, the law requires you to have current protection that covers possible damages to third parties.",
-        "This measure seeks to guarantee that in the event of any unforeseen event—from an accidental trip that causes injuries to a passerby to material damage to a local business—the owner has the necessary financial support to pay compensation. In a city with such a density of pets as Madrid is, mandatory dog ​​insurance is not just an administrative procedure, but a tool for coexistence. As insurance advisors, we receive daily queries from dog owners in Boadilla, Majadahonda and central Madrid who are concerned about complying with the regulations correctly and avoiding the high penalties contemplated in the new legislation.",
-        "It is important to understand that this national law is complemented by the municipal ordinances of each city council in the Madrid region. Although civil liability insurance is the core of the obligation, the minimum recommended coverage may vary depending on the use made of public spaces. In this detailed article, we are going to explain to you what exactly your policy should include, how much it will really cost you in 2026 and how to check if your home insurance is already giving you the coverage you need to avoid paying twice for the same thing."
+        "In Madrid city, Article 6 of the municipal ordinance requires dog owners to hold liability insurance on the terms stated there. This is not a new requirement introduced throughout Spain in 2026. The regional consumer authority also provides information on dog insurance.",
+        "Article 30.3 of Law 7/2023 provides for liability insurance with an amount to be set by regulation. Check the current implementing rules and regional and municipal law for the particular location. Do not apply a municipal ordinance to the whole country. Potentially dangerous dogs also have a specific regime."
       ]
     },
     {
-      "heading": "What exactly should the minimum Civil Liability policy cover?",
+      "heading": "What to check in liability cover",
       "content": [
-        "Civil liability is the key cover in compulsory dog insurance in Madrid. Its function is to cover personal and material damage caused by the animal to third parties. Imagine that your dog, in a moment of excitement in Retiro or on the Boadilla mountain, causes a cyclist to lose balance and suffer an injury. Without liability insurance, you as the owner would have to respond with all your personal assets to the medical and damage claim. With the policy in force, the insurer is responsible for the compensation up to the limit agreed in the contract.",
-        "In the Community of Madrid, given recent jurisprudence and the costs of compensation for personal accidents, we recommend that the civil liability capital be not less than 150,000 euros, with limits of 300,000 euros being highly advisable for complete peace of mind. Many basic offers on the market offer very low capital that could be insufficient in the event of a serious incident. In addition to direct damages, a good policy should include legal protection, guaranteeing that you will have a legal defense in case you are unfairly reported for your pet's behavior.",
-        "Another vital point is that the insurance is \"without deductible\" or with a reduced deductible. If your insurance has a deductible of 200 euros, any small damage caused by your dog below that figure will have to be paid for out of your own pocket. As insurance agents in Madrid, we review the conditions of the cover we can offer so that compliance with the law is comfortable for your economy. It is not just about having a role to teach the municipal police, but about having a real safety net that protects your financial stability from the unpredictable behavior of any living being."
+        "Check the identified animal, policyholder, insured people and responsible handlers; territory; limits; excess; exclusions; and dates. Legal defence should not be assumed to be included in every liability policy.",
+        "Hypothetical example: for a covered €700 claim with a €200 excess, the contract determines who pays each part. A payment requires an insured event and the relevant checks; it is not automatic."
       ]
     },
     {
-      "heading": "Home insurance versus specific pet insurance",
+      "heading": "Can your home policy cover the dog?",
       "content": [
-        "One of the most recurring doubts among Madrid residents is whether their home's multi-risk insurance already covers the civil liability of their dog. Historically, many home policies in Madrid included the RC for acts of private life, within which the acts of companion animals are framed. However, with the legal change of 2026, the situation has become more complex. Many insurers have begun to require an express declaration of the existence of the dog in the policy for the coverage to be effective, or have even limited this protection to dogs that do not exceed a certain weight, leaving out all medium and large breeds regardless of their character.",
-        "Reviewing your home insurance for free is one of the procedures we carry out most in our consultancy. If your home company confirms in writing that the dog is included and that the coverage meets the requirements of the new Animal Welfare Law, you do not need to purchase anything else. However, if we detect that the limits are insufficient or that there are abusive exclusions, we will recommend specific pet insurance. These products not only cover mandatory civil liability, but for a very low price they can add veterinary assistance in the event of an accident, theft or even the costs of sacrifice and disposal of the corpse, an issue that is difficult but necessary to anticipate.",
-        "Opting for specific insurance also has the advantage that the policy travels with the dog and does not depend on the situation of the property. For people who rent in Madrid or who change residence frequently, having dog insurance independently greatly simplifies the procedures and ensures that protection is never lost due to an administrative oversight. In Boadilla and similar residential areas, where contact between dogs in parks is constant, the clarity of coverage offered by specialized insurance usually compensates for the minimal financial investment it represents per year."
+        "It may include animal-related liability, but this needs checking. Ask for confirmation that the dog and responsible handlers are covered and that the limits and territory meet the applicable requirement. Check exclusions for the animal’s use, type or activity.",
+        "A separate pet policy does not replace all home cover. Review both contracts to avoid paying twice for one benefit while missing another. Veterinary care is separate from liability for harm to third parties."
       ]
     },
     {
-      "heading": "Costs, fines and practical advice for dog owners in Madrid 2026",
+      "heading": "Quotes and evidence of cover",
       "content": [
-        "Let's talk about money, which is what usually worries us after a legal change. The cost of civil liability insurance for a dog not classified as dangerous in Madrid is remarkably low. In 2026, very solid options can be found between 25 and 45 euros per year. That is, for just 3 euros per month, you comply with the law and protect your assets. If you want to go one step further and take out complete veterinary health insurance (including hospitalization for illness, vaccinations and consultations), prices usually range between 15 and 35 euros per month, depending on the age and breed of the animal.",
-        "On the other side of the scale are the fines. Not having mandatory dog ​​insurance in Madrid is considered a minor infraction under the new regulations, but the amount of sanctions can range from 500 to 10,000 euros depending on the severity and whether any mishap has occurred. The Municipal Police in public parks in Madrid and Boadilla are beginning to systematically request proof of hiring or the last paid receipt. It is a totally unnecessary economic risk due to the low cost of the minimum policy.",
-        "As an expert tip, we suggest that you always save a digital copy of the insurance receipt on your mobile phone. Thus, in the event of any request from the authorities or an unforeseen event with another dog on the street, you can prove the coverage without having to return home. Check the territorial scope, limits and exclusions of the selected product before relying on it."
+        "There is no universal premium or automatic fine established by this guide. Request a current quote for the animal and policy. Keep the certificate and payment evidence if an authority requires proof, and check the sanctions applicable to the particular circumstances and municipality."
       ]
     },
     {
-      "heading": "Conclusion: The responsibility of a good owner",
+      "heading": "Before you buy",
       "content": [
-        "Having a dog in Madrid in 2026 is a wonderful experience that now entails a new formal responsibility to society. Mandatory insurance should not be seen as another tax burden, but as a guarantee that we are protecting our pet, our neighbors and ourselves. In an ideal world, we will never have to use insurance, but knowing it is there allows us to focus on what really matters: the well-being and companionship of our pet.",
-        "If you have doubts about whether your current insurance is sufficient or if you need to find the cheapest but safest option on the market, our insurance consultancy in Boadilla del Monte is here to help you. We study your case in a personalized way, without obligation, and give you the clear answer that internet comparators cannot provide. Protect your dog today and walk with the security of complying with the law with the support of the best professionals in Madrid.",
-        "For a free review of your home policy or to take out specific pet insurance, we invite you to visit our pet insurance section or send us a quick message on WhatsApp. We will be happy to guide you with the closeness and professionalism that you and your dog deserve."
+        "Note the municipality and the animal’s use, review existing cover and request a proposal setting out limits, excess, exclusions and start date. VPI can explain options it arranges. This guide does not certify automatic legal compliance or claim acceptance."
       ]
     }
   ],
   "tips": [
-    "Always carry a digital copy of the insurance on your cell phone to avoid problems with the Municipal Police.",
-    "Check if your home insurance already covers you: you can save between €30 and €50 a year.",
-        "A civil liability limit of €300,000 is ideal for Madrid; €150,000 usually falls short in the event of serious injuries.",
-    "If your dog travels with you, check that the insurance has coverage throughout the European Union."
+    "Check existing home liability cover first.",
+    "Check the rules for the particular municipality."
   ],
   "faqs": [
     {
-      "question": "Is it mandatory for all dogs in Madrid without exception?",
-      "answer": "Yes, the national Animal Welfare Law requires all dogs, from a Chihuahua to a Great Dane, to have liability insurance regardless of their breed."
+      "question": "Is home insurance enough on its own?",
+      "answer": "This can only be confirmed by checking the benefit, dog, insured handlers and local requirements."
     },
     {
-      "question": "What happens if my dog ​​causes an accident? Does insurance help me?",
-      "answer": "Liability insurance is responsible for compensation for material and personal damages, in addition to paying for your legal defense if necessary."
+      "question": "Does liability insurance pay vet bills?",
+      "answer": "Liability covers harm to third parties. Veterinary care requires its own benefit."
     }
   ]
 },
@@ -1170,87 +1066,57 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Funeral insurance is not just for the elderly. It covers funeral expenses, manages the procedures and supports the family. We explain everything without euphemisms.",
   "metaTitle": "Funeral insurance in Madrid: what it covers and manages",
   "metaDescription": "Funeral insurance is not just for the elderly. It covers funeral expenses, manages the procedures and supports the family. We explain everything without euphemisms.",
-  "imageAlt": "Madrid family calm thanks to their funeral insurance",
+  "imageAlt": "Illustrative image; it does not depict a VPI client case",
   "sections": [
     {
-      "heading": "The taboo we leave aside",
+      "heading": "Plan ahead without pressure",
       "content": [
-        "Talking about one's own death or that of a loved one is uncomfortable. It is a taboo ingrained in our culture. But precisely because it is uncomfortable, many families in Madrid suddenly find themselves preparing for a death without having prepared it, adding the pain of loss to the stress of procedures, budgets and urgent decisions that they do not know how to make.",
-        "Funeral insurance is not a product for \"old people.\" It is for families who want to protect themselves from an inevitable moment that, sooner or later, comes to everyone. And when it arrives, the last thing a family needs is to worry about whether they have money in the account to pay for the funeral, or waste hours in civil registry offices and unknown funeral homes.",
-        "In this article we are going to talk without euphemisms about what funeral insurance really covers, what it manages, how much it costs and why it is one of the most intelligent and humane decisions that a family with a long-term vision can make."
+        "Funeral insurance can organise the service and administration included in the contract. Reserved funds or other arrangements are also options. The choice depends on preferences, resources, family and terms; it is not a moral obligation or a decision to make out of fear."
       ]
     },
     {
-      "heading": "What exactly does funeral insurance cover?",
+      "heading": "Check the contracted service",
       "content": [
-        "When we talk about funeral insurance coverage, we are referring to all the procedures and expenses derived from the death of a person. It's not just \"paying for the funeral.\" It is much more complete:",
-        "• Burial expenses: Includes the coffin, the funeral urn, the funeral home service (wake room), the hearse vehicle for transportation, and the cremation or burial service according to the will of the deceased or the family.",
-        "• Process management: The insurer is responsible for obtaining the death certificate, registering the death in the Civil Registry, managing the burial or cremation license, and notifying the death to the relevant entities (banks, social security, etc.).",
-        "• Transfers: Covers the transfer of the deceased from the place of death to the funeral home, and if necessary, the transfer from any point in Spain or abroad to the place where the burial will be held.",
-        "• Additional services: Many insurance policies include legal and tax advice for the family, psychological help for relatives, inheritance management and even coverage for repatriation if the death occurs outside the country of residence."
+        "Review the funeral, locality, service sum, viewing facilities, burial or cremation, transport and administration included. Additional assistance, travel benefits and repatriation should not be assumed in every policy. Ask what is excluded and how the service sum is updated."
       ]
     },
     {
-      "heading": "The different modalities: which one suits you?",
+      "heading": "Premium structure and future changes",
       "content": [
-        "Funeral insurance can be taken out in different ways, depending on the needs and family situation of each person:",
-        "• Individual funeral insurance: Covers one person's funeral. It is the cheapest option and is usually taken out by single people or those whose family members already have their own coverage.",
-        "• Family funeral insurance: Covers all members of the family unit (spouse, common-law partner, children, ascendants in some cases). It is the most common and profitable option for families with children.",
-        "• Senior funeral insurance: Designed specifically for people over 70 years of age. Premiums tend to be higher, but they guarantee coverage at a stage of life where the risk is greater.",
-        "• Level premium insurance: You pay the same fee from the first day to the end, calculated for life. It is more expensive at first but it protects you from price increases due to age.",
-        "• Insurance with a natural premium: The premium varies depending on the age of the insured. It is cheaper when you are young and goes up as you get older."
+        "Natural, level, mixed and single premiums describe different payment structures. “Level” does not mean every payment will remain unchanged forever: check changes to services, sums, taxes and optional benefits. For a single premium, check whether additional benefits have later payments and precisely what the initial payment covers."
       ]
     },
     {
-      "heading": "How much does funeral insurance cost in Madrid?",
+      "heading": "Quotes and entry ages",
       "content": [
-        "The cost of funeral insurance in Madrid varies widely depending on the type, the age of the insured, the capital chosen for the funeral and the additional coverage included.",
-        "For a person aged 35-40, individual funeral insurance can cost between €40 and €80 per year. Family insurance that covers spouse and children can range between €120 and €200 per year. The younger you are when you take it out, the cheaper it will be for your entire life.",
-        "For people over 70 years of age, premiums rise considerably and can range between €200 and €400 per year, depending on the insured capital. That is why it is so advisable to take out this insurance as soon as possible: if you do it at 40, you can have lifelong coverage for less than €100 per year.",
-        "The insured capital (what the complete funeral would cost) usually ranges between €3,000 and €9,000. For Madrid capital, we recommend capital of at least €6,000, since funeral costs are higher than the national average."
+        "There is no universal Madrid tariff or service sum established here. Ask for a current itemised quote for the locality and policy. Turning eighty does not automatically exclude someone: entry ages, documents and acceptance depend on the product."
       ]
     },
     {
-      "heading": "Why it is important to hire it before you need it",
+      "heading": "Waiting periods, exclusions and acceptance",
       "content": [
-        "It is obvious, but it is worth repeating: funeral insurance is of no use if you take it out when you are already sick or when you have turned 80. Insurance companies, logically, do not assume risks that are already certainties.",
-        "Most funeral insurance policies have a waiting period of 6 months. This means that, if you die before 6 months have passed since taking out the policy, the company returns the premiums paid but does not cover the funeral. It is a measure to avoid anti-selection (which only hires those who know they are sick).",
-        "Furthermore, if you take out the insurance when you are young, you are guaranteed the price for life. If you wait until you're 70, the premiums will be triple or quadruple. And most importantly, you ensure that when the time comes, your family won't have to worry about anything other than saying goodbye with dignity.",
-        "It is an act of responsibility and love. It's telling your family: \"When I'm gone, you won't have to worry about paperwork or money. You can focus on what's important.\""
+        "Check the start of each benefit, waiting periods, exclusions, required declarations and what happens if death occurs during a waiting period. Not every policy has a six-month waiting period or automatically refunds premiums. Article 106 bis of the Insurance Contract Act governs funeral insurance."
       ]
     },
     {
-      "heading": "Conclusion: A gesture of family responsibility",
+      "heading": "A family checklist",
       "content": [
-        "Funeral insurance is one of those products that you hope to never use, but that gives you immense peace of mind for the well-being of those you leave behind. It is not an expense, it is an investment in peace of mind for your family.",
-        "If you are the breadwinner of your family, it is almost a moral obligation to have this covered. If you are the child of elderly people who do not have insurance, hiring one for them is one of the best gifts you can give them (and yourself, avoiding future complications).",
-        "In our insurance consultancy in Madrid, we treat this issue with the delicacy it deserves, but also with the clarity necessary for you to make the right decision. If you want information about funeral insurance for you or your family, we are here to help you without obligation."
+        "Keep the insurer’s assistance contact, policy, insured people, locality, contracted service and current service sum. Identify who can report a death and which documents are needed. VPI can explain available options and quotes without guaranteeing admission or every benefit on the market."
       ]
     }
   ],
   "tips": [
-    "Hire before 50: premiums triple if you wait until retirement.",
-    "Make sure the capital covers at least €6,000 in Madrid capital: funeral costs are high.",
-    "Family insurance is usually cheaper than adding several individual insurance policies.",
-    "Check if it includes international transfer: important if you travel frequently or have family abroad.",
-    "Ask about psychological assistance: many insurance policies include support sessions for family members after death."
+    "Ask for an itemised service and quote.",
+    "Check later payments and optional benefits."
   ],
   "faqs": [
     {
-      "question": "Does funeral insurance cover death abroad?",
-      "answer": "Yes, most funeral insurance policies include repatriation or management of a death abroad. It is important to verify the maximum capital covered for repatriation and whether there are geographical exclusions."
+      "question": "Is repatriation always included?",
+      "answer": "Do not assume it is. Check territory, requirements and limits for the benefit included."
     },
     {
-      "question": "Can I take out funeral insurance for my elderly parents if I pay?",
-      "answer": "Yes, you can take out and pay for the insurance as the policyholder, even if your parents are the insured. This is very common when children want to ensure their elderly parents are covered."
-    },
-    {
-      "question": "What happens if I already have a serious illness when I contract?",
-      "answer": "It depends on the company and the disease. Some insurers may apply temporary or permanent exclusions for certain conditions. In cases of terminal illness, it may not be possible to hire or a special grace period may apply."
-    },
-    {
-      "question": "Does funeral insurance cover the niche in the cemetery?",
-      "answer": "It depends on the insured capital. The niche or tomb usually costs between €3,000 and €8,000 in Madrid, depending on the cemetery. A capital of €6,000-€9,000 usually covers the entire funeral including the niche."
+      "question": "Can a level premium never change?",
+      "answer": "Check the rules for premiums, service updates and additional benefits."
     }
   ]
 }

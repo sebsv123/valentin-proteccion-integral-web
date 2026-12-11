@@ -46,7 +46,8 @@
     "test:editorial-fifth:rendered": "node scripts/editorial-pilot/validate-fifth-rendered.mjs",
     "test:editorial-fifth:browser": "node scripts/editorial-pilot/review-fifth.mjs",
     "test:tools-centre": "node --conditions=react-server --test scripts/tools-centre/registry.test.ts",
-    "test:tools-centre:rendered": "node scripts/tools-centre/validate-rendered.mjs"
+    "test:tools-centre:rendered": "node scripts/tools-centre/validate-rendered.mjs",
+    "test:editorial-legacy": "node --test scripts/editorial-heritage/priority.test.cjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",

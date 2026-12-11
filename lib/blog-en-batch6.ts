@@ -4,21 +4,26 @@ type EnglishContent = Omit<BlogContent, 'image'>;
 
 export const blogEnglishBatch6: Record<string, EnglishContent> = {
   'seguro-perros-madrid-ley-bienestar-2026': {
-    title: 'Dog liability insurance in Madrid: Animal Welfare Act guide',
-    excerpt: 'Everything about compulsory third-party liability insurance for dogs in 2026 and how it affects owners in the Community of Madrid.',
-    metaTitle: 'Dog Insurance Madrid 2026: Animal Welfare Act | VPI',
-    metaDescription: 'Technical guide to compulsory third-party liability insurance for dogs in Madrid: cover, fines and legal requirements in 2026.',
-    imageAlt: 'Dog being walked responsibly in Madrid',
-    sections: [{ heading: 'The requirement for dog liability insurance', content: [
-      'With the Animal Welfare Act consolidated in 2026, every dog owner in Spain must have third-party liability insurance.',
-      'In the Community of Madrid, this rule applies to ensure that any incident caused by the animal is financially covered.',
-    ] }],
-    tips: [
-      'Dog liability insurance must cover, at a minimum, damage caused to third parties.',
-      'Check whether your home insurance already includes your pet.',
-      'Keep your insurance receipt available in digital format.',
-    ],
-  },
+  "title": "Dog liability insurance in Madrid: Animal Welfare Act guide",
+  "excerpt": "Local rules, liability cover and documents to check in Madrid.",
+  "metaTitle": "Dog Insurance Madrid 2026: Animal Welfare Act | VPI",
+  "metaDescription": "Local rules, liability cover and documents to check in Madrid.",
+  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "sections": [
+    {
+      "heading": "Check the applicable rule and cover",
+      "content": [
+        "In Madrid city, Article 6 of the municipal animal ownership and protection ordinance requires dog liability insurance on its stated terms. For another municipality, check local rules and current regional and national law. This guide does not claim that a 2026 reform introduced a universal requirement throughout Spain.",
+        "Check the animal and responsible handlers covered, limit, excess, territory, exclusions and policy dates. Home-policy liability may be relevant, but compliance cannot be assumed without reviewing it. Veterinary care is a separate benefit."
+      ]
+    }
+  ],
+  "tips": [
+    "Dog liability insurance must cover, at a minimum, damage caused to third parties.",
+    "Check whether your home insurance already includes your pet.",
+    "Keep your insurance receipt available in digital format."
+  ]
+},
   'seguros-boadilla-del-monte': {
     title: 'Insurance in Boadilla del Monte: a guide for families and self-employed people 2026',
     excerpt: 'Do you live in Boadilla and want insurance without hidden exclusions? Find out why a local advisor can improve your protection and save you money on health, life and home insurance.',
@@ -64,49 +69,60 @@ export const blogEnglishBatch6: Record<string, EnglishContent> = {
     ],
   },
   'seguros-vida-hipoteca-boadilla-madrid': {
-    title: 'Mortgage-linked life insurance in Boadilla: what to review',
-    excerpt: 'A practical guide to reviewing the sum insured, benefits, renewal and conditions when life insurance is linked to a mortgage.',
-    metaTitle: 'Mortgage-linked life insurance in Boadilla · What to review',
-    metaDescription: 'What to review in mortgage-linked life insurance: sum insured, benefits, renewal and replacement conditions.',
-    imageAlt: 'Home in Boadilla del Monte protected by independent life insurance',
-    sections: [
-      { heading: 'The banking trap of mortgage-linked life insurance in Boadilla del Monte', content: [
-        'Mortgage-linked life insurance may cover death from any cause and, if selected, absolute permanent disability; in ASISA Vida Capital Decreciente these benefits and limits depend on the policy. Its purpose is to align the sum insured with the outstanding debt, but the mortgage contract and policy should be reviewed separately.',
-        'Do not assume that a bank policy or an alternative policy always has the same price, sum insured or scope. Before replacing cover, review the binding offer, beneficiary designation, loan discounts and the requirements the lender accepts in writing.',
-        'This guide helps organise those questions; it does not replace review of the mortgage documents, policy conditions or legal advice where needed.',
-      ] },
-      { heading: 'Why are bank policies so expensive and rigid?', content: [
-        'Mortgage-linked policies may use level premiums, renewable premiums or a financed single premium, and each structure has different consequences. A financed single premium adds the cost to the loan, so review the total cost and conditions before arranging it.',
-        'Some plans allow a decreasing sum insured that follows the debt, while others keep the sum level. The difference must be checked in the policy conditions; one structure is not automatically right for every family.',
-        'VPI can help organise the benefits, documents and replacement process, but acceptance of a new policy and claim handling depend on the insurer and the applicable contract.',
-      ] },
-      { heading: 'Legal steps to separate your mortgage life insurance today', content: [
-        'The best time to change the policy is one month before its annual renewal date. Under the Insurance Contract Act, you must notify the current provider of your intention not to renew at least 30 days in advance. Do this in writing, preferably through a method that records delivery, such as a certified notice or a signed submission at the bank branch in Madrid or Boadilla.',
-        'Once cancellation has been notified, arrange the new policy. The bank’s essential requirement will usually be a rights-assignment clause in its favour. This does not make the bank the owner of the policy; it gives the bank priority over the capital if you die, strictly up to the remaining debt. If the sum insured is higher, the balance goes to your legal heirs. This detail is crucial for protecting the family twice over.',
-        'What happens to the mortgage interest spread? Some loans apply discounts linked to particular products. Before replacing the policy, calculate the effect of keeping or losing that discount together with the new premium; the result depends on the loan and policy conditions.',
-      ] },
-      { heading: 'Cover analysis: beyond death', content: [
-        'Mortgage life insurance may include Absolute Permanent Disability as an additional benefit. In ASISA Vida Capital Decreciente it is optional, so its inclusion, definition and limits must be confirmed in the policy.',
-        'We also assess Total Permanent Disability, which covers inability to continue in the usual occupation. A surgeon or pilot in Boadilla who can no longer work because of eyesight or hand control but could do a lower-paid job needs cover that helps bridge the income difference and settle the household debt. Banks rarely offer these more precise benefits, but they can make the difference between a policy that merely meets a requirement and one that protects a family’s future.',
-        'Finally, we review double or triple capital for a road accident. Many clients travel daily on the M-50 or A-6 to work in Madrid. A policy that doubles the sum insured if death occurs in a traffic accident can add meaningful peace of mind for a modest cost. We design the protection your mortgage and family need, rather than selling a generic policy.',
-      ] },
-      { heading: 'Conclusion: take back control of your finances in Boadilla', content: [
-        'A mortgage is a long-term commitment, but choosing your insurance does not have to be. In Boadilla del Monte, reviewing a bank-linked life policy is one of the quickest ways to create immediate liquidity. Do not let inertia keep you paying an unjustified premium for cover that may be less suitable than the alternatives.',
-        'Our Boadilla practice specialises in separating bank-linked cover professionally, politely and technically. We are not looking for conflict with your bank; we are looking for your benefit. Better protection for less money is possible. Life insurance should bring comfort, not an excessive financial burden.',
-        'Send us a copy of your latest bank receipt and current policy conditions. We can help organise the sum insured, benefits, renewal and replacement requirements so you can assess the decision with the documents in front of you.',
-      ] },
-    ],
-    tips: [
-      'Review your mortgage deed: the insurance link is often suggested rather than contractually compulsory.',
-      'The cancellation notice period is one month; mark the date so you do not miss the opportunity.',
-      'Request a rights-assignment clause in favour of the bank: it is the requirement needed for an external policy to be accepted.',
-      'If you smoke or your habits have changed, update your life insurance to reflect your current risk in Madrid.',
-    ],
-    faqs: [
-      { question: 'Can the bank increase my mortgage payment if I cancel its policy in Boadilla?', answer: 'You may lose a discount linked to the insurance, but the effect depends on the mortgage terms. Review the contract and calculate the total cost before changing.' },
-      { question: 'How much should I insure for a mortgage?', answer: 'At a minimum, the outstanding mortgage balance. In Madrid, we also recommend considering additional capital for funeral costs and the family’s initial financial stability.' },
-    ],
-  },
+  "title": "Mortgage-linked life insurance in Boadilla: what to review",
+  "excerpt": "A practical guide to reviewing the sum insured, benefits, renewal and conditions when life insurance is linked to a mortgage.",
+  "metaTitle": "Mortgage-linked life insurance in Boadilla · What to review",
+  "metaDescription": "What to review in mortgage-linked life insurance: sum insured, benefits, renewal and replacement conditions.",
+  "imageAlt": "Home in Boadilla del Monte protected by independent life insurance",
+  "sections": [
+    {
+      "heading": "Decreasing cover and family protection",
+      "content": [
+        "Mortgage-linked life insurance may cover death from any cause and, if selected, absolute permanent disability; in ASISA Vida Capital Decreciente these benefits and limits depend on the policy. Its purpose is to align the sum insured with the outstanding debt, but the mortgage contract and policy should be reviewed separately.",
+        "Do not assume that a bank policy or an alternative policy always has the same price, sum insured or scope. Before replacing cover, review the binding offer, beneficiary designation, loan discounts and the requirements the lender accepts in writing.",
+        "This guide helps organise those questions; it does not replace review of the mortgage documents, policy conditions or legal advice where needed."
+      ]
+    },
+    {
+      "heading": "Annual premiums and financed single premiums",
+      "content": [
+        "Mortgage-linked policies may use level premiums, renewable premiums or a financed single premium, and each structure has different consequences. A financed single premium adds the cost to the loan, so review the total cost and conditions before arranging it.",
+        "Some plans allow a decreasing sum insured that follows the debt, while others keep the sum level. The difference must be checked in the policy conditions; one structure is not automatically right for every family.",
+        "VPI can help organise the benefits, documents and replacement process, but acceptance of a new policy and claim handling depend on the insurer and the applicable contract."
+      ]
+    },
+    {
+      "heading": "Arrange the replacement before cancellation",
+      "content": [
+        "Check the FEIN, loan agreement, policy, beneficiaries and the alternative’s acceptance and start before cancelling. Under Article 22 of the Insurance Contract Act, a policyholder opposing renewal within its scope must give at least one month’s notice before the current period ends. One month is not always thirty days.",
+        "Review Article 17.3 of Law 5/2019 and its transitional scope for equivalent alternative insurance. Do not assume every replacement loses a discount. The creditor’s designation and any surplus depend on the contract and beneficiaries, not necessarily the legal heirs."
+      ]
+    },
+    {
+      "heading": "Disability definitions",
+      "content": [
+        "Death, permanent absolute incapacity and other disability benefits differ. Check the benefits available, definitions, cause, sum and exclusions. Cover for any occupation, double benefits and other advantages are not promised without the proposal and policy terms."
+      ]
+    },
+    {
+      "heading": "Compare both scenarios",
+      "content": [
+        "Use the existing mortgage simulator to compare retaining a discount with a possible loss, using your own assumptions. It does not determine legal validity or guarantee savings or acceptance. VPI can help organise the documents through a voluntary contact channel."
+      ]
+    }
+  ],
+  "tips": [
+    "Confirm acceptance before cancelling.",
+    "Distinguish a calendar month from thirty days.",
+    "Check the beneficiary designation."
+  ],
+  "faqs": [
+    {
+      "question": "Will I always lose the discount if I switch?",
+      "answer": "Do not assume so. Review equivalence, the loan and applicable law."
+    }
+  ]
+},
   'como-aplicar-protector-solar-beneficios': {
     title: 'How to apply sunscreen correctly: benefits and common mistakes',
     excerpt: 'Applying sunscreen seems simple, but most of us do it incorrectly. Learn how to do it properly, why it matters and which mistakes to avoid for effective skin protection.',

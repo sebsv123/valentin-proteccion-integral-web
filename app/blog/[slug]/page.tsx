@@ -1,3 +1,8 @@
+import { BlueprintReferralProvider } from '@/components/extranjeros/blueprint-referral';
+import { getBlueprintPartner } from '@/lib/blueprint-referral';
+import { LegacyEditorialResources } from '@/components/legacy-editorial-resources';
+import { getIntentRelatedPosts } from '@/lib/legacy-editorial-discovery';
+import { toLegacyBlogPost } from '@/lib/blog-catalog';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Header } from '@/components/header';
@@ -23,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!post) return {};
 
   // Obtener imagen de Pexels (reemplaza TODAS las imágenes)
-  const imageUrl = await getPexelsImage(slug);
+  const imageUrl = post.image.startsWith('/') ? post.image : await getPexelsImage(slug);
 
   return {
     title: post.metaTitle,
@@ -41,9 +46,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-export const dynamic = 'force-static';
+// Referral is request-specific; keep the public code without cookies or storage.
+export const dynamic = 'force-dynamic';
 
-export default async function BlogArticlePage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function BlogArticlePage({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<{partner?:string|string[]}> }) {
   const { slug } = await params;
   const post = getBlogPost(slug);
   if (!post) notFound();
@@ -59,8 +65,10 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
     image: imageUrl,
   };
 
+  const entry = getBlogPostBySlug('es', slug);
+  const related = entry ? getIntentRelatedPosts(entry.id, 'es').flatMap(p=>{const post=toLegacyBlogPost(p,'es');return post?[{slug:post.slug,title:post.title,excerpt:post.excerpt}]:[]}) : [];
   return (
-    <>
+    <BlueprintReferralProvider partner={getBlueprintPartner((await searchParams).partner)}>
       <BreadcrumbSchema
         items={[
           { name: 'Inicio', url: '/' },
@@ -84,10 +92,10 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
         <div className="container-shell pt-6 md:pt-8">
           <Breadcrumbs items={[{ label: 'Inicio', href: '/' }, { label: 'Blog', href: '/blog' }, { label: post.title }]} />
         </div>
-          <BlogArticle post={postWithImage} locale="es" />
+          <BlogArticle post={postWithImage} locale="es" relatedPosts={related} resources={entry ? <LegacyEditorialResources id={entry.id} locale="es"/> : undefined} />
       </main>
       <Footer />
       <StickyWhatsApp />
-    </>
+    </BlueprintReferralProvider>
   );
 }

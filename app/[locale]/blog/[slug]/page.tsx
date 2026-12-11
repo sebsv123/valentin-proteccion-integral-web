@@ -1,3 +1,5 @@
+import { LegacyEditorialResources } from '@/components/legacy-editorial-resources';
+import { getIntentRelatedPosts } from '@/lib/legacy-editorial-discovery';
 import type { Metadata } from 'next';
 import { getBlueprintEditorialPost, editorialMetadata, editorialSchema } from '@/lib/blueprint-editorial';
 import { EditorialArticle } from '@/components/editorial-article';
@@ -43,11 +45,11 @@ export default async function EnglishBlogArticlePage({ params, searchParams }: {
   const entry = getBlogPostBySlug('en', slug); const post = entry && toLegacyBlogPost(entry, 'en');
   if (!entry || !post) notFound();
   const imageUrl = post.image.startsWith('/images/') ? post.image : await getPexelsImage(entry.slug.es ?? slug);
-  const related = getLocalizedRelatedPosts(entry.id, 'en').map((item) => toLegacyBlogPost(item, 'en')).filter((item): item is NonNullable<typeof item> => Boolean(item));
-  return <>
+  const related = getIntentRelatedPosts(entry.id, 'en').map((item) => toLegacyBlogPost(item, 'en')).filter((item): item is NonNullable<typeof item> => Boolean(item)).map(p=>({slug:p.slug,title:p.title,excerpt:p.excerpt}));
+  return <BlueprintReferralProvider partner={getBlueprintPartner((await searchParams).partner)}>
     <BreadcrumbSchema locale="en" items={[{ name: 'Home', url: '/en' }, { name: 'Blog', url: '/en/blog' }, { name: post.title, url: `/en/blog/${slug}` }]} />
     <ArticleSchema title={post.title} description={post.metaDescription} datePublished={post.date} dateModified={post.dateModified} imageUrl={imageUrl.startsWith('http') ? imageUrl : `https://valentinproteccionintegral.com${imageUrl}`} articleUrl={`https://valentinproteccionintegral.com/en/blog/${slug}`} authorUrl="https://valentinproteccionintegral.com/en/about-us" inLanguage="en" />
     {post.faqs && <SchemaFAQ faqs={post.faqs} locale="en" />}
-    <Header /><main><div className="container-shell pt-6 md:pt-8"><Breadcrumbs items={[{ label: 'Home', href: '/en' }, { label: 'Blog', href: '/en/blog' }, { label: post.title }]} /></div><BlogArticle post={{ ...post, image: imageUrl }} locale="en" relatedPosts={related} /></main><Footer /><StickyWhatsApp />
-  </>;
+    <Header /><main><div className="container-shell pt-6 md:pt-8"><Breadcrumbs items={[{ label: 'Home', href: '/en' }, { label: 'Blog', href: '/en/blog' }, { label: post.title }]} /></div><BlogArticle post={{ ...post, image: imageUrl }} locale="en" relatedPosts={related} resources={<LegacyEditorialResources id={entry.id} locale="en"/>} /></main><Footer /><StickyWhatsApp />
+  </BlueprintReferralProvider>;
 }

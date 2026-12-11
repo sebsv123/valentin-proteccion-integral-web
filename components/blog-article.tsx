@@ -1,18 +1,20 @@
+import styles from './blog-article.module.css';
 "use client";
 
 import { EditorialDiscoveryLinks } from '@/components/editorial-pilot/discovery-links';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Calendar, CheckCircle, Clock, FileText, ChevronRight } from 'lucide-react';
-import { BlogPost, getRelatedPosts } from '@/lib/blog';
+import type { ReactNode } from 'react';
+import type { BlogPost } from '@/lib/blog';
 import type { BlogLocale } from '@/lib/blog-catalog';
 import { buildWhatsAppHref } from '@/lib/products';
 import { FAQAccordion } from '@/components/faq-accordion';
 import RevealLight from '@/components/ui/reveal-light';
 import { WhatsAppIcon } from '@/components/ui/whatsapp-icon';
 
-export function BlogArticle({ post, locale = 'es', relatedPosts }: { post: BlogPost; locale?: BlogLocale; relatedPosts?: BlogPost[] }) {
-  const related = relatedPosts ?? getRelatedPosts(post.slug);
+export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { post: BlogPost; locale?: BlogLocale; relatedPosts?: Pick<BlogPost, 'slug'|'title'|'excerpt'>[]; resources?: ReactNode }) {
+  const related = relatedPosts ?? [];
   const copy = locale === 'en' ? {
     back: 'Back to the blog', read: 'reading', faq: 'Frequently asked questions', faqTitle: 'We answer your questions on this topic', useful: 'Was this useful?', readMore: 'Read more',
     ctaTitle: 'Apply this information to your situation', ctaCopy: 'Everyone’s situation is different. This is a general guide, but we can help you apply it to your case without obligation.',
@@ -24,7 +26,7 @@ export function BlogArticle({ post, locale = 'es', relatedPosts }: { post: BlogP
   };
 
   return (
-    <article id="blog-post">
+    <article id="blog-post" className={styles.article}>
       {/* Hero */}
       <header className="section-pad pt-6 md:pt-10">
         <div className="container-shell">
@@ -32,14 +34,15 @@ export function BlogArticle({ post, locale = 'es', relatedPosts }: { post: BlogP
             <ArrowLeft className="h-4 w-4" /> {copy.back}
           </Link>
           <div className="mt-4 glass-card-premium overflow-hidden border-none shadow-2xl">
-            <div className="relative h-72 md:h-[500px]">
+            <div className="relative min-h-[30rem] md:min-h-[34rem]">
               <Image src={post.image} alt={post.imageAlt} fill className="object-cover transition-transform duration-1000 group-hover:scale-105" priority />
               <div className="absolute inset-0 bg-gradient-to-t from-[rgba(0,34,68,0.95)] via-[rgba(0,34,68,0.4)] to-transparent" />
-              <div className="absolute inset-x-0 bottom-0 p-8 md:p-12">
+              <div className="relative px-6 pb-8 pt-32 md:p-12 md:pt-40">
                 <div className="flex flex-wrap items-center gap-6 text-sm font-bold text-white/90 uppercase tracking-widest">
                     <span className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-full border border-white/20"><Calendar className="h-4 w-4 text-[var(--orange)]" /> {new Date(post.date).toLocaleDateString(locale === 'en' ? 'en-GB' : 'es-ES', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
                   <span className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-full border border-white/20"><Clock className="h-4 w-4 text-[var(--orange)]" /> {post.readTime} {copy.read}</span>
                 </div>
+                {post.dateModified && post.dateModified !== post.date && <p className="mt-3 text-sm text-white/90">{locale === 'en' ? 'Updated' : 'Actualizado'}: <time dateTime={post.dateModified}>{post.dateModified}</time></p>}
                 <h1 className="mt-6 max-w-4xl font-heading text-4xl font-extrabold tracking-tight text-white md:text-6xl leading-[1.1]">{post.title}</h1>
               </div>
             </div>
@@ -67,6 +70,7 @@ export function BlogArticle({ post, locale = 'es', relatedPosts }: { post: BlogP
                 </RevealLight>
               ))}
 
+              {resources}
               {/* ── FAQ con acordeón ── */}
               {post.faqs && post.faqs.length > 0 && (
                 <RevealLight>

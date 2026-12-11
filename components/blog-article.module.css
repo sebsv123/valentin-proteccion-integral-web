@@ -1,0 +1,8 @@
+/* Keep the existing WhatsApp layout and destination; darken only article buttons. */
+.article :global(.btn-whatsapp) {
+  background: #075e54;
+  color: #fff;
+}
+.article :global(.btn-whatsapp:hover) {
+  background: #064e46;
+}

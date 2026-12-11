@@ -71,6 +71,9 @@ jobs:
       - name: Tools centre publication and inventory contract
         run: npm run test:tools-centre
 
+      - name: Legacy editorial accuracy and preservation contracts
+        run: npm run test:editorial-legacy
+
       - name: Build
         run: npm run build
 
