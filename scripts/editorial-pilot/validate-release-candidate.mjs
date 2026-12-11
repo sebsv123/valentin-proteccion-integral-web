@@ -30,6 +30,7 @@ const thirdAssets = thirdIds.flatMap((id) => [
     pilotAsset(`${id}-${l}-social.jpg`),
   ]),
 ]);
+const originalFifth = readFileSync('lib/editorial-pilot/fifth-release.json', 'utf8');
 const originalThird = readFileSync(
   'lib/editorial-pilot/third-release.json',
   'utf8',
@@ -182,6 +183,12 @@ try {
   execFileSync(
     process.execPath,
     ['scripts/editorial-pilot/prepare-third-publication.mjs', '--review'],
+    { cwd: dir, env, stdio: 'pipe' },
+  );
+  // Isolate this older candidate from the fifth cohort; the ES listing schema intentionally contains only its ten newest posts.
+  execFileSync(
+    process.execPath,
+    ['scripts/editorial-pilot/prepare-fifth-publication.mjs', '--review'],
     { cwd: dir, env, stdio: 'pipe' },
   );
   // Always start the isolated scenario with the second cohort closed, regardless of the approved branch state.
@@ -715,6 +722,7 @@ try {
   );
 } finally {
   await server?.close();
+  assert.equal(readFileSync(join(root, 'lib/editorial-pilot/fifth-release.json'), 'utf8'), originalFifth);
   assert.equal(
     readFileSync(join(root, 'lib/editorial-pilot/third-release.json'), 'utf8'),
     originalThird,
