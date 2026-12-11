@@ -1,4 +1,5 @@
 import { test } from "node:test";
+import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import {
   mortgageSchedule,
@@ -205,8 +206,10 @@ test("international blank fields and invalid percentages never produce a complet
     20,
   );
 });
-test("fifth cohort remains closed; unknown IDs cannot publish", () => {
-  assert.equal(fifthPublicationDate(), null);
+test("fifth cohort configured activation, explicit review and unknown IDs stay controlled", () => {
+  const configured = JSON.parse(readFileSync(new URL("../../lib/editorial-pilot/fifth-release.json", import.meta.url), "utf8"));
+  assert.equal(fifthPublicationDate(), configured.status === "published" ? configured.publishedAt : null);
+  assert.equal(fifthPublicationDate({ ...configured, status: "review", publishedAt: null }), null);
   assert.equal(articlePublicationDate("future"), null);
   assert.equal(
     fifthPublicationDate({

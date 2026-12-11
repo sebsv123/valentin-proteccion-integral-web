@@ -1,3 +1,4 @@
+import { toolsPublicationDate, toolsPath } from '@/lib/tools-centre/release';
 import { MetadataRoute } from 'next';
 import { getBlogSitemapEntries, getPublishedEnglishPosts } from '@/lib/blog-catalog';
 import { subpages } from '@/lib/products';
@@ -13,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const foreignersProductLastModified = '2026-09-13';
   const visaKnowledgeLastModified = visaKnowledgeLastVerified;
   return [
+    ...(toolsPublicationDate() ? (['es','en'] as const).map(locale => ({url: base+toolsPath(locale), lastModified: toolsPublicationDate()!, alternates:{languages:{es:base+toolsPath('es'),en:base+toolsPath('en')}}})) : []),
     // PILAR — Home
     { url: base, lastModified: now, changeFrequency: 'weekly', priority: 1.0 },
     { url: `${base}/en`, lastModified: now, changeFrequency: 'weekly', priority: 1.0, alternates: { languages: { es: base, en: `${base}/en`, 'x-default': base } } },
