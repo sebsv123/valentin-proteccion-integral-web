@@ -1,3 +1,4 @@
+import styles from './blog-article.module.css';
 "use client";
 
 import { EditorialDiscoveryLinks } from '@/components/editorial-pilot/discovery-links';
@@ -25,7 +26,7 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
   };
 
   return (
-    <article id="blog-post">
+    <article id="blog-post" className={styles.article}>
       {/* Hero */}
       <header className="section-pad pt-6 md:pt-10">
         <div className="container-shell">
