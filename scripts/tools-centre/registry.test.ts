@@ -3,8 +3,10 @@ import assert from "node:assert/strict";
 import { toolsPublicationDate } from "../../lib/tools-centre/release.ts";
 import { publishedTools } from "../../lib/tools-centre/registry.ts";
 import { readFileSync } from "node:fs";
-test("closed by default; exact release identity and ISO timestamp required", () => {
-  assert.equal(toolsPublicationDate(), null);
+test("explicit review stays closed; approved release requires exact identity and timestamp", () => {
+  const configured = JSON.parse(readFileSync(new URL('../../lib/tools-centre/release.json', import.meta.url), 'utf8'));
+  assert.equal(toolsPublicationDate(), configured.status === 'review' ? null : configured.publishedAt);
+  assert.equal(toolsPublicationDate({releaseId:'vpi-tools-centre-2026',status:'review',publishedAt:'2026-12-10T00:00:00.000Z'}),null);
   for (const v of [
     {},
     null,
