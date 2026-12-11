@@ -1,164 +1,207 @@
-'use client';
-
-import { useState, useMemo } from 'react';
-import Image from 'next/image';
-import Link from 'next/link';
-import { ArrowRight, Calendar, Clock } from 'lucide-react';
-import { blogCategories } from '@/lib/blog';
-import type { BlogPost } from '@/lib/blog';
-import type { BlogLocale } from '@/lib/blog-catalog';
-
-interface BlogGridProps {
-  posts: (BlogPost & { pexelsImage: string })[];
-  locale?: BlogLocale;
-}
-
-export function BlogGrid({ posts, locale = 'es' }: BlogGridProps) {
-  const labels = locale === 'en'
-    ? { empty: 'There are no articles in this category yet.', viewAll: 'View all articles', readMore: 'Read more', showing: 'Showing' }
-    : { empty: 'No hay artículos en esta categoría aún.', viewAll: 'Ver todos los artículos', readMore: 'Seguir leyendo', showing: 'Mostrando' };
-  const categoryLabels: Record<string, string> = locale === 'en'
-    ? { todos: 'All', salud: 'Health', autonomos: 'Self-employed', vida: 'Life', familia: 'Family', consejos: 'Guides', mascotas: 'Pets', legal: 'Legal' }
-    : Object.fromEntries(blogCategories.map((category) => [category.id, category.label]));
-  const [activeCategory, setActiveCategory] = useState('todos');
-
-  const filteredPosts = useMemo(() => {
-    if (activeCategory === 'todos') return posts;
-    return posts.filter((post) => post.category === activeCategory);
-  }, [posts, activeCategory]);
-
-  // Get count of posts per category
-  const categoryCounts = useMemo(() => {
-    const counts: Record<string, number> = { todos: posts.length };
-    posts.forEach((post) => {
-      counts[post.category] = (counts[post.category] || 0) + 1;
-    });
-    return counts;
-  }, [posts]);
-
+"use client";
+import { useMemo, useState } from "react";
+import Image from "next/image";
+import { ReferralLink } from "@/components/extranjeros/blueprint-referral";
+import {
+  editorialTopics,
+  normalizeEditorialSearch,
+  type EditorialTopic,
+  type BlogIndexPost,
+} from "@/lib/blog-discovery";
+export function BlogGrid({
+  posts,
+  locale = "es",
+}: {
+  posts: BlogIndexPost[];
+  locale?: "es" | "en";
+}) {
+  const en = locale === "en",
+    n = en ? 1 : 0,
+    [query, setQuery] = useState(""),
+    [topic, setTopic] = useState<EditorialTopic | "">(""),
+    [sort, setSort] = useState("newest");
+  const counts = useMemo(
+    () =>
+      Object.fromEntries(
+        Object.keys(editorialTopics).map((t) => [
+          t,
+          posts.filter((p) => p.topics.includes(t as EditorialTopic)).length,
+        ]),
+      ),
+    [posts],
+  );
+  const filtered = useMemo(() => {
+    const terms = normalizeEditorialSearch(query).split(/\s+/).filter(Boolean);
+    return posts
+      .filter(
+        (p) =>
+          (!topic || p.topics.includes(topic)) &&
+          terms.every((t) =>
+            normalizeEditorialSearch(
+              [
+                p.title,
+                p.excerpt,
+                ...p.topics.map((k) => editorialTopics[k][n]),
+              ].join(" "),
+            ).includes(t),
+          ),
+      )
+      .sort((a, b) =>
+        sort === "title"
+          ? a.title.localeCompare(b.title, locale)
+          : sort === "updated"
+            ? (b.dateModified ?? b.date).localeCompare(
+                a.dateModified ?? a.date,
+              ) || b.date.localeCompare(a.date)
+            : b.date.localeCompare(a.date) ||
+              a.title.localeCompare(b.title, locale),
+      );
+  }, [posts, query, topic, sort, n, locale]);
   return (
-    <>
-      {/* Category Filter Tags */}
-      <div className="container-shell mb-8">
-        <div className="flex flex-wrap gap-2">
-          {blogCategories.map((cat) => {
-            const isActive = activeCategory === cat.id;
-            const count = categoryCounts[cat.id] || 0;
-
-            return (
-              <button
-                key={cat.id}
-                onClick={() => setActiveCategory(cat.id)}
-                className={`
-                  relative inline-flex items-center gap-1.5 px-4 py-2 rounded-full
-                  font-semibold text-sm
-                  transition-all duration-200 ease-out
-                  ${
-                    isActive
-                      ? 'bg-[var(--blue-deep)] text-white shadow-lg shadow-blue-900/25'
-                      : 'bg-white text-[var(--muted)] border border-[var(--border)] hover:border-[var(--blue)]/30 hover:text-[var(--blue-deep)] hover:shadow-md'
-                  }
-                `}
-              >
-                {categoryLabels[cat.id] || cat.label}
-                <span
-                  className={`
-                    inline-flex items-center justify-center
-                    min-w-[1.25rem] h-5 px-1 rounded-full text-xs font-bold
-                    ${
-                      isActive
-                        ? 'bg-white/20 text-white'
-                        : 'bg-[var(--bg-soft)] text-[var(--muted)]'
-                    }
-                  `}
-                >
-                  {count}
-                </span>
-              </button>
-            );
-          })}
+    <section
+      className="container-shell pb-12"
+      aria-label={en ? "Article catalogue" : "Catálogo de artículos"}
+    >
+      <div className="grid gap-5 rounded-xl border border-[var(--border)] bg-[var(--bg-soft)] p-5 md:grid-cols-[1fr_auto]">
+        <div>
+          <label className="block font-semibold" htmlFor="blog-query">
+            {en ? "Find an article" : "Buscar un artículo"}
+          </label>
+          <input
+            id="blog-query"
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={
+              en ? "Topic, question or insurance…" : "Tema, pregunta o seguro…"
+            }
+            className="mt-2 w-full rounded-md border border-[var(--border)] bg-white p-3 focus-visible:outline-2 focus-visible:outline-[var(--blue)]"
+          />
+        </div>
+        <div>
+          <label className="block font-semibold" htmlFor="blog-sort">
+            {en ? "Sort by" : "Ordenar por"}
+          </label>
+          <select
+            id="blog-sort"
+            value={sort}
+            onChange={(e) => setSort(e.target.value)}
+            className="mt-2 rounded-md border border-[var(--border)] bg-white p-3"
+          >
+            <option value="newest">
+              {en ? "Publication: newest first" : "Publicación: más recientes"}
+            </option>
+            <option value="updated">
+              {en ? "Most recently updated" : "Última actualización"}
+            </option>
+            <option value="title">{en ? "Title A–Z" : "Título A–Z"}</option>
+          </select>
         </div>
       </div>
-
-      {/* Posts Grid */}
-      <div className="container-shell">
-        {filteredPosts.length === 0 ? (
-          <div className="soft-card p-12 text-center">
-              <p className="text-lg text-[var(--muted)]">
-              {labels.empty}
-            </p>
+      <fieldset className="my-6">
+        <legend className="mb-3 font-semibold">
+          {en ? "Topics" : "Temas"}
+        </legend>
+        <div className="flex flex-wrap gap-2">
+          {(
+            ["", ...Object.keys(editorialTopics).filter((t) => counts[t])] as (
+              EditorialTopic | ""
+            )[]
+          ).map((t) => (
             <button
-              onClick={() => setActiveCategory('todos')}
-              className="mt-4 text-[var(--blue)] font-semibold hover:underline underline-offset-4"
+              type="button"
+              key={t}
+              aria-pressed={topic === t}
+              onClick={() => setTopic(t)}
+              className={`rounded-full border px-4 py-2 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 ${topic === t ? "border-[var(--blue-deep)] bg-[var(--blue-deep)] text-white" : "border-[var(--border)] bg-white text-[var(--blue-deep)]"}`}
             >
-              {labels.viewAll}
+              {t ? editorialTopics[t][n] : en ? "All" : "Todos"}{" "}
+              <span>({t ? counts[t] : posts.length})</span>
             </button>
-          </div>
-        ) : (
-          <div className="grid gap-6 lg:grid-cols-3">
-            {filteredPosts.map((post, index) => (
-              <article
-                key={post.slug}
-                className="soft-card overflow-hidden group animate-in fade-in slide-in-from-bottom-4 duration-500"
-                style={{ animationDelay: `${index * 0.05}s` }}
+          ))}
+        </div>
+      </fieldset>
+      <p
+        role="status"
+        aria-live="polite"
+        className="my-5 text-sm text-[var(--muted)]"
+      >
+        {en ? "Showing" : "Mostrando"} {filtered.length} {en ? "of" : "de"}{" "}
+        {posts.length} {en ? "articles" : "artículos"}
+      </p>
+      {filtered.length === 0 ? (
+        <div className="soft-card p-8">
+          <p>
+            {en
+              ? "No articles match these filters. Try another topic or reset your search."
+              : "No hay artículos con estos filtros. Prueba otro tema o restablece la búsqueda."}
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              setQuery("");
+              setTopic("");
+            }}
+            className="mt-4 text-[var(--blue)] underline"
+          >
+            {en ? "Reset filters" : "Restablecer filtros"}
+          </button>
+        </div>
+      ) : (
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {filtered.map((p) => (
+            <article
+              key={p.id}
+              data-blog-id={p.id}
+              className="soft-card overflow-hidden"
+            >
+              <ReferralLink
+                href={`${en ? "/en" : ""}/blog/${p.slug}`}
+                className="group block focus-visible:outline-2 focus-visible:outline-[var(--blue)]"
               >
-                <Link href={locale === 'en' ? `/en/blog/${post.slug}` : `/blog/${post.slug}`} className="block">
-                  <div className="relative h-60 overflow-hidden">
-                    <Image
-                      src={post.pexelsImage}
-                      alt={post.imageAlt}
-                      fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_50%,rgba(0,34,68,0.5))]" />
-                    
-                    {/* Category Badge */}
-                    <div className="absolute top-4 left-4">
-                      <span className="inline-flex items-center px-3 py-1 rounded-full bg-white/95 backdrop-blur-sm text-xs font-semibold text-[var(--blue-deep)] shadow-sm">
-                {categoryLabels[post.category] || post.category}
-                      </span>
-                    </div>
-
-                    <div className="absolute inset-x-0 bottom-0 p-5">
-                      <div className="flex items-center gap-3 text-xs text-white/80">
-                        <span className="inline-flex items-center gap-1">
-                          <Calendar className="h-3 w-3" />
-                          {new Date(post.date).toLocaleDateString(locale === 'en' ? 'en-GB' : 'es-ES', {
-                            year: 'numeric',
-                            month: 'short',
-                            day: 'numeric',
-                          })}
-                        </span>
-                        <span className="inline-flex items-center gap-1">
-                          <Clock className="h-3 w-3" />
-                          {post.readTime}
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="p-6">
-                    <h2 className="font-heading text-2xl font-semibold text-[var(--blue-deep)] group-hover:text-[var(--blue)] transition-colors line-clamp-2">
-                      {post.title}
-                    </h2>
-                    <p className="mt-3 text-base leading-8 text-[var(--muted)] line-clamp-3">
-                      {post.excerpt}
-                    </p>
-                    <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[var(--blue)]">
-                      {labels.readMore}
-                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                    </span>
-                  </div>
-                </Link>
-              </article>
-            ))}
-          </div>
-        )}
-
-        {/* Results count */}
-        <p className="mt-6 text-sm text-[var(--muted)] text-center">
-          {labels.showing} {filteredPosts.length} {locale === 'en' ? 'of' : 'de'} {posts.length} {locale === 'en' ? 'articles' : 'artículos'}
-        </p>
-      </div>
-    </>
+                <div className="relative aspect-[16/9]">
+                  <Image
+                    src={p.pexelsImage}
+                    alt={p.imageAlt}
+                    fill
+                    sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                    className="object-cover"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="p-6">
+                  <p className="text-xs leading-6 text-[var(--muted)]">
+                    {p.topics.map((t) => editorialTopics[t][n]).join(" · ")}
+                  </p>
+                  <h2 className="mt-2 font-heading text-2xl leading-tight text-[var(--blue-deep)] group-hover:underline">
+                    {p.title}
+                  </h2>
+                  <p className="mt-3 text-sm text-[var(--muted)]">
+                    <time dateTime={p.date}>
+                      {new Date(p.date).toLocaleDateString(
+                        en ? "en-GB" : "es-ES",
+                        {
+                          timeZone: "UTC",
+                          year: "numeric",
+                          month: "short",
+                          day: "numeric",
+                        },
+                      )}
+                    </time>{" "}
+                    · {p.readTime}
+                  </p>
+                  <p className="mt-4 leading-7 text-[var(--muted)]">
+                    {p.excerpt}
+                  </p>
+                  <span className="mt-5 inline-block font-semibold text-[var(--blue)]">
+                    {en ? "Read more" : "Seguir leyendo"} →
+                  </span>
+                </div>
+              </ReferralLink>
+            </article>
+          ))}
+        </div>
+      )}
+    </section>
   );
 }
