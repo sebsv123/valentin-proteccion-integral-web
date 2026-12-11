@@ -1,0 +1,133 @@
+{
+  "method": "Python Decimal precision 50, ROUND_HALF_UP, independently generated 2026-12-10",
+  "cases": [
+    {
+      "input": {
+        "principal": 15000000,
+        "rate": 3.0,
+        "term": 240,
+        "horizon": 60
+      },
+      "expected": {
+        "payment": 83190,
+        "interest": 2037690,
+        "principal": 2953710,
+        "balance": 12046290,
+        "cash": 4991400,
+        "months": 60
+      }
+    },
+    {
+      "input": {
+        "principal": 12345678,
+        "rate": 4.125,
+        "term": 360,
+        "horizon": 36
+      },
+      "expected": {
+        "payment": 59833,
+        "interest": 1488593,
+        "principal": 665395,
+        "balance": 11680283,
+        "cash": 2153988,
+        "months": 36
+      }
+    },
+    {
+      "input": {
+        "principal": 9999999,
+        "rate": 0.0,
+        "term": 119,
+        "horizon": 119
+      },
+      "expected": {
+        "payment": 84034,
+        "interest": 0,
+        "principal": 9999999,
+        "balance": 0,
+        "cash": 9999999,
+        "months": 119
+      }
+    },
+    {
+      "input": {
+        "principal": 1,
+        "rate": 0.0,
+        "term": 600,
+        "horizon": 600
+      },
+      "expected": {
+        "payment": 1,
+        "interest": 0,
+        "principal": 1,
+        "balance": 0,
+        "cash": 1,
+        "months": 1
+      }
+    },
+    {
+      "input": {
+        "principal": 50000000,
+        "rate": 7.5,
+        "term": 180,
+        "horizon": 1
+      },
+      "expected": {
+        "payment": 463506,
+        "interest": 312500,
+        "principal": 151006,
+        "balance": 49848994,
+        "cash": 463506,
+        "months": 1
+      }
+    },
+    {
+      "input": {
+        "principal": 50000000,
+        "rate": 7.5,
+        "term": 180,
+        "horizon": 180
+      },
+      "expected": {
+        "payment": 463506,
+        "interest": 33431141,
+        "principal": 50000000,
+        "balance": 0,
+        "cash": 83431141,
+        "months": 180
+      }
+    },
+    {
+      "input": {
+        "principal": 25000001,
+        "rate": 0.01,
+        "term": 240,
+        "horizon": 120
+      },
+      "expected": {
+        "payment": 104271,
+        "interest": 18807,
+        "principal": 12493713,
+        "balance": 12506288,
+        "cash": 12512520,
+        "months": 120
+      }
+    },
+    {
+      "input": {
+        "principal": 123456,
+        "rate": 2.99,
+        "term": 13,
+        "horizon": 12
+      },
+      "expected": {
+        "payment": 9663,
+        "interest": 2140,
+        "principal": 113816,
+        "balance": 9640,
+        "cash": 115956,
+        "months": 12
+      }
+    }
+  ]
+}

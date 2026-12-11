@@ -1,0 +1,41 @@
+.tableScroll {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+}
+.tableScroll table {
+  border-collapse: collapse;
+  min-width: 560px;
+  width: 100%;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.tableScroll th,
+.tableScroll td {
+  text-align: left;
+  padding: 0.8rem;
+  border-bottom: 1px solid #c8d6dd;
+  vertical-align: top;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.tableScroll caption {
+  text-align: left;
+  margin-bottom: 0.8rem;
+  color: #425b72;
+}
+.tableScroll thead {
+  background: #e8f0f3;
+}
+.tableScroll td {
+  font-variant-numeric: tabular-nums;
+}
+@media print {
+  .tableScroll {
+    overflow: visible;
+  }
+  .tableScroll table {
+    min-width: 0;
+    font-size: 9pt;
+  }
+}

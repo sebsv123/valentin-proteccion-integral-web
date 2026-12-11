@@ -1,0 +1,421 @@
+{
+  "pages": [
+    {
+      "id": "mortgage",
+      "locale": "es",
+      "view": "desktop"
+    },
+    {
+      "id": "mortgage",
+      "locale": "es",
+      "view": "tablet"
+    },
+    {
+      "id": "mortgage",
+      "locale": "es",
+      "view": "mobile"
+    },
+    {
+      "id": "return",
+      "locale": "es",
+      "view": "desktop"
+    },
+    {
+      "id": "return",
+      "locale": "es",
+      "view": "tablet"
+    },
+    {
+      "id": "return",
+      "locale": "es",
+      "view": "mobile"
+    },
+    {
+      "id": "international",
+      "locale": "es",
+      "view": "desktop"
+    },
+    {
+      "id": "international",
+      "locale": "es",
+      "view": "tablet"
+    },
+    {
+      "id": "international",
+      "locale": "es",
+      "view": "mobile"
+    },
+    {
+      "id": "job",
+      "locale": "es",
+      "view": "desktop"
+    },
+    {
+      "id": "job",
+      "locale": "es",
+      "view": "tablet"
+    },
+    {
+      "id": "job",
+      "locale": "es",
+      "view": "mobile"
+    },
+    {
+      "id": "single",
+      "locale": "es",
+      "view": "desktop"
+    },
+    {
+      "id": "single",
+      "locale": "es",
+      "view": "tablet"
+    },
+    {
+      "id": "single",
+      "locale": "es",
+      "view": "mobile"
+    },
+    {
+      "id": "landlord",
+      "locale": "es",
+      "view": "desktop"
+    },
+    {
+      "id": "landlord",
+      "locale": "es",
+      "view": "tablet"
+    },
+    {
+      "id": "landlord",
+      "locale": "es",
+      "view": "mobile"
+    },
+    {
+      "id": "mortgage",
+      "locale": "en",
+      "view": "desktop"
+    },
+    {
+      "id": "mortgage",
+      "locale": "en",
+      "view": "tablet"
+    },
+    {
+      "id": "mortgage",
+      "locale": "en",
+      "view": "mobile"
+    },
+    {
+      "id": "return",
+      "locale": "en",
+      "view": "desktop"
+    },
+    {
+      "id": "return",
+      "locale": "en",
+      "view": "tablet"
+    },
+    {
+      "id": "return",
+      "locale": "en",
+      "view": "mobile"
+    },
+    {
+      "id": "international",
+      "locale": "en",
+      "view": "desktop"
+    },
+    {
+      "id": "international",
+      "locale": "en",
+      "view": "tablet"
+    },
+    {
+      "id": "international",
+      "locale": "en",
+      "view": "mobile"
+    },
+    {
+      "id": "job",
+      "locale": "en",
+      "view": "desktop"
+    },
+    {
+      "id": "job",
+      "locale": "en",
+      "view": "tablet"
+    },
+    {
+      "id": "job",
+      "locale": "en",
+      "view": "mobile"
+    },
+    {
+      "id": "single",
+      "locale": "en",
+      "view": "desktop"
+    },
+    {
+      "id": "single",
+      "locale": "en",
+      "view": "tablet"
+    },
+    {
+      "id": "single",
+      "locale": "en",
+      "view": "mobile"
+    },
+    {
+      "id": "landlord",
+      "locale": "en",
+      "view": "desktop"
+    },
+    {
+      "id": "landlord",
+      "locale": "en",
+      "view": "tablet"
+    },
+    {
+      "id": "landlord",
+      "locale": "en",
+      "view": "mobile"
+    }
+  ],
+  "combinations": 12,
+  "tools": [
+    {
+      "id": "mortgage",
+      "locale": "es",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    },
+    {
+      "id": "return",
+      "locale": "es",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    },
+    {
+      "id": "international",
+      "locale": "es",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    },
+    {
+      "id": "job",
+      "locale": "es",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    },
+    {
+      "id": "single",
+      "locale": "es",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    },
+    {
+      "id": "landlord",
+      "locale": "es",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    },
+    {
+      "id": "mortgage",
+      "locale": "en",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    },
+    {
+      "id": "return",
+      "locale": "en",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    },
+    {
+      "id": "international",
+      "locale": "en",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    },
+    {
+      "id": "job",
+      "locale": "en",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    },
+    {
+      "id": "single",
+      "locale": "en",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    },
+    {
+      "id": "landlord",
+      "locale": "en",
+      "copy": true,
+      "print": true,
+      "consent": "accepted",
+      "eventsOnlyArticleAndLanguage": true,
+      "noAnswerStorage": true
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "mortgage",
+      "locale": "es",
+      "pages": 2
+    },
+    {
+      "id": "return",
+      "locale": "es",
+      "pages": 2
+    },
+    {
+      "id": "international",
+      "locale": "es",
+      "pages": 2
+    },
+    {
+      "id": "job",
+      "locale": "es",
+      "pages": 2
+    },
+    {
+      "id": "single",
+      "locale": "es",
+      "pages": 2
+    },
+    {
+      "id": "landlord",
+      "locale": "es",
+      "pages": 2
+    },
+    {
+      "id": "mortgage",
+      "locale": "en",
+      "pages": 2
+    },
+    {
+      "id": "return",
+      "locale": "en",
+      "pages": 2
+    },
+    {
+      "id": "international",
+      "locale": "en",
+      "pages": 2
+    },
+    {
+      "id": "job",
+      "locale": "en",
+      "pages": 2
+    },
+    {
+      "id": "single",
+      "locale": "en",
+      "pages": 2
+    },
+    {
+      "id": "landlord",
+      "locale": "en",
+      "pages": 2
+    }
+  ],
+  "a11y": [
+    {
+      "id": "mortgage",
+      "locale": "es",
+      "violations": []
+    },
+    {
+      "id": "return",
+      "locale": "es",
+      "violations": []
+    },
+    {
+      "id": "international",
+      "locale": "es",
+      "violations": []
+    },
+    {
+      "id": "job",
+      "locale": "es",
+      "violations": []
+    },
+    {
+      "id": "single",
+      "locale": "es",
+      "violations": []
+    },
+    {
+      "id": "landlord",
+      "locale": "es",
+      "violations": []
+    },
+    {
+      "id": "mortgage",
+      "locale": "en",
+      "violations": []
+    },
+    {
+      "id": "return",
+      "locale": "en",
+      "violations": []
+    },
+    {
+      "id": "international",
+      "locale": "en",
+      "violations": []
+    },
+    {
+      "id": "job",
+      "locale": "en",
+      "violations": []
+    },
+    {
+      "id": "single",
+      "locale": "en",
+      "violations": []
+    },
+    {
+      "id": "landlord",
+      "locale": "en",
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "writes": []
+}

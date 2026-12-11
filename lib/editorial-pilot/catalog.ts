@@ -1,3 +1,4 @@
+import fifthContent from './fifth-catalog-content.json';
 import type { BlogCatalogEntry, BlogContent } from '@/lib/blog-catalog';
 import pilotContent from './catalog-content.json';
 import batchContent from './batch-catalog-content.json';
@@ -8,6 +9,7 @@ const catalogContent = {
   ...batchContent,
   ...thirdContent,
   ...fourthContent,
+  ...fifthContent,
 };
 import { pilotRegistry } from './registry';
 import {
@@ -16,6 +18,7 @@ import {
   batchArticleIds,
   thirdArticleIds,
   fourthArticleIds,
+  fifthArticleIds,
 } from './release';
 export function getPilotCatalogEntries(): BlogCatalogEntry[] {
   return [
@@ -23,6 +26,7 @@ export function getPilotCatalogEntries(): BlogCatalogEntry[] {
     ...batchArticleIds,
     ...thirdArticleIds,
     ...fourthArticleIds,
+    ...fifthArticleIds,
   ].flatMap((id) => {
     const date = articlePublicationDate(id);
     if (!date) return [];

@@ -1,0 +1,12 @@
+{
+  "url": "https://www.asisa.es/seguros-de-hogar/caseros",
+  "checked": "2026-12-10",
+  "status": 200,
+  "sha256": "efc749b9ff2f78dd06b079e252b13a7adec11d88cffaea823061b9b6a362f874",
+  "publicPdfLinks": [
+    "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/caseros/CCGG-ASISA-HOGAR-Casero-unificado-2026.pdf",
+    "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/caseros/DIP-ASISA-HOGAR-Casero-unificado-2026.pdf",
+    "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/caseros/FOLLETO-ASISA-HOGAR-CASERO-2026.pdf",
+    "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/hogar/caseros/NIP-ASISA-HOGAR-Casero-unificado-2026.pdf"
+  ]
+}

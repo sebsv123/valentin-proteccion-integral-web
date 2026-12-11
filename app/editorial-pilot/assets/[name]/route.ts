@@ -3,6 +3,7 @@ import {
   batchAssetNames,
   thirdAssetNames,
   fourthAssetNames,
+  fifthAssetNames,
   isReleasedAsset,
 } from '@/lib/editorial-pilot/release';
 import { readFile } from 'node:fs/promises';
@@ -14,6 +15,7 @@ const allowed = new Set([
   ...batchAssetNames,
   ...thirdAssetNames,
   ...fourthAssetNames,
+  ...fifthAssetNames,
 ]);
 export async function GET(
   _request: Request,

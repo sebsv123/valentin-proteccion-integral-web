@@ -1,3 +1,4 @@
+import fifthManifest from './fifth-release.json' with { type: 'json' };
 import manifest from './release.json' with { type: 'json' };
 import batchManifest from './batch-release.json' with { type: 'json' };
 import thirdManifest from './third-release.json' with { type: 'json' };
@@ -115,11 +116,48 @@ export function fourthPublicationDate(
     ? m.publishedAt
     : null;
 }
+/** Fixed fifth cohort: a future registry entry cannot become public implicitly. */
+export const fifthArticleIds = [
+  "mortgage",
+  "return",
+  "international",
+  "job",
+  "single",
+  "landlord",
+] as const;
+export const isFifthArticle = (
+  id: string,
+): id is (typeof fifthArticleIds)[number] =>
+  fifthArticleIds.some((a) => a === id);
+export function fifthPublicationDate(
+  value: unknown = fifthManifest,
+): string | null {
+  if (!value || typeof value !== "object") return null;
+  const m = value as Record<string, unknown>;
+  if (
+    m.releaseId !== "vpi-editorial-batch-five-2026" ||
+    m.status !== "published" ||
+    typeof m.publishedAt !== "string"
+  )
+    return null;
+  if (
+    !Array.isArray(m.articles) ||
+    m.articles.length !== fifthArticleIds.length ||
+    new Set(m.articles).size !== fifthArticleIds.length ||
+    !m.articles.every((id) => fifthArticleIds.some((a) => a === id))
+  )
+    return null;
+  const date = new Date(m.publishedAt);
+  return Number.isFinite(date.getTime()) && date.toISOString() === m.publishedAt
+    ? m.publishedAt
+    : null;
+}
 export function articlePublicationDate(id: string): string | null {
   if (releaseArticleIds.some((a) => a === id)) return publicationDate();
   if (batchArticleIds.some((a) => a === id)) return batchPublicationDate();
   if (thirdArticleIds.some((a) => a === id)) return thirdPublicationDate();
   if (isFourthArticle(id)) return fourthPublicationDate();
+  if (isFifthArticle(id)) return fifthPublicationDate();
   return null;
 }
 export function isPilotPublished(id: string) {
@@ -144,6 +182,10 @@ export const fourthAssetNames = fourthArticleIds.flatMap((id) => [
   `${id}-hero.webp`,
   ...['es', 'en'].flatMap((l) => [`${id}-${l}-social.jpg`, `${id}-${l}.pdf`]),
 ]);
+export const fifthAssetNames = fifthArticleIds.flatMap((id) => [
+  `${id}-hero.webp`,
+  ...['es', 'en'].flatMap((l) => [`${id}-${l}-social.jpg`, `${id}-${l}.pdf`]),
+]);
 export function isReleasedAsset(name: string) {
   return (
     [
@@ -151,6 +193,7 @@ export function isReleasedAsset(name: string) {
       ...batchAssetNames,
       ...thirdAssetNames,
       ...fourthAssetNames,
+      ...fifthAssetNames,
     ].includes(name) && isPilotPublished(name.split('-')[0])
   );
 }

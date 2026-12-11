@@ -66,6 +66,8 @@ jobs:
       - name: Editorial logic, decision tools, budgets and independent releases
         run: npm run test:editorial-pilot
 
+      - name: Fifth cohort decision models
+        run: npm run test:editorial-fifth
       - name: Tools centre publication and inventory contract
         run: npm run test:tools-centre
 
@@ -87,6 +89,8 @@ jobs:
       - name: Fourth cohort protected review, isolated activation and rollback
         run: npm run test:editorial-fourth:rendered
 
+      - name: Fifth cohort protected review activation and rollback
+        run: npm run test:editorial-fifth:rendered
       - name: Tools centre protected review activation and rollback
         run: npm run test:tools-centre:rendered
 

@@ -13,6 +13,7 @@ import { tmpdir } from "node:os";
 import { execFileSync, spawn } from "node:child_process";
 import { setTimeout as delay } from "node:timers/promises";
 import assert from "node:assert/strict";
+import { isPilotPublished } from "../../lib/editorial-pilot/release.ts";
 const root = process.cwd(),
   dir = mkdtempSync(join(tmpdir(), "vpi-tools-candidate-")),
   manifests = [
@@ -123,7 +124,7 @@ try {
             ),
           );
           assert.ok(html.includes("copays-decision-tool"));
-          assert.ok(!html.includes("fifth-tool"));
+          assert.equal(html.includes("fifth-tool"), isPilotPublished("mortgage"));
         }
       }
     }

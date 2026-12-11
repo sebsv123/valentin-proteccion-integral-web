@@ -19,16 +19,20 @@ const thirdData = JSON.parse(
 const fourthData = JSON.parse(
   readFileSync(new URL('lib/editorial-pilot/fourth-articles.json', root)),
 );
+const fifthData=JSON.parse(readFileSync(new URL('lib/editorial-pilot/fifth-articles.json',root)));
+const fifthIds=['mortgage','return','international','job','single','landlord'];
 const fourthIds = ['passport', 'sports', 'funeral', 'occupation', 'latam'];
 const articles = {
   ...originalData.articles,
   ...thirdData.articles,
   ...fourthData.articles,
+  ...fifthData.articles,
 };
 const sources = [
   ...originalData.sources,
   ...thirdData.sources,
   ...fourthData.sources,
+  ...fifthData.sources,
 ];
 const thirdIds = ['copays', 'life', 'renewal'];
 const asset = (name) =>
@@ -59,12 +63,12 @@ try {
       const post = articles[id][locale],
         en = locale === 'en';
       const photo = `data:image/webp;base64,${readFileSync(asset(`${id}-hero.webp`)).toString('base64')}`;
-      const reviewDay = fourthIds.includes(id)
+      const reviewDay = fifthIds.includes(id) ? '10' : fourthIds.includes(id)
         ? '9'
         : ['senior', 'property', 'corporate', ...thirdIds].includes(id)
           ? '8'
           : '4';
-      const headline = fourthIds.includes(id)
+      const headline = fifthIds.includes(id) ? post.title.split(':')[0].replace(/\.$/,'') : fourthIds.includes(id)
         ? {
             passport: en
               ? 'Private health cover with a passport'
@@ -122,7 +126,7 @@ try {
         .jpeg({ quality: 87 })
         .toFile(asset(`${id}-${locale}-social.jpg`));
       const selectedSources = sources.filter((s) =>
-        ['senior', 'property', 'corporate', ...thirdIds, ...fourthIds].includes(
+        ['senior', 'property', 'corporate', ...thirdIds, ...fourthIds, ...fifthIds].includes(
           id,
         )
           ? post.sections.some((section) => section.sources.includes(s.id))
@@ -197,6 +201,7 @@ try {
       if (thirdIds.includes(id))
         worksheet = decisionWorksheet(id, post, locale, esc);
       if (fourthIds.includes(id)) worksheet = fourthWorksheet(id, locale, post);
+      if(fifthIds.includes(id)) worksheet = `<h2>${en?'Compare the documents':'Compara los documentos'}</h2><table><tr><th>${en?'Check':'Comprobación'}</th><th>A</th><th>B</th></tr>${post.checklist.map(item=>`<tr><td>${esc(item.title)}</td><td>&nbsp;</td><td></td></tr>`).join('')}</table><h2>${en?'Questions to copy':'Preguntas para copiar'}</h2><ul>${post.copyQuestions.map(q=>`<li>${esc(q)}</li>`).join('')}</ul><h2>${en?'Next step and written confirmation':'Siguiente paso y confirmación escrita'}</h2><div class="writing"></div><p>${esc(post.note)}</p>`;
       const fieldLabel = fourthIds.includes(id)
         ? {
             passport: en

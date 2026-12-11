@@ -1,0 +1,14 @@
+{
+  "url": "https://www.asisa.es/seguros-medicos/seguros-medicos-internacionales/integral",
+  "checked": "2026-12-10",
+  "status": 200,
+  "sha256": "757c1cf7d548fa9c676ad78154e4cc9c8a5a7f2f5a0ded0f8b62bbb79b8c3196",
+  "publicPdfLinks": [
+    "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/251229_FOLLETO_SALUD_2026_ASISA_CASTELLANO.pdf",
+    "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-internacional/2026/CCGG_ASISA_INTERNACIONAL_SENDA_2026_AFR01S0160.pdf",
+    "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-internacional/2026/DIP_ASISA_INTERNACIONAL_SENDA_2026_AFR01S0161.pdf",
+    "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-internacional/2026/NOTA_INFORMATIVA_ASISA%20_INTERNACIONAL_2026_AFR01S0162.pdf",
+    "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/asisa-internacional/2026/Solicitud-Seguro-Asisa-Internacional-2026-AIG3926F.pdf",
+    "https://www.asisa.es/content/dam/wasisa/documentos-web/particulares/salud/cuestionario-salud-2026-AIG3930F.pdf"
+  ]
+}

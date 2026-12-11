@@ -42,6 +42,9 @@
     "test:editorial-fourth:rendered": "node scripts/editorial-pilot/validate-fourth-rendered.mjs",
     "test:editorial-fourth:browser": "node scripts/editorial-pilot/review-fourth.mjs",
     "test:editorial-third:browser": "node scripts/editorial-pilot/review-decision-tools.mjs",
+    "test:editorial-fifth": "node --test scripts/editorial-pilot/fifth-models.test.ts",
+    "test:editorial-fifth:rendered": "node scripts/editorial-pilot/validate-fifth-rendered.mjs",
+    "test:editorial-fifth:browser": "node scripts/editorial-pilot/review-fifth.mjs",
     "test:tools-centre": "node --conditions=react-server --test scripts/tools-centre/registry.test.ts",
     "test:tools-centre:rendered": "node scripts/tools-centre/validate-rendered.mjs"
   },
