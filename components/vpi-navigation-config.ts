@@ -1,3 +1,4 @@
+import { toolsPublicationDate, toolsPath } from '@/lib/tools-centre/release';
 import { products } from '@/lib/products';
 import { getLocalizedProduct, localizedProductPath } from '@/lib/product-locales';
 
@@ -25,6 +26,7 @@ export function getVpiNavigation(locale: 'es' | 'en') {
     label: locale === 'en' ? item.en : item.es,
     href: locale === 'en' ? item.enHref : item.esHref,
   }));
+  if (toolsPublicationDate()) resources.unshift({label: route(locale, 'Herramientas', 'Tools'), href: toolsPath(locale)});
   return { solutions, primary, resources };
 }
 

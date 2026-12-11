@@ -41,7 +41,9 @@
     "test:editorial-third:rendered": "node scripts/editorial-pilot/validate-third-rendered.mjs",
     "test:editorial-fourth:rendered": "node scripts/editorial-pilot/validate-fourth-rendered.mjs",
     "test:editorial-fourth:browser": "node scripts/editorial-pilot/review-fourth.mjs",
-    "test:editorial-third:browser": "node scripts/editorial-pilot/review-decision-tools.mjs"
+    "test:editorial-third:browser": "node scripts/editorial-pilot/review-decision-tools.mjs",
+    "test:tools-centre": "node --conditions=react-server --test scripts/tools-centre/registry.test.ts",
+    "test:tools-centre:rendered": "node scripts/tools-centre/validate-rendered.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",

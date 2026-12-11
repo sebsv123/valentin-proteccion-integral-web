@@ -1,0 +1,17 @@
+{
+  "states": [
+    {
+      "active": false,
+      "passed": true
+    },
+    {
+      "active": true,
+      "passed": true
+    },
+    {
+      "active": false,
+      "passed": true
+    }
+  ],
+  "preserved": true
+}

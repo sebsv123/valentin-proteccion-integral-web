@@ -1,0 +1,388 @@
+{
+  "insurance": {
+    "es": [
+      {
+        "id": "insurance-orientador",
+        "anchor": "orientador",
+        "name": "Prepara tu seguro médico en España",
+        "description": "Organiza los próximos pasos según el motivo y momento del traslado y las personas que necesitan cobertura.",
+        "categories": ["health", "foreigners"],
+        "keywords": [
+          "Prepara tu seguro médico en España",
+          "Organiza los próximos pasos según el motivo y momento del traslado y las personas que necesitan cobertura."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "insurance-orientador",
+        "anchor": "orientador",
+        "name": "Prepare your health insurance in Spain",
+        "description": "Plan next steps for your move, purpose of stay and household.",
+        "categories": ["health", "foreigners"],
+        "keywords": [
+          "Prepare your health insurance in Spain",
+          "Plan next steps for your move, purpose of stay and household."
+        ]
+      }
+    ]
+  },
+  "study": {
+    "es": [
+      {
+        "id": "study-orientador",
+        "anchor": "orientador",
+        "name": "Explorador de formación",
+        "description": "Relaciona tus intereses con programas verificados y comprobaciones antes de matricularte.",
+        "categories": ["education", "foreigners"],
+        "keywords": [
+          "Explorador de formación",
+          "Relaciona tus intereses con programas verificados y comprobaciones antes de matricularte."
+        ]
+      },
+      {
+        "id": "study-presupuesto",
+        "anchor": "presupuesto",
+        "name": "Presupuesto educativo",
+        "description": "Separa matrícula y llegada de los gastos mensuales para estimar tu estancia.",
+        "categories": ["education"],
+        "keywords": [
+          "Presupuesto educativo",
+          "Separa matrícula y llegada de los gastos mensuales para estimar tu estancia."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "study-orientador",
+        "anchor": "orientador",
+        "name": "Education explorer",
+        "description": "Match your interests with verified programmes and enrolment checks.",
+        "categories": ["education", "foreigners"],
+        "keywords": [
+          "Education explorer",
+          "Match your interests with verified programmes and enrolment checks."
+        ]
+      },
+      {
+        "id": "study-presupuesto",
+        "anchor": "presupuesto",
+        "name": "Education budget",
+        "description": "Separate enrolment and arrival costs from monthly living expenses.",
+        "categories": ["education"],
+        "keywords": [
+          "Education budget",
+          "Separate enrolment and arrival costs from monthly living expenses."
+        ]
+      }
+    ]
+  },
+  "senior": {
+    "es": [
+      {
+        "id": "senior-orientador",
+        "anchor": "orientador",
+        "name": "Cobertura para mayores de 70",
+        "description": "Explora vías de cobertura y preguntas de admisión sin evaluación médica automática.",
+        "categories": ["health", "foreigners"],
+        "keywords": [
+          "Cobertura para mayores de 70",
+          "Explora vías de cobertura y preguntas de admisión sin evaluación médica automática."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "senior-orientador",
+        "anchor": "orientador",
+        "name": "Health cover after 70",
+        "description": "Explore routes to cover and acceptance questions without automated underwriting.",
+        "categories": ["health", "foreigners"],
+        "keywords": [
+          "Health cover after 70",
+          "Explore routes to cover and acceptance questions without automated underwriting."
+        ]
+      }
+    ]
+  },
+  "property": {
+    "es": [
+      {
+        "id": "property-orientador",
+        "anchor": "orientador",
+        "name": "Protección de tu vivienda en España",
+        "description": "Revisa necesidades por uso, ocupación y financiación de la vivienda.",
+        "categories": ["home"],
+        "keywords": [
+          "Protección de tu vivienda en España",
+          "Revisa necesidades por uso, ocupación y financiación de la vivienda."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "property-orientador",
+        "anchor": "orientador",
+        "name": "Protect your Spanish property",
+        "description": "Review protection needs by property use, occupancy and mortgage status.",
+        "categories": ["home"],
+        "keywords": [
+          "Protect your Spanish property",
+          "Review protection needs by property use, occupancy and mortgage status."
+        ]
+      }
+    ]
+  },
+  "corporate": {
+    "es": [
+      {
+        "id": "corporate-presupuesto",
+        "anchor": "presupuesto",
+        "name": "Presupuesto de salud empresarial",
+        "description": "Calcula aportaciones de empresa y empleados con tus propias primas.",
+        "categories": ["business", "health"],
+        "keywords": [
+          "Presupuesto de salud empresarial",
+          "Calcula aportaciones de empresa y empleados con tus propias primas."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "corporate-presupuesto",
+        "anchor": "presupuesto",
+        "name": "Company health budget",
+        "description": "Calculate employer and employee contributions using your own premiums.",
+        "categories": ["business", "health"],
+        "keywords": [
+          "Company health budget",
+          "Calculate employer and employee contributions using your own premiums."
+        ]
+      }
+    ]
+  },
+  "copays": {
+    "es": [
+      {
+        "id": "copays-decision-tool",
+        "anchor": "decision-tool",
+        "name": "Comparador de copagos",
+        "description": "Compara prima y uso previsto, límites individuales y gastos fuera del límite.",
+        "categories": ["health"],
+        "keywords": [
+          "Comparador de copagos",
+          "Compara prima y uso previsto, límites individuales y gastos fuera del límite."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "copays-decision-tool",
+        "anchor": "decision-tool",
+        "name": "Copayment comparator",
+        "description": "Compare premiums, expected use, individual caps and costs outside the cap.",
+        "categories": ["health"],
+        "keywords": [
+          "Copayment comparator",
+          "Compare premiums, expected use, individual caps and costs outside the cap."
+        ]
+      }
+    ]
+  },
+  "life": {
+    "es": [
+      {
+        "id": "life-decision-tool",
+        "anchor": "decision-tool",
+        "name": "Capital de protección familiar",
+        "description": "Estima necesidades y recursos aplicables evitando contar dos veces las deudas.",
+        "categories": ["life", "mortgage"],
+        "keywords": [
+          "Capital de protección familiar",
+          "Estima necesidades y recursos aplicables evitando contar dos veces las deudas."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "life-decision-tool",
+        "anchor": "decision-tool",
+        "name": "Family protection capital",
+        "description": "Estimate needs and available resources without counting debts twice.",
+        "categories": ["life", "mortgage"],
+        "keywords": [
+          "Family protection capital",
+          "Estimate needs and available resources without counting debts twice."
+        ]
+      }
+    ]
+  },
+  "renewal": {
+    "es": [
+      {
+        "id": "renewal-decision-tool",
+        "anchor": "decision-tool",
+        "name": "Planificador de renovación",
+        "description": "Ordena vencimientos, recordatorios y plazos base, con calendario descargable.",
+        "categories": ["foreigners", "health"],
+        "keywords": [
+          "Planificador de renovación",
+          "Ordena vencimientos, recordatorios y plazos base, con calendario descargable."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "renewal-decision-tool",
+        "anchor": "decision-tool",
+        "name": "Residency renewal planner",
+        "description": "Organise expiry dates, reminders and base deadlines, with a calendar download.",
+        "categories": ["foreigners", "health"],
+        "keywords": [
+          "Residency renewal planner",
+          "Organise expiry dates, reminders and base deadlines, with a calendar download."
+        ]
+      }
+    ]
+  },
+  "passport": {
+    "es": [
+      {
+        "id": "passport-fourth-tool",
+        "anchor": "fourth-tool",
+        "name": "Seguro médico con pasaporte",
+        "description": "Prepara una consulta de asistencia privada sin seleccionar un visado.",
+        "categories": ["health", "foreigners"],
+        "keywords": [
+          "Seguro médico con pasaporte",
+          "Prepara una consulta de asistencia privada sin seleccionar un visado."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "passport-fourth-tool",
+        "anchor": "fourth-tool",
+        "name": "Health insurance with a passport",
+        "description": "Prepare a private healthcare enquiry without selecting a visa procedure.",
+        "categories": ["health", "foreigners"],
+        "keywords": [
+          "Health insurance with a passport",
+          "Prepare a private healthcare enquiry without selecting a visa procedure."
+        ]
+      }
+    ]
+  },
+  "sports": {
+    "es": [
+      {
+        "id": "sports-fourth-tool",
+        "anchor": "fourth-tool",
+        "name": "Protección deportiva y clubes",
+        "description": "Crea una matriz de necesidades según disciplina, práctica y coberturas existentes.",
+        "categories": ["accidents"],
+        "keywords": [
+          "Protección deportiva y clubes",
+          "Crea una matriz de necesidades según disciplina, práctica y coberturas existentes."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "sports-fourth-tool",
+        "anchor": "fourth-tool",
+        "name": "Sports and club protection",
+        "description": "Build a needs matrix for your sport, activity and existing cover.",
+        "categories": ["accidents"],
+        "keywords": [
+          "Sports and club protection",
+          "Build a needs matrix for your sport, activity and existing cover."
+        ]
+      }
+    ]
+  },
+  "funeral": {
+    "es": [
+      {
+        "id": "funeral-fourth-tool",
+        "anchor": "fourth-tool",
+        "name": "Estimador de gastos funerarios",
+        "description": "Suma partidas propias sin duplicar servicios incluidos en un paquete.",
+        "categories": ["funeral"],
+        "keywords": [
+          "Estimador de gastos funerarios",
+          "Suma partidas propias sin duplicar servicios incluidos en un paquete."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "funeral-fourth-tool",
+        "anchor": "fourth-tool",
+        "name": "Funeral cost estimator",
+        "description": "Add your own costs without duplicating services included in a package.",
+        "categories": ["funeral"],
+        "keywords": [
+          "Funeral cost estimator",
+          "Add your own costs without duplicating services included in a package."
+        ]
+      }
+    ]
+  },
+  "occupation": {
+    "es": [
+      {
+        "id": "occupation-fourth-tool",
+        "anchor": "fourth-tool",
+        "name": "Comparador frente a ocupación",
+        "description": "Distingue garantías incluidas, excluidas y pendientes de confirmar.",
+        "categories": ["home"],
+        "keywords": [
+          "Comparador frente a ocupación",
+          "Distingue garantías incluidas, excluidas y pendientes de confirmar."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "occupation-fourth-tool",
+        "anchor": "fourth-tool",
+        "name": "Illegal occupation cover comparator",
+        "description": "Distinguish included, excluded and unconfirmed guarantees.",
+        "categories": ["home"],
+        "keywords": [
+          "Illegal occupation cover comparator",
+          "Distinguish included, excluded and unconfirmed guarantees."
+        ]
+      }
+    ]
+  },
+  "latam": {
+    "es": [
+      {
+        "id": "latam-fourth-tool",
+        "anchor": "fourth-tool",
+        "name": "Planificador desde Latinoamérica",
+        "description": "Prepara estudios, documentación y llegada con fuentes consulares.",
+        "categories": ["education", "foreigners"],
+        "keywords": [
+          "Planificador desde Latinoamérica",
+          "Prepara estudios, documentación y llegada con fuentes consulares."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "latam-fourth-tool",
+        "anchor": "fourth-tool",
+        "name": "Latin America study planner",
+        "description": "Plan study documents and arrival using official consular sources.",
+        "categories": ["education", "foreigners"],
+        "keywords": [
+          "Latin America study planner",
+          "Plan study documents and arrival using official consular sources."
+        ]
+      }
+    ]
+  }
+}
