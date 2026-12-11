@@ -9,7 +9,9 @@
       "codex/editorial-batch-four": false,
       "codex/editorial-batch-five": false,
       "codex/vpi-tools-centre": false,
-      "codex/ci-node24-actions": false
+      "codex/editorial-catalogue-quality": false,
+      "codex/ci-node24-actions": false,
+      "codex/editorial-legacy-quality": false
     }
   }
 }
