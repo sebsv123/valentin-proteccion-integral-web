@@ -127,7 +127,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...getPublishedEnglishPosts().map((post) => ({
       url: `${base}/en/blog/${post.slug.en}`,
-      lastModified: post.shared.date,
+      lastModified: post.shared.dateModified ?? post.shared.date,
       changeFrequency: 'monthly' as const,
       priority: post.sitemap.priority,
       ...(post.slug.es ? { alternates: { languages: { es: `${base}/blog/${post.slug.es}`, en: `${base}/en/blog/${post.slug.en}`, 'x-default': `${base}/blog/${post.slug.es}` } } } : {}),

@@ -1,3 +1,4 @@
+import { reviewedExplicitArticles } from './blog-explicit';
 import { getPilotCatalogEntries } from '@/lib/editorial-pilot/catalog';
 import { blueprintEditorialArticles } from '@/lib/blueprint-editorial-content';
 import type { BlogPost } from '@/lib/blog';
@@ -136,45 +137,14 @@ const fromBlogPost = (post: BlogPost): BlogCatalogEntry => ({
   ].includes(post.slug) ? 0.7 : 0.6 },
 });
 
-const explicitEntries: BlogCatalogEntry[] = [
-  {
-    id: 'blog-mortgage-disability-gap-2026',
-    slug: { es: 'cuanto-te-indemniza-realmente-tu-seguro-hipoteca-nomina-en-invalidez-solo-50' },
-    shared: { date: '2026-04-23', readTime: 'especial', category: 'consejos' },
-    content: { es: null },
-    renderer: 'explicit',
-    internalLinks: [
-      { kind: 'route', routeId: 'health', fallbackEs: '/seguros/salud' },
-      { kind: 'route', routeId: 'accidents', fallbackEs: '/seguros/accidentes' },
-      { kind: 'route', routeId: 'boadilla', fallbackEs: '/zonas/boadilla-del-monte' },
-    ],
-    sitemap: { indexableEs: true, priority: 0.6 },
-  },
-  {
-    id: 'blog-family-protection-18000-2026',
-    slug: { es: 'por-que-necesitas-mas-de-9-000e-en-proteccion-familiar-madrid-2026-must-have' },
-    shared: { date: '2026-04-23', readTime: 'especial', category: 'consejos' },
-    content: { es: null },
-    renderer: 'explicit',
-    internalLinks: [
-      { kind: 'route', routeId: 'health', fallbackEs: '/seguros/salud' },
-      { kind: 'route', routeId: 'families', fallbackEs: '/para/familias' },
-    ],
-    sitemap: { indexableEs: true, priority: 0.6 },
-  },
-  {
-    id: 'blog-european-pet-passport-2026',
-    slug: { es: 'pasaporte-europeo-mascotas-obligatorio-2026-vacunas-precio-madrid' },
-    shared: { date: '2026-04-23', readTime: 'especial', category: 'consejos' },
-    content: { es: null },
-    renderer: 'explicit',
-    internalLinks: [
-      { kind: 'route', routeId: 'pets', fallbackEs: '/seguros/mascotas' },
-      { kind: 'route', routeId: 'boadilla', fallbackEs: '/zonas/boadilla-del-monte' },
-    ],
-    sitemap: { indexableEs: true, priority: 0.6 },
-  },
-];
+const explicitEntries: BlogCatalogEntry[] = reviewedExplicitArticles.map(post => ({
+  id: post.id,
+  slug: { es: post.slug },
+  shared: { date: post.date, dateModified: post.dateModified, readTime: post.readTime, category: post.category },
+  content: { es: post },
+  renderer: 'explicit',
+  sitemap: { indexableEs: true, priority: 0.6 },
+}));
 
 const pilotEntries = getPilotCatalogEntries();
 export const blogCatalog: BlogCatalogEntry[] = [
@@ -258,7 +228,7 @@ export function getBlogSitemapEntries(locale: 'es') {
     .map((post) => ({
       slug: post.slug[locale]!,
       enSlug: post.slug.en,
-      date: post.shared.date,
+      date: post.shared.dateModified ?? post.shared.date,
       priority: post.sitemap.priority,
     }));
 }
