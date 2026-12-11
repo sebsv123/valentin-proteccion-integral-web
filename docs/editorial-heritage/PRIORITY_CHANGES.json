@@ -1,0 +1,307 @@
+[
+  {
+    "id": "blog-family-life-insurance",
+    "slug": "seguro-vida-esencial-familia",
+    "originalDate": "2026-01-28",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "title",
+        "excerpt",
+        "imageAlt",
+        "metaTitle",
+        "metaDescription",
+        "sections",
+        "tips"
+      ],
+      "en": [
+        "title",
+        "excerpt",
+        "metaTitle",
+        "metaDescription",
+        "imageAlt",
+        "sections",
+        "tips"
+      ]
+    },
+    "reason": "Marcos/Elena imaginarios bajo título casos reales; múltiplos5–10 y cobertura de cualquier causa; no existe evidencia ni permisos de clientes."
+  },
+  {
+    "id": "blog-newborn-health-cover",
+    "slug": "seguros-salud-cubren-recien-nacidos",
+    "originalDate": "2026-04-13",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "excerpt",
+        "imageAlt",
+        "metaDescription",
+        "sections",
+        "tips",
+        "faqs"
+      ],
+      "en": [
+        "excerpt",
+        "metaDescription",
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ]
+    },
+    "reason": "Alta15–30d universal sin cuestionario, UCI28d y condiciones de nacimiento cubiertas de por vida; FAQ EN todavía promete aceptación."
+  },
+  {
+    "id": "blog-insurance-reviews",
+    "slug": "fiarse-opiniones-para-elegir-seguro",
+    "originalDate": "2026-04-13",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ],
+      "en": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ]
+    },
+    "reason": "Acusaciones universales de conflictos ocultos, método OCU no citado y agente que trabaja para ti no la aseguradora; sesgo no demuestra causalidad."
+  },
+  {
+    "id": "blog-mandatory-dog-insurance-madrid",
+    "slug": "seguro-perro-obligatorio-madrid",
+    "originalDate": "2026-04-14",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "title",
+        "excerpt",
+        "imageAlt",
+        "metaTitle",
+        "metaDescription",
+        "sections",
+        "tips",
+        "faqs"
+      ],
+      "en": [
+        "title",
+        "excerpt",
+        "metaTitle",
+        "metaDescription",
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ]
+    },
+    "reason": "Novedad nacional2026, mínimos150k/300k sin fuente, multas500–10.000 y controles policiales sistemáticos inventados como hechos; descuentos/garantías no delimitados."
+  },
+  {
+    "id": "blog-dog-liability-madrid-law",
+    "slug": "seguro-perros-madrid-ley-bienestar-2026",
+    "originalDate": "2026-04-13",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "excerpt",
+        "imageAlt",
+        "metaDescription",
+        "sections"
+      ],
+      "en": [
+        "excerpt",
+        "metaDescription",
+        "imageAlt",
+        "sections"
+      ]
+    },
+    "reason": "Obligación nacional universal nueva en2026 sin desarrollo acreditado; contenido muy corto y duplicidad con guía Madrid."
+  },
+  {
+    "id": "blog-health-value-2026",
+    "slug": "mejor-seguro-medico-calidad-precio-espana",
+    "originalDate": "2026-04-13",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "title",
+        "excerpt",
+        "imageAlt",
+        "metaTitle",
+        "metaDescription",
+        "sections",
+        "tips",
+        "faqs"
+      ],
+      "en": [
+        "title",
+        "excerpt",
+        "metaTitle",
+        "metaDescription",
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ]
+    },
+    "reason": "Recargo por preexistencias15–40%, tarifas25–65€, calificativos imbatible y mejores sin método; EN traduce marca como Valentine y medical chart."
+  },
+  {
+    "id": "blog-self-employed-health-madrid",
+    "slug": "mejor-seguro-salud-autonomos-madrid",
+    "originalDate": "2026-04-14",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ],
+      "en": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ]
+    },
+    "reason": "400k autónomos sin fuente; IT60/100día universal, eliminación de carencias negociada garantizada, estabilidad de prima y continuidad al cesar actividad."
+  },
+  {
+    "id": "blog-family-funeral-madrid",
+    "slug": "seguro-decesos-familiar-madrid-que-cubre",
+    "originalDate": "2026-04-17",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ],
+      "en": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ]
+    },
+    "reason": "Tarifas40–400€, precio fijo vitalicio y carencia6meses para todos, contratar a80no sirve, nicho3–8k y capital mínimo6k sin fuente; presión moral."
+  },
+  {
+    "id": "blog-retirement-savings-madrid",
+    "slug": "seguro-ahorro-jubilacion-madrid",
+    "originalDate": "2026-04-14",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ],
+      "en": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ]
+    },
+    "reason": "Seguridad/rentabilidad superiores a banca, mayoría garantiza capital, exención generalPIAS/SIALP, rescate tras1año y pago días garantizados; fiscalidad sin requisitos."
+  },
+  {
+    "id": "blog-term-life-insurance",
+    "slug": "seguro-de-vida-riesgo-que-es",
+    "originalDate": "2026-04-13",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "title",
+        "excerpt",
+        "imageAlt",
+        "metaTitle",
+        "metaDescription",
+        "sections",
+        "tips",
+        "faqs"
+      ],
+      "en": [
+        "title",
+        "excerpt",
+        "metaTitle",
+        "metaDescription",
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ]
+    },
+    "reason": "Incapacidad y todas las causas automáticas, tablas de primas sin fuente, fumar duplica/triplica, exclusiones y suicidio como universales, prima fija de por vida."
+  },
+  {
+    "id": "blog-life-insurance-types",
+    "slug": "tipos-de-seguros-de-vida",
+    "originalDate": "2026-04-13",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ],
+      "en": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ]
+    },
+    "reason": "Banca30–50% más cara, extorno automático, exenciones PIAS/PPA/SIALP sin requisitos, tablas de precios y múltiplos salariales."
+  },
+  {
+    "id": "blog-add-people-health-policy",
+    "slug": "incluir-personas-poliza-medica",
+    "originalDate": "2026-04-13",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ],
+      "en": [
+        "imageAlt",
+        "sections",
+        "tips",
+        "faqs"
+      ]
+    },
+    "reason": "Edades25/26 y65/70 universales, derechos del asegurado negados, divorcio/bajas y descuentos al tercer asegurado sin contrato."
+  },
+  {
+    "id": "blog-mortgage-life-boadilla",
+    "slug": "seguros-vida-hipoteca-boadilla-madrid",
+    "originalDate": "2026-04-14",
+    "modified": "2026-12-11",
+    "fields": {
+      "es": [
+        "sections",
+        "tips",
+        "faqs"
+      ],
+      "en": [
+        "sections",
+        "tips",
+        "faqs"
+      ]
+    },
+    "reason": "Cancelar antes de aceptar alternativa; un mes tratado como30d; exceso siempre herederos; coberturas IPT y doble/triple capital prometidas, banca desprestigiada."
+  }
+]
