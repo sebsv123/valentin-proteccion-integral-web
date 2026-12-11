@@ -48,7 +48,8 @@
     "test:tools-centre": "node --conditions=react-server --test scripts/tools-centre/registry.test.ts",
     "test:tools-centre:rendered": "node scripts/tools-centre/validate-rendered.mjs",
     "test:editorial-discovery": "node --test scripts/editorial-heritage/discovery.test.ts",
-    "test:editorial-discovery:rendered": "node scripts/editorial-heritage/validate-index.mjs"
+    "test:editorial-discovery:rendered": "node scripts/editorial-heritage/validate-index.mjs",
+    "test:editorial-legacy": "node --test scripts/editorial-heritage/priority.test.cjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",

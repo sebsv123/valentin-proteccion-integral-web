@@ -37,367 +37,245 @@ export const blogCategories = [
 
 export const blogPosts: BlogPost[] = [
   {
-    slug: 'mejor-seguro-medico-calidad-precio-espana',
-    title: '¿Cuál es el mejor seguro médico calidad-precio en España? Guía honesta 2026',
-    excerpt: 'No hay un único mejor seguro médico. Hay el mejor para tu edad, tu salud, dónde vives y lo que necesitas cubrir. Aquí está la guía que los comparadores no pueden darte.',
-    image: '/images/products/salud-hero.jpg',
-    imageAlt: 'Asesora Rosa Valentín analizando la mejor relación calidad-precio en seguros de salud',
-    date: '2026-04-13',
-    dateModified: '2026-04-13',
-    category: 'consejos',
-    readTime: '22 min',
-    metaTitle: 'Mejor seguro médico calidad-precio España 2026 | Valentín',
-    metaDescription: '¿Buscas un seguro médico con buena relación calidad-precio en 2026? Revisamos productos y coberturas que pueden encajar para familias, autónomos y particulares. Guía honesta.',
-    googleReviewsUrl: 'https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews',
-    googleWriteReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA',
-    sections: [
-      {
-        heading: 'La guía que los comparadores no pueden darte',
-        content: [
-          'Si has buscado "mejor seguro médico calidad-precio" habrás visto mil rankings. El problema es que comparan perfiles genéricos y cobran comisión por contratar. Mi enfoque es diferente.',
-          'La relación calidad-precio depende de variables que solo tú conoces: tu edad, tu historial médico, dónde vives y qué coberturas vas a usar realmente.',
-          'En este artículo, te doy los mejores productos del mercado por perfil y te explico qué mirar para no pagar de más ni quedarte corto en protección.',
-        ],
-      },
-      {
-        heading: 'Los mejores seguros por perfil en 2026',
-        content: [
-          '• Perfil Joven y Sano: Algunas aseguradoras ofrecen modalidades con copago y otras estructuras de precio; compara la prima real y las condiciones de tu perfil.',
-          '• Familias: Las opciones con las redes médicas más amplias de España son ideales por su excelente cuadro pediátrico.',
-          '• Autónomos: La cobertura debe elegirse según el uso previsto y las condiciones del producto; el tratamiento fiscal de la prima depende de la estimación directa, la norma aplicable y las circunstancias del contribuyente.',
-          '• Cobertura Premium: Ciertas entidades son imbatibles si priorizas acceso a centros propios de alto nivel y especialistas de renombre.',
-        ],
-      },
-      {
-        heading: 'Lo que el precio del comparador no te dice',
-        content: [
-          'El precio que ves en un comparador es una "tarifa base". El precio real que pagarás depende de:',
-          '1. Cuestionario de salud: Una preexistencia puede elevar la prima entre un 15% y un 40%.',
-          '2. Ubicación: Un seguro barato que no tiene especialistas cerca de tu casa no es una buena oferta, es un gasto inútil.',
-          '3. Letra pequeña técnica: Límites en sesiones de fisioterapia, exclusiones de prótesis o carencias largas para maternidad.',
-        ],
-      },
-      {
-        heading: 'Cuándo el más barato sale caro',
-        content: [
-          'Elegir solo por precio tiene riesgos. Una póliza de 20€ que excluye tu hipertensión te obligará a pagar los cardiólogos de tu bolsillo. Al final de año, habrás gastado más que contratando una póliza de 50€ que sí lo cubriera todo.',
-          'Para autónomos, conviene separar la elección de la cobertura de cualquier tratamiento fiscal: una prima puede recibir el tratamiento previsto por la norma solo si concurren sus requisitos y circunstancias.',
-        ],
-      },
-      {
-        heading: 'Conclusión: Busca honestidad, no solo ofertas',
-        content: [
-          'El mejor seguro es el que cubre lo que necesitas cuando lo necesitas. Antes de contratar, verifica siempre el cuadro médico de tu provincia y declara todo en el cuestionario de salud para evitar imprevistos legales.',
-        ],
-      },
-    ],
-    tips: [
-      'Aprovecha las promociones de "meses gratis" pero fíjate en la permanencia.',
-      'Si eres autónomo, indica siempre que el seguro es para tu actividad profesional.',
-      'Compara el tope máximo de copago anual: es tu tranquilidad financiera.',
-      'No canceles tu seguro actual hasta tener la póliza del nuevo firmada y aceptada.',
-    ],
-    faqs: [
-      {
-        question: '¿Cuál es el mejor seguro médico según mi perfil?',
-        answer: 'Depende de ti. Opciones especialistas para jóvenes, compañías con amplia red para familias y autónomos, y entidades con centros propios para quienes buscan un servicio premium.',
-      },
-      {
-        question: '¿Cuánto cuesta un seguro médico de calidad?',
-        answer: 'Para un adulto de 35 años, entre 25€ (con copago) y 65€ (sin copago). El precio sube con la edad y el historial médico.',
-      },
-      {
-        question: '¿Los autónomos pueden deducirse el seguro médico?',
-        answer: 'En estimación directa, el artículo 30.2.5.ª.a) de la Ley del IRPF puede contemplar las primas de enfermedad del contribuyente, su cónyuge y sus hijos menores de 25 años que convivan con él, con un límite de 500 € por persona y los requisitos aplicables. No es una devolución automática.',
-      },
-      {
-        question: '¿Es mejor con copago o sin copago?',
-        answer: 'Si vas poco al médico, con copago ahorras en la prima. Si tienes niños o vas a menudo, sin copago te da tranquilidad de presupuesto fijo.',
-      },
-      {
-        question: '¿Qué pasa si tengo una enfermedad previa?',
-        answer: 'Debes declararla. La compañía puede aceptarte, aplicar una sobretasa o excluir esa condición. Un asesor te ayudará a encontrar la que mejor te encaje.',
-      },
-      {
-        question: '¿Hay mejores precios fuera de Madrid o Barcelona?',
-        answer: 'Los precios suelen ser similares, pero lo que cambia es la red médica. Verifica siempre que haya especialistas en tu código postal.',
-      },
-    ],
-  },
+  "title": "Cómo comparar la relación calidad-precio de un seguro médico",
+  "excerpt": "Compara garantías, red, prima y coste por uso antes de elegir. El precio y la aceptación se comprueban para el producto y perfil concretos.",
+  "image": "/images/products/salud-hero.jpg",
+  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "metaTitle": "Cómo comparar la relación calidad-precio de un seguro médico | VPI",
+  "metaDescription": "Compara garantías, red, prima y coste por uso antes de elegir. El precio y la aceptación se comprueban para el producto y perfil concretos.",
+  "sections": [
+    {
+      "heading": "Define primero qué atención necesitas",
+      "content": [
+        "Una comparación útil empieza por las mismas garantías: consultas y pruebas no equivalen a hospitalización, cirugía o reembolso. Anota médicos y centros importantes, zona, uso previsto y personas a asegurar. No existe un producto que sea el mejor para todos los perfiles."
+      ]
+    },
+    {
+      "heading": "Compara el coste completo",
+      "content": [
+        "Pide prima anual y tabla de copagos vigente del mismo producto. Calcula distintos usos y, si existe un límite, identifica qué actos computan y si es individual. Una prima menor no garantiza menor coste anual ni cobertura suficiente."
+      ]
+    },
+    {
+      "heading": "Aceptación, carencias y exclusiones",
+      "content": [
+        "Responde con exactitud a las preguntas del cuestionario de salud. La decisión puede incluir aceptación, condiciones, exclusiones o rechazo según el producto y el riesgo. No hay un recargo porcentual universal por preexistencias. Revisa las condiciones finales por escrito antes de dar por cubierta una necesidad."
+      ]
+    },
+    {
+      "heading": "Comprueba la red y los servicios",
+      "content": [
+        "Verifica médico, especialidad, centro y modalidad: que un hospital aparezca en una red no significa que estén incluidos todos sus servicios. Comprueba autorizaciones, límites de sesiones, prótesis, hospitalización y carencias. Una etiqueta comercial como «premium» no demuestra por sí sola el alcance."
+      ]
+    },
+    {
+      "heading": "Decide con documentos comparables",
+      "content": [
+        "Guarda propuesta, condiciones, fecha de efecto y reglas de renovación. VPI explica las opciones que puede tramitar mediante sus agentes exclusivos; no es un ranking independiente de todo el mercado. Puedes utilizar el comparador de copagos existente antes de solicitar orientación."
+      ]
+    }
+  ],
+  "tips": [
+    "Compara garantías equivalentes.",
+    "Revisa coste anual y aceptación final."
+  ],
+  "faqs": [
+    {
+      "question": "¿Un seguro sin copago cubre cualquier gasto?",
+      "answer": "No. La ausencia de copagos no elimina exclusiones, límites ni servicios no cubiertos."
+    },
+    {
+      "question": "¿Hay un precio estándar para una edad?",
+      "answer": "No se acredita aquí una tarifa universal. Solicita presupuesto vigente con sus condiciones."
+    }
+  ],
+  "date": "2026-04-13",
+  "dateModified": "2026-12-11",
+  "readTime": "22 min",
+  "category": "consejos",
+  "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
+  "googleWriteReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA",
+  "slug": "mejor-seguro-medico-calidad-precio-espana"
+},
   {
-    slug: 'fiarse-opiniones-para-elegir-seguro',
-    title: '¿Me puedo fiar de las opiniones para saber si un seguro es mejor?',
-    excerpt: 'Las opiniones online, la OCU y los comparadores tienen límites reales que nadie te cuenta porque a todos les interesa que sigas usándolos. Aquí está la verdad sin filtros.',
-    image: '/images/home/handshake-real.jpg',
-    imageAlt: 'Asesora experta analizando la fiabilidad de las comparativas de seguros',
-    date: '2026-04-13',
-    dateModified: '2026-04-13',
-    category: 'consejos',
-    readTime: '21 min',
-    metaTitle: '¿Son fiables las opiniones de seguros? 2026 | Valentín',
-    metaDescription: 'Antes de elegir seguro, lee esto. Desvelamos la verdad sobre las reseñas de Google, rankings de la OCU y los límites de los comparadores online.',
-    googleReviewsUrl: 'https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews',
-    googleWriteReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA',
-    sections: [
-      {
-        heading: 'La verdad que comparadores y rankings no suelen contarte',
-        content: [
-          'La respuesta honesta es: depende. Las opiniones online, los rankings de la OCU y los comparadores son herramientas útiles, pero tienen límites que nadie te explica.',
-          'El problema no es que existan, sino que a todas estas fuentes les interesa que sigas usándolas. Ninguna es 100% neutral porque todas tienen conflictos de interés declarados o encubiertos.',
-          'Este artículo explica qué pueden decirte y qué no, y por qué ninguna de esas fuentes sustituye a un análisis profesional de tu situación específica.',
-        ],
-      },
-      {
-        heading: 'Lo que las reseñas en Google y Trustpilot sí dicen',
-        content: [
-          'Las opiniones de clientes reales te dicen una cosa fundamental: cómo se comporta la aseguradora cuando algo sale mal. Son útiles para detectar patrones.',
-          '• Busca contexto concreto: Una reseña que explica un siniestro paso a paso vale más que cien estrellas sin texto.',
-          '• Identifica patrones de repetición: Si hay muchas quejas sobre "autorizaciones lentas" en los últimos 6 meses, hay un problema operativo real.',
-          'Importante: Estas plataformas capturan desproporcionadamente las experiencias negativas. Úsalas como filtro de descarte, no como criterio de elección único.',
-        ],
-      },
-      {
-        heading: 'Los límites de los rankings de la OCU',
-        content: [
-          'La OCU mide "satisfacción declarada de sus socios", lo cual tiene tres trampas:',
-          '1. Perfil de muestra limitado: Son socios de la OCU, un perfil que no representa al 100% del mercado asegurado.',
-          '2. El sesgo de inercia: Muchos se declaran "satisfechos" simplemente porque no han tenido problemas graves o por resistencia al cambio, no porque tengan la mejor póliza.',
-          '3. Calidad objetiva vs Opinión: Estar contento con la atención telefónica no significa que tu póliza tenga las mejores coberturas técnicas del mercado.',
-        ],
-      },
-      {
-        heading: '¿Por qué los comparadores no siempre comparan bien?',
-        content: [
-          'Los comparadores muestran precios orientativos para productos estándar. Sus carencias reales son:',
-          '• Interés comercial: Cobran comisión por cada alta, por lo que su incentivo es que contrates lo que ellos te muestran.',
-          '• El precio base engaña: El importe final puede cambiar drásticamente tras evaluar tu cuestionario de salud real.',
-          '• No están todos: Muchas compañías de alta calidad (mutuas o nicho) no aparecen en comparadores porque no aceptan su modelo de comisiones.',
-        ],
-      },
-      {
-        heading: 'Lo que ninguna opinión puede decirte',
-        content: [
-          '• Si tu médico está en la red: Tienes que verificar el cuadro médico de tu zona específica antes de contratar.',
-          '• Si tu condición de salud será aceptada: Las opiniones de otros no sirven para tu historial clínico personal.',
-          '• Si la póliza cubre lo que necesitas: Las reseñas raramente hablan de la "letra pequeña" que afecta a las exclusiones y carencias técnicas.',
-          'Tu mejor arma es hablar con un agente de seguros registrado que conozca las condiciones reales del mercado y trabaje para ti, no para la aseguradora.',
-        ],
-      },
-    ],
-    tips: [
-      'Usa las reseñas negativas como filtro de descarte inicial.',
-      'Verifica el cuadro médico de tu provincia por especialidad antes de firmar nada.',
-      'Compara coberturas reales y límites económicos, no solo la prima mensual.',
-      'Declara siempre todo en el cuestionario de salud: una omisión puede anular tu póliza.',
-    ],
-    faqs: [
-      {
-        question: '¿Son fiables las notas de las aseguradoras en Google?',
-        answer: 'Son una buena señal de cómo atienden al cliente, pero no dicen nada sobre la calidad técnica de sus contratos o coberturas.',
-      },
-      {
-        question: '¿Me puedo fiar del precio que sale en un comparador?',
-        answer: 'Tómalo como una orientación. El precio final solo se conoce cuando la aseguradora evalúa tu riesgo y salud reales.',
-      },
-      {
-        question: '¿Por qué es mejor un agente de seguros registrado que un ranking?',
-        answer: 'El asesor registrado conoce las condiciones reales del mercado, te acompaña en cada gestión y defiende tu caso si hay un siniestro — algo que ningún algoritmo puede hacer.',
-      },
-      {
-        question: '¿Qué es el sesgo de inercia en seguros?',
-        answer: 'Es seguir en una compañía por costumbre o por no querer gestionar papeles, aunque haya opciones mejores y más baratas fuera.',
-      },
-      {
-        question: '¿Cómo distingo una reseña útil de seguros?',
-        answer: 'Es aquella que describe un proceso concreto (siniestro, autorización) con fechas y resultados, no solo una valoración emocional.',
-      },
-      {
-        question: '¿Todas las aseguradoras aparecen en los comparadores?',
-        answer: 'No. Muchas compañías premium o mutuas solo distribuyen sus productos a través de agentes especializados.',
-      },
-    ],
-  },
+  "title": "¿Me puedo fiar de las opiniones para saber si un seguro es mejor?",
+  "excerpt": "Las opiniones online, la OCU y los comparadores tienen límites reales que nadie te cuenta porque a todos les interesa que sigas usándolos. Aquí está la verdad sin filtros.",
+  "image": "/images/home/handshake-real.jpg",
+  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "metaTitle": "¿Son fiables las opiniones de seguros? 2026 | Valentín",
+  "metaDescription": "Antes de elegir seguro, lee esto. Desvelamos la verdad sobre las reseñas de Google, rankings de la OCU y los límites de los comparadores online.",
+  "sections": [
+    {
+      "heading": "Qué puede aportar una opinión",
+      "content": [
+        "Una reseña es una experiencia individual, no una auditoría del contrato. Revisa su fecha, producto, contexto y si explica una gestión concreta. Una valoración positiva o negativa no permite saber si tu situación quedaría cubierta."
+      ]
+    },
+    {
+      "heading": "Patrones que conviene contrastar",
+      "content": [
+        "Las incidencias repetidas pueden servir para formular preguntas sobre autorizaciones, atención o siniestros. No demuestran por sí solas un problema general ni permiten descartar una compañía sin comprobar el contexto y la respuesta. No se presupone que una plataforma contenga solo experiencias verificadas."
+      ]
+    },
+    {
+      "heading": "Cómo leer un ranking",
+      "content": [
+        "Comprueba metodología, fecha, muestra, productos incluidos y posible relación comercial. Un estudio de satisfacción y una comparación de coberturas responden preguntas diferentes. No se atribuye a OCU ni a otra entidad un método que no se haya revisado en ese estudio concreto."
+      ]
+    },
+    {
+      "heading": "Usar un comparador sin quedarse en la primera prima",
+      "content": [
+        "Revisa quién distribuye, qué productos compara y las condiciones del precio. Un presupuesto puede estar sujeto a datos, selección del riesgo y aceptación. Solicita documentos comparables: cobertura, copagos, carencias, red y exclusiones. No todos los comparadores operan igual ni se atribuyen comisiones o conflictos ocultos a todos."
+      ]
+    },
+    {
+      "heading": "Qué aporta VPI y cuál es su función",
+      "content": [
+        "VPI es la marca de una actividad de agentes exclusivos; no es una aseguradora ni un comparador independiente de todo el mercado. La relación de cada mediador figura en la información corporativa. Podemos ayudarte a entender las opciones que tramitamos y sus límites, y acompañarte en la gestión. La decisión de aceptación o indemnización corresponde a la aseguradora según el contrato."
+      ]
+    }
+  ],
+  "tips": [
+    "Lee metodología, producto y fecha.",
+    "Contrasta la opinión con tu propia póliza."
+  ],
+  "faqs": [
+    {
+      "question": "¿Una reseña demuestra que mi póliza cubrirá un caso?",
+      "answer": "No. La cobertura se comprueba en el contrato y según el hecho ocurrido."
+    },
+    {
+      "question": "¿VPI compara todo el mercado de forma independiente?",
+      "answer": "No. VPI actúa mediante los canales de sus agentes exclusivos y explica las opciones que puede tramitar."
+    }
+  ],
+  "date": "2026-04-13",
+  "dateModified": "2026-12-11",
+  "readTime": "21 min",
+  "category": "consejos",
+  "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
+  "googleWriteReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA",
+  "slug": "fiarse-opiniones-para-elegir-seguro"
+},
   {
-    slug: 'incluir-personas-poliza-medica',
-    title: '¿Puedo incluir en la póliza médica a más personas? Guía completa 2026',
-    excerpt: 'Sí puedes, pero no a cualquiera ni en cualquier momento. Te explicamos quién puede entrar, cómo hacerlo, qué pasa con el precio y qué ocurre cuando hay que retirar a alguien.',
-    image: '/images/premium/hero-family.webp',
-    imageAlt: 'Asesora Rosa Valentín explicando la gestión de una póliza de salud familiar',
-    date: '2026-04-13',
-    dateModified: '2026-04-13',
-    category: 'familia',
-    readTime: '19 min',
-    metaTitle: 'Añadir personas al seguro médico · Quién puede entrar y cómo 2026',
-    metaDescription: '¿Quieres incluir a tu pareja, hijos o padres en tu póliza médica? Te explicamos los requisitos, plazos, cambios en el precio y cómo gestionar las bajas.',
-    googleReviewsUrl: 'https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews',
-    googleWriteReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA',
-    sections: [
-      {
-        heading: 'Todo lo que necesitas saber para gestionar tu seguro familiar',
-        content: [
-          'La respuesta corta es sí. Pero la respuesta útil es más matizada: no a cualquier persona, no en cualquier momento y —algo que casi nadie explica— también hay que saber cuándo y cómo retirar a alguien.',
-          'Este artículo explica quién puede incluirse, la diferencia clave entre tomador y asegurado, y qué procesos seguir cuando la familia cambia por una separación o un hijo que se independiza.',
-        ],
-      },
-      {
-        heading: 'La distinción clave: Tomador vs Asegurado',
-        content: [
-          '• Tomador: Es quien contrata, firma y paga. Es el titular del contrato y el único con potestad para añadir o retirar asegurados.',
-          '• Asegurado: Es la persona cuya salud está cubierta. Puede usar el seguro, pero no puede gestionarlo ni darse de baja por sí mismo (asimetría clave en divorcios).',
-          'Entender que el tomador tiene el control y el asegurado el derecho de uso es fundamental para evitar situaciones donde se sigue pagando por personas que ya no deberían estar en la póliza.',
-        ],
-      },
-      {
-        heading: '¿A quién puedes incluir habitualmente?',
-        content: [
-          '• Cónyuge o pareja de hecho registrada: Requiere libro de familia o certificado de registro.',
-          '• Hijos menores y mayores dependientes: Normalmente hasta los 25-26 años si no tienen ingresos propios.',
-          '• Padres o suegros: No todas las pólizas lo permiten; suelen exigir edad máxima (65-70 años) y cuestionario de salud exhaustivo.',
-          '• Convivientes: Algunas compañías aceptan personas sin vínculo familiar si acreditan convivencia mediante empadronamiento conjunto.',
-        ],
-      },
-      {
-        heading: '¿Cómo afecta al precio y a las carencias?',
-        content: [
-          '• Precio: La prima aumenta por cada asegurado según su edad y salud. Sin embargo, los "descuentos familiares" suelen hacer que la póliza conjunta sea más barata que varias individuales.',
-          '• Carencias: La persona añadida puede entrar con condiciones o periodos de espera propios, aunque el tomador lleve años en la póliza. Un seguro previo solo puede cambiar el análisis si la aseguradora y el producto lo admiten; pide confirmación por escrito.',
-        ],
-      },
-      {
-        heading: 'Gestionar la retirada (El gran olvidado)',
-        content: [
-          '• Divorcio: El tomador debe solicitar la baja del ex-cónyuge por escrito. De lo contrario, seguirá pagando su prima indefinidamente.',
-          '• Independencia de hijos: Al superar la edad límite o empezar a trabajar, el alta no desaparece sola; el tomador debe gestionarla para ajustar el recibo.',
-          '• Cambio de tomador: Si el tomador quiere salir de la póliza pero que el resto siga, otra persona adulta debe asumir formalmente la titularidad del contrato.',
-        ],
-      },
-    ],
-    tips: [
-      'Revisa tu lista de asegurados en cada renovación anual.',
-      'Aprovecha los descuentos familiares: a partir del 3er asegurado el ahorro suele ser mayor.',
-      'En situaciones de divorcio, el tomador tiene la responsabilidad legal de actualizar la póliza.',
-      'Informa cualquier cambio de domicilio: afecta a la validez de los certificados de convivencia.',
-    ],
-    faqs: [
-      {
-        question: '¿Puedo incluir a mi pareja si no estamos casados?',
-        answer: 'Sí, si sois pareja de hecho registrada. Si solo convivís, depende de la compañía; algunas lo aceptan con certificado de empadronamiento conjunto.',
-      },
-      {
-        question: '¿Qué pasa si mi hijo cumple 26 años?',
-        answer: 'Normalmente debe salir de la póliza familiar y contratar una individual. El tomador debe avisar a la compañía para que el recibo se actualice.',
-      },
-      {
-        question: '¿La persona que añado tiene que pasar revisión médica?',
-        answer: 'Tendrá que rellenar un cuestionario de salud. Según las respuestas, la compañía aceptará la inclusión, aplicará exclusiones o revisará la prima.',
-      },
-      {
-        question: '¿Puedo añadir a alguien en cualquier momento del año?',
-        answer: 'Depende. Algunas compañías solo lo permiten en la renovación, pero eventos vitales (matrimonio, nacimiento) suelen abrir ventanas de inclusión inmediata.',
-      },
-      {
-        question: '¿Qué diferencia hay entre tomador y asegurado?',
-        answer: 'El tomador es el dueño del contrato (paga y manda). El asegurado es quien recibe la atención médica (usa el seguro).',
-      },
-      {
-        question: '¿Puedo incluir a mis padres si son mayores de 70 años?',
-        answer: 'Es difícil en pólizas estándar. Suele ser más eficiente buscar una póliza individual diseñada específicamente para el perfil senior.',
-      },
-    ],
-  },
+  "title": "¿Puedo incluir en la póliza médica a más personas? Guía completa 2026",
+  "excerpt": "Sí puedes, pero no a cualquiera ni en cualquier momento. Te explicamos quién puede entrar, cómo hacerlo, qué pasa con el precio y qué ocurre cuando hay que retirar a alguien.",
+  "image": "/images/premium/hero-family.webp",
+  "imageAlt": "Escena ilustrativa familiar",
+  "metaTitle": "Añadir personas al seguro médico · Quién puede entrar y cómo 2026",
+  "metaDescription": "¿Quieres incluir a tu pareja, hijos o padres en tu póliza médica? Te explicamos los requisitos, plazos, cambios en el precio y cómo gestionar las bajas.",
+  "sections": [
+    {
+      "heading": "Tomador y personas aseguradas",
+      "content": [
+        "El tomador celebra el contrato; la persona asegurada recibe la cobertura. La Ley de Contrato de Seguro distingue sus posiciones. No debe resumirse como que el tomador «manda» y el asegurado carece de derechos. Una modificación requiere el procedimiento y condiciones aplicables."
+      ]
+    },
+    {
+      "heading": "Quién puede incorporarse",
+      "content": [
+        "Relación familiar, convivencia, edad y documentación admitida dependen del producto. No se impone aquí un límite universal de veinticinco o veintiséis años para hijos ni una edad común para padres. Describe la composición sin enviar documentos personales por canales no solicitados."
+      ]
+    },
+    {
+      "heading": "Qué cambia con el alta",
+      "content": [
+        "Comprueba fecha de efecto, prima, cuestionario cuando proceda, carencias, exclusiones y servicios. La antigüedad de otra persona en la póliza no elimina automáticamente condiciones para quien entra. No se garantiza un descuento por incorporar una tercera persona."
+      ]
+    },
+    {
+      "heading": "Separación, independencia o cambio de tomador",
+      "content": [
+        "Revisa con la aseguradora quién puede solicitar cada modificación, su efecto, pagos y continuidad de las personas afectadas. No se presume una baja obligatoria por divorcio ni un cambio automático al cumplir años o trabajar. No canceles sin organizar la cobertura alternativa."
+      ]
+    },
+    {
+      "heading": "Solicitud y confirmación",
+      "content": [
+        "Pide lista de documentación, canal de solicitud, aceptación y condiciones finales. Guarda justificante y revisa que cada persona y fecha estén correctamente reflejadas. VPI puede orientarte sobre el producto y la tramitación de su canal."
+      ]
+    }
+  ],
+  "tips": [
+    "Confirma fecha y condiciones de cada persona.",
+    "No presupongas edades o descuentos comunes a todo el mercado."
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo añadir a un familiar de cualquier edad?",
+      "answer": "Depende del producto y de la aceptación. Pide confirmación para cada persona."
+    }
+  ],
+  "date": "2026-04-13",
+  "dateModified": "2026-12-11",
+  "readTime": "19 min",
+  "category": "familia",
+  "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
+  "googleWriteReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA",
+  "slug": "incluir-personas-poliza-medica"
+},
   {
-    slug: 'seguros-salud-cubren-recien-nacidos',
-    title: '¿Los seguros de salud cubren a los recién nacidos? Guía completa 2026',
-    excerpt: '¿Tu bebé está cubierto desde que nace? Depende de cuándo avises, si el parto fue por el seguro y qué compañía tienes. Todo explicado sin tecnicismos, con los plazos que importan.',
-    image: '/images/home/family-window.jpg',
-    imageAlt: 'Familia protegiendo y cuidando a su recién nacido',
-    date: '2026-04-13',
-    dateModified: '2026-04-13',
-    category: 'consejos',
-    readTime: '20 min',
-    metaTitle: '¿Los seguros de salud cubren a recién nacidos? Guía completa 2026',
-    metaDescription: '¿Tu bebé está cubierto desde que nace? Resolvemos todas las dudas: plazos para el alta, cobertura UCI neonatal y alta sin cuestionario médico.',
-    googleReviewsUrl: 'https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews',
-    googleWriteReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA',
-    sections: [
-      {
-        heading: 'Todo lo que necesitas saber antes (y después) de que nazca tu bebé',
-        content: [
-          'Cuando nace un bebé, la lista de cosas urgentes es larga. Dar de alta al recién nacido en el seguro de salud no suena como algo que no pueda esperar, pero tiene un plazo crítico.',
-          'Si el alta se gestiona dentro de ese plazo (normalmente 15-30 días), el bebé entra sin cuestionario médico y sin carencias, incluso si nació con complicaciones.',
-          'Este artículo explica qué cubre el seguro desde el nacimiento, cuánto dura la cobertura automática y qué ocurre en los escenarios que nadie te suele contar.',
-        ],
-      },
-      {
-        heading: 'La cobertura automática inicial',
-        content: [
-          'Si la madre tiene seguro con maternidad y el parto es cubierto por la compañía, el bebé suele tener cobertura provisional automática:',
-          '• Duración: Según la compañía, cubre desde las primeras 48 horas hasta los primeros 28-30 días de vida.',
-          '• Qué incluye: Mientras el bebé está ingresado con la madre, está protegido. Al alta oficial de la madre, esa cobertura provisional termina.',
-          'Importante: Este periodo es una ventana para gestionar el trámite formal de inclusión. No es la cobertura permanente del pequeño.',
-        ],
-      },
-      {
-        heading: 'El plazo crítico para el alta definitiva',
-        content: [
-          'Para que la cobertura sea plena e inmediata, debes comunicar el alta en un plazo de entre 15 y 30 días desde el nacimiento:',
-          '1. Inclusión sin cuestionario: La aseguradora acepta al bebé independientemente de su estado de salud al nacer.',
-          '2. Sin periodos de carencia: Podrá usar pediatra, especialistas y hospitalización desde el minuto uno.',
-          'Si se te pasa el plazo: El bebé se tratará como un "nuevo asegurado estándar", lo que implica rellenar cuestionario de salud y esperar las carencias habituales (meses).',
-        ],
-      },
-      {
-        heading: '¿Qué pasa si el bebé necesita UCI neonatal?',
-        content: [
-          'Es la mayor angustia para los padres. Si el alta se hace en plazo y el parto fue privado:',
-          '• Los gastos de incubadora e ingreso neonatal están cubiertos bajo la póliza de la madre durante el internamiento inicial (hasta un límite de días, suele ser 28).',
-          '• Una vez incluido en su propia póliza, las posibles condiciones detectadas al nacer quedan cubiertas de por vida como parte de su historial asegurado.',
-          'Si el parto fue en la sanidad pública, consulta con tu asesor: algunas compañías permiten igualmente el alta favorable si llevas asegurado más de 10 meses.',
-        ],
-      },
-      {
-        heading: 'Cómo incluir al bebé paso a paso',
-        content: [
-          '1. Llama a tu aseguradora o usa el área de cliente online tan pronto como puedas tras el parto.',
-          '2. Apporta el certificado de nacimiento o el libro de familia.',
-          '3. Elige entre incluirlo en tu póliza familiar (suele ser más barato por descuentos) o contratar una individual para el bebé.',
-          '4. Solicita confirmación por escrito de que el alta se ha procesado sin carencias ni exclusiones.',
-        ],
-      },
-    ],
-    tips: [
-      'No esperes a salir del hospital para avisar a tu seguro: los primeros días en casa son caóticos.',
-      'Verifica si tu póliza tiene carencia de maternidad antes de quedarte embarazada.',
-      'Elige una póliza con cuadro médico amplio en pediatría: será el servicio que más uses.',
-      'La telemedicina pediátrica 24h es una salvación para dudas nocturnas en los primeros meses.',
-    ],
-    faqs: [
-      {
-        question: '¿Qué plazo tengo para dar de alta al recién nacido?',
-        answer: 'Entre 15 y 30 días desde el nacimiento, dependiendo de la aseguradora. Cumplir este plazo es vital para entrar sin carencias.',
-      },
-      {
-        question: '¿El seguro cubre la UCI neonatal?',
-        answer: 'Sí, suele estar cubierto bajo la póliza de la madre durante el ingreso inicial y el primer mes, si el parto fue por el seguro privado.',
-      },
-      {
-        question: '¿Puedo asegurar al bebé si yo no tengo seguro médico?',
-        answer: 'Sí, puedes contratar una póliza individual para él, pero tendrá que pasar un cuestionario de salud estándar.',
-      },
-      {
-        question: '¿Qué pasa si el parto fue en un hospital público?',
-        answer: 'La cobertura automática inicial no se activa, pero muchas compañías permiten el alta sin carencias si se solicita en plazo y los padres llevan tiempo asegurados.',
-      },
-      {
-        question: '¿Qué incluye la pediatría de libre elección?',
-        answer: 'Poder elegir al pediatra que quieras dentro del cuadro médico y tener continuidad: siempre el mismo profesional cuidando de tu hijo.',
-      },
-      {
-        question: '¿Tengo que pagar más por el bebé desde el día 1?',
-        answer: 'Sí, una vez formalizado el alta, el recibo aumentará proporcionalmente (suele haber descuentos por grupo familiar).',
-      },
-    ],
-  },
+  "title": "¿Los seguros de salud cubren a los recién nacidos? Guía completa 2026",
+  "excerpt": "Revisa la cobertura inicial, el plazo de solicitud y la aceptación del alta antes del nacimiento. Los requisitos dependen del producto.",
+  "image": "/images/home/family-window.jpg",
+  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "metaTitle": "¿Los seguros de salud cubren a recién nacidos? Guía completa 2026",
+  "metaDescription": "Revisa la cobertura inicial, el plazo de solicitud y la aceptación del alta antes del nacimiento. Los requisitos dependen del producto.",
+  "sections": [
+    {
+      "heading": "Antes del nacimiento, pide las condiciones por escrito",
+      "content": [
+        "La asistencia al recién nacido y su alta como asegurado son cuestiones distintas. Pide la cláusula de maternidad y recién nacidos, los requisitos del progenitor asegurado, el plazo para solicitar el alta y los efectos sobre cuestionario, carencias y exclusiones. No hay un plazo universal de quince a treinta días para todas las pólizas."
+      ]
+    },
+    {
+      "heading": "Cobertura inicial y alta permanente",
+      "content": [
+        "La cobertura inicial puede depender de que el parto esté cubierto, de la modalidad y del servicio concreto. Comprueba quién queda cubierto, durante cuánto tiempo, para qué asistencia y si hace falta autorización. No presupongas que dura hasta el alta de la madre ni que sustituye la incorporación definitiva."
+      ]
+    },
+    {
+      "heading": "Un ejemplo público con alcance delimitado",
+      "content": [
+        "La FAQ pública de ASISA sobre embarazo describe asistencia al recién nacido durante los primeros treinta días en el supuesto allí indicado y recomienda tramitar el alta en sus primeros días para beneficiarse del régimen de carencias y cuestionario descrito. Es un ejemplo de esa fuente, no una regla de todas las aseguradoras o productos. Confirma la cláusula aplicable a tu póliza."
+      ]
+    },
+    {
+      "heading": "Hospitalización y parto en la sanidad pública",
+      "content": [
+        "Ante un ingreso neonatal, confirma con la aseguradora y el centro la garantía, los límites y la documentación, sin retrasar atención urgente. Un parto público no permite deducir automáticamente que haya o no cobertura privada. Tampoco se promete aceptación de cualquier condición detectada al nacer ni cobertura de por vida."
+      ]
+    },
+    {
+      "heading": "Cómo preparar el alta",
+      "content": [
+        "Antes del parto: anota contacto y documentos exigidos. Tras el nacimiento: comunica la solicitud por el canal indicado, guarda justificante y pide fecha de efecto, prima y condiciones finales por escrito. Revisa pediatría, hospitalización, cuadro médico y cualquier autorización necesaria."
+      ]
+    }
+  ],
+  "tips": [
+    "Comprueba el plazo de tu producto antes del parto.",
+    "Guarda solicitud y confirmación de alta."
+  ],
+  "faqs": [
+    {
+      "question": "¿El alta está garantizada si aviso pronto?",
+      "answer": "Depende de los requisitos y condiciones de la póliza. Pide confirmación escrita del régimen aplicable."
+    },
+    {
+      "question": "¿La UCI neonatal está siempre cubierta?",
+      "answer": "No puede afirmarse con carácter universal. Revisa garantía, límites y autorizaciones de la modalidad."
+    }
+  ],
+  "date": "2026-04-13",
+  "dateModified": "2026-12-11",
+  "readTime": "20 min",
+  "category": "consejos",
+  "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
+  "googleWriteReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA",
+  "slug": "seguros-salud-cubren-recien-nacidos"
+},
   {
     slug: 'donde-consultar-que-incluye-mi-poliza',
     title: '¿Dónde puedo consultar qué se incluye en mi póliza? Guía completa 2026',
@@ -580,196 +458,132 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: 'seguro-de-vida-riesgo-que-es',
-    title: '¿Qué es un seguro de vida riesgo? Coberturas, exclusiones y precios 2026',
-    excerpt: 'Un seguro de vida riesgo protege a tu familia si tú no puedes. Explicamos qué cubre, qué no cubre, cuánto cuesta y cuándo tiene sentido contratarlo. Sin marcas, sin presión.',
-    image: '/images/products/vida-hero.jpg',
-    imageAlt: 'Asesora Rosa Valentín explicando detalladamente una póliza de vida riesgo',
-    date: '2026-04-13',
-    dateModified: '2026-04-13',
-    category: 'consejos',
-    readTime: '20 min',
-    metaTitle: '¿Qué es un seguro de vida riesgo? Coberturas y exclusiones 2026',
-    metaDescription: 'Entiende por fin el seguro de vida riesgo. Qué cubre, qué NO cubre, cuánto cuesta según tu edad y por qué es vital para proteger a tu familia.',
-    googleReviewsUrl: 'https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews',
-    googleWriteReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA',
-    sections: [
-      {
-        heading: 'Lo que cubre, lo que no cubre y cuándo contratarlo',
-        content: [
-          'El seguro de vida riesgo es uno de los productos más contratados en España y, al mismo tiempo, uno de los menos comprendidos. La mayoría sabe que "cubre si me pasa algo", pero pocos han leído su póliza con atención.',
-          'Este artículo explica qué es, cómo funciona y —igual de importante— qué no cubre, para que tu decisión sea consciente y no un salto al vacío.',
-          'Un seguro de vida riesgo es un contrato por el que pagas una prima periódica y, si falleces o sufres una invalidez, el capital acordado llega a tus beneficiarios.',
-        ],
-      },
-      {
-        heading: 'La cobertura principal y complementaria',
-        content: [
-          '• Fallecimiento por cualquier causa: La base de todas las pólizas. Protege a tu familia ante enfermedad, accidente o causa natural. El capital debería cubrir entre 3 y 5 años de tu salario.',
-          '• Invalidez permanente absoluta: Te protege a ti si dejas de poder generar ingresos. Es vital para autónomos y sustentadores principales de hogar.',
-          '• Enfermedades graves: Anticipa el capital ante diagnósticos de cáncer, infarto o ictus, permitiendo afrontar gastos médicos y reducción de jornada.',
-          '• Garantías extra: Doble capital por accidente, segunda opinión médica internacional y gestoría de trámites por fallecimiento.',
-        ],
-      },
-      {
-        heading: 'Lo que nadie lee: las exclusiones',
-        content: [
-          'Un seguro de vida riesgo no cubre absolutamente todo. Estas son las exclusiones que debes conocer:',
-          '1. Suicidio durante el primer año de vigencia.',
-          '2. Negligencia grave (conducir bajo efectos del alcohol o sustancias).',
-          '3. Deportes de alto riesgo no declarados (paracaidismo, alta montaña, motor).',
-          '4. Profesiones de riesgo no declaradas.',
-          '5. Enfermedades preexistentes que no fueron informadas en el cuestionario de salud.',
-        ],
-      },
-      {
-        heading: 'Precios orientativos en España para 2026',
-        content: [
-          'Para un capital de 150.000 € (Fallecimiento + Invalidez):',
-          '• 25–30 años: ~75 € – 130 € al año.',
-          '• 31–40 años: ~120 € – 220 € al año.',
-          '• 41–50 años: ~210 € – 380 € al año.',
-          '• 51–60 años: ~400 € – 700 € al año.',
-          'Nota: El precio se duplica o triplica si eres fumador. Declarar honestamente en el cuestionario de salud es tu única garantía real de pago futura.',
-        ],
-      },
-      {
-        heading: '¿Cuándo tiene sentido para ti?',
-        content: [
-          'Tiene sentido si tienes hijos menores, hipoteca activa, deudas avaladas por terceros o si eres el principal motor económico de tu casa. Por el contrario, puede ser innecesario si tus hijos ya son mayores de edad y tu patrimonio está consolidado.',
-          'Consulta con un agente de seguros antes de renovar automáticamente el seguro del banco; comparar prima, capital, garantías y exclusiones puede ayudarte a decidir con mejor información.',
-        ],
-      },
-    ],
-    tips: [
-      'Actualiza tus beneficiarios si tu situación familiar ha cambiado.',
-      'Añade la cobertura de invalidez: es el riesgo más frecuente antes de los 65 años.',
-      'Contratar con 10 años menos significa pagar la mitad durante décadas.',
-      'Un agente de seguros es tu mejor representante ante un conflicto con la compañía.',
-    ],
-    faqs: [
-      {
-        question: '¿Qué diferencia hay entre seguro de riesgo y de ahorro?',
-        answer: 'El de riesgo protege (fallecimiento/invalidez) sin devolución si no hay siniestro. El de ahorro acumula capital para tu jubilación. Son objetivos opuestos.',
-      },
-      {
-        question: '¿Estoy obligado a declarar enfermedades previas?',
-        answer: 'Sí. Es tu obligación legal. Si no lo haces y ocurre un siniestro relacionado, la aseguradora puede denegar el pago del capital.',
-      },
-      {
-        question: '¿Hasta qué edad se puede tener este seguro?',
-        answer: 'Normalmente se puede contratar hasta los 65-70 años y la cobertura puede estirarse hasta los 75-80, dependiendo de la aseguradora.',
-      },
-      {
-        question: '¿Puede subir el precio con los años?',
-        answer: 'Sí, si la prima es "natural" o revisable. Sube con la edad. Si es "nivelada", pagas lo mismo durante toda la vida del contrato.',
-      },
-      {
-        question: '¿Tiene ventajas fiscales para autónomos?',
-        answer: 'Aunque no desgrava directamente en el IRPF como gasto, los beneficiarios pueden tener reducciones importantes en el Impuesto de Sucesiones al cobrarlo.',
-      },
-      {
-        question: '¿Puedo tener más de un seguro de vida a la vez?',
-        answer: 'Sí. Es legal y a veces recomendable (uno para la hipoteca y otro adicional para la protección real de la familia).',
-      },
-    ],
-  },
+  "title": "Seguro de vida riesgo: garantías y preguntas antes de contratar",
+  "excerpt": "Separa fallecimiento, incapacidad y ahorro. Revisa capital, beneficiarios, exclusiones y un presupuesto vigente para tu perfil.",
+  "image": "/images/products/vida-hero.jpg",
+  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "metaTitle": "Seguro de vida riesgo: garantías y preguntas antes de contratar | VPI",
+  "metaDescription": "Separa fallecimiento, incapacidad y ahorro. Revisa capital, beneficiarios, exclusiones y un presupuesto vigente para tu perfil.",
+  "sections": [
+    {
+      "heading": "Lo que cubre, lo que no cubre y cuándo contratarlo",
+      "content": [
+        "El seguro de vida riesgo es uno de los productos más contratados en España y, al mismo tiempo, uno de los menos comprendidos. La mayoría sabe que \"cubre si me pasa algo\", pero pocos han leído su póliza con atención.",
+        "Este artículo explica qué es, cómo funciona y —igual de importante— qué no cubre, para que tu decisión sea consciente y no un salto al vacío.",
+        "Un seguro de vida riesgo paga la prestación pactada cuando ocurre el hecho cubierto durante la vigencia, bajo sus condiciones y exclusiones. No presupongas que cualquier incapacidad está incluida."
+      ]
+    },
+    {
+      "heading": "Garantía principal y opcionales",
+      "content": [
+        "La prestación por fallecimiento responde a las causas y exclusiones pactadas. Incapacidad, enfermedades graves y capital adicional por accidente requieren comprobar si están contratados, su definición y límites. No forman parte automáticamente de toda póliza de vida. El capital se determina por necesidades y recursos, no por un múltiplo salarial obligatorio."
+      ]
+    },
+    {
+      "heading": "Cuestionario y exclusiones",
+      "content": [
+        "Responde con exactitud al cuestionario que presenta la aseguradora y pide aclaración de preguntas ambiguas. La Ley de Contrato de Seguro, artículo 10, regula la declaración del riesgo; no convierte cualquier omisión en una denegación automática. El artículo 93 regula el suicidio con su regla y posibles pactos. Comprueba las exclusiones y el alcance concreto antes de contratar."
+      ]
+    },
+    {
+      "heading": "Presupuesto individual",
+      "content": [
+        "No se publican tarifas de2026 sin producto, vigencia y fuente. Solicita prima, capital, garantías, plazo, renovación y aceptación para tu perfil. No hay un multiplicador universal por fumar ni una edad de entrada o permanencia común a todos los seguros."
+      ]
+    },
+    {
+      "heading": "¿Cuándo tiene sentido para ti?",
+      "content": [
+        "Tiene sentido si tienes hijos menores, hipoteca activa, deudas avaladas por terceros o si eres el principal motor económico de tu casa. Por el contrario, puede ser innecesario si tus hijos ya son mayores de edad y tu patrimonio está consolidado.",
+        "Consulta con un agente de seguros antes de renovar automáticamente el seguro del banco; comparar prima, capital, garantías y exclusiones puede ayudarte a decidir con mejor información."
+      ]
+    }
+  ],
+  "tips": [
+    "Comprueba garantías, capital y beneficiarios.",
+    "Separa fallecimiento e incapacidad.",
+    "Evita duplicar deuda y recursos."
+  ],
+  "faqs": [
+    {
+      "question": "¿Vida riesgo y ahorro persiguen lo mismo?",
+      "answer": "No. Comprueba si buscas protección por un hecho o acumulación de ahorro, y qué riesgos asumes."
+    },
+    {
+      "question": "¿La incapacidad está siempre cubierta?",
+      "answer": "Solo si existe una garantía aplicable, con sus definiciones y condiciones."
+    }
+  ],
+  "date": "2026-04-13",
+  "dateModified": "2026-12-11",
+  "readTime": "20 min",
+  "category": "consejos",
+  "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
+  "googleWriteReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA",
+  "slug": "seguro-de-vida-riesgo-que-es"
+},
   {
-    slug: 'tipos-de-seguros-de-vida',
-    title: '¿Qué tipos de seguros de vida existen? Guía honesta 2026',
-    excerpt: 'Temporal, vida entera, hipotecario, ahorro, invalidez... Todos los tipos de seguro de vida explicados sin marcas ni jerga, con lo que nadie te suele contar antes de contratar.',
-    image: '/images/products/vida-hero.webp',
-    imageAlt: 'Familia protegida en su hogar disfrutando de tranquilidad',
-    date: '2026-04-13',
-    dateModified: '2026-04-13',
-    category: 'consejos',
-    readTime: '18 min',
-    metaTitle: 'Tipos de seguros de vida en España · Cuál elegir en 2026',
-    metaDescription: 'Temporal, ahorro, vida entera, hipotecario... Te explicamos todos los tipos de seguro de vida para que elijas el que realmente necesitas hoy.',
-    googleReviewsUrl: 'https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews',
-    googleWriteReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA',
-    sections: [
-      {
-        heading: 'Todo lo que necesitas saber antes de contratar',
-        content: [
-          'Si buscas una lista de productos con nombres bonitos y bullets de características, hay cientos de artículos que hacen exactamente eso. Este no es uno de ellos.',
-          'Lo que vas a encontrar aquí es una explicación honesta de todos los tipos de seguro de vida que existen en España, para qué sirve cada uno de verdad y, igual de importante, cuándo no tiene sentido contratarlo. Incluyendo la parte que los bancos y las grandes aseguradoras prefieren que no leas.',
-          'Existen dos grandes familias: los de riesgo (protegen ante fallecimiento o invalidez) y los de ahorro (acumulan capital a largo plazo).',
-        ],
-      },
-      {
-        heading: 'Los seguros de vida de riesgo: protección cuando algo va mal',
-        content: [
-          '• Seguro temporal de fallecimiento: Cubre un periodo determinado. Puede encajar para proteger a hijos menores o cubrir deudas hipotecarias, pero la prima depende de edad, capital, plazo y aceptación.',
-          '• Seguro de vida entera: Cubre toda la vida sin fecha de caducidad. Es más caro pero garantiza que la prestación se pagará en algún momento. Útil para planificación de herencias o gastos de decesos.',
-          '• Seguro de invalidez o incapacidad: El gran olvidado y el más necesario. Te protege a ti cuando sigues estando pero ya no puedes generar ingresos por enfermedad o accidente. Vital para autónomos.',
-          '• Seguro de dependencia: Cubre los gastos si necesitas ayuda de terceros para vivir. Recomendado a partir de los 50-55 años para planificar el futuro sin depender de los hijos.',
-        ],
-      },
-      {
-        heading: 'El seguro vinculado a la hipoteca: la trampa bancaria',
-        content: [
-          'Es el tipo de seguro que más malentendidos genera. El banco suele exigirlo para bonificar el interés, pero hay cuatro verdades que debes conocer:',
-          '1. El beneficiario es el banco, no tu familia. La deuda se cancela pero tu familia no recibe capital.',
-          '2. Suele ser entre un 30% y un 50% más caro que contratarlo fuera del banco.',
-          '3. Desde 2019, NO están permitidos los seguros obligatorios con la entidad. Tienes derecho a elegir.',
-          '4. Si te cobraron prima única financiada (un solo pago de miles de euros al inicio), podrías reclamar el exceso pagado.',
-        ],
-      },
-      {
-        heading: 'Seguros de vida de ahorro y mixtos',
-        content: [
-          '• PIAS (Plan Individual de Ahorro Sistemático): Ideal para jubilación si buscas exención fiscal al convertirlo en renta vitalicia.',
-          '• PPA (Plan de Previsión Asegurado): El equivalente al plan de pensiones con capital garantizado. Reduce tu base imponible en el IRPF.',
-          '• SIALP: Ahorro flexible a 5 años con rendimientos exentos de impuestos.',
-          '• Unit Linked: El seguro que invierte en fondos. Potencial de mayor rentabilidad pero con riesgo asumido por el cliente.',
-          '• Seguros Mixtos: Combinan fallecimiento y ahorro en una sola cuota. Son los más caros pero los más completos.',
-        ],
-      },
-      {
-        heading: 'Precios orientativos en España para 2026',
-        content: [
-          '• 25–30 años: ~35 € – 65 € al año (100.000 € capital)',
-          '• 31–40 años: ~55 € – 120 € al año',
-          '• 41–50 años: ~95 € – 220 € al año',
-          '• 51–60 años: ~180 € – 420 € al año',
-          'Recuerda que el cuestionario de salud es el factor clave. Declarar con precisión evita que la aseguradora deniegue el pago en el futuro.',
-        ],
-      },
-    ],
-    tips: [
-      'No asumas que el seguro del banco es la mejor opción sin comparar.',
-      'La cobertura de invalidez es tan importante como la de fallecimiento.',
-      'El PIAS es excelente si buscas una jubilación tranquila libre de impuestos.',
-      'Si tienes hijos pequeños, el seguro temporal es tu prioridad número uno.',
-    ],
-    faqs: [
-      {
-        question: '¿Qué diferencia hay entre seguro temporal y vida entera?',
-        answer: 'El temporal cubre un plazo (ej. 20 años) y termina. El vida entera garantiza el pago en algún momento futuro sin límite de fecha, siendo por ello más costoso.',
-      },
-      {
-        question: '¿Estoy obligado a contratar el seguro con mi banco?',
-        answer: 'No. Por ley desde 2019 puedes elegir cualquier aseguradora externa. El banco solo puede ofrecerte bonificaciones si eliges el suyo, pero no obligarte.',
-      },
-      {
-        question: '¿Un seguro de vida cubre la invalidez?',
-        answer: 'Depende de la póliza. Muchos incluyen la incapacidad permanente absoluta como cobertura adicional. Es fundamental revisarlo al contratar.',
-      },
-      {
-        question: '¿Qué diferencia hay entre PIAS y Plan de Pensiones?',
-        answer: 'El plan de pensiones desgrava hoy (aportación), el PIAS desgrava mañana (rescate como renta vitalicia). Son complementarios en una buena planificación.',
-      },
-      {
-        question: '¿Cuánto capital debería contratar?',
-        answer: 'La recomendación es entre 3 y 5 veces tu salario anual, más el importe pendiente de tu hipoteca u otras deudas importantes.',
-      },
-      {
-        question: '¿Puedo cambiar de seguro si ya tengo uno?',
-        answer: 'Sí, pero conviene revisar tu salud actual antes de cancelar el anterior para evitar exclusiones o periodos de carencia en la nueva póliza.',
-      },
-    ],
-  },
+  "title": "¿Qué tipos de seguros de vida existen? Guía honesta 2026",
+  "excerpt": "Temporal, vida entera, hipotecario, ahorro, invalidez... Todos los tipos de seguro de vida explicados sin marcas ni jerga, con lo que nadie te suele contar antes de contratar.",
+  "image": "/images/products/vida-hero.webp",
+  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "metaTitle": "Tipos de seguros de vida en España · Cuál elegir en 2026",
+  "metaDescription": "Temporal, ahorro, vida entera, hipotecario... Te explicamos todos los tipos de seguro de vida para que elijas el que realmente necesitas hoy.",
+  "sections": [
+    {
+      "heading": "Todo lo que necesitas saber antes de contratar",
+      "content": [
+        "Los seguros de vida pueden perseguir protección ante hechos cubiertos, ahorro o ambas finalidades. No todos cubren incapacidad ni ofrecen las mismas garantías. Empieza por el objetivo y compara sus condiciones."
+      ]
+    },
+    {
+      "heading": "Los seguros de vida de riesgo: protección cuando algo va mal",
+      "content": [
+        "El seguro temporal cubre el periodo pactado. En vida entera, la duración y la prestación se revisan en el contrato. Incapacidad y dependencia responden a definiciones y garantías propias, con condiciones de admisión, límites y exclusiones. No se asigna una modalidad por cumplir una edad ni se promete un pago sin verificar el hecho cubierto."
+      ]
+    },
+    {
+      "heading": "Seguro vinculado al préstamo",
+      "content": [
+        "Comprueba capital, beneficiarios, prima anual o única y condiciones del préstamo. No hay un porcentaje acreditado que demuestre que todos los seguros bancarios sean más caros. La Ley 5/2019, artículo 17.3, exige aceptar alternativas equivalentes en los supuestos de su ámbito: revisa finalidad y régimen temporal antes de decidir qué ocurre con una bonificación. Una prima única no produce por sí sola derecho automático a un extorno determinado."
+      ]
+    },
+    {
+      "heading": "Ahorro y previsión: requisitos propios",
+      "content": [
+        "PIAS, PPA, SIALP y seguros vinculados a inversiones no son equivalentes. Revisa garantía, riesgo de pérdida, costes, liquidez y requisitos fiscales del producto. No se atribuye exención, mayor seguridad o rentabilidad a toda una categoría sin comprobar su documentación y circunstancias."
+      ]
+    },
+    {
+      "heading": "Qué datos pedir en un presupuesto",
+      "content": [
+        "Pide capital por garantía, beneficiarios, duración, prima, evolución contractual, exclusiones y aceptación. Las tarifas deben tener producto y vigencia; no se utiliza aquí una tabla genérica de precios como oferta disponible."
+      ]
+    }
+  ],
+  "tips": [
+    "Comprueba garantías, capital y beneficiarios.",
+    "Separa fallecimiento e incapacidad.",
+    "Evita duplicar deuda y recursos."
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo cancelar el seguro anterior antes de pedir otro?",
+      "answer": "No te precipites. Comprueba la aceptación, efecto y condiciones de la alternativa y el preaviso contractual."
+    },
+    {
+      "question": "¿Hay un capital estándar por salario?",
+      "answer": "No. Calcula necesidades, deudas y recursos aplicables, evitando dobles cómputos."
+    }
+  ],
+  "date": "2026-04-13",
+  "dateModified": "2026-12-11",
+  "readTime": "18 min",
+  "category": "consejos",
+  "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
+  "googleWriteReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA",
+  "slug": "tipos-de-seguros-de-vida"
+},
   {
     slug: 'ventajas-agente-de-seguros',
     title: '¿Cuáles son las ventajas de tener un agente de seguros? | Guía 2026',
@@ -1193,80 +1007,63 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: 'seguro-vida-esencial-familia',
-    title: 'Por qué un seguro de vida es esencial para tu familia: Casos reales y consejos',
-    excerpt: 'Casos reales, consejos claros y una lectura más humana sobre por qué un seguro de vida puede marcar la diferencia para tu familia.',
-    image: '/images/home/family-window.jpg',
-    imageAlt: 'Familia mirando por la ventana con tranquilidad',
-    date: '2026-01-28',
-    category: 'consejos',
-    readTime: '7 min',
-    metaTitle: 'Seguro de vida para familias: por qué es esencial | VPI',
-    metaDescription: 'Casos reales y consejos sobre seguros de vida para familias en España. Entiende cuándo es necesario, qué cubre y cómo elegir el capital adecuado.',
-    sections: [
-      {
-        heading: '¿Para qué sirve realmente un seguro de vida?',
-        content: [
-          'Un seguro de vida no es un producto abstracto. Es una herramienta concreta para proteger la estabilidad económica de tu familia si tú no puedes seguir generando ingresos.',
-          'Puede cubrir el fallecimiento, la incapacidad permanente o situaciones de invalidez, dependiendo de la modalidad elegida.',
-          'La pregunta no es "¿necesito un seguro de vida?" sino "¿qué pasaría con mi familia económicamente si mañana no estoy?".',
-        ],
-      },
-      {
-        heading: 'Caso real: una hipoteca sin proteger',
-        content: [
-          'Imaginemos a Marcos, 38 años, padre de dos hijos, con una hipoteca de 180.000 €. Un día sufre un accidente grave que le impide trabajar de forma permanente.',
-          'Sin seguro de vida, la hipoteca sigue ahí. Los ingresos familiares caen drásticamente. La familia se enfrenta a una situación económica muy difícil además del dolor emocional.',
-          'Con un seguro de vida adecuado, el capital cubre la hipoteca pendiente y permite a la familia mantener su hogar y su estabilidad mientras reorganizan su vida.',
-          'Este tipo de situaciones son más comunes de lo que pensamos. Y un seguro de vida bien elegido puede cambiar completamente el desenlace.',
-        ],
-      },
-      {
-        heading: 'Caso real: protección familiar sin hipoteca',
-        content: [
-          'Elena tiene 42 años, vive de alquiler y es el sostén económico principal de su familia. No tiene hipoteca, pero si ella faltase, su pareja y sus hijos perderían la principal fuente de ingresos.',
-          'Un seguro de vida con un capital adecuado (por ejemplo, equivalente a 5-8 años de ingresos) permite que la familia pueda mantenerse, cubrir gastos del día a día y tener tiempo para reorganizarse.',
-          'No hace falta tener hipoteca para que un seguro de vida tenga sentido. Lo que importa es si alguien depende económicamente de ti.',
-        ],
-      },
-      {
-        heading: '¿Cómo elegir el capital adecuado?',
-        content: [
-          'El capital del seguro de vida debe responder a una pregunta concreta: ¿cuánto dinero necesitará mi familia para mantener su nivel de vida durante un periodo razonable?',
-          'Factores a considerar:',
-          '• Hipoteca o deuda pendiente.',
-          '• Gastos fijos mensuales de la familia.',
-          '• Educación de los hijos.',
-          '• Otros ingresos disponibles en la familia.',
-          '• Duración del periodo que quieres cubrir.',
-          'Una regla orientativa es asegurar entre 5 y 10 veces tu ingreso anual, pero cada situación es diferente y merece una valoración personalizada.',
-        ],
-      },
-      {
-        heading: 'Vida vs. accidentes: no son lo mismo',
-        content: [
-          'Un error frecuente es pensar que un seguro de accidentes sustituye a un seguro de vida. No es así.',
-          'El seguro de accidentes cubre eventos provocados por accidente: caídas, golpes, circunstancias externas. El seguro de vida cubre el fallecimiento por cualquier causa, incluida la enfermedad.',
-          'Si tu prioridad es proteger a tu familia ante cualquier escenario, el seguro de vida ofrece una cobertura más amplia.',
-          'En algunos casos, puede tener sentido combinar ambos productos, pero es importante no confundirlos.',
-        ],
-      },
-      {
-        heading: '¿Cuándo contratar un seguro de vida?',
-        content: [
-          'El mejor momento para contratar un seguro de vida es cuando tienes responsabilidades económicas: hipoteca, hijos, personas dependientes.',
-          'Cuanto más joven eres al contratarlo, menor será la prima. Y la aceptación suele ser más sencilla cuando no hay problemas de salud previos.',
-          'No esperes a que sea urgente. La tranquilidad de saber que tu familia está protegida no tiene precio.',
-        ],
-      },
-    ],
-    tips: [
-      'El seguro de vida no es solo para quien tiene hipoteca.',
-      'Asegura entre 5 y 10 veces tu ingreso anual como orientación.',
-      'No confundas seguro de vida con seguro de accidentes.',
-      'Cuanto antes lo contrates, menor será el coste.',
-    ],
-  },
+  "title": "Seguro de vida y protección familiar: ejemplos y criterios para decidir",
+  "excerpt": "Ejemplos hipotéticos para identificar deudas, ingresos y personas dependientes, sin confundir fallecimiento e incapacidad.",
+  "image": "/images/home/family-window.jpg",
+  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "metaTitle": "Seguro de vida y protección familiar: ejemplos y criterios para decidir | VPI",
+  "metaDescription": "Ejemplos hipotéticos para identificar deudas, ingresos y personas dependientes, sin confundir fallecimiento e incapacidad.",
+  "sections": [
+    {
+      "heading": "¿Para qué sirve realmente un seguro de vida?",
+      "content": [
+        "Un seguro de vida no es un producto abstracto. Es una herramienta concreta para proteger la estabilidad económica de tu familia si tú no puedes seguir generando ingresos.",
+        "Puede cubrir el fallecimiento, la incapacidad permanente o situaciones de invalidez, dependiendo de la modalidad elegida.",
+        "La pregunta no es \"¿necesito un seguro de vida?\" sino \"¿qué pasaría con mi familia económicamente si mañana no estoy?\"."
+      ]
+    },
+    {
+      "heading": "Ejemplo hipotético: una hipoteca y pérdida de ingresos",
+      "content": [
+        "Ejemplo ilustrativo, no historia de un cliente de VPI. Una familia con 180.000 € de hipoteca revisa qué ocurriría ante fallecimiento y ante incapacidad. Son dos escenarios distintos: la segunda situación solo generará la prestación privada si encaja en una garantía contratada y aceptada. El importe y beneficiario se verifican en la póliza."
+      ]
+    },
+    {
+      "heading": "Ejemplo hipotético: una familia que vive de alquiler",
+      "content": [
+        "Una persona sostiene buena parte del presupuesto de un hogar sin hipoteca. La necesidad depende del déficit mensual que quedaría, los años de apoyo deseados, educación, otros gastos y recursos disponibles. No existe un múltiplo de ingresos que sirva para todas las familias."
+      ]
+    },
+    {
+      "heading": "Cómo calcular una brecha de protección",
+      "content": [
+        "Suma déficit mensual × doce × años, deudas que se desea cancelar y necesidades extraordinarias. Resta ahorros líquidos destinados a este fin y seguros aplicables. Si cancelas una deuda, no vuelvas a incluir sus cuotas en el déficit futuro. El capital reservado al banco no está disponible otra vez para otros beneficiarios."
+      ]
+    },
+    {
+      "heading": "Vida y accidentes: revisa el hecho cubierto",
+      "content": [
+        "El seguro de accidentes responde a los hechos y garantías pactados por accidente. El de vida riesgo puede cubrir fallecimiento y, si se contrata, determinadas incapacidades u otras garantías. No significa cobertura sin exclusiones. Comprueba causa, definición, capital, beneficiarios y vigencia."
+      ]
+    },
+    {
+      "heading": "Cuándo revisar el seguro",
+      "content": [
+        "Revisa la protección al asumir deudas, tener personas dependientes, cambiar de empleo o modificar beneficiarios. La prima, edad de entrada y aceptación dependen del producto y del riesgo. Una propuesta debe explicar límites y exclusiones antes de que decidas."
+      ]
+    }
+  ],
+  "tips": [
+    "Comprueba garantías, capital y beneficiarios.",
+    "Separa fallecimiento e incapacidad.",
+    "Evita duplicar deuda y recursos."
+  ],
+  "date": "2026-01-28",
+  "readTime": "7 min",
+  "category": "consejos",
+  "dateModified": "2026-12-11",
+  "slug": "seguro-vida-esencial-familia"
+},
   {
     slug: 'seguros-mascotas-2026-vale-la-pena',
     title: 'Seguros para mascotas en 2026: ¿Vale la pena?',
@@ -1374,31 +1171,32 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: 'seguro-perros-madrid-ley-bienestar-2026',
-    title: 'Responsabilidad Civil para Perros en Madrid: Guía de la Ley de Bienestar Animal',
-    excerpt: 'Todo sobre la obligatoriedad del seguro de RC para perros en 2026 y cómo afecta a los propietarios en la Comunidad de Madrid.',
-    image: '/images/blog/blog_perros_rc_madrid_1776077914058.webp',
-    imageAlt: 'Perro paseando por Madrid responsablemente',
-    date: '2026-04-13',
-    category: 'consejos',
-    readTime: '6 min',
-    metaTitle: 'Seguro Perros Madrid 2026: Ley Bienestar Animal | VPI',
-    metaDescription: 'Guía técnica sobre el seguro de responsabilidad civil obligatorio para perros en Madrid. Coberturas, multas y requisitos legales en 2026.',
-    sections: [
-      {
-        heading: 'La obligatoriedad del seguro de Responsabilidad Civil',
-        content: [
-          'Con la consolidación de la Ley de Bienestar Animal en 2026, todos los propietarios de perros en España deben contar con un seguro de responsabilidad civil.',
-          'En la Comunidad de Madrid, esta normativa se aplica para garantizar que cualquier incidente causado por el animal esté cubierto financieramente.',
-        ],
-      },
-    ],
-    tips: [
-      'El seguro de RC debe cubrir como mínimo los daños a terceros.',
-      'Revisa si el seguro de hogar ya incluye a tu mascota.',
-      'Lleva siempre el recibo del seguro en formato digital.',
-    ],
-  },
+  "title": "Responsabilidad Civil para Perros en Madrid: Guía de la Ley de Bienestar Animal",
+  "excerpt": "Norma local, responsabilidad civil y documentación que conviene comprobar en Madrid.",
+  "image": "/images/blog/blog_perros_rc_madrid_1776077914058.webp",
+  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "metaTitle": "Seguro Perros Madrid 2026: Ley Bienestar Animal | VPI",
+  "metaDescription": "Norma local, responsabilidad civil y documentación que conviene comprobar en Madrid.",
+  "sections": [
+    {
+      "heading": "Comprueba la norma aplicable y la garantía",
+      "content": [
+        "En Madrid capital, el artículo 6 de la ordenanza municipal de tenencia y protección de animales exige seguro de responsabilidad civil para perros en sus términos. Para otro municipio, revisa sus reglas y la normativa autonómica y estatal vigente. No se afirma que una reforma de 2026 haya creado una obligación universal para todos los perros de España.",
+        "Comprueba animal y personas responsables cubiertas, capital, franquicia, territorio, exclusiones y vigencia. Una cobertura de RC en hogar puede ser relevante, pero no se presume que cumple sin leerla. La asistencia veterinaria es una garantía distinta."
+      ]
+    }
+  ],
+  "tips": [
+    "El seguro de RC debe cubrir como mínimo los daños a terceros.",
+    "Revisa si el seguro de hogar ya incluye a tu mascota.",
+    "Lleva siempre el recibo del seguro en formato digital."
+  ],
+  "date": "2026-04-13",
+  "readTime": "6 min",
+  "category": "consejos",
+  "dateModified": "2026-12-11",
+  "slug": "seguro-perros-madrid-ley-bienestar-2026"
+},
   {
     slug: 'asesor-seguros-vs-portal-online',
     title: 'Asesor Personal vs. Comparador Online: Por qué la letra pequeña te puede salir cara',
@@ -1489,69 +1287,67 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: 'seguro-perro-obligatorio-madrid',
-    title: 'Seguro de perro obligatorio en Madrid: qué cubre y cuánto cuesta en 2026',
-    excerpt: '¿Tienes perro en Madrid? La nueva ley obliga a tener un seguro de RC para todas las razas. Te explicamos qué coberturas necesitas, qué dice la normativa y cómo evitar multas.',
-    image: '/images/products/mascotas-hero.jpg',
-    imageAlt: 'Perro feliz en un parque de Madrid cumpliendo con el seguro obligatorio',
-    date: '2026-04-14',
-    category: 'consejos',
-    readTime: '20 min',
-    metaTitle: 'Seguro Perro Obligatorio Madrid 2026 · Guía Ley Bienestar Animal',
-    metaDescription: 'Es obligatorio el seguro para perros en Madrid? Sí, para todas las razas. Descubre los requisitos de la Ley de Bienestar Animal, coberturas de RC y precios 2026.',
-    sections: [
-      {
-        heading: 'La nueva obligatoriedad del seguro para perros en Madrid y en toda España',
-        content: [
-          'La entrada en vigor de la Ley de Protección de los Derechos y el Bienestar de los Animales ha marcado un antes y un después para todos los propietarios de perros en la Comunidad de Madrid. Hasta hace muy poco, la obligatoriedad de contratar un seguro de responsabilidad civil se limitaba exclusivamente a los perros catalogados como "potencialmente peligrosos". Sin embargo, con el nuevo marco legal de 2026, esta exigencia se ha extendido a todos los perros, sin importar su raza, tamaño o peso. Esto significa que si vives en Madrid y tienes un perro, por muy pequeño o sociable que sea, la ley te obliga a contar con una protección vigente que cubra posibles daños a terceros.',
-          'Esta medida busca garantizar que ante cualquier imprevisto —desde un tropiezo accidental que cause lesiones a un transeúnte hasta un daño material en un comercio local— el propietario cuente con el respaldo financiero necesario para hacer frente a la indemnización. En una ciudad con tanta densidad de mascotas como es Madrid, el seguro de perro obligatorio no es solo un trámite administrativo, sino una herramienta de convivencia. Como asesores de seguros, recibimos a diario consultas de dueños de perros en Boadilla, Majadahonda y Madrid centro preocupados por cumplir la normativa correctamente y evitar las elevadas sanciones que contempla la nueva legislación.',
-          'Es importante entender que esta ley nacional se complementa con las ordenanzas municipales de cada ayuntamiento en la región madrileña. Aunque el seguro de responsabilidad civil es el núcleo de la obligación, las coberturas mínimas recomendadas pueden variar dependiendo del uso que se haga de los espacios públicos. En este artículo detallado, vamos a explicarte qué debe incluir exactamente tu póliza, cuánto te costará realmente en 2026 y cómo verificar si el seguro de tu casa ya te está dando la cobertura que necesitas para no pagar dos veces por lo mismo.',
-        ],
-      },
-      {
-        heading: '¿Qué debe cubrir exactamente la póliza de Responsabilidad Civil mímima?',
-        content: [
-          'La Responsabilidad Civil (RC) es la garantía por excelencia del seguro obligatorio para perros en Madrid. Su función es cubrir los daños personales y materiales causados por el animal a terceros. Imagine que su perro, en un momento de excitación en el Retiro o en el monte de Boadilla, provoca que un ciclista pierda el equilibrio y sufra una lesión. Sin un seguro de RC, usted como propietario debería responder con todo su patrimonio personal ante la reclamación médica y de daños. Con la póliza en vigor, la aseguradora se hace cargo de la indemnización hasta el límite pactado en el contrato.',
-          'En la Comunidad de Madrid, dada la jurisprudencia reciente y los costes de las indemnizaciones por accidentes personales, recomendamos que el capital de responsabilidad civil no sea inferior a los 150.000 euros, siendo muy aconsejables los límites de 300.000 euros para una tranquilidad total. Muchas ofertas básicas en el mercado ofrecen capitales muy bajos que podrían resultar insuficientes ante un siniestro grave. Además de los daños directos, una buena póliza debe incluir la protección jurídica, garantizando que usted tendrá defensa legal en caso de que sea denunciado injustamente por un comportamiento de su mascota.',
-          'Otro punto vital es que el seguro sea "sin franquicia" o con una franquicia reducida. Si su seguro tiene una franquicia de 200 euros, cualquier daño pequeño que cause su perro por debajo de esa cifra deberá ser pagado de su propio bolsillo. Como agentes de seguros en Madrid, revisamos las condiciones de las coberturas que podemos ofrecer para que el cumplimiento de la ley sea cómodo para su economía. No se trata solo de tener un papel para enseñar a la policía municipal, sino de tener una red de seguridad real que proteja su estabilidad financiera ante la conducta impredecible de cualquier ser vivo.',
-        ],
-      },
-      {
-        heading: 'El seguro de hogar frente al seguro específico de mascotas',
-        content: [
-          'Una de las dudas más recurrentes entre los madrileños es si el seguro multirriesgo de su vivienda ya cubre la responsabilidad civil de su perro. Históricamente, muchas pólizas de hogar en Madrid incluían la RC por hechos de la vida privada, dentro de la cual se enmarcan los actos de los animales de compañía. Sin embargo, con el cambio legal de 2026, la situación se ha vuelto más compleja. Muchas aseguradoras han empezado a exigir una declaración expresa de la existencia del perro en la póliza para que la cobertura sea efectiva, o incluso han limitado esta protección a perros que no superen cierto peso, dejando fuera a todas las razas medianas y grandes independientemente de su carácter.',
-          'Revisar su seguro de hogar de forma gratuita es una de las gestiones que más realizamos en nuestra asesoría. Si su compañía de hogar le confirma por escrito que el perro está incluido y que la cobertura cumple con los requisitos de la nueva Ley de Bienestar Animal, usted no necesita contratar nada más. Sin embargo, si detectamos que los límites son insuficientes o que hay exclusiones abusivas, le recomendaremos un seguro específico de mascotas. Estos productos no solo cubren la RC obligatoria, sino que por un precio muy reducido pueden añadir asistencia veterinaria por accidente, robo o incluso los gastos de sacrificio y eliminación del cadáver, un tema difícil pero necesario de prever.',
-          'Optar por un seguro específico también tiene la ventaja de que la póliza viaja con el perro y no depende de la situación del inmueble. Para personas que viven de alquiler en Madrid o que cambian de residencia con frecuencia, tener el seguro del perro de forma independiente simplifica mucho los trámites y asegura que la protección nunca se pierda por un descuido administrativo. En Boadilla y zonas residenciales similares, donde el contacto entre perros en parques es constante, la claridad de coberturas que ofrece un seguro especializado suele compensar la mínima inversión económica que supone al año.',
-        ],
-      },
-      {
-        heading: 'Costes, multas y consejos prácticos para dueños de perros en Madrid 2026',
-        content: [
-          'Hablemos de dinero, que es lo que suele preocupar tras un cambio legal. El coste de la responsabilidad civil para un perro depende del animal, el ámbito territorial, los límites y el producto seleccionado. Si desea añadir asistencia veterinaria, compruebe también la edad y raza del animal, las exclusiones, los servicios y la prima real antes de decidir.',
-          'En el otro lado de la balanza están las multas. No disponer del seguro de perro obligatorio en Madrid se considera una infracción leve bajo la nueva normativa, pero el importe de las sanciones puede graduarse desde los 500 hasta los 10.000 euros dependiendo de la gravedad y de si se ha producido algún percance. La Policía Municipal en parques públicos de Madrid y Boadilla está empezando a solicitar de forma sistemática el justificante de contratación o el último recibo pagado. Es un riesgo económico totalmente innecesario por el bajo coste que tiene la póliza mínima.',
-          'Como consejo experto, le sugerimos que guarde siempre una copia digital del recibo del seguro en su teléfono móvil. Así, ante cualquier requerimiento de las autoridades o ante un imprevisto con otro perro en la calle, podrá acreditar la cobertura de inmediato sin necesidad de volver a casa. Si vive en Boadilla y disfruta de los paseos por el monte, recuerde que la responsabilidad civil le protege incluso si el perro causa un accidente a algún ciclista o corredor. La ley busca protección, nosotros buscamos que usted disfrute de su mascota con la máxima tranquilidad real y sin ninguna letra pequeña que le quite el sueño.',
-        ],
-      },
-      {
-        heading: 'Conclusión: La responsabilidad de un buen propietario',
-        content: [
-          'Tener un perro en Madrid en 2026 es una experiencia maravillosa que ahora conlleva una nueva responsabilidad formal ante la sociedad. El seguro obligatorio no debe verse como una carga impositiva más, sino como la garantía de que estamos protegiendo tanto a nuestra mascota como a nuestros vecinos y a nosotros mismos. En un mundo ideal, nunca tendremos que usar el seguro, pero saber que está ahí nos permite centrarnos en lo que realmente importa: el bienestar y la compañía de nuestro animal de compañía.',
-          'Si tiene dudas sobre si su seguro actual es suficiente o si necesita encontrar la opción más barata pero segura del mercado, en nuestra asesoría de seguros en Boadilla del Monte estamos para ayudarle. Estudiamos su caso de forma personalizada, sin compromiso, y le damos la respuesta clara que los comparadores de internet no pueden proporcionarle. Proteja a su perro hoy mismo y camine con la seguridad de estar cumpliendo la ley con el respaldo de los mejores profesionales de Madrid.',
-          'Para una revisión gratuita de su póliza de hogar o para contratar un seguro de mascotas específico, le invitamos a visitar nuestra sección de seguros para mascotas o a enviarnos un mensaje rápido por WhatsApp. Estaremos encantados de orientarle con la cercanía y profesionalidad que usted y su perro se merecen.',
-        ],
-      },
-    ],
-    tips: [
-      'Lleva siempre una copia digital del seguro en tu móvil para evitar problemas con la Policía Municipal.',
-      'Comprueba si tu seguro de hogar ya te cubre: puedes ahorrarte entre 30€ y 50€ al año.',
-      'Un capital de RC de 300.000€ es lo ideal para Madrid; los 150.000€ suelen quedarse cortos ante lesiones graves.',
-      'Si tu perro viaja contigo, verifica que el seguro tenga cobertura en toda la Unión Europea.',
-    ],
-    faqs: [
-      { question: '¿Es obligatorio para todos los perros en Madrid sin excepción?', answer: 'Sí, la Ley de Bienestar Animal nacional obliga a todos los perros, desde un chihuahua hasta un gran danés, a tener seguro de responsabilidad civil con independencia de su raza.' },
-      { question: '¿Qué pasa si mi perro causa un accidente? ¿Me ayuda el seguro?', answer: 'El seguro de RC se encarga de las indemnizaciones por daños materiales y personales, además de costear su defensa legal si fuera necesario.' },
-    ],
-  },
+  "title": "Seguro de responsabilidad civil para perros en Madrid: qué comprobar",
+  "excerpt": "La obligación local, la cobertura de hogar y una póliza específica son cuestiones distintas. Revisa límites, personas cubiertas y exclusiones.",
+  "image": "/images/products/mascotas-hero.jpg",
+  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "metaTitle": "Seguro de responsabilidad civil para perros en Madrid: qué comprobar | VPI",
+  "metaDescription": "La obligación local, la cobertura de hogar y una póliza específica son cuestiones distintas. Revisa límites, personas cubiertas y exclusiones.",
+  "sections": [
+    {
+      "heading": "La obligación local no empieza con una supuesta reforma de 2026",
+      "content": [
+        "En Madrid capital, el artículo 6 de la ordenanza municipal exige a los propietarios de perros un seguro de responsabilidad civil en los términos allí previstos. No es una obligación nacida universalmente en toda España en 2026. La Comunidad de Madrid también informa sobre el aseguramiento de perros en su página de consumo.",
+        "La Ley 7/2023, artículo 30.3, contempla un seguro de responsabilidad civil con cuantía reglamentaria. Para resolver la obligación concreta hay que revisar el desarrollo vigente y la normativa autonómica y municipal; no se extrapola una ordenanza a toda España. Los perros potencialmente peligrosos tienen además su régimen específico."
+      ]
+    },
+    {
+      "heading": "Qué revisar en la responsabilidad civil",
+      "content": [
+        "Comprueba animal identificado, tomador, asegurados y personas responsables cubiertas; ámbito territorial; capital por siniestro y otros límites; franquicia; exclusiones; vigencia. La defensa jurídica no se presume incluida en cualquier cobertura de RC.",
+        "Ejemplo hipotético: si una reclamación cubierta es de 700 € y la garantía tiene una franquicia de 200 €, el contrato determina quién asume cada parte. La indemnización exige un hecho cubierto y la comprobación correspondiente; no es un pago automático."
+      ]
+    },
+    {
+      "heading": "¿Sirve el seguro de hogar?",
+      "content": [
+        "Puede incluir responsabilidad por animales, pero hay que verificarlo. Pide confirmación de que el perro y las personas responsables quedan cubiertos y de que los límites y ámbito sirven para la obligación aplicable. Comprueba exclusiones por uso, tipo de animal o actividad.",
+        "Una póliza específica no sustituye sin más toda la protección de hogar. Decide con los dos contratos delante para evitar duplicar una garantía y dejar otra sin cubrir. La asistencia veterinaria es diferente de la responsabilidad por daños a terceros."
+      ]
+    },
+    {
+      "heading": "Presupuesto y documentación",
+      "content": [
+        "No existe una prima universal ni una multa automática acreditada en esta guía. Solicita un presupuesto vigente para tu animal y modalidad. Si una autoridad exige acreditar el seguro, conserva certificado y justificante de pago, y consulta el régimen sancionador aplicable al caso y municipio."
+      ]
+    },
+    {
+      "heading": "Antes de contratar",
+      "content": [
+        "Anota municipio y uso del animal, revisa el seguro actual y pide propuesta con capital, franquicia, exclusiones y fecha de efecto. VPI puede ayudarte a estudiar las opciones que tramita. No se certifica aquí cumplimiento legal automático ni aceptación de un siniestro."
+      ]
+    }
+  ],
+  "tips": [
+    "Revisa hogar antes de duplicar RC.",
+    "Consulta la norma del municipio concreto."
+  ],
+  "faqs": [
+    {
+      "question": "¿El seguro de hogar basta por sí solo?",
+      "answer": "Solo puede confirmarse revisando la garantía aplicable, el perro, las personas cubiertas y las exigencias territoriales."
+    },
+    {
+      "question": "¿La RC paga consultas veterinarias?",
+      "answer": "La responsabilidad civil protege frente a daños a terceros; la asistencia veterinaria requiere su cobertura específica."
+    }
+  ],
+  "date": "2026-04-14",
+  "readTime": "20 min",
+  "category": "consejos",
+  "dateModified": "2026-12-11",
+  "slug": "seguro-perro-obligatorio-madrid"
+},
   {
     slug: 'cuanto-cuesta-seguro-salud-madrid',
     title: '¿Cuánto cuesta un seguro de salud en Madrid? Precios reales 2026',
@@ -1681,133 +1477,132 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: 'mejor-seguro-salud-autonomos-madrid',
-    title: 'Mejor seguro de salud para autónomos en Madrid: Guía fiscal y médica 2026',
-    excerpt: '¿Eres autónomo en Madrid? Aprovecha las ventajas fiscales y elige el seguro médico que de verdad te proteja ante bajas laborales e imprevistos.',
-    image: '/images/products/negocio.webp',
-    imageAlt: 'Autónomo en Madrid gestionando su negocio con la tranquilidad de un buen seguro de salud',
-    date: '2026-04-14',
-    category: 'consejos',
-    readTime: '24 min',
-    metaTitle: 'Seguro Salud Autónomos Madrid 2026 · Guía Fiscal y Precios',
-    metaDescription: 'Buscas seguro de salud para autónomos en Madrid? Revisa qué coberturas pueden encajar y cómo comprobar, de forma condicional, el tratamiento fiscal de la prima.',
-    sections: [
-      {
-        heading: 'El autónomo en Madrid: La necesidad de una red de seguridad propia',
-        content: [
-          'Trabajar por cuenta propia en una comunidad tan dinámica como Madrid es un reto constante que requiere de una salud de hierro. Para los más de 400.000 autónomos que sostienen la economía madrileña, desde el profesional liberal de la Castellana hasta el pequeño comerciante de Boadilla, el tiempo es literalmente dinero. Una indisposición que impida acudir a una reunión o atender un negocio supone una pérdida de ingresos inmediata que la Seguridad Social apenas compensa con prestaciones mínimas y procesos burocráticos lentos. Por eso, el seguro de salud privado en Madrid no es un lujo, sino una herramienta de gestión de riesgos fundamental para cualquier trabajador autónomo en 2026.',
-          'El sistema público y el privado tienen circuitos y condiciones diferentes. Para un autónomo, la elección debe ir más allá del precio mensual: conviene revisar la modalidad, el cuadro médico, las carencias, los copagos y si existe alguna cobertura de incapacidad temporal separada. La telemedicina y la disponibilidad dependen siempre del producto contratado.',
-          'Además, el contexto de Madrid ofrece una amplia oferta sanitaria que conviene contrastar con el cuadro médico y la modalidad concreta. Como agente de seguros, ayudo a los autónomos a revisar las condiciones disponibles sin presentar un tratamiento fiscal o un acceso médico universal. En esta guía, exploraremos cómo separar la decisión sanitaria de la revisión de la normativa fiscal aplicable.',
-        ],
-      },
-      {
-        heading: 'Ventajas fiscales en Madrid: Deducciones reales en el IRPF',
-        content: [
-          'En el marco de la estimación directa, el artículo 30.2.5.ª.a) de la Ley del IRPF puede contemplar como gasto deducible las primas de enfermedad pagadas por el contribuyente para su propia cobertura, la de su cónyuge y la de sus hijos menores de 25 años que convivan con él. El límite es de 500 € por persona y de 1.500 € por persona con discapacidad cuando corresponda, sujeto a requisitos y circunstancias. No es una devolución automática ni una reducción euro por euro del impuesto a pagar.',
-          'Un ejemplo ayuda a entender el mecanismo: si una prima elegible anual es de 420 €, el gasto deducible no puede superar lo efectivamente pagado; si es de 700 €, el límite legal puede restringir la cantidad considerada bajo esta regla. El efecto fiscal final depende de la situación del contribuyente y no se puede convertir en una cifra universal de ahorro o devolución.',
-          'La documentación, quién paga la prima y la forma de registrar el gasto deben comprobarse con la AEAT o con un asesor fiscal. VPI puede ayudarte a entender la documentación del seguro, pero no aplica la regla, no presenta la declaración y no presta asesoramiento fiscal individual.',
-        ],
-      },
-      {
-        heading: 'Coberturas críticas para el profesional: IT y salud digital',
-        content: [
-          'Más allá de la asistencia médica convencional, un autónomo en Madrid necesita coberturas específicas que palien su vulnerabilidad contractual. La más importante es la Incapacidad Temporal (IT). Muchas pólizas de salud para autónomos ofrecen opcionalmente una indemnización diaria en caso de baja por enfermedad o accidente. Esto significa que si usted se rompe una pierna y no puede trabajar durante un mes, la aseguradora le pagará una cantidad diaria pactada (por ejemplo, 60 o 100 euros al día) independientemente de lo que perciba de la mutua de la Seguridad Social. En Madrid, donde los costes de alquiler de locales y autónomos son elevados, este suplemento es lo que mantiene a flote el negocio durante la recuperación.',
-          'La salud digital es el segundo pilar. En 2026, un autónomo de Madrid puede valorar videoconsultas médicas, chat con especialistas y receta electrónica cuando el producto lo incluya. Estos canales pueden ayudar a organizar consultas sin desplazamientos, pero el servicio, la disponibilidad y el alcance dependen de la póliza. Además, algunas compañías incluyen psicología y nutrición online; comprueba las condiciones antes de decidir.',
-          'Finalmente, asesoramos sobre los periodos de carencia. Un autónomo que decide contratar ahora un seguro no debe esperar meses para tener acceso a los servicios que necesita. Negociamos con las compañías para eliminar o reducir estos tiempos de espera si el cliente ya venía de otra aseguradora, permitiendo una transición fluida. En Boadilla y Majadahonda, donde muchos autónomos tienen familias jóvenes, también ponemos el foco en las coberturas de maternidad y pediatría, asegurando que el seguro no solo cubra el lado profesional, sino que sea el paraguas total de tranquilidad para su hogar en Madrid.',
-        ],
-      },
-      {
-        heading: '¿Cuánto debe pagar un autónomo por la mejor salud en Madrid?',
-        content: [
-          'El precio del seguro de salud para autónomos en Madrid depende de la edad, el cuestionario, la modalidad, la zona, los copagos y las condiciones del producto. Puede tener sentido comparar una modalidad con copago y otra sin copago según el uso previsto, sin convertir una tarifa orientativa en una promesa universal.',
-          'Lo importante al comparar precios en Madrid es no dejarse engañar por ofertas agresivas de "seis meses gratis" que luego aplican subidas de prima desproporcionadas en la primera renovación. En nuestra consultoría técnica, analizamos la "prima nivelada" a largo plazo. Preferimos recomendar compañías que tengan un histórico de estabilidad en sus precios, permitiendo que el autónomo de Boadilla o Madrid pueda presupuestar su año sin sustos en la cuenta bancaria. Un seguro de salud es para usarlo cuando hace falta, y la peor experiencia es que le suban el precio justo cuando ha empezado a tener un problema de salud crónico.',
-          'También existe la modalidad de reembolso para quienes quieren revisar el uso de profesionales o centros fuera del cuadro médico. La elegibilidad, el porcentaje, los límites, el ámbito geográfico, la documentación y el posible pago inicial dependen de la póliza. La fiscalidad no convierte el seguro en gratuito: revise primero si la cobertura encaja y después consulte su caso fiscal.',
-        ],
-      },
-      {
-        heading: 'Conclusión: Su negocio prospera si usted está sano',
-        content: [
-          'En el competitivo ecosistema empresarial de Madrid, la salud merece una decisión propia. Un seguro puede ayudar a organizar el acceso a la atención prevista, pero las coberturas, la disponibilidad y las autorizaciones dependen de la modalidad y de la póliza.',
-          'Si busca revisar sus seguros actuales o contratar su primera póliza como autónomo, en nuestra asesoría de seguros en Madrid podemos ayudarle a ordenar el uso previsto, el cuadro médico y las condiciones que conviene comprobar. Si también quiere valorar el tratamiento fiscal, le indicamos la fuente oficial y la documentación que debe revisar con su asesor.',
-          'Le invitamos a solicitar una revisión de salud para autónomos. Podemos ordenar el uso previsto, el cuadro médico y las condiciones de las opciones disponibles antes de que decida. Estamos a su lado en Madrid, Boadilla y toda la zona noroeste.',
-        ],
-      },
-    ],
-    tips: [
-      'Asegúrate de que el seguro incluya cobertura de Incapacidad Temporal para proteger tus ingresos si no puedes trabajar.',
-      'Sácale partido a la telemedicina: ahorra horas de desplazamientos por Madrid para consultas rutinarias.',
-      'Consulta con la AEAT o con tu asesor fiscal el tratamiento aplicable a las primas de enfermedad en estimación directa; el límite no es una devolución automática.',
-      'Revisa si tu póliza tiene acuerdos internacionales si sueles viajar por negocios fuera de España.',
-    ],
-    faqs: [
-      { question: '¿Puedo deducir el seguro si mi pareja también trabaja conmigo?', answer: 'La aplicación depende de la situación de cada contribuyente y de la regla de estimación directa. El artículo 30.2.5.ª.a) menciona al contribuyente, su cónyuge y sus hijos menores de 25 años que convivan con él, con límites y requisitos; conviene confirmarlo con la AEAT o un asesor fiscal.' },
-      { question: '¿Qué pasa con el seguro si cierro mi actividad como autónomo?', answer: 'Podrás mantener el seguro de salud pasando a una póliza de particulares, aunque perderás la deducibilidad fiscal en tu actividad profesional.' },
-    ],
-  },
+  "title": "Mejor seguro de salud para autónomos en Madrid: Guía fiscal y médica 2026",
+  "excerpt": "¿Eres autónomo en Madrid? Aprovecha las ventajas fiscales y elige el seguro médico que de verdad te proteja ante bajas laborales e imprevistos.",
+  "image": "/images/products/negocio.webp",
+  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "metaTitle": "Seguro Salud Autónomos Madrid 2026 · Guía Fiscal y Precios",
+  "metaDescription": "Buscas seguro de salud para autónomos en Madrid? Revisa qué coberturas pueden encajar y cómo comprobar, de forma condicional, el tratamiento fiscal de la prima.",
+  "sections": [
+    {
+      "heading": "Salud y protección de ingresos son decisiones diferentes",
+      "content": [
+        "Como autónomo, revisa asistencia médica, red, carencias, autorizaciones y coste por uso. Si quieres cubrir una pérdida de ingresos por baja, pregunta por una garantía o producto específico: un seguro médico de asistencia no implica una indemnización diaria."
+      ]
+    },
+    {
+      "heading": "Ventajas fiscales en Madrid: Deducciones reales en el IRPF",
+      "content": [
+        "En el marco de la estimación directa, el artículo 30.2.5.ª.a) de la Ley del IRPF puede contemplar como gasto deducible las primas de enfermedad pagadas por el contribuyente para su propia cobertura, la de su cónyuge y la de sus hijos menores de 25 años que convivan con él. El límite es de 500 € por persona y de 1.500 € por persona con discapacidad cuando corresponda, sujeto a requisitos y circunstancias. No es una devolución automática ni una reducción euro por euro del impuesto a pagar.",
+        "Un ejemplo ayuda a entender el mecanismo: si una prima elegible anual es de 420 €, el gasto deducible no puede superar lo efectivamente pagado; si es de 700 €, el límite legal puede restringir la cantidad considerada bajo esta regla. El efecto fiscal final depende de la situación del contribuyente y no se puede convertir en una cifra universal de ahorro o devolución.",
+        "La documentación, quién paga la prima y la forma de registrar el gasto deben comprobarse con la AEAT o con un asesor fiscal. VPI puede ayudarte a entender la documentación del seguro, pero no aplica la regla, no presenta la declaración y no presta asesoramiento fiscal individual."
+      ]
+    },
+    {
+      "heading": "Incapacidad temporal y continuidad",
+      "content": [
+        "Una indemnización por incapacidad temporal, si se contrata, requiere revisar hecho cubierto, definición, baremo o días indemnizables, franquicia, carencia, límites y exclusiones. No se promete una cantidad diaria por cualquier baja.",
+        "Si cambias de aseguradora, solicita por escrito qué antigüedad puede reconocerse, para qué garantías y bajo qué requisitos. No se garantiza eliminar carencias ni aceptar preexistencias. Mantén continuidad hasta confirmar efecto y aceptación de la nueva cobertura."
+      ]
+    },
+    {
+      "heading": "Compara presupuesto y renovación",
+      "content": [
+        "La prima depende del producto, perfil y condiciones de aceptación. Compara coste anual, copagos y garantías equivalentes, no solo el primer recibo o una campaña. Revisa cómo se comunica la renovación y las modificaciones del contrato; no se promete estabilidad de prima a largo plazo.",
+        "La modalidad de reembolso también exige revisar servicios elegibles, porcentajes, sublímites, territorio y documentación. La fiscalidad no hace gratuito el seguro; se estudia después de comprobar cobertura e idoneidad."
+      ]
+    },
+    {
+      "heading": "Conclusión: Su negocio prospera si usted está sano",
+      "content": [
+        "En el competitivo ecosistema empresarial de Madrid, la salud merece una decisión propia. Un seguro puede ayudar a organizar el acceso a la atención prevista, pero las coberturas, la disponibilidad y las autorizaciones dependen de la modalidad y de la póliza.",
+        "Si busca revisar sus seguros actuales o contratar su primera póliza como autónomo, en nuestra asesoría de seguros en Madrid podemos ayudarle a ordenar el uso previsto, el cuadro médico y las condiciones que conviene comprobar. Si también quiere valorar el tratamiento fiscal, le indicamos la fuente oficial y la documentación que debe revisar con su asesor.",
+        "Le invitamos a solicitar una revisión de salud para autónomos. Podemos ordenar el uso previsto, el cuadro médico y las condiciones de las opciones disponibles antes de que decida. Estamos a su lado en Madrid, Boadilla y toda la zona noroeste."
+      ]
+    }
+  ],
+  "tips": [
+    "Separa asistencia médica e indemnización por baja.",
+    "Comprueba continuidad antes de cambiar.",
+    "Revisa fiscalidad con tu asesor."
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo deducir la misma prima que otra persona?",
+      "answer": "La aplicación depende de quién paga, la cobertura y la regla fiscal; no se duplica automáticamente un mismo gasto."
+    },
+    {
+      "question": "¿Puedo mantener la póliza al cerrar la actividad?",
+      "answer": "Confirma con la aseguradora si la modalidad puede mantenerse o requiere otra contratación, su aceptación y sus condiciones. La fiscalidad se revisa aparte."
+    }
+  ],
+  "date": "2026-04-14",
+  "readTime": "24 min",
+  "category": "consejos",
+  "dateModified": "2026-12-11",
+  "slug": "mejor-seguro-salud-autonomos-madrid"
+},
   {
-    slug: 'seguros-vida-hipoteca-boadilla-madrid',
-    title: 'Seguro de vida vinculado a la hipoteca en Boadilla: qué revisar',
-    excerpt: 'Una guía para revisar capital, garantías, renovación y condiciones cuando el seguro de vida está vinculado a una hipoteca.',
-    image: '/images/products/proteccion-juridica.webp',
-    imageAlt: 'Vivienda en Boadilla del Monte protegida con un seguro de vida independiente',
-    date: '2026-04-14',
-    category: 'consejos',
-    readTime: '21 min',
-    metaTitle: 'Seguro de vida e hipoteca en Boadilla · Qué revisar',
-    metaDescription: 'Qué revisar en un seguro de vida vinculado a una hipoteca: capital, garantías, renovación y condiciones de sustitución.',
-    sections: [
-      {
-        heading: 'La trampa del seguro de vida ligado a la banca en Boadilla del Monte',
-        content: [
-          'El seguro de vida vinculado a una hipoteca puede cubrir el fallecimiento por cualquier causa y, si se contrata, una invalidez permanente y absoluta; en el producto ASISA Vida Capital Decreciente estas garantías y sus límites dependen de la póliza. Su finalidad es adaptar el capital asegurado a la deuda pendiente, pero el contrato hipotecario y la póliza deben revisarse por separado.',
-          'No hay que asumir que una póliza bancaria o una alternativa externa tiene siempre el mismo precio, capital o alcance. Antes de sustituirla, conviene revisar la oferta vinculante, la designación del beneficiario, las bonificaciones y los requisitos que la entidad acepte por escrito.',
-          'Esta guía ayuda a ordenar esas preguntas; no sustituye la revisión de la documentación hipotecaria, las condiciones particulares ni el asesoramiento legal que pueda ser necesario.',
-        ],
-      },
-      {
-        heading: '¿Por qué las pólizas bancarias son tan costosas y rígidas?',
-        content: [
-          'Las pólizas vinculadas a una hipoteca pueden tener primas niveladas, renovables o de pago único financiado, y cada estructura tiene consecuencias distintas. La prima única financiada añade el coste al préstamo, por lo que conviene revisar sus condiciones y el coste total antes de contratarla.',
-          'En algunas modalidades puede elegirse un capital decreciente para seguir la evolución de la deuda; en otras puede mantenerse un capital constante. La diferencia debe comprobarse en las condiciones particulares y no se puede asumir que una estructura sea siempre más adecuada para todas las familias.',
-          'VPI puede ayudar a ordenar las garantías, la documentación y el proceso de sustitución, pero la aceptación de una nueva póliza y la gestión del siniestro dependen de la entidad aseguradora y del contrato aplicable.',
-        ],
-      },
-      {
-        heading: 'Pasos legales para desvincular tu seguro de vida hoy mismo',
-        content: [
-          'El mejor momento para cambiar el seguro de vida de su hipoteca en Boadilla es un mes antes de la fecha de renovación anual. De acuerdo con la Ley de Contrato de Seguro, usted debe notificar a su compañía actual (el banco) su deseo de no renovar con al menos 30 días de antelación. Este trámite debe hacerse por escrito, preferiblemente mediante un sistema que deje constancia del envío, como un burofax o una entrega con sello de recepción en la oficina bancaria de Madrid o Boadilla donde tenga su cuenta.',
-          'Una vez notificada la cancelación, procedemos a la contratación de la nueva póliza. El requisito indispensable que le pedirá el banco es que la nueva póliza incluya una "cláusula de cesión de derechos" a su favor. Esto no significa que el banco se haga dueño del seguro, sino que tiene el derecho preferente de cobro sobre el capital si usted fallece, limitándose estrictamente al importe de la deuda que quede en ese momento. Si usted ha contratado un capital superior, el sobrante irá directamente a sus herederos legales. Este detalle es crucial y es donde nosotros, en la asesoría de Boadilla, ponemos especial atención para que su familia esté doblemente protegida.',
-          '¿Qué pasa con el diferencial de la hipoteca? Algunos préstamos aplican bonificaciones vinculadas a determinados productos. Antes de sustituir el seguro, calcula el efecto de perder o mantener esa bonificación junto con la nueva prima; el resultado depende de las condiciones concretas del préstamo y de la póliza.',
-        ],
-      },
-      {
-        heading: 'Análisis de coberturas: Más allá del fallecimiento',
-        content: [
-          'En un seguro de vida hipotecario puede valorarse la Invalidez Permanente Absoluta (IPA) como garantía adicional. En ASISA Vida Capital Decreciente aparece como garantía opcional, por lo que su inclusión, definición y límites deben confirmarse en la póliza.',
-          'También valoramos la inclusión de la Invalidez Permanente Total (IPT), que cubre la incapacidad para la profesión habitual. Imagine a un cirujano o un piloto residente en Boadilla que, por un problema de visión o pulso, ya no puede ejercer su profesión pero sí otra de menor remuneración. Su seguro de vida debe estar ahí para compensar esa diferencia de ingresos y liquidar la deuda del hogar. El banco casi nunca ofrece estas coberturas "finas" porque no le interesan; nosotros sí, porque es lo que marca la diferencia entre una póliza que solo "cumple el papel" y una que realmente salva el futuro de una familia madrileña.',
-          'Por último, vigilamos los capitales por doble o triple capital en caso de accidente de tráfico. Muchos de nuestros clientes en Boadilla se desplazan a diario por la M-50 o la A-6 para trabajar en Madrid. El riesgo en carretera es real. Contar con una póliza que duplique el capital si el fallecimiento ocurre en un accidente de circulación proporciona una tranquilidad adicional extraordinaria por un coste mínimo. No somos vendedores de seguros; somos consultores de protección en Boadilla que diseñamos el escudo que su hipoteca y su familia necesitan para dormir tranquilos cada noche.',
-        ],
-      },
-      {
-        heading: 'Conclusión: Recupere el control de sus finanzas en Boadilla',
-        content: [
-          'La hipoteca es un compromiso a largo plazo, pero la elección de sus seguros no tiene por qué serlo. En Boadilla del Monte, donde la eficiencia financiera es clave para gestionar la economía familiar, revisar sus contratos de vida vinculados a la banca es la forma más rápida de generar liquidez inmediata. No permita que la inercia le haga seguir pagando un sobreprecio injustificado mes tras mes por una protección inferior a la que puede encontrar con nosotros.',
-          'Nuestra asesoría en Boadilla se especializa en este proceso de desvinculación bancaria de forma profesional, educada y técnica. No buscamos el conflicto con su entidad bancaria, buscamos su beneficio como cliente. Miles de madrileños ya han dado el paso y han descubierto que es posible tener una mejor protección por mucho menos dinero. El seguro de vida debe ser una fuente de consuelo, no una carga económica desproporcionada.',
-          'Le invitamos a enviarnos una copia de su último recibo bancario y de las condiciones de su seguro de vida actual. Podemos ayudarle a ordenar capital, garantías, renovación y requisitos de sustitución para que compare decisiones con la documentación delante.',
-        ],
-      },
-    ],
-    tips: [
-      'Revisa tu escritura de hipoteca: a menudo la vinculación del seguro no es obligatoria por contrato, solo sugerida.',
-      'El plazo de preaviso para cancelar con el banco es de 1 mes: marca la fecha en tu calendario para no perder la oportunidad.',
-      'Solicita siempre la cláusula de cesión de derechos a favor del banco: es el requisito legal que necesitan para aceptar tu póliza externa.',
-      'Si fumas o has cambiado de hábitos, tu seguro de vida también debería actualizarse para reflejar tu riesgo real en Madrid.',
-    ],
-    faqs: [
-      { question: '¿Me puede subir el banco la cuota si quito el seguro con ellos en Boadilla?', answer: 'Podrías perder una bonificación vinculada al seguro, pero el efecto depende de las condiciones del préstamo. Revisa el contrato y calcula el coste total antes de cambiar.' },
-      { question: '¿Qué capital debo asegurar en mi vida hipotecario?', answer: 'Como mínimo, el saldo pendiente de tu hipoteca. No obstante, en Madrid recomendamos asegurar un capital adicional para gastos de defunción y estabilidad familiar inicial.' },
-    ],
-  },
+  "title": "Seguro de vida vinculado a la hipoteca en Boadilla: qué revisar",
+  "excerpt": "Una guía para revisar capital, garantías, renovación y condiciones cuando el seguro de vida está vinculado a una hipoteca.",
+  "image": "/images/products/proteccion-juridica.webp",
+  "imageAlt": "Vivienda en Boadilla del Monte protegida con un seguro de vida independiente",
+  "metaTitle": "Seguro de vida e hipoteca en Boadilla · Qué revisar",
+  "metaDescription": "Qué revisar en un seguro de vida vinculado a una hipoteca: capital, garantías, renovación y condiciones de sustitución.",
+  "sections": [
+    {
+      "heading": "Capital decreciente y protección familiar",
+      "content": [
+        "El seguro de vida vinculado a una hipoteca puede cubrir el fallecimiento por cualquier causa y, si se contrata, una invalidez permanente y absoluta; en el producto ASISA Vida Capital Decreciente estas garantías y sus límites dependen de la póliza. Su finalidad es adaptar el capital asegurado a la deuda pendiente, pero el contrato hipotecario y la póliza deben revisarse por separado.",
+        "No hay que asumir que una póliza bancaria o una alternativa externa tiene siempre el mismo precio, capital o alcance. Antes de sustituirla, conviene revisar la oferta vinculante, la designación del beneficiario, las bonificaciones y los requisitos que la entidad acepte por escrito.",
+        "Esta guía ayuda a ordenar esas preguntas; no sustituye la revisión de la documentación hipotecaria, las condiciones particulares ni el asesoramiento legal que pueda ser necesario."
+      ]
+    },
+    {
+      "heading": "Prima anual y prima única financiada",
+      "content": [
+        "Las pólizas vinculadas a una hipoteca pueden tener primas niveladas, renovables o de pago único financiado, y cada estructura tiene consecuencias distintas. La prima única financiada añade el coste al préstamo, por lo que conviene revisar sus condiciones y el coste total antes de contratarla.",
+        "En algunas modalidades puede elegirse un capital decreciente para seguir la evolución de la deuda; en otras puede mantenerse un capital constante. La diferencia debe comprobarse en las condiciones particulares y no se puede asumir que una estructura sea siempre más adecuada para todas las familias.",
+        "VPI puede ayudar a ordenar las garantías, la documentación y el proceso de sustitución, pero la aceptación de una nueva póliza y la gestión del siniestro dependen de la entidad aseguradora y del contrato aplicable."
+      ]
+    },
+    {
+      "heading": "Ordena la sustitución antes de cancelar",
+      "content": [
+        "Comprueba FEIN, escritura, póliza, beneficiarios, aceptación y fecha de efecto de la alternativa antes de cursar una baja. El artículo 22 de la Ley de Contrato de Seguro establece, para la oposición del tomador a la prórroga en su ámbito, al menos un mes antes de la conclusión del periodo en curso: un mes no equivale siempre a treinta días.",
+        "Revisa el artículo 17.3 de la Ley 5/2019 y su ámbito temporal para seguros alternativos equivalentes; no se presupone que cualquier sustitución haga perder una bonificación. La forma de designar al acreedor y el destino del exceso dependen del contrato y de los beneficiarios, no necesariamente de los herederos legales."
+      ]
+    },
+    {
+      "heading": "Definiciones de incapacidad",
+      "content": [
+        "Fallecimiento, incapacidad permanente absoluta y otras incapacidades son garantías diferentes. Revisa cuáles puedes contratar, definición, causa, capital y exclusiones. No se promete disponer de incapacidad para cualquier profesión, dobles capitales o ventajas que no estén en la propuesta y póliza."
+      ]
+    },
+    {
+      "heading": "Compara los dos escenarios",
+      "content": [
+        "Utiliza el simulador hipotecario existente para comparar conservación y posible pérdida de bonificación, con tus hipótesis. No decide la validez jurídica ni garantiza ahorro o aceptación. VPI te ayuda a ordenar la documentación por un canal voluntario."
+      ]
+    }
+  ],
+  "tips": [
+    "Comprueba aceptación antes de cancelar.",
+    "Distingue un mes de treinta días.",
+    "Lee la designación del beneficiario."
+  ],
+  "faqs": [
+    {
+      "question": "¿Siempre pierdo la bonificación al cambiar?",
+      "answer": "No se presupone. Debe revisarse la equivalencia, el préstamo y la normativa aplicable."
+    }
+  ],
+  "date": "2026-04-14",
+  "readTime": "21 min",
+  "category": "consejos",
+  "dateModified": "2026-12-11",
+  "slug": "seguros-vida-hipoteca-boadilla-madrid"
+},
   {
     slug: 'seguro-accidentes-convenio-madrid',
     title: 'Seguros de accidentes de convenio en Madrid: Guía para pymes y negocios',
@@ -1873,69 +1668,64 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: 'seguro-ahorro-jubilacion-madrid',
-    title: 'Seguros de ahorro y jubilación en Madrid: Cómo asegurar tu futuro 2026',
-    excerpt: '¿Preocupado por la jubilación en Madrid? Análisis de los mejores planes de ahorro, PIAS y seguros de vida-ahorro frente a la volatilidad del mercado en 2026.',
-    image: '/images/products/viaje-hero.webp',
-    imageAlt: 'Pareja en Madrid planificando su jubilación tranquila con un plan de ahorro experto',
-    date: '2026-04-14',
-    category: 'consejos',
-    readTime: '23 min',
-    metaTitle: 'Seguro Ahorro Jubilación Madrid · Tu Futuro Seguro 2026',
-    metaDescription: 'Buscas seguridad para tu jubilación en Madrid? Análisis de PIAS, seguros de ahorro y planes de pensiones 2026. Asesoramiento financiero experto en Boadilla.',
-    sections: [
-      {
-        heading: 'El reto de la jubilación en Madrid: Por qué el ahorro privado es vital',
-        content: [
-          'La jubilación es una de las etapas más largas e importantes de nuestra vida, y en una ciudad con el coste de vida de Madrid, planificarla con antelación no es solo una opción, es una necesidad matemática. Según las proyecciones para 2026, el sistema público de pensiones en España sigue enfrentando retos estructurales que obligan a los madrileños a complementar su futura prestación pública con instrumentos de ahorro privado si quieren mantener el nivel de vida actual. No se trata de alarmismo, sino de realismo financiero: vivir en Boadilla o en el centro de Madrid requiere una base económica sólida que un retiro basado exclusivamente en la pensión mínima del Estado difícilmente podrá cubrir con calidad.',
-          'Afortunadamente, el mercado financiero de Madrid ofrece alternativas de ahorro e inversión mucho más seguras y eficientes que los tradicionales planes de pensiones bancarios, que a menudo presentan comisiones elevadas y rentabilidades decepcionantes. Hablamos de los Seguros de Vida-Ahorro, los PIAS (Planes Individuales de Ahorro Sistemático) y los SIALP (Seguros de Ahorro a Largo Plazo). Estos productos, gestionados por grandes compañías aseguradoras, ofrecen un equilibrio entre seguridad del capital y rentabilidad que es perfecto para el ahorrador madrileño que no quiere jugar a la ruleta con su futuro pero sí desea que su dinero venza a la inflación anual.',
-          'En nuestra asesoría con registro oficial en Boadilla del Monte, ayudamos a los vecinos a diseñar su "hoja de ruta del retiro". No vendemos productos genéricos de una sola marca; analizamos su capacidad de ahorro mensual, su horizonte temporal —ya sea que le falten 5 o 25 años para jubilarse en Madrid— y su perfil de riesgo. El objetivo es que, cuando llegue el momento de colgar el cartel de "cerrado" en su vida profesional, usted tenga el control total de sus finanzas para disfrutar de su tiempo en familia, viajes o hobbies con la tranquilidad de quien hizo los deberes a tiempo.',
-        ],
-      },
-      {
-        heading: 'PIAS y SIALP en Madrid: Los vehículos estrella del ahorro sistemático',
-        content: [
-          'Para quienes buscan ahorrar poco a poco, los PIAS (Planes Individuales de Ahorro Sistemático) se han convertido en el producto estrella en Madrid. Su principal ventaja no es solo la rentabilidad, sino su excelente fiscalidad. Si usted mantiene sus aportaciones durante al menos cinco años y rescata el dinero en forma de renta vitalicia al jubilarse, los beneficios generados están exentos de impuestos en su práctica totalidad. Esto es una ventaja competitiva masiva frente a otros productos donde Hacienda se queda con una parte importante de su ganancia. En una comunidad como Madrid, donde optimizar cada euro cuenta, el PIAS es la herramienta de ahorro ideal para el profesional que desea una hucha constante y segura.',
-          'Por otro lado, el SIALP (Seguro de Ahorro a Largo Plazo) es perfecto para quienes ya tienen un capital acumulado o pueden ahorrar hasta 5.000 euros anuales de forma estanca. Al igual que el PIAS, los rendimientos están exentos de tributar si se mantiene la inversión al menos cinco años. La gran diferencia de estos seguros frente a los fondos de inversión bancarios es que la mayoría garantizan al menos el capital invertido, eliminando el miedo a perder sus ahorros ante una caída repentina de la bolsa en Madrid o de los mercados internacionales. La seguridad es la prioridad número uno cuando hablamos del dinero que nos debe alimentar el día de mañana.',
-          'Desde nuestra asesoría en Boadilla del Monte, explicamos que estos productos son además muy flexibles. Puede empezar con aportaciones muy pequeñas (desde 50 o 100 euros al mes) y aumentarlas, reducirlas o incluso detenerlas momentáneamente si su situación personal en Madrid cambia. A diferencia de los planes de pensiones antiguos, el dinero en un seguro de ahorro suele ser rescatable antes de la jubilación en caso de necesidad apremiante, lo que proporciona una red de seguridad extra ante imprevistos graves. Su dinero no está bloqueado para siempre; simplemente está trabajando duro bajo una protección experta.',
-        ],
-      },
-      {
-        heading: 'Inversión Nivelada vs Volatilidad de la Banca Tradicional',
-        content: [
-          'Muchos madrileños se sienten defraudados por los productos que les ofrece su sucursal bancaria habitual en Madrid o Boadilla. Las bajas rentabilidades actuales y las altas comisiones de gestión suelen comerse cualquier beneficio real tras descontar la inflación. Los seguros de ahorro que gestionamos ofrecen acceso a carteras de inversión diversificadas y gestionadas por expertos mundiales en seguros, con costes de estructura mucho menores y estrategias orientadas a la preservación del capital y el crecimiento sostenible a largo plazo.',
-          'En nuestra consultoría, mostramos a nuestros clientes en Boadilla cómo la "fuerza del interés compuesto" puede multiplicar sus ahorros si se empieza joven. Ahorrar 200 euros al mes en un seguro de ahorro bien gestionado en Madrid desde los 35 años puede suponer un capital final al jubilarse asombrosamente mayor que empezar con 600 euros al mes a los 55 años. El tiempo es el factor más potente en las finanzas personales, y en una capital tan acelerada como Madrid, pararse un momento a contratar un sistema de ahorro automático es el mayor favor que se puede hacer a sí mismo.',
-          'También analizamos los "Unit Linked", seguros de ahorro vinculados a cestas de fondos, para aquellos perfiles en Madrid con un poco más de apetito por el riesgo y un horizonte temporal largo (+15 años). Estos permiten capturar el crecimiento de las mejores empresas del mundo con una envolvente de seguro que simplifica la fiscalidad y protege a los beneficiarios. No hay un producto mejor que otro, sino una combinación adecuada para cada vecino de Madrid. Nosotros le ayudamos a encontrar la suya, sin presión y con transparencia total en las previsiones de rentabilidad real esperada.',
-        ],
-      },
-      {
-        heading: 'Protección familiar y herencia: La ventaja oculta del Seguro de Vida-Ahorro',
-        content: [
-          'Un aspecto que a menudo se olvida al planificar la jubilación en Boadilla es qué pasa con esos ahorros en caso de fallecimiento prematuro. A diferencia de un fondo de inversión o una cuenta corriente, los seguros de vida-ahorro permiten designar beneficiarios de forma expresa y rápida. El dinero llega a la familia de forma independiente a la masa hereditaria, lo que significa que el capital está disponible para los suyos en cuestión de días para hacer frente a gastos inmediatos o impuestos de sucesiones, sin tener que esperar a que se resuelva todo el proceso de herencia en Madrid, que puede durar meses.',
-          'Además, en la Comunidad de Madrid, los seguros de vida cuentan con bonificaciones específicas en el Impuesto de Sucesiones, lo que facilita el traspaso de patrimonio a la siguiente generación de la forma más eficiente posible. Como asesores integrales en Boadilla y Madrid, no solo miramos cuánto dinero tendrá usted para sus vacaciones de jubilado, sino cómo ese capital servirá de paraguas protector para su pareja e hijos si usted llega a faltar. La previsión inteligente es aquella que cubre todos los escenarios posibles, garantizando que su esfuerzo de toda una vida profesional en la capital se preserve íntegro para quienes usted ama.',
-          'Hablemos claro: ahorrar para la jubilación en Madrid requiere disciplina, pero con el apoyo de un asesor experto en seguros de ahorro, esa disciplina se vuelve automática y sencilla. Le ayudamos a configurar sus aportaciones para que coincidan con su cobro de nómina o facturación de autónomo, convirtiendo el ahorro de una tarea pendiente en un hábito saludable y gratificante. Ver crecer su hucha de futuro cada trimestre le dará una sensación de control y confianza sobre su vida en Madrid que ningún otro hábito financiero puede igualar.',
-        ],
-      },
-      {
-        heading: 'Conclusión: Empiece su plan de retiro en Boadilla hoy mismo',
-        content: [
-          'El futuro no es algo que simplemente ocurre, es algo que se construye con las decisiones que tomamos hoy. En Boadilla del Monte, tenemos la oportunidad de diseñar un retiro a la altura de lo que esperamos de nuestro estilo de vida madrileño. No deje su jubilación en manos de la suerte o de la generosidad de futuros gobiernos; tome las riendas de su ahorro privado con productos seguros, rentables y fiscalmente eficientes diseñados para 2026.',
-          'Nuestra asesoría en Madrid le ofrece un estudio de jubilación gratuito donde calcularemos su pensión pública estimada y la brecha de ingresos que deberá cubrir con ahorro privado. Le mostraremos los mejores PIAS y seguros de ahorro del mercado, explicándole cada detalle de forma cercana y profesional. Usted dedica demasiado esfuerzo a su carrera en Madrid como para no dedicarle unas horas a asegurar que ese esfuerzo dé sus frutos cuando decida retirarse.',
-          'Estamos a su disposición en nuestra sede de Boadilla o mediante videollamada para empezar a trabajar en su tranquilidad futura. Su ahorro merece un trato experto, no una solución bancaria genérica. Unamos fuerzas para que su jubilación en Madrid sea exactamente como siempre la ha soñado: segura, próspera y libre de preocupaciones financieras.',
-        ],
-      },
-    ],
-    tips: [
-      'Empieza cuanto antes: el interés compuesto es mucho más efectivo que cualquier aportación puntual grande.',
-      'Valora los PIAS por su excelente fiscalidad: pueden ahorrarte miles de euros en impuestos al jubilarte en Madrid.',
-      'Asegúrate de que tus ahorros estén vinculados a una cláusula de beneficiarios clara para proteger a tu familia de inmediato.',
-      'Revisa tu plan de ahorro al menos una vez al año para ajustarlo a tu situación vital y económica de Madrid.',
-    ],
-    faqs: [
-      { question: '¿Puedo rescatar mi dinero antes de la jubilación si vivo un imprevisto?', answer: 'Sí, la mayoría de seguros de ahorro PIAS y SIALP actuales en Madrid permiten el rescate total o parcial después del primer año, dándote liquidez ante emergencias.' },
-      { question: '¿Cuál es la rentabilidad media de estos seguros de ahorro en 2026?', answer: 'Depende del perfil de riesgo elegido, pero suelen superar a la inflación y a los depósitos bancarios tradicionales, con mayor seguridad del capital principal.' },
-    ],
-  },
+  "title": "Seguros de ahorro y jubilación en Madrid: Cómo asegurar tu futuro 2026",
+  "excerpt": "¿Preocupado por la jubilación en Madrid? Análisis de los mejores planes de ahorro, PIAS y seguros de vida-ahorro frente a la volatilidad del mercado en 2026.",
+  "image": "/images/products/viaje-hero.webp",
+  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "metaTitle": "Seguro Ahorro Jubilación Madrid · Tu Futuro Seguro 2026",
+  "metaDescription": "Buscas seguridad para tu jubilación en Madrid? Análisis de PIAS, seguros de ahorro y planes de pensiones 2026. Asesoramiento financiero experto en Boadilla.",
+  "sections": [
+    {
+      "heading": "Define el objetivo antes de elegir un producto",
+      "content": [
+        "Planificar la jubilación exige separar ingresos previstos, gastos, horizonte y recursos disponibles. No se garantiza que un seguro de ahorro supere la inflación o a otros productos. Compara riesgos, costes, liquidez y condiciones, además de cualquier proyección."
+      ]
+    },
+    {
+      "heading": "Riesgo, ahorro y previsión no son equivalentes",
+      "content": [
+        "Un seguro de vida riesgo y un producto de ahorro persiguen finalidades distintas. PIAS, SIALP, PPA y seguros vinculados a inversiones tienen requisitos y funcionamiento diferentes. El nombre no demuestra que puedas rescatar en cualquier momento ni que esté garantizado todo el capital."
+      ]
+    },
+    {
+      "heading": "Qué significa una garantía",
+      "content": [
+        "Localiza quién garantiza, importe, plazo y condiciones. Distingue valor de rescate y prestación al vencimiento, y revisa penalizaciones y costes. En un seguro donde el tomador asume el riesgo de inversión puede haber pérdidas; una simulación no es una rentabilidad prometida."
+      ]
+    },
+    {
+      "heading": "Fiscalidad y beneficiarios",
+      "content": [
+        "El tratamiento fiscal depende del producto, cumplimiento de requisitos y circunstancias. Una ventaja condicionada no se convierte en exención universal. Comprueba también beneficiarios, documentación, tributación y procedimiento de cobro; no se promete disponibilidad en pocos días ni protección íntegra frente a cualquier escenario."
+      ]
+    },
+    {
+      "heading": "Preguntas antes de decidir",
+      "content": [
+        "¿Qué necesidad cubre? ¿Qué capital está garantizado y cuándo? ¿Quién asume pérdidas? ¿Qué costes y penalizaciones tiene? ¿Cómo se rescata? ¿Qué supuestos usa la proyección? Solicita documentación precontractual y contrasta el análisis fiscal con un asesor. VPI explica únicamente productos que pueda tramitar por su canal."
+      ]
+    }
+  ],
+  "tips": [
+    "Separa capital garantizado y valor de rescate.",
+    "No confundas proyección con promesa."
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo recuperar todo el dinero cuando quiera?",
+      "answer": "Depende del producto, plazo, costes y condiciones de rescate. Compruébalos antes de aportar dinero."
+    },
+    {
+      "question": "¿La rentabilidad supera siempre la inflación?",
+      "answer": "No. No se acredita una rentabilidad futura ni una ventaja universal frente a otros productos."
+    }
+  ],
+  "date": "2026-04-14",
+  "readTime": "23 min",
+  "category": "consejos",
+  "dateModified": "2026-12-11",
+  "slug": "seguro-ahorro-jubilacion-madrid"
+},
   {
     slug: 'seguro-medico-autonomos-madrid-deduccion-fiscal',
     title: 'Seguro médico para autónomos en Madrid: cobertura y alcance fiscal',
@@ -2015,90 +1805,72 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: 'seguro-decesos-familiar-madrid-que-cubre',
-    title: 'Seguro de decesos en Madrid: qué cubre, qué gestiona y por qué importa antes de necesitarlo',
-    excerpt: 'El seguro de decesos no es solo para mayores. Cubre los gastos del sepelio, gestiona los trámites y acompaña a la familia. Te explicamos todo sin eufemismos.',
-    image: '/images/products/accidentes-hero.webp',
-    imageAlt: 'Familia madrileña tranquila gracias a su seguro de decesos',
-    date: '2026-04-17',
-    dateModified: '2026-04-17',
-    category: 'consejos',
-    readTime: '20 min',
-    metaTitle: 'Seguro de decesos en Madrid: qué cubre y gestiona',
-    metaDescription: 'El seguro de decesos no es solo para mayores. Cubre los gastos del sepelio, gestiona los trámites y acompaña a la familia. Te explicamos todo sin eufemismos.',
-    googleReviewsUrl: 'https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews',
-    googleWriteReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA',
-    sections: [
-      {
-        heading: 'El tabú que dejamos de lado',
-        content: [
-          'Hablar de la muerte propia o de la de un ser querido es incómodo. Es un tabú arraigado en nuestra cultura. Pero precisamente porque es incómodo, muchas familias en Madrid se encuentran de repente gestando un fallecimiento sin haberlo preparado, sumando el dolor de la pérdida al estrés de trámites, presupuestos y decisiones urgentes que no saben tomar.',
-          'El seguro de decesos no es un producto para "gente mayor". Es para familias que quieren protegerse a sí mismas de un momento inevitable que, tarde o temprano, llega a todos. Y cuando llega, lo último que una familia necesita es preocuparse por si tiene dinero en la cuenta para pagar el entierro, o perder horas en registro civiles y funerarias desconocidas.',
-          'En este artículo vamos a hablar sin eufemismos de qué cubre realmente un seguro de decesos, qué gestiona, cuánto cuesta y por qué es una de las decisiones más inteligentes y humanas que puede tomar una familia con visión a largo plazo.',
-        ],
-      },
-      {
-        heading: '¿Qué cubre exactamente un seguro de decesos?',
-        content: [
-          'Cuando hablamos de cobertura de un seguro de decesos, nos referimos a todas las gestiones y gastos derivados del fallecimiento de una persona. No es solo "pagar el entierro". Es mucho más completo:',
-          '• Gastos del sepelio: Incluye el ataúd, la urna funeraria, el servicio de tanatorio (sala de velatorio), el vehículo fúnebre para el traslado, y el servicio de cremación o inhumación según la voluntad del fallecido o la familia.',
-          '• Gestión de trámites: El asegurador se encarga de obtener el certificado de defunción, inscribir la defunción en el Registro Civil, gestionar la licencia de inhumación o cremación, y notificar la defunción a las entidades pertinentes (bancos, seguridad social, etc.).',
-          '• Traslados: Cubre el traslado del fallecido desde el lugar del deceso hasta el tanatorio, y si es necesario, el traslado desde cualquier punto de España o del extranjero hasta el lugar donde se va a celebrar el entierro.',
-          '• Servicios adicionales: Muchos seguros incluyen asesoría legal y fiscal para la familia, ayuda psicológica para los familiares, gestión de la herencia y hasta cobertura para repatriación si el fallecimiento ocurre fuera del país de residencia.',
-        ],
-      },
-      {
-        heading: 'Las diferentes modalidades: ¿cuál te conviene?',
-        content: [
-          'Los seguros de decesos pueden contratarse de diferentes formas, según las necesidades y la situación familiar de cada persona:',
-          '• Seguro de decesos individual: Cubre el fallecimiento de una única persona. Es la opción más económica y suele contratarse por personas solteras o cuyos familiares ya tienen su propia cobertura.',
-          '• Seguro de decesos familiar: Puede organizar la cobertura de varias personas —por ejemplo, cónyuge, pareja, hijos u otros familiares— según la composición, la modalidad y las condiciones de la póliza. Conviene revisar quién queda incluido antes de contratar.',
-          '• Seguro de decesos senior: Diseñado específicamente para personas mayores de 70 años. Suelen tener primas más altas, pero garantizan la cobertura en una etapa de la vida donde el riesgo es mayor.',
-          '• Seguro con prima nivelada: Pagas la misma cuota desde el primer día hasta el final, calculada para toda la vida. Es más cara al principio pero te protege de subidas de precio por edad.',
-          '• Seguro con prima natural: La prima varía según la edad del asegurado. Es más barata cuando eres joven y va subiendo conforme envejeces.',
-        ],
-      },
-      {
-        heading: '¿Cuánto cuesta un seguro de decesos en Madrid?',
-        content: [
-          'El coste de un seguro de decesos en Madrid varía ampliamente según la modalidad, la edad de los asegurados, el capital elegido para el sepelio y las coberturas adicionales que se incluyan.',
-          'Para una persona de 35-40 años, un seguro de decesos individual puede costar entre 40€ y 80€ al año. Un seguro familiar que cubra a cónyuge e hijos puede oscilar entre 120€ y 200€ anuales. Cuanto más joven seas al contratarlo, más barato te saldrá toda la vida.',
-          'Para personas mayores de 70 años, las primas suben considerablemente y pueden oscilar entre 200€ y 400€ al año, dependiendo del capital asegurado. Por eso es tan recomendable contratar este seguro cuanto antes: si lo haces a los 40, puedes tener toda la vida cobertura por menos de 100€ anuales.',
-          'El capital asegurado (lo que costaría el sepelio completo) suele oscilar entre 3.000€ y 9.000€. Para Madrid capital, recomendamos capitales de al menos 6.000€, ya que los costes funerarios son superiores a la media nacional.',
-        ],
-      },
-      {
-        heading: 'Por qué importa contratarlo antes de necesitarlo',
-        content: [
-          'Es evidente, pero merece la pena repetirlo: un seguro de decesos no sirve de nada si lo contratas cuando ya estás enfermo o cuando has cumplido 80 años. Las compañías aseguradoras, lógicamente, no asumen riesgos que ya son certezas.',
-          'La mayoría de los seguros de decesos tienen un periodo de carencia de 6 meses. Esto significa que, si falleces antes de que pasen 6 meses desde la contratación, la compañía devuelve las primas pagadas pero no cubre el sepelio. Es una medida para evitar el anti-seleccionado (que solo contratan quienes saben que están enfermos).',
-          'Además, si contratas el seguro siendo joven, te aseguras el precio para toda la vida. Si esperas a los 70, las primas serán el triple o el cuádruple. Y lo más importante: te aseguras de que, cuando llegue el momento, tu familia no tendrá que preocuparse por nada más que por despedirte con dignidad.',
-          'Es un acto de responsabilidad y de amor. Es decirle a tu familia: "Cuando yo ya no esté, no tendréis que preocuparos por el papeleo ni por el dinero. Podréis centrarnos en lo importante."',
-        ],
-      },
-      {
-        heading: 'Conclusión: Un gesto de responsabilidad familiar',
-        content: [
-          'El seguro de decesos es uno de esos productos que esperas no usar nunca, pero que te da una tranquilidad inmensa por el bienestar de quienes dejas atrás. No es un gasto, es una inversión en paz mental para tu familia.',
-          'Si eres el sostén económico de tu familia, es casi una obligación moral tener esto cubierto. Si eres hijo de personas mayores que no tienen seguro, contratarles uno es uno de los mejores regalos que puedes hacerles (y hacerte a ti mismo, evitándote futuras complicaciones).',
-          'En nuestra asesoría de seguros en Madrid, tratamos este tema con la delicadeza que merece, pero también con la claridad necesaria para que tomes la decisión correcta. Si quieres información sobre seguros de decesos para ti o tu familia, estamos aquí para ayudarte sin compromiso.',
-        ],
-      },
-    ],
-    tips: [
-      'Contrata antes de los 50: las primas se triplican si esperas a la jubilación.',
-      'Asegúrate de que el capital cubra al menos 6.000€ en Madrid capital: los costes funerarios son elevados.',
-      'El seguro familiar suele ser más barato que sumar varios seguros individuales.',
-      'Revisa si incluye traslado internacional: importante si viajas frecuentemente o tienes familiares en el extranjero.',
-      'Pregunta por la asistencia psicológica: muchos seguros incluyen sesiones de apoyo para familiares tras el fallecimiento.',
-    ],
-    faqs: [
-      { question: '¿El seguro de decesos cubre si fallezco en el extranjero?', answer: 'Sí, la mayoría de seguros de decesos incluyen repatriación o gestión del fallecimiento en el extranjero. Es importante verificar el capital máximo cubierto para repatriación y si hay exclusiones geográficas.' },
-      { question: '¿Puedo contratar un seguro de decesos para mis padres mayores si yo pago?', answer: 'Sí, puedes contratar y pagar tú el seguro siendo el tomador, aunque tus padres sean los asegurados. Esto es muy común cuando los hijos quieren asegurar a sus padres mayores que ya no trabajan.' },
-      { question: '¿Qué pasa si ya tengo una enfermedad grave cuando contrato?', answer: 'Depende de la compañía y de la enfermedad. Algunas aseguradoras pueden aplicar exclusiones temporales o permanentes para ciertas condiciones. En casos de enfermedades terminales, es posible que no se pueda contratar o que aplique una carencia especial.' },
-      { question: '¿El seguro de decesos cubre el nicho en el cementerio?', answer: 'Depende del capital asegurado. El nicho o la tumba suelen costar entre 3.000€ y 8.000€ en Madrid, según el cementerio. Un capital de 6.000€-9.000€ suele cubrir el sepelio completo incluyendo el nicho.' },
-    ],
-  },
+  "title": "Seguro de decesos en Madrid: qué cubre, qué gestiona y por qué importa antes de necesitarlo",
+  "excerpt": "El seguro de decesos no es solo para mayores. Cubre los gastos del sepelio, gestiona los trámites y acompaña a la familia. Te explicamos todo sin eufemismos.",
+  "image": "/images/products/accidentes-hero.webp",
+  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "metaTitle": "Seguro de decesos en Madrid: qué cubre y gestiona",
+  "metaDescription": "El seguro de decesos no es solo para mayores. Cubre los gastos del sepelio, gestiona los trámites y acompaña a la familia. Te explicamos todo sin eufemismos.",
+  "sections": [
+    {
+      "heading": "Organizar con tiempo, sin presión",
+      "content": [
+        "Un seguro de decesos permite organizar el servicio y las gestiones contratadas. También puedes planificar mediante fondos reservados u otras soluciones. La elección depende de tus preferencias, recursos, familia y documentación: no es una obligación moral ni una decisión que deba tomarse por miedo."
+      ]
+    },
+    {
+      "heading": "Qué servicio se contrata",
+      "content": [
+        "Comprueba sepelio, localidad, capital de servicio, tanatorio, inhumación o incineración, traslados y gestiones incluidas. Los servicios adicionales, asistencia en viaje y repatriación no se presumen en todas las modalidades. Pide qué partidas quedan fuera y cómo se actualiza el capital."
+      ]
+    },
+    {
+      "heading": "Modalidad de prima y cambios futuros",
+      "content": [
+        "Natural, nivelada, mixta y única describen estructuras de prima diferentes. «Nivelada» no significa que cualquier recibo permanezca fijo para siempre: revisa actualización del servicio, capital, impuestos y complementos. En prima única comprueba si quedan pagos de complementos y qué cubre exactamente el desembolso."
+      ]
+    },
+    {
+      "heading": "Presupuesto y edad",
+      "content": [
+        "No se acredita aquí una tarifa universal de Madrid ni un capital mínimo suficiente para cualquier servicio. Solicita presupuesto vigente y desglosado para la localidad y modalidad. Tampoco se descarta automáticamente a una persona por haber cumplido ochenta años: edad de entrada, documentación y aceptación dependen del producto."
+      ]
+    },
+    {
+      "heading": "Carencias, exclusiones y contratación",
+      "content": [
+        "Comprueba cuándo empieza cada garantía, carencias, exclusiones, declaración exigida y qué ocurre si se produce un fallecimiento durante un periodo de espera. No se afirma que todas las pólizas tengan seis meses de carencia ni que el asegurador devuelva siempre la prima. La Ley de Contrato de Seguro regula el decesos en su artículo 106 bis."
+      ]
+    },
+    {
+      "heading": "Checklist para la familia",
+      "content": [
+        "Conserva aseguradora y contacto de asistencia, póliza, asegurados, localidad, servicio contratado y capital actualizado. Identifica quién puede comunicar el fallecimiento y qué documentación se pide. VPI puede estudiar la protección disponible y explicar el presupuesto sin garantizar admisión ni todas las prestaciones del mercado."
+      ]
+    }
+  ],
+  "tips": [
+    "Pide el servicio y precio desglosados.",
+    "Comprueba pagos futuros y complementos."
+  ],
+  "faqs": [
+    {
+      "question": "¿Incluye siempre repatriación?",
+      "answer": "No debe presumirse. Comprueba territorio, requisitos y límites de la garantía contratada."
+    },
+    {
+      "question": "¿La prima nivelada nunca cambia?",
+      "answer": "Revisa las reglas de prima y de actualización del servicio y complementos de la póliza."
+    }
+  ],
+  "date": "2026-04-17",
+  "dateModified": "2026-12-11",
+  "readTime": "20 min",
+  "category": "consejos",
+  "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
+  "googleWriteReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJM_JBwmqbQQ0R-9vVnwTsuRA",
+  "slug": "seguro-decesos-familiar-madrid-que-cubre"
+},
   {
     slug: 'seguro-dental-vs-salud-completa-madrid',
     title: '¿Seguro dental o salud completa? Lo que nadie te explica antes de contratar en Madrid',

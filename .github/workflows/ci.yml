@@ -74,6 +74,9 @@ jobs:
       - name: Editorial discovery contracts
         run: npm run test:editorial-discovery
 
+      - name: Legacy editorial accuracy and preservation contracts
+        run: npm run test:editorial-legacy
+
       - name: Build
         run: npm run build
 

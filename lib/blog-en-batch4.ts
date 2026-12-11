@@ -116,57 +116,58 @@ export const blogEnglishBatch4: Record<string, EnglishContent> = {
     ]
   },
   'fiarse-opiniones-para-elegir-seguro': {
-    title: 'Can you trust reviews to decide whether an insurance policy is better?',
-    excerpt: 'Online reviews, the OCU and comparison sites have real limitations that nobody tells you about because everyone benefits from you continuing to use them. Here is the unfiltered truth.',
-    metaTitle: 'Can You Trust Insurance Reviews? 2026 | Valentín',
-    metaDescription: 'Read this before choosing insurance. We reveal the truth about Google reviews, OCU rankings and the limitations of online comparison sites.',
-    imageAlt: 'Expert adviser analysing the reliability of insurance comparisons',
-    sections: [
-      { heading: 'The truth comparison sites and rankings do not usually tell you', content: [
-        'The honest answer is: it depends. Online reviews, OCU rankings and comparison sites are useful tools, but they have limitations that nobody explains.',
-        'The problem is not that they exist, but that all these sources benefit from you continuing to use them. None is 100% neutral because each has declared or hidden conflicts of interest.',
-        'This article explains what they can and cannot tell you, and why none of these sources replaces a professional analysis of your specific situation.'
-      ] },
-      { heading: 'What Google and Trustpilot reviews do tell you', content: [
-        'Reviews from real customers tell you one fundamental thing: how an insurer behaves when something goes wrong. They are useful for identifying patterns.',
-        '• Look for concrete context: a review explaining a claim step by step is worth more than a hundred stars with no text.',
-        '• Identify repeated patterns: if there are many complaints about “slow authorisations” over the last six months, there may be a real operational problem.',
-        'Important: these platforms disproportionately capture negative experiences. Use them as a filter for ruling options out, not as your only selection criterion.'
-      ] },
-      { heading: 'The limits of OCU rankings', content: [
-        'The OCU measures “declared satisfaction among its members”, which involves three traps:',
-        '1. Limited sample profile: OCU members are a profile that does not represent 100% of the insured market.',
-        '2. Inertia bias: many people say they are “satisfied” simply because they have not had serious problems or resist change, not because they have the best policy.',
-        '3. Objective quality versus opinion: being happy with telephone support does not mean that your policy has the best technical cover on the market.'
-      ] },
-      { heading: 'Why do comparison sites not always compare well?', content: [
-        'Comparison sites show indicative prices for standard products. Their real shortcomings are:',
-        '• Commercial interest: they receive a commission for each new policy, so they are incentivised to sell what they display.',
-        '• The base price can mislead: the final amount may change substantially after assessing your actual health questionnaire.',
-        '• They do not include everyone: many high-quality insurers, mutuals and niche providers do not appear because they do not accept the commission model.'
-      ] },
-      { heading: 'What no review can tell you', content: [
-        '• Whether your doctor is in the network: you must check the medical directory for your specific area before arranging cover.',
-        '• Whether your health condition will be accepted: other people’s reviews cannot answer questions about your personal medical history.',
-        '• Whether the policy covers what you need: reviews rarely discuss the small print affecting exclusions and technical waiting periods.',
-        'Your best tool is to speak with a registered insurance agent who knows the real market conditions and works for you, not for the insurer.'
-      ] }
-    ],
-    tips: [
-      'Use negative reviews as an initial filter for ruling options out.',
-      'Check your province’s medical directory by speciality before signing anything.',
-      'Compare real cover and financial limits, not only the monthly premium.',
-      'Always declare everything in the health questionnaire: an omission can invalidate your policy.'
-    ],
-    faqs: [
-      { question: 'Are insurers’ Google ratings reliable?', answer: 'They are a useful signal of customer service, but they say nothing about the technical quality of their contracts or cover.' },
-      { question: 'Can I trust the price shown by a comparison site?', answer: 'Treat it as an indication. The final price is only known once the insurer assesses your actual risk and health.' },
-      { question: 'Why is a registered insurance agent better than a ranking?', answer: 'A registered adviser knows the real market conditions, supports you through each process and defends your case if there is a claim—something no algorithm can do.' },
-      { question: 'What is inertia bias in insurance?', answer: 'It means staying with a company out of habit or because you do not want to deal with paperwork, even when better and cheaper options may be available.' },
-      { question: 'How can I recognise a useful insurance review?', answer: 'It describes a specific process, such as a claim or authorisation, with dates and results rather than only an emotional rating.' },
-      { question: 'Do all insurers appear on comparison sites?', answer: 'No. Many premium insurers and mutuals distribute their products only through specialist agents.' }
-    ]
-  },
+  "title": "Can you trust reviews to decide whether an insurance policy is better?",
+  "excerpt": "Online reviews, the OCU and comparison sites have real limitations that nobody tells you about because everyone benefits from you continuing to use them. Here is the unfiltered truth.",
+  "metaTitle": "Can You Trust Insurance Reviews? 2026 | Valentín",
+  "metaDescription": "Read this before choosing insurance. We reveal the truth about Google reviews, OCU rankings and the limitations of online comparison sites.",
+  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "sections": [
+    {
+      "heading": "What a review can tell you",
+      "content": [
+        "A review describes an individual experience, not a policy audit. Check its date, product, context and whether it explains a particular process. A positive or negative rating cannot establish whether your circumstances would be covered."
+      ]
+    },
+    {
+      "heading": "Patterns worth checking",
+      "content": [
+        "Repeated reports can help you ask about authorisations, service or claims. They do not prove a general problem or justify ruling out an insurer without checking context and responses. Do not assume that every platform contains only verified experiences."
+      ]
+    },
+    {
+      "heading": "How to read a ranking",
+      "content": [
+        "Check the methodology, date, sample, products included and any commercial relationship. Satisfaction research and a comparison of cover answer different questions. Do not attribute a method to OCU or another organisation without checking the particular study."
+      ]
+    },
+    {
+      "heading": "Look beyond the first quoted premium",
+      "content": [
+        "Check the distributor, the products compared and the price conditions. A quote may depend on information supplied, risk assessment and acceptance. Compare the benefits, copayments, waiting periods, network and exclusions. Comparison sites do not all operate in the same way; hidden conflicts or commission models should not be assumed."
+      ]
+    },
+    {
+      "heading": "What VPI does",
+      "content": [
+        "VPI is the trading name of an exclusive insurance agency activity, not an insurer or an independent whole-market comparison service. Each agent’s relationship is stated in the corporate information. We can help explain the options we arrange and support policy administration. Acceptance and claim decisions rest with the insurer under the contract."
+      ]
+    }
+  ],
+  "tips": [
+    "Check the methodology, product and date.",
+    "Compare the review with your own policy terms."
+  ],
+  "faqs": [
+    {
+      "question": "Does a review prove that my policy will cover a claim?",
+      "answer": "No. Cover depends on the contract and the circumstances of the event."
+    },
+    {
+      "question": "Does VPI independently compare the whole market?",
+      "answer": "No. VPI operates through its exclusive agents’ channels and explains the options it can arrange."
+    }
+  ]
+},
   'donde-consultar-que-incluye-mi-poliza': {
     title: 'Where can I check what my insurance policy includes? Complete guide 2026',
     excerpt: 'Do you not know what your insurance covers? Here is how to find your policy, understand its documents and know what to check before you need it. No jargon, no detours.',

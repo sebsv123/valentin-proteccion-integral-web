@@ -1,0 +1,2405 @@
+{
+  "scope": "Main editorial graph of101localized routes; not a whole-site orphan diagnosis",
+  "baselineCommit": "a2b7a9a",
+  "checkedAt": "2026-12-11",
+  "articleCount": 53,
+  "toolCount": 20,
+  "rows": [
+    {
+      "id": "blog-pilot-insurance",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "insurance",
+      "urls": {
+        "es": "/blog/seguro-medico-antes-de-mudarse-a-espana",
+        "en": "/en/blog/health-insurance-before-moving-to-spain"
+      },
+      "existingInboundArticleIds": [
+        "blog-health-guide-spain-2026",
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-corporate",
+        "blog-pilot-international",
+        "blog-pilot-job",
+        "blog-pilot-latam",
+        "blog-pilot-property",
+        "blog-pilot-renewal",
+        "blog-pilot-return",
+        "blog-pilot-senior",
+        "blog-pilot-study"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-life",
+        "blog-pilot-passport",
+        "blog-pilot-renewal",
+        "blog-pilot-study"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "insurance-orientador",
+            "href": "/blog/seguro-medico-antes-de-mudarse-a-espana#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-es.pdf",
+            "name": "Prepara tu seguro médico en España"
+          }
+        ],
+        "en": [
+          {
+            "id": "insurance-orientador",
+            "href": "/en/blog/health-insurance-before-moving-to-spain#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-en.pdf",
+            "name": "Prepare your health insurance in Spain"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-study",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "study",
+      "urls": {
+        "es": "/blog/que-estudiar-en-espana-extranjeros",
+        "en": "/en/blog/what-to-study-in-spain-international-students"
+      },
+      "existingInboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-insurance",
+        "blog-pilot-latam"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-insurance",
+        "blog-pilot-latam",
+        "blog-pilot-life",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "study-orientador",
+            "href": "/blog/que-estudiar-en-espana-extranjeros#orientador",
+            "pdf": "/editorial-pilot/assets/study-es.pdf",
+            "name": "Explorador de formación"
+          },
+          {
+            "id": "study-presupuesto",
+            "href": "/blog/que-estudiar-en-espana-extranjeros#presupuesto",
+            "pdf": "/editorial-pilot/assets/study-es.pdf",
+            "name": "Presupuesto educativo"
+          }
+        ],
+        "en": [
+          {
+            "id": "study-orientador",
+            "href": "/en/blog/what-to-study-in-spain-international-students#orientador",
+            "pdf": "/editorial-pilot/assets/study-en.pdf",
+            "name": "Education explorer"
+          },
+          {
+            "id": "study-presupuesto",
+            "href": "/en/blog/what-to-study-in-spain-international-students#presupuesto",
+            "pdf": "/editorial-pilot/assets/study-en.pdf",
+            "name": "Education budget"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-senior",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "senior",
+      "urls": {
+        "es": "/blog/seguro-medico-extranjeros-mayores-70-espana",
+        "en": "/en/blog/health-insurance-expats-over-70-spain"
+      },
+      "existingInboundArticleIds": [
+        "blog-health-guide-spain-2026",
+        "blog-pilot-passport"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-insurance",
+        "blog-pilot-life",
+        "blog-pilot-passport",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "senior-orientador",
+            "href": "/blog/seguro-medico-extranjeros-mayores-70-espana#orientador",
+            "pdf": "/editorial-pilot/assets/senior-es.pdf",
+            "name": "Cobertura para mayores de 70"
+          }
+        ],
+        "en": [
+          {
+            "id": "senior-orientador",
+            "href": "/en/blog/health-insurance-expats-over-70-spain#orientador",
+            "pdf": "/editorial-pilot/assets/senior-en.pdf",
+            "name": "Health cover after 70"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-property",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "property",
+      "urls": {
+        "es": "/blog/comprar-vivienda-espana-extranjero-proteger-propiedad",
+        "en": "/en/blog/buying-property-spain-foreigner-protect-home"
+      },
+      "existingInboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-landlord",
+        "blog-pilot-occupation"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-insurance",
+        "blog-pilot-life",
+        "blog-pilot-occupation",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "property-orientador",
+            "href": "/blog/comprar-vivienda-espana-extranjero-proteger-propiedad#orientador",
+            "pdf": "/editorial-pilot/assets/property-es.pdf",
+            "name": "Protección de tu vivienda en España"
+          }
+        ],
+        "en": [
+          {
+            "id": "property-orientador",
+            "href": "/en/blog/buying-property-spain-foreigner-protect-home#orientador",
+            "pdf": "/editorial-pilot/assets/property-en.pdf",
+            "name": "Protect your Spanish property"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-corporate",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "corporate",
+      "urls": {
+        "es": "/blog/seguro-medico-empresas-internacionales-empleados-espana",
+        "en": "/en/blog/health-insurance-international-companies-employees-spain"
+      },
+      "existingInboundArticleIds": [
+        "blog-health-guide-spain-2026"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-insurance",
+        "blog-pilot-life",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "corporate-presupuesto",
+            "href": "/blog/seguro-medico-empresas-internacionales-empleados-espana#presupuesto",
+            "pdf": "/editorial-pilot/assets/corporate-es.pdf",
+            "name": "Presupuesto de salud empresarial"
+          }
+        ],
+        "en": [
+          {
+            "id": "corporate-presupuesto",
+            "href": "/en/blog/health-insurance-international-companies-employees-spain#presupuesto",
+            "pdf": "/editorial-pilot/assets/corporate-en.pdf",
+            "name": "Company health budget"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/empresas/salud",
+        "en": "/en/business/health-insurance"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-copays",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "copays",
+      "urls": {
+        "es": "/blog/seguro-medico-con-o-sin-copagos",
+        "en": "/en/blog/health-insurance-with-or-without-copayments-spain"
+      },
+      "existingInboundArticleIds": [
+        "blog-pilot-corporate",
+        "blog-pilot-funeral",
+        "blog-pilot-insurance",
+        "blog-pilot-international",
+        "blog-pilot-job",
+        "blog-pilot-landlord",
+        "blog-pilot-latam",
+        "blog-pilot-life",
+        "blog-pilot-mortgage",
+        "blog-pilot-occupation",
+        "blog-pilot-passport",
+        "blog-pilot-property",
+        "blog-pilot-renewal",
+        "blog-pilot-return",
+        "blog-pilot-senior",
+        "blog-pilot-single",
+        "blog-pilot-sports",
+        "blog-pilot-study"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-insurance",
+        "blog-pilot-life",
+        "blog-pilot-passport",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/blog/seguro-medico-con-o-sin-copagos#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-es.pdf",
+            "name": "Comparador de copagos"
+          }
+        ],
+        "en": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/en/blog/health-insurance-with-or-without-copayments-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-en.pdf",
+            "name": "Copayment comparator"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/salud",
+        "en": "/en/insurance/health"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-life",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "life",
+      "urls": {
+        "es": "/blog/calcular-capital-seguro-vida",
+        "en": "/en/blog/calculate-life-insurance-cover-spain"
+      },
+      "existingInboundArticleIds": [
+        "blog-pilot-copays",
+        "blog-pilot-corporate",
+        "blog-pilot-funeral",
+        "blog-pilot-insurance",
+        "blog-pilot-international",
+        "blog-pilot-job",
+        "blog-pilot-landlord",
+        "blog-pilot-latam",
+        "blog-pilot-mortgage",
+        "blog-pilot-occupation",
+        "blog-pilot-passport",
+        "blog-pilot-property",
+        "blog-pilot-renewal",
+        "blog-pilot-return",
+        "blog-pilot-senior",
+        "blog-pilot-single",
+        "blog-pilot-sports",
+        "blog-pilot-study"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-life-insurance-types",
+        "blog-pilot-copays",
+        "blog-pilot-funeral",
+        "blog-pilot-renewal",
+        "blog-term-life-insurance"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "life-decision-tool",
+            "href": "/blog/calcular-capital-seguro-vida#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-es.pdf",
+            "name": "Capital de protección familiar"
+          }
+        ],
+        "en": [
+          {
+            "id": "life-decision-tool",
+            "href": "/en/blog/calculate-life-insurance-cover-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-en.pdf",
+            "name": "Family protection capital"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-renewal",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "renewal",
+      "urls": {
+        "es": "/blog/renovar-residencia-espana-seguro-medico",
+        "en": "/en/blog/renewing-spanish-residency-health-insurance"
+      },
+      "existingInboundArticleIds": [
+        "blog-pilot-copays",
+        "blog-pilot-corporate",
+        "blog-pilot-funeral",
+        "blog-pilot-insurance",
+        "blog-pilot-international",
+        "blog-pilot-job",
+        "blog-pilot-landlord",
+        "blog-pilot-latam",
+        "blog-pilot-life",
+        "blog-pilot-mortgage",
+        "blog-pilot-occupation",
+        "blog-pilot-passport",
+        "blog-pilot-property",
+        "blog-pilot-return",
+        "blog-pilot-senior",
+        "blog-pilot-single",
+        "blog-pilot-sports",
+        "blog-pilot-study"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-insurance",
+        "blog-pilot-life",
+        "blog-pilot-passport"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "renewal-decision-tool",
+            "href": "/blog/renovar-residencia-espana-seguro-medico#decision-tool",
+            "pdf": "/editorial-pilot/assets/renewal-es.pdf",
+            "name": "Planificador de renovación"
+          }
+        ],
+        "en": [
+          {
+            "id": "renewal-decision-tool",
+            "href": "/en/blog/renewing-spanish-residency-health-insurance#decision-tool",
+            "pdf": "/editorial-pilot/assets/renewal-en.pdf",
+            "name": "Residency renewal planner"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-passport",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "passport",
+      "urls": {
+        "es": "/blog/seguro-medico-con-pasaporte-sin-nie",
+        "en": "/en/blog/health-insurance-spain-passport-without-nie"
+      },
+      "existingInboundArticleIds": [
+        "blog-pilot-copays",
+        "blog-pilot-insurance",
+        "blog-pilot-renewal",
+        "blog-pilot-senior"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-life",
+        "blog-pilot-renewal",
+        "blog-pilot-senior"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "passport-fourth-tool",
+            "href": "/blog/seguro-medico-con-pasaporte-sin-nie#fourth-tool",
+            "pdf": "/editorial-pilot/assets/passport-es.pdf",
+            "name": "Seguro médico con pasaporte"
+          }
+        ],
+        "en": [
+          {
+            "id": "passport-fourth-tool",
+            "href": "/en/blog/health-insurance-spain-passport-without-nie#fourth-tool",
+            "pdf": "/editorial-pilot/assets/passport-en.pdf",
+            "name": "Health insurance with a passport"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-sports",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "sports",
+      "urls": {
+        "es": "/blog/seguro-accidentes-deportistas-clubes",
+        "en": "/en/blog/sports-accident-insurance-athletes-clubs-spain"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-life",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "sports-fourth-tool",
+            "href": "/blog/seguro-accidentes-deportistas-clubes#fourth-tool",
+            "pdf": "/editorial-pilot/assets/sports-es.pdf",
+            "name": "Protección deportiva y clubes"
+          }
+        ],
+        "en": [
+          {
+            "id": "sports-fourth-tool",
+            "href": "/en/blog/sports-accident-insurance-athletes-clubs-spain#fourth-tool",
+            "pdf": "/editorial-pilot/assets/sports-en.pdf",
+            "name": "Sports and club protection"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/accidentes",
+        "en": "/en/insurance/accident-insurance"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-funeral",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "funeral",
+      "urls": {
+        "es": "/blog/cuanto-cuesta-funeral-espana",
+        "en": "/en/blog/funeral-costs-spain-planning-guide"
+      },
+      "existingInboundArticleIds": [
+        "blog-pilot-life",
+        "blog-pilot-single"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-family-funeral-madrid",
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-life",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "funeral-fourth-tool",
+            "href": "/blog/cuanto-cuesta-funeral-espana#fourth-tool",
+            "pdf": "/editorial-pilot/assets/funeral-es.pdf",
+            "name": "Estimador de gastos funerarios"
+          }
+        ],
+        "en": [
+          {
+            "id": "funeral-fourth-tool",
+            "href": "/en/blog/funeral-costs-spain-planning-guide#fourth-tool",
+            "pdf": "/editorial-pilot/assets/funeral-en.pdf",
+            "name": "Funeral cost estimator"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/decesos",
+        "en": "/en/insurance/funeral-insurance"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-occupation",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "occupation",
+      "urls": {
+        "es": "/blog/seguro-hogar-ocupacion-ilegal",
+        "en": "/en/blog/home-insurance-illegal-occupation-spain"
+      },
+      "existingInboundArticleIds": [
+        "blog-pilot-property"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-life",
+        "blog-pilot-property",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "occupation-fourth-tool",
+            "href": "/blog/seguro-hogar-ocupacion-ilegal#fourth-tool",
+            "pdf": "/editorial-pilot/assets/occupation-es.pdf",
+            "name": "Comparador frente a ocupación"
+          }
+        ],
+        "en": [
+          {
+            "id": "occupation-fourth-tool",
+            "href": "/en/blog/home-insurance-illegal-occupation-spain#fourth-tool",
+            "pdf": "/editorial-pilot/assets/occupation-en.pdf",
+            "name": "Illegal occupation cover comparator"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-latam",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "latam",
+      "urls": {
+        "es": "/blog/estudiar-espana-desde-latinoamerica",
+        "en": "/en/blog/studying-spain-from-latin-america"
+      },
+      "existingInboundArticleIds": [
+        "blog-pilot-study"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-insurance",
+        "blog-pilot-life",
+        "blog-pilot-renewal",
+        "blog-pilot-study"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "latam-fourth-tool",
+            "href": "/blog/estudiar-espana-desde-latinoamerica#fourth-tool",
+            "pdf": "/editorial-pilot/assets/latam-es.pdf",
+            "name": "Planificador desde Latinoamérica"
+          }
+        ],
+        "en": [
+          {
+            "id": "latam-fourth-tool",
+            "href": "/en/blog/studying-spain-from-latin-america#fourth-tool",
+            "pdf": "/editorial-pilot/assets/latam-en.pdf",
+            "name": "Latin America study planner"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-mortgage",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "mortgage",
+      "urls": {
+        "es": "/blog/cambiar-seguro-vida-banco-hipoteca",
+        "en": "/en/blog/switch-mortgage-life-insurance-bank-spain"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-life",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/blog/cambiar-seguro-vida-banco-hipoteca#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-es.pdf",
+            "name": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca."
+          }
+        ],
+        "en": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/en/blog/switch-mortgage-life-insurance-bank-spain#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-en.pdf",
+            "name": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-return",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "return",
+      "urls": {
+        "es": "/blog/volver-a-espana-cobertura-medica",
+        "en": "/en/blog/moving-back-to-spain-healthcare-cover"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-insurance",
+        "blog-pilot-life",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "return-fifth-tool",
+            "href": "/blog/volver-a-espana-cobertura-medica#fifth-tool",
+            "pdf": "/editorial-pilot/assets/return-es.pdf",
+            "name": "Volver a vivir en España después de años en el extranjero"
+          }
+        ],
+        "en": [
+          {
+            "id": "return-fifth-tool",
+            "href": "/en/blog/moving-back-to-spain-healthcare-cover#fifth-tool",
+            "pdf": "/editorial-pilot/assets/return-en.pdf",
+            "name": "Moving Back to Spain"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-international",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "international",
+      "urls": {
+        "es": "/blog/seguro-medico-internacional-expatriados-familias",
+        "en": "/en/blog/international-health-insurance-expats-families"
+      },
+      "existingInboundArticleIds": [
+        "blog-add-people-health-policy",
+        "blog-advisor-vs-comparison-site",
+        "blog-best-health-madrid-2026",
+        "blog-dental-vs-health-madrid",
+        "blog-dog-liability-madrid-law",
+        "blog-employer-accident-insurance-madrid",
+        "blog-family-dental-madrid",
+        "blog-family-funeral-madrid",
+        "blog-family-life-insurance",
+        "blog-health-guide-spain-2026",
+        "blog-health-insurance-cost-madrid",
+        "blog-health-travel-assistance",
+        "blog-health-value-2026",
+        "blog-insurance-agent-benefits",
+        "blog-insurance-boadilla",
+        "blog-insurance-reviews",
+        "blog-life-insurance-types",
+        "blog-mandatory-dog-insurance-madrid",
+        "blog-mortgage-life-boadilla",
+        "blog-mortgage-life-insurance",
+        "blog-newborn-health-cover",
+        "blog-pet-insurance-worth-it",
+        "blog-policy-cover-details",
+        "blog-private-health-madrid",
+        "blog-retirement-savings-madrid",
+        "blog-self-employed-health-madrid",
+        "blog-self-employed-health-tax",
+        "blog-sunscreen-guide",
+        "blog-term-life-insurance"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-insurance",
+        "blog-pilot-life",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "international-fifth-tool",
+            "href": "/blog/seguro-medico-internacional-expatriados-familias#fifth-tool",
+            "pdf": "/editorial-pilot/assets/international-es.pdf",
+            "name": "Seguro médico internacional para expatriados y sus familias"
+          }
+        ],
+        "en": [
+          {
+            "id": "international-fifth-tool",
+            "href": "/en/blog/international-health-insurance-expats-families#fifth-tool",
+            "pdf": "/editorial-pilot/assets/international-en.pdf",
+            "name": "International Health Insurance for Expats and Their Families."
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-job",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "job",
+      "urls": {
+        "es": "/blog/seguro-medico-cambiar-empresa",
+        "en": "/en/blog/health-insurance-changing-jobs-spain"
+      },
+      "existingInboundArticleIds": [
+        "blog-add-people-health-policy",
+        "blog-advisor-vs-comparison-site",
+        "blog-best-health-madrid-2026",
+        "blog-dental-vs-health-madrid",
+        "blog-dog-liability-madrid-law",
+        "blog-employer-accident-insurance-madrid",
+        "blog-family-dental-madrid",
+        "blog-family-funeral-madrid",
+        "blog-family-life-insurance",
+        "blog-health-guide-spain-2026",
+        "blog-health-insurance-cost-madrid",
+        "blog-health-travel-assistance",
+        "blog-health-value-2026",
+        "blog-insurance-agent-benefits",
+        "blog-insurance-boadilla",
+        "blog-insurance-reviews",
+        "blog-life-insurance-types",
+        "blog-mandatory-dog-insurance-madrid",
+        "blog-mortgage-life-boadilla",
+        "blog-mortgage-life-insurance",
+        "blog-newborn-health-cover",
+        "blog-pet-insurance-worth-it",
+        "blog-policy-cover-details",
+        "blog-private-health-madrid",
+        "blog-retirement-savings-madrid",
+        "blog-self-employed-health-madrid",
+        "blog-self-employed-health-tax",
+        "blog-sunscreen-guide",
+        "blog-term-life-insurance"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-insurance",
+        "blog-pilot-life",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "job-fifth-tool",
+            "href": "/blog/seguro-medico-cambiar-empresa#fifth-tool",
+            "pdf": "/editorial-pilot/assets/job-es.pdf",
+            "name": "¿Qué pasa con tu seguro médico cuando cambias de empresa?"
+          }
+        ],
+        "en": [
+          {
+            "id": "job-fifth-tool",
+            "href": "/en/blog/health-insurance-changing-jobs-spain#fifth-tool",
+            "pdf": "/editorial-pilot/assets/job-en.pdf",
+            "name": "What Happens to Your Health Insurance When You Change Jobs in Spain?"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/empresas/salud",
+        "en": "/en/business/health-insurance"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-single",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "single",
+      "urls": {
+        "es": "/blog/seguro-decesos-prima-unica",
+        "en": "/en/blog/single-premium-funeral-insurance-spain"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-funeral",
+        "blog-pilot-life",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "single-fifth-tool",
+            "href": "/blog/seguro-decesos-prima-unica#fifth-tool",
+            "pdf": "/editorial-pilot/assets/single-es.pdf",
+            "name": "Seguro de decesos de prima única"
+          }
+        ],
+        "en": [
+          {
+            "id": "single-fifth-tool",
+            "href": "/en/blog/single-premium-funeral-insurance-spain#fifth-tool",
+            "pdf": "/editorial-pilot/assets/single-en.pdf",
+            "name": "Single-Premium Funeral Insurance in Spain"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/decesos",
+        "en": "/en/insurance/funeral-insurance"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pilot-landlord",
+      "audience": "Perfil descrito en la guía práctica, sin elegibilidad automática",
+      "engine": "landlord",
+      "urls": {
+        "es": "/blog/seguro-vivienda-alquilada-propietarios",
+        "en": "/en/blog/landlord-insurance-rental-property-spain"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance",
+        "blog-pilot-copays",
+        "blog-pilot-life",
+        "blog-pilot-property",
+        "blog-pilot-renewal"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "landlord-fifth-tool",
+            "href": "/blog/seguro-vivienda-alquilada-propietarios#fifth-tool",
+            "pdf": "/editorial-pilot/assets/landlord-es.pdf",
+            "name": "Cómo asegurar una vivienda que tienes alquilada"
+          }
+        ],
+        "en": [
+          {
+            "id": "landlord-fifth-tool",
+            "href": "/en/blog/landlord-insurance-rental-property-spain#fifth-tool",
+            "pdf": "/editorial-pilot/assets/landlord-en.pdf",
+            "name": "Landlord Insurance in Spain"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-health-value-2026",
+      "audience": "Particulares y familias",
+      "engine": "Salud individual/familiar",
+      "urls": {
+        "es": "/blog/mejor-seguro-medico-calidad-precio-espana",
+        "en": "/en/blog/best-value-health-insurance-spain"
+      },
+      "existingInboundArticleIds": [
+        "blog-add-people-health-policy",
+        "blog-advisor-vs-comparison-site",
+        "blog-best-health-madrid-2026",
+        "blog-dental-vs-health-madrid",
+        "blog-dog-liability-madrid-law",
+        "blog-employer-accident-insurance-madrid",
+        "blog-family-dental-madrid",
+        "blog-family-funeral-madrid",
+        "blog-family-life-insurance",
+        "blog-health-guide-spain-2026",
+        "blog-health-insurance-cost-madrid",
+        "blog-health-travel-assistance",
+        "blog-insurance-agent-benefits",
+        "blog-insurance-boadilla",
+        "blog-insurance-reviews",
+        "blog-life-insurance-types",
+        "blog-mandatory-dog-insurance-madrid",
+        "blog-mortgage-life-boadilla",
+        "blog-mortgage-life-insurance",
+        "blog-newborn-health-cover",
+        "blog-pet-insurance-worth-it",
+        "blog-policy-cover-details",
+        "blog-private-health-madrid",
+        "blog-retirement-savings-madrid",
+        "blog-self-employed-health-madrid",
+        "blog-self-employed-health-tax",
+        "blog-sunscreen-guide",
+        "blog-term-life-insurance"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-add-people-health-policy",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/blog/seguro-medico-con-o-sin-copagos#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-es.pdf",
+            "name": "Comparador de copagos"
+          },
+          {
+            "id": "insurance-orientador",
+            "href": "/blog/seguro-medico-antes-de-mudarse-a-espana#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-es.pdf",
+            "name": "Prepara tu seguro médico en España"
+          }
+        ],
+        "en": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/en/blog/health-insurance-with-or-without-copayments-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-en.pdf",
+            "name": "Copayment comparator"
+          },
+          {
+            "id": "insurance-orientador",
+            "href": "/en/blog/health-insurance-before-moving-to-spain#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-en.pdf",
+            "name": "Prepare your health insurance in Spain"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/salud",
+        "en": "/en/insurance/health"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-insurance-reviews",
+      "audience": "Personas comparando seguros",
+      "engine": "Asesoramiento de salud y retención",
+      "urls": {
+        "es": "/blog/fiarse-opiniones-para-elegir-seguro",
+        "en": "/en/blog/insurance-reviews-and-comparisons"
+      },
+      "existingInboundArticleIds": [
+        "blog-add-people-health-policy",
+        "blog-advisor-vs-comparison-site",
+        "blog-best-health-madrid-2026",
+        "blog-dental-vs-health-madrid",
+        "blog-dog-liability-madrid-law",
+        "blog-employer-accident-insurance-madrid",
+        "blog-family-dental-madrid",
+        "blog-family-funeral-madrid",
+        "blog-family-life-insurance",
+        "blog-health-guide-spain-2026",
+        "blog-health-insurance-cost-madrid",
+        "blog-health-travel-assistance",
+        "blog-health-value-2026",
+        "blog-insurance-agent-benefits",
+        "blog-insurance-boadilla",
+        "blog-life-insurance-types",
+        "blog-mandatory-dog-insurance-madrid",
+        "blog-mortgage-life-boadilla",
+        "blog-mortgage-life-insurance",
+        "blog-newborn-health-cover",
+        "blog-pet-insurance-worth-it",
+        "blog-policy-cover-details",
+        "blog-private-health-madrid",
+        "blog-retirement-savings-madrid",
+        "blog-self-employed-health-madrid",
+        "blog-self-employed-health-tax",
+        "blog-sunscreen-guide",
+        "blog-term-life-insurance"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-add-people-health-policy",
+        "blog-health-value-2026",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/blog/seguro-medico-con-o-sin-copagos#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-es.pdf",
+            "name": "Comparador de copagos"
+          }
+        ],
+        "en": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/en/blog/health-insurance-with-or-without-copayments-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-en.pdf",
+            "name": "Copayment comparator"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/salud",
+        "en": "/en/insurance/health"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-add-people-health-policy",
+      "audience": "Parejas y familias con póliza",
+      "engine": "Salud familiar",
+      "urls": {
+        "es": "/blog/incluir-personas-poliza-medica",
+        "en": "/en/blog/add-people-to-health-insurance"
+      },
+      "existingInboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "senior-orientador",
+            "href": "/blog/seguro-medico-extranjeros-mayores-70-espana#orientador",
+            "pdf": "/editorial-pilot/assets/senior-es.pdf",
+            "name": "Cobertura para mayores de 70"
+          },
+          {
+            "id": "insurance-orientador",
+            "href": "/blog/seguro-medico-antes-de-mudarse-a-espana#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-es.pdf",
+            "name": "Prepara tu seguro médico en España"
+          }
+        ],
+        "en": [
+          {
+            "id": "senior-orientador",
+            "href": "/en/blog/health-insurance-expats-over-70-spain#orientador",
+            "pdf": "/editorial-pilot/assets/senior-en.pdf",
+            "name": "Health cover after 70"
+          },
+          {
+            "id": "insurance-orientador",
+            "href": "/en/blog/health-insurance-before-moving-to-spain#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-en.pdf",
+            "name": "Prepare your health insurance in Spain"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-newborn-health-cover",
+      "audience": "Futuros padres",
+      "engine": "Salud familiar",
+      "urls": {
+        "es": "/blog/seguros-salud-cubren-recien-nacidos",
+        "en": "/en/blog/health-insurance-newborn-cover"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "insurance-orientador",
+            "href": "/blog/seguro-medico-antes-de-mudarse-a-espana#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-es.pdf",
+            "name": "Prepara tu seguro médico en España"
+          }
+        ],
+        "en": [
+          {
+            "id": "insurance-orientador",
+            "href": "/en/blog/health-insurance-before-moving-to-spain#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-en.pdf",
+            "name": "Prepare your health insurance in Spain"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-policy-cover-details",
+      "audience": "Clientes con pólizas activas",
+      "engine": "Retención y revisión documental",
+      "urls": {
+        "es": "/blog/donde-consultar-que-incluye-mi-poliza",
+        "en": "/en/blog/where-to-check-your-insurance-cover"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "renewal-decision-tool",
+            "href": "/blog/renovar-residencia-espana-seguro-medico#decision-tool",
+            "pdf": "/editorial-pilot/assets/renewal-es.pdf",
+            "name": "Planificador de renovación"
+          }
+        ],
+        "en": [
+          {
+            "id": "renewal-decision-tool",
+            "href": "/en/blog/renewing-spanish-residency-health-insurance#decision-tool",
+            "pdf": "/editorial-pilot/assets/renewal-en.pdf",
+            "name": "Residency renewal planner"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-health-travel-assistance",
+      "audience": "Viajeros",
+      "engine": "Movilidad, no motor de prospección prioritario",
+      "urls": {
+        "es": "/blog/seguro-medico-asistencia-en-viaje-que-cubre",
+        "en": "/en/blog/travel-medical-assistance-insurance"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "return-fifth-tool",
+            "href": "/blog/volver-a-espana-cobertura-medica#fifth-tool",
+            "pdf": "/editorial-pilot/assets/return-es.pdf",
+            "name": "Volver a vivir en España después de años en el extranjero"
+          },
+          {
+            "id": "international-fifth-tool",
+            "href": "/blog/seguro-medico-internacional-expatriados-familias#fifth-tool",
+            "pdf": "/editorial-pilot/assets/international-es.pdf",
+            "name": "Seguro médico internacional para expatriados y sus familias"
+          }
+        ],
+        "en": [
+          {
+            "id": "return-fifth-tool",
+            "href": "/en/blog/moving-back-to-spain-healthcare-cover#fifth-tool",
+            "pdf": "/editorial-pilot/assets/return-en.pdf",
+            "name": "Moving Back to Spain"
+          },
+          {
+            "id": "international-fifth-tool",
+            "href": "/en/blog/international-health-insurance-expats-families#fifth-tool",
+            "pdf": "/editorial-pilot/assets/international-en.pdf",
+            "name": "International Health Insurance for Expats and Their Families."
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-term-life-insurance",
+      "audience": "Personas con dependientes o deudas",
+      "engine": "Vida familiar e hipoteca",
+      "urls": {
+        "es": "/blog/seguro-de-vida-riesgo-que-es",
+        "en": "/en/blog/life-insurance-cover-guide"
+      },
+      "existingInboundArticleIds": [
+        "blog-pilot-life"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "life-decision-tool",
+            "href": "/blog/calcular-capital-seguro-vida#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-es.pdf",
+            "name": "Capital de protección familiar"
+          }
+        ],
+        "en": [
+          {
+            "id": "life-decision-tool",
+            "href": "/en/blog/calculate-life-insurance-cover-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-en.pdf",
+            "name": "Family protection capital"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-life-insurance-types",
+      "audience": "Familias que comparan vida/ahorro",
+      "engine": "Vida y protección familiar",
+      "urls": {
+        "es": "/blog/tipos-de-seguros-de-vida",
+        "en": "/en/blog/types-of-life-insurance"
+      },
+      "existingInboundArticleIds": [
+        "blog-pilot-life"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/blog/cambiar-seguro-vida-banco-hipoteca#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-es.pdf",
+            "name": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca."
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/blog/calcular-capital-seguro-vida#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-es.pdf",
+            "name": "Capital de protección familiar"
+          }
+        ],
+        "en": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/en/blog/switch-mortgage-life-insurance-bank-spain#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-en.pdf",
+            "name": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?"
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/en/blog/calculate-life-insurance-cover-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-en.pdf",
+            "name": "Family protection capital"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-insurance-agent-benefits",
+      "audience": "Personas buscando acompañamiento",
+      "engine": "Asesoramiento y postventa",
+      "urls": {
+        "es": "/blog/ventajas-agente-de-seguros",
+        "en": "/en/blog/insurance-agent-benefits"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [],
+        "en": []
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-private-health-madrid",
+      "audience": "Personas residentes en Madrid",
+      "engine": "Salud",
+      "urls": {
+        "es": "/blog/seguro-medico-privado-madrid",
+        "en": "/en/blog/private-health-insurance-madrid"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/blog/seguro-medico-con-o-sin-copagos#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-es.pdf",
+            "name": "Comparador de copagos"
+          }
+        ],
+        "en": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/en/blog/health-insurance-with-or-without-copayments-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-en.pdf",
+            "name": "Copayment comparator"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/salud",
+        "en": "/en/insurance/health"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-best-health-madrid-2026",
+      "audience": "Familias de Madrid",
+      "engine": "Salud",
+      "urls": {
+        "es": "/blog/mejor-seguro-salud-madrid-2026",
+        "en": "/en/blog/best-health-insurance-madrid-2026"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/blog/seguro-medico-con-o-sin-copagos#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-es.pdf",
+            "name": "Comparador de copagos"
+          },
+          {
+            "id": "senior-orientador",
+            "href": "/blog/seguro-medico-extranjeros-mayores-70-espana#orientador",
+            "pdf": "/editorial-pilot/assets/senior-es.pdf",
+            "name": "Cobertura para mayores de 70"
+          }
+        ],
+        "en": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/en/blog/health-insurance-with-or-without-copayments-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-en.pdf",
+            "name": "Copayment comparator"
+          },
+          {
+            "id": "senior-orientador",
+            "href": "/en/blog/health-insurance-expats-over-70-spain#orientador",
+            "pdf": "/editorial-pilot/assets/senior-en.pdf",
+            "name": "Health cover after 70"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/salud",
+        "en": "/en/insurance/health"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-health-guide-spain-2026",
+      "audience": "Personas comparando salud en España",
+      "engine": "Salud individual y extranjeros",
+      "urls": {
+        "es": "/blog/guia-seguro-salud-espana-2026",
+        "en": "/en/blog/health-insurance-guide-spain-2026"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-corporate",
+        "blog-pilot-insurance",
+        "blog-pilot-international",
+        "blog-pilot-job",
+        "blog-pilot-senior"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/blog/seguro-medico-con-o-sin-copagos#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-es.pdf",
+            "name": "Comparador de copagos"
+          },
+          {
+            "id": "insurance-orientador",
+            "href": "/blog/seguro-medico-antes-de-mudarse-a-espana#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-es.pdf",
+            "name": "Prepara tu seguro médico en España"
+          }
+        ],
+        "en": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/en/blog/health-insurance-with-or-without-copayments-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-en.pdf",
+            "name": "Copayment comparator"
+          },
+          {
+            "id": "insurance-orientador",
+            "href": "/en/blog/health-insurance-before-moving-to-spain#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-en.pdf",
+            "name": "Prepare your health insurance in Spain"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/salud",
+        "en": "/en/insurance/health"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-family-life-insurance",
+      "audience": "Familias y personas con dependientes",
+      "engine": "Vida familiar",
+      "urls": {
+        "es": "/blog/seguro-vida-esencial-familia",
+        "en": "/en/blog/life-insurance-family-protection"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/blog/cambiar-seguro-vida-banco-hipoteca#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-es.pdf",
+            "name": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca."
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/blog/calcular-capital-seguro-vida#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-es.pdf",
+            "name": "Capital de protección familiar"
+          }
+        ],
+        "en": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/en/blog/switch-mortgage-life-insurance-bank-spain#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-en.pdf",
+            "name": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?"
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/en/blog/calculate-life-insurance-cover-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-en.pdf",
+            "name": "Family protection capital"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-pet-insurance-worth-it",
+      "audience": "Propietarios de mascotas",
+      "engine": "Servicio a cartera, no prospección principal",
+      "urls": {
+        "es": "/blog/seguros-mascotas-2026-vale-la-pena",
+        "en": "/en/blog/pet-insurance-worth-it-2026"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [],
+        "en": []
+      },
+      "commercialPages": {
+        "es": "/seguros/mascotas",
+        "en": "/en/insurance/pet-insurance"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-mortgage-life-insurance",
+      "audience": "Hipotecados e ICIs",
+      "engine": "Vida hipoteca",
+      "urls": {
+        "es": "/blog/seguro-vida-hipoteca-obligatorio",
+        "en": "/en/blog/life-insurance-required-with-mortgage"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/blog/cambiar-seguro-vida-banco-hipoteca#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-es.pdf",
+            "name": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca."
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/blog/calcular-capital-seguro-vida#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-es.pdf",
+            "name": "Capital de protección familiar"
+          }
+        ],
+        "en": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/en/blog/switch-mortgage-life-insurance-bank-spain#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-en.pdf",
+            "name": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?"
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/en/blog/calculate-life-insurance-cover-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-en.pdf",
+            "name": "Family protection capital"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-dog-liability-madrid-law",
+      "audience": "Propietarios de perros en Madrid",
+      "engine": "Servicio de mascotas",
+      "urls": {
+        "es": "/blog/seguro-perros-madrid-ley-bienestar-2026",
+        "en": "/en/blog/dog-liability-insurance-madrid-2026"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [],
+        "en": []
+      },
+      "commercialPages": {
+        "es": "/seguros/mascotas",
+        "en": "/en/insurance/pet-insurance"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-advisor-vs-comparison-site",
+      "audience": "Compradores de seguros",
+      "engine": "Asesoramiento",
+      "urls": {
+        "es": "/blog/asesor-seguros-vs-portal-online",
+        "en": "/en/blog/insurance-advisor-vs-comparison-site"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [],
+        "en": []
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-insurance-boadilla",
+      "audience": "Familias y autónomos de Boadilla",
+      "engine": "Local, salud/vida/hogar",
+      "urls": {
+        "es": "/blog/seguros-boadilla-del-monte",
+        "en": "/en/blog/insurance-boadilla-del-monte"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "life-decision-tool",
+            "href": "/blog/calcular-capital-seguro-vida#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-es.pdf",
+            "name": "Capital de protección familiar"
+          },
+          {
+            "id": "property-orientador",
+            "href": "/blog/comprar-vivienda-espana-extranjero-proteger-propiedad#orientador",
+            "pdf": "/editorial-pilot/assets/property-es.pdf",
+            "name": "Protección de tu vivienda en España"
+          }
+        ],
+        "en": [
+          {
+            "id": "life-decision-tool",
+            "href": "/en/blog/calculate-life-insurance-cover-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-en.pdf",
+            "name": "Family protection capital"
+          },
+          {
+            "id": "property-orientador",
+            "href": "/en/blog/buying-property-spain-foreigner-protect-home#orientador",
+            "pdf": "/editorial-pilot/assets/property-en.pdf",
+            "name": "Protect your Spanish property"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-mandatory-dog-insurance-madrid",
+      "audience": "Propietarios de perros de Madrid",
+      "engine": "Mascotas, demanda orgánica observada",
+      "urls": {
+        "es": "/blog/seguro-perro-obligatorio-madrid",
+        "en": "/en/blog/mandatory-dog-insurance-madrid"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [],
+        "en": []
+      },
+      "commercialPages": {
+        "es": "/seguros/mascotas",
+        "en": "/en/insurance/pet-insurance"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-health-insurance-cost-madrid",
+      "audience": "Personas comparando coste de salud",
+      "engine": "Salud",
+      "urls": {
+        "es": "/blog/cuanto-cuesta-seguro-salud-madrid",
+        "en": "/en/blog/health-insurance-cost-madrid"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/blog/seguro-medico-con-o-sin-copagos#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-es.pdf",
+            "name": "Comparador de copagos"
+          }
+        ],
+        "en": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/en/blog/health-insurance-with-or-without-copayments-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-en.pdf",
+            "name": "Copayment comparator"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/salud",
+        "en": "/en/insurance/health"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-family-dental-madrid",
+      "audience": "Familias con necesidades dentales",
+      "engine": "Salud/dental",
+      "urls": {
+        "es": "/blog/seguro-dental-familias-madrid",
+        "en": "/en/blog/family-dental-insurance-madrid"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [],
+        "en": []
+      },
+      "commercialPages": {
+        "es": "/seguros/dental",
+        "en": "/en/insurance/dental-insurance"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-self-employed-health-madrid",
+      "audience": "Autónomos de Madrid",
+      "engine": "Salud profesional, señal GSC",
+      "urls": {
+        "es": "/blog/mejor-seguro-salud-autonomos-madrid",
+        "en": "/en/blog/best-health-insurance-self-employed-madrid"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "job-fifth-tool",
+            "href": "/blog/seguro-medico-cambiar-empresa#fifth-tool",
+            "pdf": "/editorial-pilot/assets/job-es.pdf",
+            "name": "¿Qué pasa con tu seguro médico cuando cambias de empresa?"
+          },
+          {
+            "id": "copays-decision-tool",
+            "href": "/blog/seguro-medico-con-o-sin-copagos#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-es.pdf",
+            "name": "Comparador de copagos"
+          }
+        ],
+        "en": [
+          {
+            "id": "job-fifth-tool",
+            "href": "/en/blog/health-insurance-changing-jobs-spain#fifth-tool",
+            "pdf": "/editorial-pilot/assets/job-en.pdf",
+            "name": "What Happens to Your Health Insurance When You Change Jobs in Spain?"
+          },
+          {
+            "id": "copays-decision-tool",
+            "href": "/en/blog/health-insurance-with-or-without-copayments-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-en.pdf",
+            "name": "Copayment comparator"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/salud",
+        "en": "/en/insurance/health"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-mortgage-life-boadilla",
+      "audience": "Hipotecados e ICIs Boadilla",
+      "engine": "Vida hipoteca",
+      "urls": {
+        "es": "/blog/seguros-vida-hipoteca-boadilla-madrid",
+        "en": "/en/blog/mortgage-life-insurance-boadilla"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/blog/cambiar-seguro-vida-banco-hipoteca#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-es.pdf",
+            "name": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca."
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/blog/calcular-capital-seguro-vida#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-es.pdf",
+            "name": "Capital de protección familiar"
+          }
+        ],
+        "en": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/en/blog/switch-mortgage-life-insurance-bank-spain#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-en.pdf",
+            "name": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?"
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/en/blog/calculate-life-insurance-cover-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-en.pdf",
+            "name": "Family protection capital"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-employer-accident-insurance-madrid",
+      "audience": "Pymes, RRHH, asesorías",
+      "engine": "Empresas",
+      "urls": {
+        "es": "/blog/seguro-accidentes-convenio-madrid",
+        "en": "/en/blog/employer-accident-insurance-madrid"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [],
+        "en": []
+      },
+      "commercialPages": {
+        "es": "/seguros/accidentes/pyme-autonomos",
+        "en": "/en/insurance/accident-insurance/business-self-employed"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-retirement-savings-madrid",
+      "audience": "Personas planificando jubilación",
+      "engine": "Ahorro condicionado al canal, no prioridad de prospección",
+      "urls": {
+        "es": "/blog/seguro-ahorro-jubilacion-madrid",
+        "en": "/en/blog/retirement-savings-insurance-madrid"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [],
+        "en": []
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-self-employed-health-tax",
+      "audience": "Autónomos en estimación directa",
+      "engine": "Salud para profesionales",
+      "urls": {
+        "es": "/blog/seguro-medico-autonomos-madrid-deduccion-fiscal",
+        "en": "/en/blog/self-employed-health-insurance-tax-deduction"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/blog/seguro-medico-con-o-sin-copagos#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-es.pdf",
+            "name": "Comparador de copagos"
+          },
+          {
+            "id": "corporate-presupuesto",
+            "href": "/blog/seguro-medico-empresas-internacionales-empleados-espana#presupuesto",
+            "pdf": "/editorial-pilot/assets/corporate-es.pdf",
+            "name": "Presupuesto de salud empresarial"
+          }
+        ],
+        "en": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/en/blog/health-insurance-with-or-without-copayments-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-en.pdf",
+            "name": "Copayment comparator"
+          },
+          {
+            "id": "corporate-presupuesto",
+            "href": "/en/blog/health-insurance-international-companies-employees-spain#presupuesto",
+            "pdf": "/editorial-pilot/assets/corporate-en.pdf",
+            "name": "Company health budget"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/salud",
+        "en": "/en/insurance/health"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-family-funeral-madrid",
+      "audience": "Familias y personas mayores",
+      "engine": "Decesos y prima única",
+      "urls": {
+        "es": "/blog/seguro-decesos-familiar-madrid-que-cubre",
+        "en": "/en/blog/funeral-insurance-madrid-guide"
+      },
+      "existingInboundArticleIds": [
+        "blog-pilot-funeral"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "single-fifth-tool",
+            "href": "/blog/seguro-decesos-prima-unica#fifth-tool",
+            "pdf": "/editorial-pilot/assets/single-es.pdf",
+            "name": "Seguro de decesos de prima única"
+          },
+          {
+            "id": "funeral-fourth-tool",
+            "href": "/blog/cuanto-cuesta-funeral-espana#fourth-tool",
+            "pdf": "/editorial-pilot/assets/funeral-es.pdf",
+            "name": "Estimador de gastos funerarios"
+          }
+        ],
+        "en": [
+          {
+            "id": "single-fifth-tool",
+            "href": "/en/blog/single-premium-funeral-insurance-spain#fifth-tool",
+            "pdf": "/editorial-pilot/assets/single-en.pdf",
+            "name": "Single-Premium Funeral Insurance in Spain"
+          },
+          {
+            "id": "funeral-fourth-tool",
+            "href": "/en/blog/funeral-costs-spain-planning-guide#fourth-tool",
+            "pdf": "/editorial-pilot/assets/funeral-en.pdf",
+            "name": "Funeral cost estimator"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/decesos",
+        "en": "/en/insurance/funeral-insurance"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-dental-vs-health-madrid",
+      "audience": "Personas comparando dental y salud",
+      "engine": "Salud/dental",
+      "urls": {
+        "es": "/blog/seguro-dental-vs-salud-completa-madrid",
+        "en": "/en/blog/dental-vs-comprehensive-health-insurance"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/blog/seguro-medico-con-o-sin-copagos#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-es.pdf",
+            "name": "Comparador de copagos"
+          }
+        ],
+        "en": [
+          {
+            "id": "copays-decision-tool",
+            "href": "/en/blog/health-insurance-with-or-without-copayments-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/copays-en.pdf",
+            "name": "Copayment comparator"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/seguros/salud",
+        "en": "/en/insurance/health"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-sunscreen-guide",
+      "audience": "Familias y viajeros",
+      "engine": "Prevención, apoyo a cartera",
+      "urls": {
+        "es": "/blog/como-aplicar-protector-solar-beneficios",
+        "en": "/en/blog/how-to-apply-sunscreen"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-health-value-2026",
+        "blog-insurance-reviews",
+        "blog-pilot-international",
+        "blog-pilot-job"
+      ],
+      "relevantTools": {
+        "es": [],
+        "en": []
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-mortgage-disability-gap-2026",
+      "audience": "Familias e hipotecados",
+      "engine": "Vida hipoteca",
+      "urls": {
+        "es": "/blog/cuanto-te-indemniza-realmente-tu-seguro-hipoteca-nomina-en-invalidez-solo-50"
+      },
+      "existingInboundArticleIds": [
+        "blog-european-pet-passport-2026",
+        "blog-family-protection-18000-2026"
+      ],
+      "existingOutboundArticleIds": [],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/blog/cambiar-seguro-vida-banco-hipoteca#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-es.pdf",
+            "name": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca."
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/blog/calcular-capital-seguro-vida#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-es.pdf",
+            "name": "Capital de protección familiar"
+          }
+        ],
+        "en": [
+          {
+            "id": "mortgage-fifth-tool",
+            "href": "/en/blog/switch-mortgage-life-insurance-bank-spain#fifth-tool",
+            "pdf": "/editorial-pilot/assets/mortgage-en.pdf",
+            "name": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?"
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/en/blog/calculate-life-insurance-cover-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-en.pdf",
+            "name": "Family protection capital"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-family-protection-18000-2026",
+      "audience": "Familias y personas dependientes",
+      "engine": "Vida/decesos",
+      "urls": {
+        "es": "/blog/por-que-necesitas-mas-de-9-000e-en-proteccion-familiar-madrid-2026-must-have"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-mortgage-disability-gap-2026"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "funeral-fourth-tool",
+            "href": "/blog/cuanto-cuesta-funeral-espana#fourth-tool",
+            "pdf": "/editorial-pilot/assets/funeral-es.pdf",
+            "name": "Estimador de gastos funerarios"
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/blog/calcular-capital-seguro-vida#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-es.pdf",
+            "name": "Capital de protección familiar"
+          }
+        ],
+        "en": [
+          {
+            "id": "funeral-fourth-tool",
+            "href": "/en/blog/funeral-costs-spain-planning-guide#fourth-tool",
+            "pdf": "/editorial-pilot/assets/funeral-en.pdf",
+            "name": "Funeral cost estimator"
+          },
+          {
+            "id": "life-decision-tool",
+            "href": "/en/blog/calculate-life-insurance-cover-spain#decision-tool",
+            "pdf": "/editorial-pilot/assets/life-en.pdf",
+            "name": "Family protection capital"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/contacto",
+        "en": "/en/contact"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-european-pet-passport-2026",
+      "audience": "Viajeros con perros/gatos/hurones",
+      "engine": "Servicio de mascotas y movilidad",
+      "urls": {
+        "es": "/blog/pasaporte-europeo-mascotas-obligatorio-2026-vacunas-precio-madrid"
+      },
+      "existingInboundArticleIds": [],
+      "existingOutboundArticleIds": [
+        "blog-mortgage-disability-gap-2026"
+      ],
+      "relevantTools": {
+        "es": [],
+        "en": []
+      },
+      "commercialPages": {
+        "es": "/seguros/mascotas",
+        "en": "/en/insurance/pet-insurance"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-fbi-background-check-spain",
+      "audience": "Solicitantes de residencia con historialUSA",
+      "engine": "Extranjeros/colaboraciónBlueprint",
+      "urls": {
+        "en": "/en/blog/fbi-background-check-spain"
+      },
+      "existingInboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-moving-usa-spain-documents-insurance"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "renewal-decision-tool",
+            "href": "/blog/renovar-residencia-espana-seguro-medico#decision-tool",
+            "pdf": "/editorial-pilot/assets/renewal-es.pdf",
+            "name": "Planificador de renovación"
+          },
+          {
+            "id": "insurance-orientador",
+            "href": "/blog/seguro-medico-antes-de-mudarse-a-espana#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-es.pdf",
+            "name": "Prepara tu seguro médico en España"
+          }
+        ],
+        "en": [
+          {
+            "id": "renewal-decision-tool",
+            "href": "/en/blog/renewing-spanish-residency-health-insurance#decision-tool",
+            "pdf": "/editorial-pilot/assets/renewal-en.pdf",
+            "name": "Residency renewal planner"
+          },
+          {
+            "id": "insurance-orientador",
+            "href": "/en/blog/health-insurance-before-moving-to-spain#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-en.pdf",
+            "name": "Prepare your health insurance in Spain"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    },
+    {
+      "id": "blog-moving-usa-spain-documents-insurance",
+      "audience": "Personas preparando trasladoUSA→España",
+      "engine": "Extranjeros/relocationBlueprint",
+      "urls": {
+        "en": "/en/blog/moving-usa-spain-documents-insurance"
+      },
+      "existingInboundArticleIds": [
+        "blog-fbi-background-check-spain",
+        "blog-pilot-copays",
+        "blog-pilot-corporate",
+        "blog-pilot-funeral",
+        "blog-pilot-insurance",
+        "blog-pilot-international",
+        "blog-pilot-job",
+        "blog-pilot-landlord",
+        "blog-pilot-latam",
+        "blog-pilot-mortgage",
+        "blog-pilot-occupation",
+        "blog-pilot-passport",
+        "blog-pilot-property",
+        "blog-pilot-renewal",
+        "blog-pilot-return",
+        "blog-pilot-senior",
+        "blog-pilot-single",
+        "blog-pilot-sports",
+        "blog-pilot-study"
+      ],
+      "existingOutboundArticleIds": [
+        "blog-fbi-background-check-spain",
+        "blog-pilot-insurance",
+        "blog-pilot-property",
+        "blog-pilot-study"
+      ],
+      "relevantTools": {
+        "es": [
+          {
+            "id": "property-orientador",
+            "href": "/blog/comprar-vivienda-espana-extranjero-proteger-propiedad#orientador",
+            "pdf": "/editorial-pilot/assets/property-es.pdf",
+            "name": "Protección de tu vivienda en España"
+          },
+          {
+            "id": "insurance-orientador",
+            "href": "/blog/seguro-medico-antes-de-mudarse-a-espana#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-es.pdf",
+            "name": "Prepara tu seguro médico en España"
+          }
+        ],
+        "en": [
+          {
+            "id": "property-orientador",
+            "href": "/en/blog/buying-property-spain-foreigner-protect-home#orientador",
+            "pdf": "/editorial-pilot/assets/property-en.pdf",
+            "name": "Protect your Spanish property"
+          },
+          {
+            "id": "insurance-orientador",
+            "href": "/en/blog/health-insurance-before-moving-to-spain#orientador",
+            "pdf": "/editorial-pilot/assets/insurance-en.pdf",
+            "name": "Prepare your health insurance in Spain"
+          }
+        ]
+      },
+      "commercialPages": {
+        "es": "/extranjeros",
+        "en": "/en/foreigners"
+      },
+      "decision": "Conexión contextual máxima de dos herramientas en guías compartidas; propias en cohortes. Sin recurso equivalente: no forzar recomendación. Fuentes/relacionados elegidos por intención, no por una cuota de enlaces."
+    }
+  ]
+}
