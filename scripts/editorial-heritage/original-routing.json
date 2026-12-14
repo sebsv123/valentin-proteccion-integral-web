@@ -1,0 +1,368 @@
+{
+  "blog-pilot-insurance": {
+    "slug": {
+      "es": "seguro-medico-antes-de-mudarse-a-espana",
+      "en": "health-insurance-before-moving-to-spain"
+    },
+    "date": "2026-12-05T17:34:32.199Z"
+  },
+  "blog-pilot-study": {
+    "slug": {
+      "es": "que-estudiar-en-espana-extranjeros",
+      "en": "what-to-study-in-spain-international-students"
+    },
+    "date": "2026-12-05T17:34:32.199Z"
+  },
+  "blog-pilot-senior": {
+    "slug": {
+      "es": "seguro-medico-extranjeros-mayores-70-espana",
+      "en": "health-insurance-expats-over-70-spain"
+    },
+    "date": "2026-12-08T12:37:37.051Z"
+  },
+  "blog-pilot-property": {
+    "slug": {
+      "es": "comprar-vivienda-espana-extranjero-proteger-propiedad",
+      "en": "buying-property-spain-foreigner-protect-home"
+    },
+    "date": "2026-12-08T12:37:37.051Z"
+  },
+  "blog-pilot-corporate": {
+    "slug": {
+      "es": "seguro-medico-empresas-internacionales-empleados-espana",
+      "en": "health-insurance-international-companies-employees-spain"
+    },
+    "date": "2026-12-08T12:37:37.051Z"
+  },
+  "blog-pilot-copays": {
+    "slug": {
+      "es": "seguro-medico-con-o-sin-copagos",
+      "en": "health-insurance-with-or-without-copayments-spain"
+    },
+    "date": "2026-12-09T13:49:13.000Z"
+  },
+  "blog-pilot-life": {
+    "slug": {
+      "es": "calcular-capital-seguro-vida",
+      "en": "calculate-life-insurance-cover-spain"
+    },
+    "date": "2026-12-09T13:49:13.000Z"
+  },
+  "blog-pilot-renewal": {
+    "slug": {
+      "es": "renovar-residencia-espana-seguro-medico",
+      "en": "renewing-spanish-residency-health-insurance"
+    },
+    "date": "2026-12-09T13:49:13.000Z"
+  },
+  "blog-pilot-passport": {
+    "slug": {
+      "es": "seguro-medico-con-pasaporte-sin-nie",
+      "en": "health-insurance-spain-passport-without-nie"
+    },
+    "date": "2026-12-10T11:38:43.875Z"
+  },
+  "blog-pilot-sports": {
+    "slug": {
+      "es": "seguro-accidentes-deportistas-clubes",
+      "en": "sports-accident-insurance-athletes-clubs-spain"
+    },
+    "date": "2026-12-10T11:38:43.875Z"
+  },
+  "blog-pilot-funeral": {
+    "slug": {
+      "es": "cuanto-cuesta-funeral-espana",
+      "en": "funeral-costs-spain-planning-guide"
+    },
+    "date": "2026-12-10T11:38:43.875Z"
+  },
+  "blog-pilot-occupation": {
+    "slug": {
+      "es": "seguro-hogar-ocupacion-ilegal",
+      "en": "home-insurance-illegal-occupation-spain"
+    },
+    "date": "2026-12-10T11:38:43.875Z"
+  },
+  "blog-pilot-latam": {
+    "slug": {
+      "es": "estudiar-espana-desde-latinoamerica",
+      "en": "studying-spain-from-latin-america"
+    },
+    "date": "2026-12-10T11:38:43.875Z"
+  },
+  "blog-pilot-mortgage": {
+    "slug": {
+      "es": "cambiar-seguro-vida-banco-hipoteca",
+      "en": "switch-mortgage-life-insurance-bank-spain"
+    },
+    "date": "2026-12-11T11:34:48.000Z"
+  },
+  "blog-pilot-return": {
+    "slug": {
+      "es": "volver-a-espana-cobertura-medica",
+      "en": "moving-back-to-spain-healthcare-cover"
+    },
+    "date": "2026-12-11T11:34:48.000Z"
+  },
+  "blog-pilot-international": {
+    "slug": {
+      "es": "seguro-medico-internacional-expatriados-familias",
+      "en": "international-health-insurance-expats-families"
+    },
+    "date": "2026-12-11T11:34:48.000Z"
+  },
+  "blog-pilot-job": {
+    "slug": {
+      "es": "seguro-medico-cambiar-empresa",
+      "en": "health-insurance-changing-jobs-spain"
+    },
+    "date": "2026-12-11T11:34:48.000Z"
+  },
+  "blog-pilot-single": {
+    "slug": {
+      "es": "seguro-decesos-prima-unica",
+      "en": "single-premium-funeral-insurance-spain"
+    },
+    "date": "2026-12-11T11:34:48.000Z"
+  },
+  "blog-pilot-landlord": {
+    "slug": {
+      "es": "seguro-vivienda-alquilada-propietarios",
+      "en": "landlord-insurance-rental-property-spain"
+    },
+    "date": "2026-12-11T11:34:48.000Z"
+  },
+  "blog-health-value-2026": {
+    "slug": {
+      "es": "mejor-seguro-medico-calidad-precio-espana",
+      "en": "best-value-health-insurance-spain"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-insurance-reviews": {
+    "slug": {
+      "es": "fiarse-opiniones-para-elegir-seguro",
+      "en": "insurance-reviews-and-comparisons"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-add-people-health-policy": {
+    "slug": {
+      "es": "incluir-personas-poliza-medica",
+      "en": "add-people-to-health-insurance"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-newborn-health-cover": {
+    "slug": {
+      "es": "seguros-salud-cubren-recien-nacidos",
+      "en": "health-insurance-newborn-cover"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-policy-cover-details": {
+    "slug": {
+      "es": "donde-consultar-que-incluye-mi-poliza",
+      "en": "where-to-check-your-insurance-cover"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-health-travel-assistance": {
+    "slug": {
+      "es": "seguro-medico-asistencia-en-viaje-que-cubre",
+      "en": "travel-medical-assistance-insurance"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-term-life-insurance": {
+    "slug": {
+      "es": "seguro-de-vida-riesgo-que-es",
+      "en": "life-insurance-cover-guide"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-life-insurance-types": {
+    "slug": {
+      "es": "tipos-de-seguros-de-vida",
+      "en": "types-of-life-insurance"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-insurance-agent-benefits": {
+    "slug": {
+      "es": "ventajas-agente-de-seguros",
+      "en": "insurance-agent-benefits"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-private-health-madrid": {
+    "slug": {
+      "es": "seguro-medico-privado-madrid",
+      "en": "private-health-insurance-madrid"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-best-health-madrid-2026": {
+    "slug": {
+      "es": "mejor-seguro-salud-madrid-2026",
+      "en": "best-health-insurance-madrid-2026"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-health-guide-spain-2026": {
+    "slug": {
+      "es": "guia-seguro-salud-espana-2026",
+      "en": "health-insurance-guide-spain-2026"
+    },
+    "date": "2026-02-15"
+  },
+  "blog-family-life-insurance": {
+    "slug": {
+      "es": "seguro-vida-esencial-familia",
+      "en": "life-insurance-family-protection"
+    },
+    "date": "2026-01-28"
+  },
+  "blog-pet-insurance-worth-it": {
+    "slug": {
+      "es": "seguros-mascotas-2026-vale-la-pena",
+      "en": "pet-insurance-worth-it-2026"
+    },
+    "date": "2026-03-01"
+  },
+  "blog-mortgage-life-insurance": {
+    "slug": {
+      "es": "seguro-vida-hipoteca-obligatorio",
+      "en": "life-insurance-required-with-mortgage"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-dog-liability-madrid-law": {
+    "slug": {
+      "es": "seguro-perros-madrid-ley-bienestar-2026",
+      "en": "dog-liability-insurance-madrid-2026"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-advisor-vs-comparison-site": {
+    "slug": {
+      "es": "asesor-seguros-vs-portal-online",
+      "en": "insurance-advisor-vs-comparison-site"
+    },
+    "date": "2026-04-13"
+  },
+  "blog-insurance-boadilla": {
+    "slug": {
+      "es": "seguros-boadilla-del-monte",
+      "en": "insurance-boadilla-del-monte"
+    },
+    "date": "2026-04-14"
+  },
+  "blog-mandatory-dog-insurance-madrid": {
+    "slug": {
+      "es": "seguro-perro-obligatorio-madrid",
+      "en": "mandatory-dog-insurance-madrid"
+    },
+    "date": "2026-04-14"
+  },
+  "blog-health-insurance-cost-madrid": {
+    "slug": {
+      "es": "cuanto-cuesta-seguro-salud-madrid",
+      "en": "health-insurance-cost-madrid"
+    },
+    "date": "2026-04-14"
+  },
+  "blog-family-dental-madrid": {
+    "slug": {
+      "es": "seguro-dental-familias-madrid",
+      "en": "family-dental-insurance-madrid"
+    },
+    "date": "2026-04-14"
+  },
+  "blog-self-employed-health-madrid": {
+    "slug": {
+      "es": "mejor-seguro-salud-autonomos-madrid",
+      "en": "best-health-insurance-self-employed-madrid"
+    },
+    "date": "2026-04-14"
+  },
+  "blog-mortgage-life-boadilla": {
+    "slug": {
+      "es": "seguros-vida-hipoteca-boadilla-madrid",
+      "en": "mortgage-life-insurance-boadilla"
+    },
+    "date": "2026-04-14"
+  },
+  "blog-employer-accident-insurance-madrid": {
+    "slug": {
+      "es": "seguro-accidentes-convenio-madrid",
+      "en": "employer-accident-insurance-madrid"
+    },
+    "date": "2026-04-14"
+  },
+  "blog-retirement-savings-madrid": {
+    "slug": {
+      "es": "seguro-ahorro-jubilacion-madrid",
+      "en": "retirement-savings-insurance-madrid"
+    },
+    "date": "2026-04-14"
+  },
+  "blog-self-employed-health-tax": {
+    "slug": {
+      "es": "seguro-medico-autonomos-madrid-deduccion-fiscal",
+      "en": "self-employed-health-insurance-tax-deduction"
+    },
+    "date": "2026-04-17"
+  },
+  "blog-family-funeral-madrid": {
+    "slug": {
+      "es": "seguro-decesos-familiar-madrid-que-cubre",
+      "en": "funeral-insurance-madrid-guide"
+    },
+    "date": "2026-04-17"
+  },
+  "blog-dental-vs-health-madrid": {
+    "slug": {
+      "es": "seguro-dental-vs-salud-completa-madrid",
+      "en": "dental-vs-comprehensive-health-insurance"
+    },
+    "date": "2026-04-17"
+  },
+  "blog-sunscreen-guide": {
+    "slug": {
+      "es": "como-aplicar-protector-solar-beneficios",
+      "en": "how-to-apply-sunscreen"
+    },
+    "date": "2026-06-03"
+  },
+  "blog-mortgage-disability-gap-2026": {
+    "slug": {
+      "es": "cuanto-te-indemniza-realmente-tu-seguro-hipoteca-nomina-en-invalidez-solo-50"
+    },
+    "date": "2026-04-23"
+  },
+  "blog-family-protection-18000-2026": {
+    "slug": {
+      "es": "por-que-necesitas-mas-de-9-000e-en-proteccion-familiar-madrid-2026-must-have"
+    },
+    "date": "2026-04-23"
+  },
+  "blog-european-pet-passport-2026": {
+    "slug": {
+      "es": "pasaporte-europeo-mascotas-obligatorio-2026-vacunas-precio-madrid"
+    },
+    "date": "2026-04-23"
+  },
+  "blog-fbi-background-check-spain": {
+    "slug": {
+      "en": "fbi-background-check-spain"
+    },
+    "date": "2026-11-18"
+  },
+  "blog-moving-usa-spain-documents-insurance": {
+    "slug": {
+      "en": "moving-usa-spain-documents-insurance"
+    },
+    "date": "2026-11-18"
+  }
+}

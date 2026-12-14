@@ -61,380 +61,251 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   ]
 },
   "seguro-medico-privado-madrid": {
-    "title": "What is the best private health insurance in Madrid? | Guide 2026",
-    "excerpt": "Before taking out private health insurance in Madrid, read this. No marks, no pressure. We explain what to look at, how much it costs and how to choose wisely according to your situation.",
-    "metaTitle": "What is the best private health insurance in Madrid? | Guide 2026",
-    "metaDescription": "Before taking out private health insurance in Madrid, read this. No marks, no pressure. We explain what to look at, how much it costs and how to choose wisely according to your situation.",
-    "imageAlt": "Premium medical insurance advice in Madrid",
-    "sections": [
-      {
-        "heading": "Guide without marks or pressure to choose in Madrid",
-        "content": [
-          "If you have come here looking for a list of companies with their logo and their price, this article is going to disappoint you. And that's a good sign.",
-          "The question \"what is the best private health insurance for Madrid?\" does not have a catalog answer. He has an answer for you. Because the best insurance is the one that fits your real situation: your age, your neighborhood, if you have children, if you have already had a bad experience with other insurance, if you go to the doctor twice a year or much more frequently.",
-          "What I can give you in this guide are the exact criteria that I use after more than ten years advising people in Madrid. Without detours, without small print that you miss and without trying to sell you anything you don't need."
-        ]
-      },
-      {
-        "heading": "Quick response (for those in a hurry)",
-        "content": [
-          "There is no single \"best\" private health insurance for Madrid. The choice depends on three key factors: that the medical team has specialists close to where you live, that the co-payment conditions fit with the frequency with which you use the insurance and that the coverage responds to your life stage.",
-          "The indicative prices in Madrid range between €25 and €120 per month per person, depending on the type and profile. If you need guidance without obligation, you can call or write to us and in a single conversation we will have this resolved."
-        ]
-      },
-      {
-        "heading": "Why more and more Madrid residents take out private insurance",
-        "content": [
-          "Madrid has a public health system that works well in serious emergencies. But the reality is that the average wait for a diagnostic test in Madrid usually exceeds 67 days. For a specialist consultation, the time can take several months.",
-          "This is not a specific failure of the system: it is the consequence of a sustained demand on a structure that does not grow at the same rate. The result is that many people come to me after having waited too long or simply because they have reached a point in their lives (motherhood, retirement, etc.) where they can no longer afford that uncertainty.",
-          "\"Since I arrived in Spain it has been constant support. You can see the experience and the very human way of guiding.\" — Luis, client."
-        ]
-      },
-      {
-        "heading": "The 6 real criteria to choose good insurance",
-        "content": [
-          "1. Are there doctors in your area? Madrid is huge. Don't trust the national network, check which specialists are near your neighborhood (Móstoles, Alcobendas, Vallecas, etc.).",
-          "2. With copay or without copay? No copay for frequent use or families; with co-payment for young people looking to pay the minimum monthly.",
-          "3. How do emergencies work? Specifically ask: What hospital can I go to at 3 a.m. in my area?",
-          "4. Does it include real mental health? Insurance that only offers 4 sessions a year or with two-week waits, in practice, does not cover mental health.",
-          "5. Quality of telemedicine: Is it a quick video consultation or a two-hour waiting screen?",
-          "6. Pre-existing illnesses: If you have a previous condition, you should discuss it before contracting to find out if there are exclusions or waiting periods."
-        ]
-      },
-      {
-        "heading": "Indicative prices in Madrid for 2026",
-        "content": [
-          "• Young (20–35 years): €20 – €35 (with co-payment) / €40 – €65 (without co-payment)",
-          "• Adult (36–55 years): €35 – €60 (with co-payment) / €60 – €95 (without co-payment)",
-          "• Senior (56–70 years): €70 – €120 (with co-payment) / €90 – €160 (without co-payment)",
-          "• Family (2 adults + 2 children): €160 – €260 (without co-payment)",
-          "Note: Ranges depend on the declared health profile and specific coverages. If they offer you something much cheaper, check the exclusions."
-        ]
-      },
-      {
-        "heading": "If you want to change your current insurance (and you don't know how)",
-        "content": [
-          "It is the most common situation. Insurance in Spain is renewed annually. To not renew, you must notify ONE MONTH in advance of expiration.",
-          "Be careful with waiting periods: the time from when you hire until you can use surgeries or maternity (usually 6-8 months). Never cancel the old one until you have the new active one."
-        ]
-      },
-      {
-        "heading": "Profiles: Youth, Families and Seniors",
-        "content": [
-          "For young people: We recommend low-cost policies with co-payment to cover the essentials without paying for what you don't use.",
-          "For families: The one without copayment is usually more profitable due to the frequency of visits to the pediatrician (check 24-hour pediatric emergencies near your area).",
-          "For seniors (+55): Look for renewal guaranteed by contract. At this age, the insurer should not be able to exclude you based on accumulated medical history."
-        ]
-      },
-      {
-        "heading": "The small print that later hurts",
-        "content": [
-          "Always check session limits in physical therapy or psychology. Confirms the real scope of the declared preexistences. And it assumes that there will be an annual price update linked to the medical CPI, it is normal in the sector."
-        ]
-      }
-    ],
-    "tips": [
-      "Check specialists near your postcode, not just in the general network.",
-      "\"No copay\" is usually more cost-effective if you have small children.",
-      "Give one month's notice if you want to change companies.",
-      "Always ask about contract-guaranteed renewal."
-    ],
-    "faqs": [
-      {
-        "question": "How much does private health insurance cost in Madrid?",
-        "answer": "In Madrid prices vary between €20 and €160 per month per person. Families usually pay between €130 and €260 total depending on the number of members and the modality chosen."
-      },
-      {
-        "question": "Can I contract if I have previous illnesses?",
-        "answer": "Yes, but they must be declared. Depending on the case, there may be an exclusion of that condition, a waiting period or complete acceptance. Consulting with an advisor before signing is key."
-      },
-      {
-        "question": "From what age can I hire?",
-        "answer": "There is no legal maximum age, but after 65 years of age the conditions change. There are senior policies with adapted coverage. The important thing is the guarantee of non-exclusion later."
-      },
-      {
-        "question": "Can the self-employed deduct health insurance?",
-        "answer": "Under the direct-estimation framework, the rule may treat health-insurance premiums for the taxpayer, spouse and children under 25 living with the taxpayer as a deductible expense, subject to the applicable requirements. The limit is €500 per eligible person and €1,500 where the disability rule applies; this is not an automatic tax refund. Confirm your case with the Spanish Tax Agency or a tax adviser."
-      },
-      {
-        "question": "What does the base coverage in Madrid include?",
-        "answer": "Generally: general medicine, specialists, diagnostic tests, 24-hour emergencies and telemedicine. Surgery and hospitalization are usually part of complete ranges."
-      },
-      {
-        "question": "Is it worth it if I already have Social Security?",
-        "answer": "Public insurance is essential for complex processes. Private insurance may offer different channels or providers, but access times depend on the product, network and appointment availability."
-      }
-    ]
-  },
+  "title": "Private health insurance in Madrid: networks, cover and continuity",
+  "excerpt": "Check the care you need, where it is provided and when cover begins, without generic tariffs or acceptance promises.",
+  "metaTitle": "Private health insurance in Madrid: networks, cover and continuity | VPI",
+  "metaDescription": "Check the care you need, where it is provided and when cover begins, without generic tariffs or acceptance promises.",
+  "imageAlt": "Premium medical insurance advice in Madrid",
+  "sections": [
+    {
+      "heading": "What private cover provides and what it does not establish",
+      "content": [
+        "It can provide the contracted private services through a network or reimbursement arrangement. It does not automatically replace public-health entitlements or establish immigration compliance. Nor does it remove every wait: availability depends on the provider, specialty and service.",
+        "Start with three decisions: outpatient care or hospital cover too, the providers you need, and the fixed and variable costs you can sustain. Access to specialists does not turn an outpatient policy into hospital insurance."
+      ]
+    },
+    {
+      "heading": "Check the network in your part of Madrid",
+      "content": [
+        "Use the directory for the exact plan, not a generic insurer list. Record location, address, clinician, specialty and required services. Confirm emergency and hospital services separately and identify authorisation requirements.",
+        "If your clinician is outside the network, reimbursement only helps when the service qualifies and the percentages, excesses, sublimits and documentation requirements are met. It is not repayment of any invoice or unrestricted choice."
+      ]
+    },
+    {
+      "heading": "Premiums, copayments and a sustainable budget",
+      "content": [
+        "Request a current offer and compare annual costs for the same services. Separate premiums, copayments for insured services and uninsured costs. Establish whether a cap is individual and which charges count; one product’s cap does not apply to every policy.",
+        "This guide establishes no universal Madrid, family or senior tariff. Entry and continuation ages, benefits and prices depend on the product. Use the over-70s guide for that question without assuming guaranteed admission at a particular age."
+      ]
+    },
+    {
+      "heading": "Acceptance, waiting periods and exclusions",
+      "content": [
+        "Answer the insurer’s questionnaire accurately. The outcome may be acceptance, exclusions or other conditions, or refusal. An existing condition does not establish a universal underwriting response.",
+        "A waiting period delays specified benefits; an exclusion does not disappear when that period ends. Obtain acceptance and the effective date before cancelling existing cover, checking the contractual notice requirements as well."
+      ]
+    },
+    {
+      "heading": "Ordinary care and immigration are different purposes",
+      "content": [
+        "If you seek private care using a passport or need insurance for an immigration procedure, establish the purpose first. Accepted documentation and the plan must be confirmed through the relevant channel. A residence product is not automatically suitable for everyone without a NIE, and an ordinary policy is not automatically valid for a procedure.",
+        "VPI operates through the exclusive agency relationships disclosed on the website. It can help explain offers available through its channels without claiming whole-market independence, undocumented experience or guaranteed individual terms. WhatsApp and email allow a voluntary enquiry."
+      ]
+    }
+  ],
+  "tips": [
+    "Separate outpatient and hospital needs.",
+    "Confirm location, clinician and service.",
+    "Do not cancel existing cover before acceptance."
+  ],
+  "faqs": [
+    {
+      "question": "Does private insurance replace public healthcare?",
+      "answer": "Not automatically. Public entitlement and a private contract have different rules and purposes."
+    },
+    {
+      "question": "Can I choose any Madrid hospital?",
+      "answer": "Only under the applicable network, plan or reimbursement rules. Confirm the location and service."
+    },
+    {
+      "question": "Does a waiting period remove an exclusion?",
+      "answer": "No. They are different conditions and need separate checks."
+    }
+  ]
+},
   "mejor-seguro-salud-madrid-2026": {
-    "title": "Best Health Insurance in Madrid 2026: Complete guide to coverage and hospitals",
-    "excerpt": "We explain the private health options in Madrid for 2026: medical tables, reference hospitals, prices and how to choose without paying more.",
-    "metaTitle": "Best health insurance Madrid 2026 | Valentine",
-    "metaDescription": "Guide updated April 2026 to choose private health insurance in Madrid. Medical charts, prices, hospitals and the conditions worth checking before you decide.",
-    "imageAlt": "Premium medical consultation in Madrid",
-    "sections": [
-      {
-        "heading": "The panorama of private health in Madrid in 2026",
-        "content": [
-          "The private healthcare landscape in Madrid has evolved towards total integration with technology. In 2026, the key is not only to have insurance, but to know which hospital network you are going to use and what digital services they offer you.",
-          "I have been advising families in Madrid for more than 10 years and what they ask me most is not the price, but whether their usual doctor will be in the picture, or if the hospital closest to their home is included. That's exactly the right conversation.",
-          "In this article we break down the real factors that determine whether health insurance fits your life in Madrid in 2026."
-        ]
-      },
-      {
-        "heading": "How are medical tables classified in Madrid?",
-        "content": [
-          "Not all health insurances have the same network of doctors and hospitals. In Madrid, the paintings can be classified into four profiles according to their breadth and quality:",
-          "• Basic / essential frame: reduced network, suitable for occasional use. Good option for young and healthy people.",
-          "• Broad/complete list: more than 40,000 doctors in Spain, including large private hospitals in Madrid. Ideal for families.",
-          "• Table without co-payment: same scope as the previous one, but without payment per visit. Recommended if you use the insurance frequently.",
-          "• Premium / top table: it may offer broader hospital and diagnostic options, but the exact network, room terms and services depend on the product.",
-          "Before contracting, we always check together that your trusted doctor and the hospital closest to your home are included in the chosen option."
-        ]
-      },
-      {
-        "heading": "Reference hospitals in Madrid: what you should check",
-        "content": [
-          "Insurance is only as good as the door it opens for you. In Madrid there are more than 1,000 doctors in the Community alone, and some insurance covers the large private reference hospitals in the city center, as well as centers in the western area (Boadilla, Pozuelo, Las Rozas).",
-          "What you should verify before signing: if the hospital closest to your home is included, if it has 24-hour private emergencies, and if the insurance covers complete hospitalization or only outpatient consultations.",
-          "In 2026, most of these centers allow instant management via app: appointments, authorizations, results. It is a factor that makes a difference in everyday life."
-        ]
-      },
-      {
-        "heading": "Copay vs. without co-payment: which one is best for you in Madrid",
-        "content": [
-          "With co-payment, the monthly premium is lower but you pay between €1 and €6 for each consultation or service. With no co-payment, the fee is somewhat higher but you do not pay anything at the time.",
-          "For families with children who go to the doctor frequently, no co-payment is usually cheaper in the medium term. For young, healthy adults who use insurance a few times a year, co-pay may be more cost-effective.",
-          "This is one of the first conversations we have when advising you: calculating which modality saves you the most money according to your real usage profile."
-        ]
-      },
-      {
-        "heading": "Indicative prices in Madrid in 2026",
-        "content": [
-          "Prices vary depending on age, coverage and modality. As an indicative reference for 2026:",
-          "• Young person: price depends on age, modality, co-payment and acceptance conditions.",
-          "• Adult: a full modality can vary according to age, cover, co-payment and health questionnaire.",
-          "• Family: the combined premium depends on ages, composition, modality and product conditions.",
-          "• From 50 years old: prices rise progressively, so it is important not to wait.",
-          "These ranges are indicative. The most important thing is not just the price, but what exactly the policy includes and how it fits with your actual situation."
-        ]
-      },
-      {
-        "heading": "Telemedicine in Madrid: what has changed in 2026",
-        "content": [
-          "In 2026, telemedicine is no longer an extra but an integrated part of most health insurance. Video consultations with specialists, 24-hour medical chat, electronic prescriptions and remote treatment monitoring.",
-          "In a city like Madrid, where traveling consumes a lot of time, being able to resolve an urgent query from home without traveling is a real advantage.",
-          "Always check if telemedicine is included as a base service or if it is an optional addition with an extra cost."
-        ]
-      },
-      {
-        "heading": "Does it make sense to have private insurance if I already have Social Security?",
-        "content": [
-          "Yes. Social Security offers universal coverage. A private policy may offer different channels or providers, but appointments and access conditions depend on the product and current network.",
-          "A private policy may offer different channels or providers, but appointments and access conditions depend on the product and current network.",
-          "It is not about replacing public health, but rather complementing it for times when time matters."
-        ]
-      },
-      {
-        "heading": "How can I help you choose without pressure?",
-        "content": [
-          "As a registered insurance agent, I help you review the products and cover options available through the professional relationships we work with, explaining the differences before you decide.",
-          "The process starts with a conversation on WhatsApp or phone in which I ask about your current doctor, actual use and budget, then explain the available options and their conditions.",
-          "No endless forms, no pressure, no hidden fine print. Only clear information so you can decide wisely."
-        ]
-      }
-    ],
-    "tips": [
-      "Always verify that your trusted doctor is on the list before contracting.",
-      "Telemedicine in 2026 can save you unnecessary trips in Madrid.",
-      "Don't wait until you need the insurance to take it out: the gaps are real.",
-      "Compare medical charts, not just prices.",
-      "A 15-minute conversation can save you months of doubts."
-    ],
-    "faqs": [
-      {
-        "question": "What is the best health insurance in Madrid in 2026?",
-        "answer": "There is no single \"best\" insurance: there is the one that best fits your situation. The key factors are that your doctor is in the picture, that the hospital closest to your home is included, and that the price is sustainable. As a registered insurance agent in Madrid, I analyze several options without obligation."
-      },
-      {
-        "question": "What is the difference between insurance with co-payment and without co-payment?",
-        "answer": "The insurance without copay covers all consultations without paying anything at the time. The co-payment has a lower premium but you pay between 1 and 6 euros per visit. For families with children, the one without co-payment is usually cheaper; For young adults with occasional use, co-pay may be more cost-effective."
-      },
-      {
-        "question": "How much does private health insurance cost in Madrid?",
-        "answer": "There is no universal figure. The premium depends on ages, composition, modality, co-payments, health questionnaire and acceptance conditions. The important thing is not to choose only by price but by what it includes."
-      },
-      {
-        "question": "What hospitals are included in health insurance in Madrid?",
-        "answer": "It depends on the policy. What you should check: if your reference hospital is included, if it has a 24-hour private emergency room and if the insurance covers complete hospitalization. As a registered insurance agent, I show you exactly which hospitals each option covers before you decide."
-      },
-      {
-        "question": "Can I take out health insurance as a foreigner or applying for residency?",
-        "answer": "Yes. Many of the insurances that I manage are available for foreign residents, even during the processing of the NIE or residence permit. Some consulates require private insurance as part of the visa documentation."
-      },
-      {
-        "question": "Does it make sense to have private insurance if I already have Social Security?",
-        "answer": "Yes. Private insurance can complement public healthcare with different channels or providers, but appointment timing and access depend on the selected product and current network."
-      },
-      {
-        "question": "What is the deficiency and how long does it last?",
-        "answer": "The grace period is the period from when you contract until you can use certain coverage. General consultations and emergencies have a minimum waiting period (0-2 months). Maternity, surgeries and some specialties can be 6-12 months. That's why it's better to hire before you need it."
-      },
-      {
-        "question": "Can I change insurance if I already have one?",
-        "answer": "Yes, although you must review the conditions of your current policy (expiry date, gaps already met). As a registered insurance agent I analyze your situation and tell you if it is worth changing now or waiting. In many cases, recognition of seniority can be negotiated with the new insurer."
-      },
-      {
-        "question": "Can I choose my doctor with private insurance in Madrid?",
-        "answer": "Yes, within the medical team of the chosen company. Some insurance companies have extensive lists with more than 40,000 doctors in Spain, which makes it very likely that your trusted doctor is already included. We always check it before hiring."
-      },
-      {
-        "question": "Does insurance cover emergencies in Madrid?",
-        "answer": "Most cover emergencies in their own private centers, and some also in public hospitals if private ones are not available. It is a fundamental point to review, especially if you have children or elderly dependents."
-      }
-    ]
-  },
+  "title": "Comparing health insurance in Madrid: one checklist per offer",
+  "excerpt": "Compare provider networks, hospital cover, copayments and acceptance terms without rankings or market-wide figures.",
+  "metaTitle": "Comparing health insurance in Madrid: one checklist per offer | VPI",
+  "metaDescription": "Compare provider networks, hospital cover, copayments and acceptance terms without rankings or market-wide figures.",
+  "imageAlt": "Premium medical consultation in Madrid",
+  "sections": [
+    {
+      "heading": "Choose the criteria before comparing insurers",
+      "content": [
+        "There is no established “best insurer” for every Madrid resident. Make a record for each offer using the same needs and comparison date. This guide does not rank insurers by prestige or attribute network sizes or copayment amounts to the whole market.",
+        "Record the insured people, purpose, start date, outpatient needs and any hospital requirement. For an immigration procedure, use its requirements and the applicable channel rules rather than equating ordinary medical care with administrative compliance."
+      ]
+    },
+    {
+      "heading": "First column: practical access",
+      "content": [
+        "For each offer confirm clinicians, locations and services; a hospital brand’s inclusion does not establish cover at every site. Ask about emergencies, tests, authorisations and admission. No universal appointment or diagnosis deadline is promised.",
+        "For telemedicine check practitioners, hours, services and when in-person care is needed. Video consultations, prescriptions and second opinions are not assumed to be included in every plan, nor does a product announcement automatically apply to yours."
+      ]
+    },
+    {
+      "heading": "Second column: financial terms",
+      "content": [
+        "Record the annual premium, payment schedule, promotion and subsequent conditions. Separate copayments for insured services, applicable caps and uninsured costs. “No copayments” does not mean payment for every service requested.",
+        "Hypothetical comparison without tariffs: two plans can have the same premium but different hospital benefits or networks. Equal prices do not make them equivalent. Use the copayment tool after establishing the scope."
+      ]
+    },
+    {
+      "heading": "Third column: acceptance and continuity",
+      "content": [
+        "Check the questionnaire, written acceptance, exclusions, waiting periods and effective date. There are no universal waiting-period ranges or promises of admission based on a NIE, age or previous policy.",
+        "Before switching, coordinate expiry and contractual notice on the existing policy. A proposal is not yet new cover and does not automatically remove conditions or waiting periods."
+      ]
+    },
+    {
+      "heading": "Questions for VPI",
+      "content": [
+        "Ask for included, excluded or unconfirmed against each requirement and the source document for the answer. The record supports a specific commercial enquiry without becoming a ranking.",
+        "VPI is not an independent brokerage: its responsible professionals act through the exclusive agency relationships disclosed with their respective insurers. Proposals must respect that scope and channel rules. Individual prices, acceptance or immigration outcomes are not guaranteed."
+      ]
+    }
+  ],
+  "tips": [
+    "Use the same criteria for each offer.",
+    "Mark unconfirmed points before comparing prices.",
+    "Confirm acceptance and dates before switching."
+  ],
+  "faqs": [
+    {
+      "question": "Is one insurer best for everyone in Madrid?",
+      "answer": "No universal ranking is established. Decide using equivalent needs and conditions."
+    },
+    {
+      "question": "Does no-copayment insurance pay for any consultation?",
+      "answer": "No. It must be an insured service satisfying the network, authorisation and exclusion rules."
+    },
+    {
+      "question": "Does an existing policy remove waiting periods?",
+      "answer": "Only where accepted and confirmed under the applicable terms. Continuity is not automatic."
+    }
+  ]
+},
   "guia-seguro-salud-espana-2026": {
-    "title": "Guide to choosing the best health insurance in Spain in 2026",
-    "excerpt": "Telemedicine, medical network, 2026 prices and the keys that really help you compare health options with more criteria.",
-    "metaTitle": "Guide to choosing the best health insurance in Spain in 2026 | VPI",
-    "metaDescription": "Learn to compare health insurance in Spain: telemedicine, co-payment, hospitalization, medical network and prices 2026. Clear guidance without commercial pressure.",
-    "imageAlt": "Medical team reviewing health insurance options",
-    "sections": [
-      {
-        "heading": "Why choosing health insurance in 2026 is different?",
-        "content": [
-          "The health insurance landscape in Spain has changed a lot in recent years. Telemedicine has established itself as a common service, medical networks have expanded and the available modalities are more diverse than ever.",
-          "In 2026, it is not enough to look at the price of the monthly payment. You have to understand what type of use you are going to make of the insurance: do you need hospitalization? Do you prefer co-payment or no co-payment? Are you interested in being able to choose a doctor outside the box?",
-          "This guide helps you sort out the right questions before comparing options."
-        ]
-      },
-      {
-        "heading": "Copay vs. no copay: what's best for you?",
-        "content": [
-          "Copayment means that you pay a small amount each time you use a medical service (consultation, emergency room, tests). In exchange, the monthly fee is usually lower.",
-          "Without a co-pay, the fee is higher but you don't pay anything extra when you go to the doctor. Which is better? It depends on your frequency of use.",
-          "If you use the insurance a few times a year, the copay may be cheaper. If you have a family with small children or situations that require frequent visits, the no co-payment is usually more profitable in the medium term.",
-          "The important thing is to do this reflection before looking only at the monthly payment number."
-        ]
-      },
-      {
-        "heading": "Telemedicine: what has changed in 2026",
-        "content": [
-          "Telemedicine is no longer an extra, but an integrated part of most health insurance. Video consultations with specialists, 24-hour medical chat, electronic prescriptions and remote treatment monitoring.",
-          "In 2026, many companies will allow you to resolve urgent queries without traveling, which saves time and reduces waits. Some modalities even offer a second medical opinion online.",
-          "Check if your insurance includes telemedicine as a base service or if it is an optional addition."
-        ]
-      },
-      {
-        "heading": "Medical network vs. refund: understand the difference",
-        "content": [
-          "With a closed medical list, you go to the centers and professionals that the company has contracted. It is usually cheaper and management is simpler.",
-          "With reimbursement, you can go to any professional (inside or outside the box) and the company returns a percentage of the expense. It offers more freedom but the cost is usually higher.",
-          "In Spain, the majority of insured people opt for a medical plan, but if you have a trusted specialist outside the network, reimbursement can make a lot of sense."
-        ]
-      },
-      {
-        "heading": "Hospitalization: the coverage that makes the difference",
-        "content": [
-          "Not all health insurance includes hospitalization. There are more outpatient modalities (consultations, tests, emergencies) and other complete ones that cover surgical interventions and admissions.",
-          "If your priority is more complete protection, make sure hospitalization is included. It is the most important difference between a basic modality and a complete one.",
-          "Also check the conditions: single room, companion, type of center. These details can greatly change the actual experience."
-        ]
-      },
-      {
-        "heading": "Indicative prices in 2026",
-        "content": [
-          "Health insurance prices in Spain vary greatly depending on age, province, type and company. As general guidance in 2026:",
-          "• Outpatient modality with co-payment: review the premium and per-use cost for the specific product.",
-          "• Complete modality without co-payment: review hospitalisation, waiting periods, authorisations and premium according to age and cover.",
-          "• Reimbursement mode: review percentages, limits, eligible services and premium for the specific product.",
-          "These ranges are indicative. What matters is not just the price, but what it includes and how it fits with your real situation."
-        ]
-      },
-      {
-        "heading": "5 steps to choose your health insurance well",
-        "content": [
-          "1. Define your real use: how many times a year do you go to the doctor? Do you need hospitalization?",
-          "2. Decide copay or no copay based on your frequency of use.",
-          "3. Check the medical network in your area: are the centers and specialists that interest you available?",
-          "4. Compare at least 3 options with a clear reading of coverage, not just price.",
-          "5. Ask for personalized guidance: A 10-minute conversation can save you months of doubts."
-        ]
-      }
-    ],
-    "tips": [
-      "Don't just compare prices: compare real coverage.",
-      "Always ask if it includes hospitalization.",
-      "Check the medical network in your province before hiring.",
-      "Telemedicine in 2026 can be your best ally."
-    ]
-  },
+  "title": "Choosing health insurance in Spain: a practical guide",
+  "excerpt": "Review provider networks, hospital cover, copayments and reimbursement before comparing quotes and terms.",
+  "metaTitle": "Choosing health insurance in Spain: a practical guide | VPI",
+  "metaDescription": "Review provider networks, hospital cover, copayments and reimbursement before comparing quotes and terms.",
+  "imageAlt": "Medical team reviewing health insurance options",
+  "sections": [
+    {
+      "heading": "Start with the care you need",
+      "content": [
+        "Define consultations, tests and hospital cover separately. List important providers, territory and the start date. An outpatient plan does not automatically include admission or surgery."
+      ]
+    },
+    {
+      "heading": "Copayments and annual cost",
+      "content": [
+        "Compare annual premiums and copayments for insured services with equivalent benefits. No-copayment cover does not pay for excluded care. Expected use, caps and charges determine the result, not having children or belonging to an age group alone."
+      ]
+    },
+    {
+      "heading": "Telemedicine: check the actual service",
+      "content": [
+        "Check clinicians, opening hours, video consultations, prescriptions and second opinions where included. Plans need not offer the same services, and remote consultations do not replace every in-person assessment."
+      ]
+    },
+    {
+      "heading": "Provider networks and reimbursement",
+      "content": [
+        "A network policy uses contracted clinicians and facilities on the plan’s terms. For reimbursement, check eligible providers and services, percentage, excess, sublimits and documents. It is not repayment of any invoice."
+      ]
+    },
+    {
+      "heading": "Hospitalization: the coverage that makes the difference",
+      "content": [
+        "Not all health insurance includes hospitalization. There are more outpatient modalities (consultations, tests, emergencies) and other complete ones that cover surgical interventions and admissions.",
+        "If your priority is more complete protection, make sure hospitalization is included. It is the most important difference between a basic modality and a complete one.",
+        "Also check the conditions: single room, companion, type of center. These details can greatly change the actual experience."
+      ]
+    },
+    {
+      "heading": "The quote and payment schedule",
+      "content": [
+        "Request a current quote for the specific people and terms. Distinguish the premium, payment schedule, promotions and subsequent conditions. No unsupported tariff ranges are supplied."
+      ]
+    },
+    {
+      "heading": "Before buying",
+      "content": [
+        "Confirm acceptance, waiting periods, exclusions, start date and continuity before cancelling an existing policy. Compare available offers on the same basis and ask which document establishes each benefit. VPI provides guidance within its disclosed exclusive agency relationships."
+      ]
+    }
+  ],
+  "tips": [
+    "Check the network and hospital benefits.",
+    "Compare annual premiums and usage costs.",
+    "Obtain acceptance and the effective date."
+  ]
+},
   "cuanto-cuesta-seguro-salud-madrid": {
-    "title": "How much does health insurance cost in Madrid? Real prices 2026",
-    "excerpt": "Are you looking for health insurance in Madrid and only see confusing offers? We break down actual prices by age, coverage type, and medical condition without the fine print.",
-    "metaTitle": "Health Insurance Price Madrid 2026 · How much does it really cost?",
-    "metaDescription": "Find out how much health insurance costs in Madrid in 2026. Prices for self-employed workers, families and individuals. Honest comparison without fine print.",
-    "imageAlt": "Analysis of health insurance costs in the Community of Madrid",
-    "sections": [
-      {
-        "heading": "Understanding the private health market in the Community of Madrid",
-        "content": [
-          "The Community of Madrid has a wide private-health offer and a corresponding variety of prices. Advertised starting prices can describe a limited modality and should not be treated as a complete solution for a family or a self-employed person. In 2026, the cost of private healthcare is influenced by the modality, medical network, age, health questionnaire and acceptance conditions.",
-          "It is vital to understand that health insurance in Madrid is an investment in time and peace of mind. A private policy may offer different channels and providers, but availability and access depend on the contracted modality, medical network and appointment conditions. In our consultancy in Boadilla del Monte, we use this framework to bring price expectations back to the actual policy terms. A low premium may also come with exclusions, waiting periods or co-payments, so compare the full conditions before deciding.",
-          "The goal of this guide is to provide transparency. We want you, when you finish reading, to know what price range is reasonable for your personal situation and what factors you should keep an eye on so that your health premium doesn't go up unjustifiably next year. Madrid is possibly the best place in Spain to take out health insurance due to the number of specialists available, but it requires a clinical eye to choose the option that truly offers the best value for money without last-minute commercial tricks."
-        ]
-      },
-      {
-        "heading": "Variables determining price: Age, Modality and Co-payments",
-        "content": [
-          "The number one factor that determines the price of your health insurance in Madrid is your age. The premium also depends on modality, co-payments, health questionnaire and acceptance. A younger person may fall into a different tariff band from a 65-year-old person, but the actual quote and renewal price must be confirmed for the selected product. Some insurers offer different family conditions; check the composition and applicable tariff.",
-          "The type of insurance is the second major variable. The most economical option is the so-called \"Without Hospitalization\", which only covers consultations and basic diagnostic tests, ideal for those who only seek agility with the specialist. However, the star modality in Madrid is the \"Complete Insurance with Medical Chart\", which includes everything: from blood tests to complex surgery and hospitalization in a single room. Within this complete insurance, you can choose \"With Copay\" or \"Without Copay\". The co-payment allows you to greatly reduce the monthly bill (the premium) in exchange for paying a small amount (between 2 and 20 euros) each time you use medical services. If you visit the doctor infrequently, the annual savings can be very important.",
-          "Finally, previous medical history is a component that is often ignored by online comparators but is critical. If you have a pre-existing condition, such as a herniated disc or a diagnosed heart pathology, the insurer may \"exclude\" that pathology or apply a small surcharge. This is the reason why a generic web budget can change radically after taking the health questionnaire. In our officially registered consultancy, we know which companies in Madrid are more flexible with certain histories and which offer the best medical responses for each specific condition, avoiding unpleasant surprises after signing the contract."
-        ]
-      },
-      {
-        "heading": "Real price ranges in Madrid by profiles (January 2026)",
-        "content": [
-          "Young and Adult Individuals (18-40 years old): The premium depends on age, modality, co-payments, health questionnaire and acceptance conditions. Compare the actual quote and the price at renewal rather than relying on a generic range.",
-          "Families: This profile requires reviewing composition, expected use, modality, co-payments and medical network; the premium and pediatric or dental services depend on the specific policy.",
-          "Seniors and People over 65 years of age: This is a delicate section of advice. Contracting age, acceptance, health questionnaire and premium depend on the product and current conditions; confirm them before deciding."
-        ]
-      },
-      {
-        "heading": "Tax advantages for self-employed people in Madrid: \"Free\" insurance",
-        "content": [
-        "Under the direct-estimation framework, Spanish rules may allow health-insurance premiums paid by a self-employed taxpayer to be considered a deductible expense for the taxpayer and certain eligible family members, subject to the €500 and €1,500 statutory limits and other requirements. That limit is not an automatic refund or a euro-for-euro reduction in tax due; the individual tax effect must be checked with the official source or a tax adviser.",
-          "Private healthcare is a coverage decision for a self-employed person, not a guaranteed tax outcome. Some products may include daily compensation or other benefits, but those conditions belong to the selected policy and should be reviewed separately from the tax treatment.",
-          "For SMEs and local businesses there are collective health policies that can be studied according to the number of people, modality and contribution structure. The treatment of a company-paid premium and any employment-tax consequences depend on the structure and applicable rules; VPI explains the insurance, not individual tax advice."
-        ]
-      },
-      {
-        "heading": "Conclusion: Why compare with a Boadilla professional",
-        "content": [
-          "Choosing the right health insurance in Madrid based only on the price of the first Google result is a risk that can be expensive in the long term. Private healthcare is a service sector where the guarantee that insurance will respond when a complex illness arises is the only thing that really matters. In our consultancy in Boadilla del Monte, we provide that human technical criterion. We value not only the premium, but the quality of the medical staff in your neighborhood, the commitment to permanence, the shortcomings and, above all, the historical evolution of the price increases of each company.",
-          "Our intermediation has no additional cost to you. We explain the available options, network and conditions so you can decide with clear information; the insurer and policy determine the services and providers available.",
-          "If you're ready to stop guessing and want a review tailored to your age and needs, you can send us a message or fill out our health form. We will review the case and explain the available options and conditions before you decide."
-        ]
-      }
-    ],
-    "tips": [
-      "Always evaluate the medical team in your area: cheap insurance is of no use if you do not have specialists nearby in Madrid or Boadilla.",
-      "If you go to the doctor rarely, insurance with a balanced co-payment can save you more than €400 a year.",
-      "As a self-employed person, compare the health use, policy conditions and any applicable tax scope separately; the insurance decision should not depend on an assumed saving.",
-      "Always check the waiting period for interventions and deliveries: it is usually 6 to 10 months."
-    ],
-    "faqs": [
-      {
-        "question": "What is the cheapest insurance company in Madrid in 2026?",
-        "answer": "There is not only one. Depending on the month and promotions, different companies lead in price. The important thing is to compare capitals and exclusions so that what is cheap does not turn out to be expensive."
-      },
-      {
-        "question": "Can I take out the insurance if I already have an illness?",
-        "answer": "Yes, but that specific illness will likely be excluded from coverage or incur a surcharge. We study it case by case with total transparency."
-      }
-    ]
-  },
+  "title": "Health insurance costs in Madrid: how to compare quotes",
+  "excerpt": "Compare annual premiums and copayments on equivalent terms, with hypothetical examples and clear acceptance and tax limits.",
+  "metaTitle": "Health insurance costs in Madrid: how to compare quotes | VPI",
+  "metaDescription": "Compare annual premiums and copayments on equivalent terms, with hypothetical examples and clear acceptance and tax limits.",
+  "imageAlt": "Analysis of health insurance costs in the Community of Madrid",
+  "sections": [
+    {
+      "heading": "A general price range is not your quote",
+      "content": [
+        "Request a current offer for the people, plan, territory and dates concerned. Entry age, insured people, hospital cover, copayments and underwriting conditions can affect the offer. Read promotions alongside their duration and subsequent conditions. This guide does not establish actual Madrid price bands or one universally cheapest insurer."
+      ]
+    },
+    {
+      "heading": "What to add, without counting twice",
+      "content": [
+        "Start with the annual premium, even when paid monthly. Add expected copayments and other charges for insured services payable by the policyholder. Keep costs outside the policy separate: they do not disappear because a plan has “no copayments”.",
+        "Where there is a cap, identify the insured person, period and qualifying services. An individual cap is not one shared family cap. An excess or dental treatment charge under a fee schedule is not interchangeable with all medical copayments."
+      ]
+    },
+    {
+      "heading": "A reproducible hypothetical example",
+      "content": [
+        "Two invented offers with assumed equivalent benefits: A costs €50 a month plus €180 in estimated copayments; B costs €70 a month with no copayments for the services compared. A totals 50 × 12 + 180 = €780; B totals 70 × 12 = €840. The estimated difference is €60, not guaranteed savings.",
+        "If A’s copayments reached €300, it would total €900 and the order would change. These figures are not VPI or insurer tariffs. Use the comparison tool with your offers, checking limits and benefits before deciding on cost."
+      ]
+    },
+    {
+      "heading": "Health questions, waiting periods and acceptance",
+      "content": [
+        "Answer the insurer’s questionnaire accurately. Acceptance, exclusions or another decision may follow; this guide does not guarantee acceptance with an existing condition or assume a surcharge is always the outcome.",
+        "A waiting period postpones specified benefits; an exclusion defines what is not covered. An exclusion does not vanish merely because time passes. Before leaving existing cover, confirm acceptance, the start date and terms in writing."
+      ]
+    },
+    {
+      "heading": "Tax treatment does not make cover free",
+      "content": [
+        "Under Spain’s direct-estimation regime, Article 30.2.5 of the Personal Income Tax Act provides for qualifying health premiums covering the taxpayer, spouse and cohabiting children under 25, subject to its conditions: a €500 limit per person, or €1,500 for each person with a disability. This is a deductible expense, not an automatic refund.",
+        "The effect depends on tax circumstances. Choose sustainable cover first, then check the rule with AEAT or a tax adviser. Request a current proposal from VPI; tool results are not automatically inserted into a contact message."
+      ]
+    }
+  ],
+  "tips": [
+    "Compare annual premiums and equivalent benefits.",
+    "Apply caps to the right services and people.",
+    "Confirm the replacement before cancelling."
+  ],
+  "faqs": [
+    {
+      "question": "Does no-copayment cover eliminate every additional cost?",
+      "answer": "It removes copayments only for the insured services to which the plan applies. Exclusions and other charges require separate checks."
+    },
+    {
+      "question": "Is acceptance guaranteed with a medical history?",
+      "answer": "No. Complete the questionnaire and await the insurer’s decision and terms."
+    },
+    {
+      "question": "Does deducting €500 mean a €500 refund?",
+      "answer": "No. It is a deductible-expense limit in specified circumstances, not a fixed refund."
+    }
+  ]
+},
   "incluir-personas-poliza-medica": {
   "title": "Can I include more people in the medical policy? Complete guide 2026",
   "excerpt": "Yes you can, but not to anyone or at any time. We explain who can enter, how to do it, what happens with the price and what happens when someone has to be removed.",
@@ -632,10 +503,8 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
     {
       "heading": "What coverage is best for you as a self-employed person?",
       "content": [
-        "Tax treatment should not replace the cover decision. Review expected use, the medical network and whether co-payments, hospital cover or another modality make sense for you.",
-        "For young and healthy self-employed people, insurance with a moderate co-payment is usually the most economical option. You pay a low monthly premium and assume a small cost for each consultation. If you rarely go to the doctor, the combination of low premium + co-payment is more profitable than insurance without co-payment.",
-        "If you have children or pre-existing conditions, check acceptance, exclusions, co-payments and limits. No product should be described as unlimited access without support in its policy terms.",
-        "For self-employed people over 45 years of age, we recommend evaluating insurance with coverage for prostheses, rehabilitation and preventive medicine. At this age, regular check-ups and early detection can avoid long breaks in your professional activity."
+        "Choose according to services, network, acceptance and annual cost. Compare premiums and copayments for equivalent benefits; age or usage frequency alone does not establish which is cheaper.",
+        "Check hospital cover, authorisations, exclusions and waiting periods. Preventive care and check-ups belong with healthcare professionals; no programme is prescribed simply because of a generic age threshold, and absence from work cannot be guaranteed to be avoided."
       ]
     },
     {
@@ -654,11 +523,10 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
     }
   ],
   "tips": [
-    "Under direct estimation, the rule has a €500 limit per eligible person and €1,500 per eligible person with a disability when applicable; it is not an automatic refund.",
-    "Always keep the policy and payment invoices: The Treasury can ask you for documentation up to 4 years later.",
-    "If the policy or insured people change, check how that affects the documents and applicable treatment.",
-    "The insurance must cover illness: exclusively dental or life insurance does not qualify for this deduction.",
-    "For self-employed workers over 45, consider prosthesis and rehabilitation coverage: they will avoid long breaks in your activity."
+    "The direct-estimation rule has conditions and limits, not an automatic refund.",
+    "Retain the policy, invoices and payments for the applicable periods; check requirements with AEAT or an adviser.",
+    "Do not apply the specific health-premium rule to life or savings cover.",
+    "Compare the cover before assessing its tax effect."
   ],
   "faqs": [
     {
@@ -675,218 +543,154 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
     },
     {
       "question": "Is the health insurance of my child over 25 who is studying deductible?",
-      "answer": "No. The regulations specifically establish \"children under 25 years of age.\" Once they turn 25, the child stops generating the right to deduction, even if they are studying or are financially dependent on you."
+      "answer": "The cited rule concerns children under 25 who live with the taxpayer. Continuing education does not extend it; confirm the relevant period and payments."
     }
   ]
 },
   "seguro-dental-vs-salud-completa-madrid": {
-  "title": "Dental insurance or comprehensive health? What no one explains to you before hiring in Madrid",
-  "excerpt": "Many people in Madrid have only dental insurance without knowing that for little more they can have complete medical coverage. We help you decide without pressure.",
-  "metaTitle": "Dental insurance or comprehensive health? Madrid Guide",
-  "metaDescription": "Many people in Madrid have only dental insurance without knowing that for little more they can have complete medical coverage. We help you decide without pressure.",
+  "title": "Dental or comprehensive health insurance: how to compare",
+  "excerpt": "Separate dental care, outpatient medicine and hospital cover. Compare procedures, networks and costs without universal promises.",
+  "metaTitle": "Dental or comprehensive health insurance: how to compare | VPI",
+  "metaDescription": "Separate dental care, outpatient medicine and hospital cover. Compare procedures, networks and costs without universal promises.",
   "imageAlt": "Comparison between dental insurance and comprehensive health insurance in Madrid",
   "sections": [
     {
-      "heading": "The “dental only” trap",
+      "heading": "Start with the need, not a hierarchy",
       "content": [
-        "In Madrid, many people have dental insurance that cost them very little money, often included as a benefit on a credit card or as an add-on to home insurance. And they think: \"My mouth is covered, that's it.\" But there is a problem: having only dental insurance is like having good windshield insurance but not having damage coverage for the rest of the car.",
-        "Dental insurance covers cleanings, fillings, extractions and some other specialties such as root canals or dental prosthetics. But it doesn't cover anything else. If your knee hurts, if you have abdominal discomfort, if you need a blood test or a gynecological examination, dental insurance is of no use to you.",
-        "Here's the point many people miss: the price difference between dental insurance and a health policy with dental cover depends on age, modality, co-payments and acceptance. The health policy may add hospitalisation, emergencies or diagnostic tests, but the available services must be checked in its documentation."
+        "Dental and medical policies address different needs. Choosing dental cover alone is not a “trap” if you understand its scope and have healthcare arranged through another route. A medical policy described as comprehensive does not cover every possible service either."
       ]
     },
     {
-      "heading": "Honest comparison: what does each one cover?",
+      "heading": "Compare three scopes",
       "content": [
-        "Let's see clearly what each type of insurance offers so you can make an informed decision:",
-        "Basic Dental Insurance: services and price depend on the selected product:",
-        "• Annual inspection and cleaning included",
-        "• Simple fillings and extractions",
-        "• Dental x-rays",
-        "• Discounts on prostheses and aesthetic treatments (normally not included 100%)",
-        "• No or very low copay for most treatments",
-        "",
-        "Health Insurance with Dental included: modality, price and services depend on the selected product:",
-        "• All of the above plus: access to the services and medical network stated in the selected policy",
-        "• Complete hospitalization (single room in many cases)",
-        "• Emergency channels and availability according to the modality",
-        "• Diagnostic tests (analysis, x-rays, MRIs)",
-        "• Scheduled and urgent surgery",
-        "• Complete dental coverage: cleanings, fillings, extractions, root canals"
+        "Dental: check included procedures, patient-paid fees, tests and clinic networks. A negotiated fee does not mean the premium pays for the treatment.",
+        "Outpatient health: consultations and tests may be included on the plan’s terms, without assumed hospital admission. Health with hospital cover: check admission, surgery, authorisations, limits and exclusions. Dental benefits may remain separate or limited even within a broad medical policy."
       ]
     },
     {
-      "heading": "Profiles: which one suits you?",
+      "heading": "Make the comparison practical",
       "content": [
-        "There is no one-size-fits-all answer. It depends on your age, your family situation, your medical history and your ability to save. Here are some guidelines:",
-        "• \"Dental Only\" is suitable for you if: You are young (less than 30 years old), you are healthy, you do not have dependent children, and your priority is to maintain oral health without worrying about the rest. It is a risky profile, but understandable if your income is limited.",
-        "• \"Complete health with dental\" is right for you if: You are over 35 years old, you have children (the included pediatricians are a luxury), you have a controlled medical condition (hypertension, hypothyroidism, etc.), or you simply prefer the peace of mind of knowing that any medical problem is covered.",
-        "• If you are self-employed: Review the expected use, medical network and policy conditions. Any tax treatment of the premium must be checked under the applicable direct-estimation rule and is not an automatic €500 refund."
+        "Put the benefits you need in columns and each offer in a row. Mark included, excluded or unconfirmed, then add copayments, waiting periods, networks and cost. Do not mark “everything included” simply because of the product name.",
+        "Hypothetical example: one family already has public healthcare and wants an orthodontic quote; another wants a private network including hospital admission. The first does not automatically need the same product as the second. Treatment and clinical need are determined by healthcare professionals, not this article."
       ]
     },
     {
-      "heading": "The real cost: numbers without makeup",
+      "heading": "Cost and access without guarantees",
       "content": [
-        "Let's talk about money honestly. Basic dental insurance in Madrid will cost you between €15 and €25 per month. Comprehensive health insurance with dental coverage included will cost you between €40 and €70 per month, depending on your age and the type of co-payment you choose.",
-        "The difference, in the worst case, is about €45 per month (€540 per year). But let's think about what that additional €540 includes: unlimited access to specialists, covered hospitalization, emergencies without co-payment, diagnostic tests...",
-        "A private consultation, test or hospital service has a cost that varies by provider, modality and circumstances. The policy should be reviewed on its own terms rather than assuming that one incident amortises the difference.",
-        "If you are self-employed, remember that any tax treatment of a health premium depends on the direct-estimation rule and your circumstances; it does not make comprehensive health insurance automatically cost the same as dental insurance."
+        "Add premiums and expected insured or scheduled charges, keeping uninsured costs separate. Compare the same dental treatment and equivalent medical benefits. Fixed discounts, automatic savings, 48-hour appointments and unlimited access are not promised.",
+        "Review each family member. Including a child does not establish full dental cover. Age or having children does not prove which plan is cheaper: the contract, usage and acceptance matter."
       ]
     },
     {
-      "heading": "The psychological factor: tranquility has value",
+      "heading": "Before adding or changing cover",
       "content": [
-        "Not everything can be measured in euros and cents. There is an intangible but invaluable factor: mental peace of mind.",
-        "When you only have dental insurance, every physical discomfort that is not of the mouth creates a dilemma: Do I go to the public emergency room and risk waiting 4 hours? Do I pay out of pocket for a private consultation that costs €80? Should I wait to see if it passes? This anxiety is real and affects your quality of life.",
-        "When you have comprehensive health insurance, that anxiety disappears. Something hurts, you make an appointment with the specialist, they diagnose you in 48-72 hours, they treat you, and you continue with your life. There are no dilemmas, no financial worries, no agonizing waits.",
-        "For families with children, this tranquility is multiplied. A child with a fever at 3 in the morning is a family emergency. Having insurance that allows you to go to private pediatric emergencies without thinking about the cost is a huge relief for parents."
-      ]
-    },
-    {
-      "heading": "Conclusion: The decision is yours, but let it be informed",
-      "content": [
-        "If after reading this you decide to keep only your dental insurance, that's perfect. It's your decision and we respect it. But let it be a conscious decision, not due to ignorance of what the market offers.",
-        "In our experience as insurance advisors in Madrid, most people who start with just dental and then try comprehensive health insurance do not go back. Once you experience the peace of mind of having everything covered, saving €30 a month stops seeming important.",
-        "If you want us to review your particular situation, we can compare your current dental insurance with comprehensive health options that include dental. Most of the time, the price difference is less than you imagine. And if you decide to stick with just dental, that's fine too. Our job is to inform you, not pressure you."
+        "Ask whether dental can be added, when it starts and which procedures and conditions apply. Distinguish a temporary waiting period from a pre-existing-condition exclusion; time does not automatically remove an exclusion.",
+        "Retain existing cover until the replacement and dates are confirmed. VPI can help read offers available through its channels without prescribing treatment or guaranteeing acceptance. Ask the public health centre about applicable public dental benefits."
       ]
     }
   ],
   "tips": [
-    "If you are over 35 or have children, comprehensive insurance is usually more cost-effective in the long term.",
-    "Compare the maximum annual copay: “cheap” insurance with high copays can cost you a lot.",
-    "The direct-estimation rule may apply to health premiums subject to its limits and requirements; it is not an automatic €500 refund.",
-    "Ask if the insurance includes telemedicine: it is very useful for quick consultations without traveling.",
-    "Verify that the medical team has good coverage in your area of ​​Madrid before contracting."
+    "Identify the unmet need.",
+    "Compare services and procedures, not product names.",
+    "A scheduled dental fee is not necessarily paid by your premium."
   ],
   "faqs": [
     {
-      "question": "Can I add dental to my health insurance later?",
-      "answer": "Some products allow dental cover to be included or added, although certain treatments may have waiting periods or specific conditions. Check the selected policy before relying on it."
+      "question": "Does comprehensive health cover every dental treatment?",
+      "answer": "No. Check the plan’s dental list, network, fees and limits."
     },
     {
-      "question": "Does dental insurance include implants and orthodontics?",
-      "answer": "Normally not 100%. Most dental insurance covers cleanings, fillings and extractions, but implants, orthodontics and cosmetic treatments usually have discounts (20-40%) rather than full coverage."
+      "question": "Does dental cover replace medical insurance?",
+      "answer": "No. Dental scope alone does not provide general medical or hospital care."
     },
     {
-      "question": "Is it better to have two separate insurance policies (health + dental) or a combined one?",
-      "answer": "Depends. Combined insurance is usually cheaper and more convenient to manage, but if you already have good health insurance without dental, adding separate dental can be more flexible."
-    },
-    {
-      "question": "Do children need their own dental insurance or is it included?",
-      "answer": "In family health insurance with dental included, minor children usually have complete dental coverage. If you purchase only dental insurance, there are family options that include children for a small increase in premium."
+      "question": "Is combined medical and dental cover always cheaper?",
+      "answer": "No. Compare premiums and costs for the same benefits rather than assuming savings."
     }
   ]
-  },
+},
   "seguro-medico-asistencia-en-viaje-que-cubre": {
-  "title": "What does travel assistance medical insurance cover? Complete guide 2026",
-  "excerpt": "Medical expenses, repatriation, cancellation, loss of luggage... and what no one explains: what happens when you really need it. Honest guide to travel insurance in 2026.",
-  "metaTitle": "What does travel assistance medical insurance cover? Guide 2026",
-  "metaDescription": "Medical expenses, repatriation, lost suitcases and more. Everything you need to know about travel insurance before leaving Spain in 2026.",
+  "title": "Travel medical assistance insurance: cover and practical checks",
+  "excerpt": "Understand EHIC, travel assistance and international health insurance, including medical limits, transport and claims procedures.",
+  "metaTitle": "Travel medical assistance insurance: cover and practical checks | VPI",
+  "metaDescription": "Understand EHIC, travel assistance and international health insurance, including medical limits, transport and claims procedures.",
   "imageAlt": "Travelers planning their next adventure abroad",
   "sections": [
     {
-      "heading": "Everything you need to know before you leave",
+      "heading": "Three different types of protection",
       "content": [
-        "A medical emergency abroad does not warn. When it happens, the question is not \"should I have gotten insurance?\" The question is \"what do I do now?\" — and the answer depends on whether you have one or not.",
-        "This guide explains what travel assistance insurance covers, what it does not cover, when it is mandatory and, above all, what to do if you really need it at some point.",
-        "It is not a luxury: the cost of a night's hospitalization in the US can exceed €10,000, while insurance usually costs between €3 and €8 per day."
+        "A domestic health policy provides the services specified in its network and territory. It may include limited travel assistance. Travel insurance arranges benefits for a trip, while long-term international health insurance addresses a different need. Mentioning medical care does not make these products interchangeable.",
+        "Identify the destination, duration, purpose and planned activities before comparing. Check where you may buy the policy and whether an already-started trip, long stay or work abroad requires a different plan. This guide does not establish a universal daily price or a universally adequate medical limit."
       ]
     },
     {
-      "heading": "What exactly does travel insurance cover?",
+      "heading": "What the European Health Insurance Card does",
       "content": [
-        "• Medical and surgical assistance: Emergencies, hospitalization, diagnoses and medications prescribed at the destination.",
-        "• Health repatriation: The most expensive service. It covers medical transfer to Spain (by medical plane if necessary) when you cannot return under normal conditions.",
-        "• Accompanying expenses: Travel and stay of a family member if you are hospitalized alone abroad.",
-        "• Cancellation and interruption: Reimbursement of non-recoverable expenses if you cannot travel for serious and justified reasons.",
-        "• Luggage and RC: Coverage for theft or loss of suitcases and civil liability for involuntary damage to third parties."
+        "If you are entitled to use it, an EHIC gives access to medically necessary public healthcare during a temporary stay within its geographical scope, on the host system’s terms. Its scope is not simply “EU only”: the relevant arrangements also cover EEA countries, Switzerland and the UK, with restrictions that can depend on the cardholder’s circumstances.",
+        "It does not make every service free or cover private healthcare, repatriation or travel specifically to obtain treatment. Check the destination and eligibility rules before leaving. Do not treat it as private insurance or dismiss it merely because a destination lies outside the EU."
       ]
     },
     {
-      "heading": "The European Health Card vs Private Insurance",
+      "heading": "Compare each benefit separately",
       "content": [
-        "The EHIC is free and useful in the EU, but it has critical limitations that many are unaware of:",
-        "1. It does NOT cover medical repatriation (the highest cost of all).",
-        "2. It only gives access to public health, sometimes non-existent in tourist areas.",
-        "3. Does not cover theft, cancellations or legal assistance.",
-        "Within Europe, private insurance complements the EHIC in points where it does not reach. Outside Europe, the EHIC is not valid."
+        "For medical assistance, check the insured emergency or illness, limit, sublimits, excess, exclusions, providers and authorisation rules. A large limit does not remove other restrictions. Ask about applicable wording for existing conditions, sports, pregnancy or work activities rather than assuming acceptance.",
+        "Medical transport, repatriation, early return, baggage and cancellation are separate benefits. Cancellation may cover only listed reasons, with purchase deadlines and supporting-document requirements. Do not assume every infection or disruption is covered."
       ]
     },
     {
-      "heading": "Guide to action in an emergency",
+      "heading": "If you need help during a trip",
       "content": [
-        "Critical steps if something happens to you outside of Spain:",
-        "1. First call the insurance's 24-hour center: They manage the contracted hospital and direct payment.",
-        "2. Don't sign anything without understanding it: Insurance usually provides interpreters if there is a language barrier.",
-        "3. Save all documentation: Reports, original invoices and pharmacy receipts to request reimbursements.",
-        "4. Contact again: If the situation is so urgent that you go on your own, notify the insurance as soon as you can."
+        "Keep the policy number and assistance contact available offline. In a genuine emergency, use local emergency services. Where possible, contact the assistance team before arranging services yourself so you understand the process.",
+        "Retain medical reports, invoices, payment evidence and communications. Establish whether the insurer pays the provider directly or requires you to pay and seek reimbursement. Provider or authorisation conditions may apply to particular benefits, but must not be used as a reason to delay emergency help."
       ]
     },
     {
-      "heading": "Indicative prices for traveling in 2026",
+      "heading": "Before paying",
       "content": [
-        "• Europe (7 days): €10 – €25.",
-        "• Family in Europe (14 days): €35 – €70.",
-        "• USA / Canada (10 days): €40 – €90 (Most expensive medical system in the world).",
-        "• Southeast Asia (15 days): €35 – €80.",
-        "• Annual multi-trip: €80 – €180 per year (Ideal if you travel more than 3 times/year)."
+        "Request the terms, product information document and quote for the same dates and activities. Ask what happens if the trip is extended and identify benefits already held elsewhere; separate policy limits are not automatically one combined fund.",
+        "If applying for a short-stay Schengen visa, check that procedure’s insurance requirements and the responsible consulate’s instructions. Those rules do not automatically apply to every European arrival or residence application. VPI can help distinguish the purpose and explore the options available through its channels."
       ]
     }
   ],
   "tips": [
-    "Always carry the insurance assistance number saved in your cell phone.",
-    "Check if the destination you are going to requires mandatory visa insurance.",
-    "Repatriation is the most critical service: never travel without it.",
-    "If you are a high-risk athlete, make sure you include the corresponding supplement."
+    "Check the exact territory and duration.",
+    "Keep the assistance number and policy available offline.",
+    "Separate travel assistance, reimbursement and international health cover."
   ],
   "faqs": [
     {
-      "question": "Does the EHIC replace travel insurance?",
-      "answer": "No. The EHIC does not cover medicalized transfers to Spain or care in private centers. It is not valid outside the EU."
+      "question": "Does an EHIC work outside the EU?",
+      "answer": "Its arrangements also cover certain non-EU countries. Check the official destination and cardholder rules; it does not replace every travel-insurance benefit."
     },
     {
-      "question": "What happens if I have a pre-existing condition?",
-      "answer": "You must declare it. Some policies exclude it, but others cover unforeseen complications if they are correctly informed when contracting."
+      "question": "Is cancellation always included?",
+      "answer": "No. Check whether it is purchased and which reasons, dates and documents qualify."
     },
     {
-      "question": "Is it mandatory for the Schengen visa?",
-      "answer": "Yes. The consulate requires insurance with a minimum coverage of €30,000 and repatriation to grant an entry visa to the EU."
-    },
-    {
-      "question": "Does it cover COVID-19?",
-      "answer": "Most current policies cover it like any other infectious disease initiated during travel."
-    },
-    {
-      "question": "How do I choose according to the destination?",
-      "answer": "In Europe, €100,000 of medical capital is enough. In the US, Canada or Japan we recommend a minimum of €500,000 due to the high hospital cost."
-    },
-    {
-      "question": "Can I contract if I am already traveling?",
-      "answer": "Very few insurers allow it and they usually include waiting periods of 72 hours to avoid fraud. The ideal is to hire before leaving."
+      "question": "Can I buy cover after my trip has started?",
+      "answer": "Only where the product and sales channel allow it. There is no universal waiting period or assumed retrospective cover."
     }
   ]
 },
   "seguros-mascotas-2026-vale-la-pena": {
-  "title": "Pet insurance in 2026: Is it worth it?",
-  "excerpt": "Veterinary care, civil liability and optional cover: everything you need to know before taking out insurance for your dog or cat.",
-  "metaTitle": "Pet insurance in 2026: Is it worth taking out? | VPI",
-  "metaDescription": "Guide to pet insurance in Spain 2026: veterinary, civil liability, prices and whether it is really worth hiring one for your dog or cat.",
+  "title": "Pet insurance: liability and veterinary care",
+  "excerpt": "Separate liability requirements from veterinary benefits and compare real quotes without assumed tariffs or guaranteed savings.",
+  "metaTitle": "Pet insurance: liability and veterinary care",
+  "metaDescription": "Separate liability requirements from veterinary benefits and compare real quotes without assumed tariffs or guaranteed savings.",
   "imageAlt": "Dog and cat together at home",
   "sections": [
     {
       "heading": "Why is there so much talk about pet insurance now?",
       "content": [
-        "In recent years, Spanish legislation on responsible animal ownership has evolved a lot. The Animal Welfare Law and regional regulations have increased the obligations of owners.",
-        "Civil liability insurance for dogs is already mandatory in many autonomous communities, and there are breeds for which it has always been mandatory.",
-        "But beyond the legal obligation, veterinary expenses can be very high: an emergency operation can exceed €2,000-3,000. This is where pet insurance starts to make real sense."
+        "Liability and veterinary cover address different needs. Check local requirements and the rules applicable to your animal rather than treating Law 7/2023 as an identical new requirement everywhere in Spain.",
+        "Obtain veterinary quotes where appropriate and check how a policy would address the procedures: limits, excesses, exclusions and acceptance terms. A generic surgery amount is not presented as an evidenced price."
       ]
     },
     {
       "heading": "Civil liability vs. veterinary assistance",
       "content": [
-        "Not all pet insurance covers the same thing. There are two large blocks that should be understood separately:",
-        "Civil liability covers damages that your pet may cause to third parties: bites, destruction and accidents. It is the mandatory part in many cases.",
-        "Veterinary assistance covers the animal's health expenses: consultations, vaccines, surgeries, emergencies. It is not always included in all modalities.",
-        "Some policies focus on civil liability and others on veterinary care. The most complete ones combine both, but the cost is higher."
+        "Liability addresses third-party damage under the contract; legal requirements depend on the applicable rules. Veterinary cover provides the procedures or costs expressly included, not necessarily every consultation, vaccine or operation.",
+        "Some plans focus on one need while others combine benefits. Compare terms and prices without assuming that more benefits always give a better financial outcome."
       ]
     },
     {
@@ -897,47 +701,38 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
         "• Accidental death: compensation for the value of the animal.",
         "• Stay expenses if you need hospitalization and no one can take care of your pet.",
         "• 24-hour telephone veterinary advice.",
-        "• Sacrifice necessary due to illness or accident.",
+        "• Euthanasia where covered due to illness or accident.",
         "Not all of these coverages are necessary for everyone. The important thing is to assess which ones give you real peace of mind."
       ]
     },
     {
-      "heading": "Indicative prices in 2026",
+      "heading": "How to request comparable quotes",
       "content": [
-        "Pet insurance prices in Spain vary depending on species, breed, age and coverage included:",
-        "• Basic civil liability for dogs: the premium depends on the animal, territorial scope, limits and product conditions.",
-        "• Civil liability plus veterinary assistance: compare the selected cover, exclusions and actual quote.",
-        "• Broader cover: the price depends on civil-liability limits, veterinary services and optional cover.",
-        "• For cats, prices are usually somewhat lower, since the risk of civil liability is lower.",
-        "These ranges are indicative. The key is to compare what each option includes, not just the annual price."
+        "State the species, age, use and needs and request a current offer. Check liability limits, eligible veterinary costs, caps, excesses and options. Cats are not established as universally cheaper, and no unsupported price bands are published."
       ]
     },
     {
       "heading": "Is it worth it or not?",
       "content": [
-        "The answer depends on three factors:",
-        "1. Legal obligation: If you need mandatory civil liability insurance, there is not much to think about. It is essential.",
-        "2. Potential veterinary expense: if your pet is prone to health problems or is elderly, veterinary care can be amortized with a single emergency.",
-        "3. Peace of mind: knowing that you are covered for unforeseen events (bite on a neighbor, animal accident) has a value that is not measured only in euros.",
-        "In our experience, pet insurance is especially worth it when you combine civil liability with a reasonable level of veterinary assistance. The key is not to pay for coverage that you don't need, but also not to fall short on the ones that do matter."
+        "Consider the applicable obligation, costs you can bear and the policy’s scope. One emergency does not guarantee that a policy pays for itself; older age or medical history can affect acceptance or exclusions.",
+        "Decide with the terms available. No undocumented VPI experience or individual outcome is claimed."
       ]
     },
     {
-      "heading": "5 questions before hiring",
+      "heading": "Five questions before buying",
       "content": [
         "1. Do I need mandatory civil liability insurance because of my autonomous community or my pet's breed?",
         "2. How much do I currently spend per year on a veterinarian?",
         "3. Which optional options provide me with real value and which ones are dispensable?",
-        "4. Is there an age limit to hire or renew?",
-        "5. Does the insurance cover pre-existing events or only new events?"
+        "4. Is there an age limit to buy or renew?",
+        "5. Does the insurance cover pre-existing conditions or only new events?"
       ]
     }
   ],
   "tips": [
-    "Civil liability insurance is already mandatory in many autonomous communities.",
-    "A veterinary emergency can exceed €2,000.",
-    "Not all pet insurance includes veterinary care.",
-    "Compare optional items judiciously: don't pay for what you don't need."
+    "Check the applicable local requirement.",
+    "Separate liability and veterinary benefits.",
+    "Review acceptance, limits and exclusions."
   ]
 },
   "seguro-perro-obligatorio-madrid": {
@@ -997,67 +792,64 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   ]
 },
   "seguro-dental-familias-madrid": {
-  "title": "Dental insurance for families in Madrid: guide without fine print 2026",
-  "excerpt": "Is family dental insurance in Madrid worth it? We explain the free events, real discounts and how to save on orthodontics and implants with total transparency.",
-  "metaTitle": "Family Dental Insurance Madrid · Is it worth it? Guide 2026",
-  "metaDescription": "Guide to family dental insurance in Madrid. We explain cover, provider networks, treatment tariffs and what to check before choosing a clinic in 2026.",
+  "title": "Family dental insurance in Madrid: benefits, fees and access",
+  "excerpt": "Compare included procedures, treatment fees and dental networks, alongside the public dental care available to your family.",
+  "metaTitle": "Family dental insurance in Madrid: benefits, fees and access | VPI",
+  "metaDescription": "Compare included procedures, treatment fees and dental networks, alongside the public dental care available to your family.",
   "imageAlt": "Family in Madrid taking care of their dental health with professional insurance",
   "sections": [
     {
-      "heading": "Oral health in Madrid: The great gap in the public system",
+      "heading": "Identify the care needed",
       "content": [
-        "Dental health is, historically, the great pending issue of public health in Spain. In the Community of Madrid, despite having large centers of medical excellence, Social Security dental coverage is practically limited to emergency extractions and little else. This leaves Madrid families in a situation of economic vulnerability when the need arises for common but expensive treatments, such as endodontics, children's orthodontics or replacement of parts through implants. In 2026, the cost of private dental treatments in the capital of Madrid and municipalities such as Boadilla has continued an upward trend, making dental insurance go from being a secondary option to becoming a key piece of family financial planning.",
-        "Taking out family dental insurance can help organise preventive care and the cost of some treatments, as long as you understand what you are taking out. The premium, network, included services and agreed tariffs depend on the product documents. Some policies include services at no additional cost and others apply reduced tariffs; check each treatment before deciding.",
-        "In our consultancy with official registration in Boadilla del Monte, we break down these contracts so that Madrid families see the real value they provide. It's not just about seeing discounts in a brochure, but about understanding which clinics near your home are included and how to protect your children's smiles without affecting your budget. In this detailed guide, we are going to explain to you in no small print how dental insurance in Madrid works in 2026 and why it is one of the smartest protection decisions you can make this year for a surprisingly low price."
+        "Checks, cavities, orthodontics and implants are different services. Obtain a clinical plan and an itemised quote where appropriate. This guide does not diagnose or prescribe treatment. One cleaning does not necessarily pay for every policy, and network membership alone does not establish a clinic’s prestige or appointment availability."
       ]
     },
     {
-      "heading": "Free acts and real savings through dental franchises",
+      "heading": "Public dental care is not limited to extractions",
       "content": [
-        "The basis of any serious dental insurance in Madrid is what we call \"free acts\". These are services that have no additional cost to the policyholder and typically include annual oral cleanings, panoramic x-rays (vital for complex initial diagnoses), periodic check-ups and simple extractions that do not require surgery. Just by having two members of a family undergo a dental cleaning and a complete check-up each year, the cost of the dental policy is usually already practically amortized. It is a way to force yourself to take care of your oral health on a regular basis without the fear of the final bill.",
-        "For treatments that do have a cost, such as fillings, porcelain covers or gum treatments, the \"dental franchise\" comes into play. These are scaled prices that the insurer imposes on the dental clinic. You, as the insured, will know in advance exactly how much a filling in Pozuelo or a root canal in the center of Madrid will cost, without last minute surprises based on \"personalized quotes\" that sometimes inflate costs unnecessarily. This price control is especially valuable in Madrid, where the range of rates between different neighborhoods can be abysmal. Dental insurance unifies quality and price, giving you negotiating power that as an individual is difficult to achieve.",
-        "For specialised treatments such as implants, the final cost depends heavily on the clinic, treatment and policy. Some products apply agreed tariffs or discounts, but an example should not be treated as a promise: check the tariff and the specific quotation. Dental aesthetic services may also have their own conditions."
+        "Spain’s common National Health System portfolio includes dental care and specific benefits for certain groups, with regional implementation. It is incorrect to describe it as an extraction-only service or imply every family must buy private cover.",
+        "Ask the dental unit at your Madrid public health centre about benefits for the relevant age, needs and programme. Public provision does not mean unrestricted access to every private treatment either: distinguish public entitlements, clinical indications and private services."
       ]
     },
     {
-      "heading": "Children and youth orthodontics in Madrid: The concern of parents",
+      "heading": "Three columns: included, patient-paid and excluded",
       "content": [
-        "For families residing in Boadilla, Majadahonda and other areas of Madrid with a high rate of child population, orthodontics is the reigning topic in dental insurance consultations. We know that the cost of braces or invisible aligner treatment (such as Invisalign) is a very significant outlay that usually comes just when the family has other high educational expenses. Having dental insurance from when children are young allows access to free periodic orthodontic check-ups that detect malocclusion problems before they become serious and much more expensive to correct.",
-        "When orthodontic treatment becomes relevant, check whether the study, retention, treatment and payment terms have specific conditions. Some insurers offer orthodontic modules or agreed tariffs, but the scope and cost depend on the product, clinic and patient's circumstances.",
-        "Furthermore, most dental insurances in 2026 not only cover the aesthetic part of orthodontics, but also monitor comprehensive oral health throughout the process. This includes the prevention of cavities during the use of appliances and mandatory hygiene checks. As local advisors, we know which insurance companies in the Boadilla area have agreements with the most reputable orthodontists, ensuring that your children are in the best hands. Don't settle for the cheapest clinic; Find the balance between a price determined by insurance and an impeccable clinical reputation that we help you contrast."
+        "Request the current list of procedures included without additional charge, patient-paid procedures under the fee schedule and exclusions. A negotiated fee is not necessarily paid by your premium, and an advertised discount does not establish the final bill.",
+        "Check allowances, tests, materials and maintenance. For orthodontics ask about assessment, appliances, adjustments and retainers. For implants distinguish implant, abutment, crown and preliminary work rather than assuming all are included."
       ]
     },
     {
-      "heading": "How to choose the best clinic and avoid traps in Madrid",
+      "heading": "Compare cost and continuity",
       "content": [
-        "The dental market in Madrid is saturated with aggressive offers and low-cost \"franchise clinics\" that sometimes prioritize profitability over quality of care. The advantage of contracting your dental insurance through a leading company (as we recommend in our Boadilla consultancy) is that these insurers periodically audit the clinics that are part of their network. If a clinic in Madrid receives constant complaints or its treatments do not meet certain technical standards, the company expels it from its medical staff. This provides a layer of security and quality assurance that you would never have by blindly going to an unknown clinic.",
-        "When choosing family dental insurance in Madrid, check which services have waiting periods or are available from the start, whether the provider network suits your home or workplace, and how emergencies and assistance channels work. A toothache on a Saturday night makes it important to know which channel and clinic the policy actually provides.",
-        "In our advice, we review the dental policy price and the fine print about implant materials and permitted orthodontic brands. The cost depends on family composition and modality; the product documents should explain what is included and what is paid separately."
+        "Add premium and anticipated treatment costs without counting an included item twice. Compare the same clinical plan. No universal discounts or historical prices are presented as current tariffs.",
+        "Check clinic, clinician, appointments, any waiting periods and what happens if you change clinic or end cover during treatment. Dental finance can be a separate contract: distinguish insurance, treatment and financing costs."
       ]
     },
     {
-      "heading": "Conclusion: Your family's smile deserves an expert plan",
+      "heading": "Medical and dental cover are different",
       "content": [
-        "Family dental insurance can help organise check-ups and treatment costs, but the available care, network and tariffs depend on the policy. In Madrid, check which clinics and professionals are included before arranging cover.",
-        "If you have questions about which dental insurance offers the best savings for a specific treatment or if you want an honest comparison between the main insurers in Spain with a network in Madrid, we are here to assist you. Our consultancy in Boadilla del Monte offers you that vision with official and professional registration that automatic comparators cannot give you. Let's talk about your peace of mind and the health of your loved ones today so that the next dental treatment is not a problem, but rather one more step in caring for your family.",
-        "For a personalized comparison of dental insurance or to resolve any questions about coverage and clinics in your Madrid neighborhood, we invite you to visit our dental section or contact us through our contact form. We are looking forward to helping you take care of your family's smile with the professionalism and closeness that characterizes us throughout the Community of Madrid."
+        "A medical policy may include dental services or an optional benefit, but the procedures and network need checking. A dental policy alone does not provide general medical or hospital cover.",
+        "VPI can help review a plan available through its channels. Ask: “What will each stage cost? What is included in the premium? Which fee schedule applies?” Clinical decisions belong with the healthcare professional."
       ]
     }
   ],
   "tips": [
-    "Use free annual cleanings: they not only improve your health, but they amortize the entire cost of insurance.",
-    "If you plan to have children's orthodontics, take out dental insurance a few months in advance to benefit from free preventive check-ups.",
-    "Compare the estimated tariff with the clinic's private price and check the treatment conditions.",
-    "Check that the dental insurance is valid throughout Spain, ideal if you travel or spend time outside of Madrid."
+    "Separate included, patient-paid and excluded procedures.",
+    "Ask about applicable public dental care.",
+    "Compare the same clinical treatment plan."
   ],
   "faqs": [
     {
-      "question": "Are there waiting periods to use dental insurance in Madrid?",
-      "answer": "Access to cleanings, fillings and other treatments depends on the selected dental product. Some services may be available from the start while major treatments can have waiting periods; check the policy conditions."
+      "question": "Do children receive comprehensive dental cover?",
+      "answer": "Do not assume it. Check procedures, allowances, treatments and per-person conditions."
     },
     {
-      "question": "Can I choose my usual dentist?",
-      "answer": "You can choose any dentist who is part of the insurance company's medical team, which in Madrid and Boadilla usually includes the most prestigious clinics in each area."
+      "question": "Is an annual cleaning always included?",
+      "answer": "That depends on the product and requirements for the procedure. Request the current benefits list and any clinical criteria."
+    },
+    {
+      "question": "Can I keep my dentist?",
+      "answer": "Check the clinician and clinic against your plan’s network. Working with another policy from the same insurer is not enough."
     }
   ]
 },

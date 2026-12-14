@@ -1,30 +1,17 @@
-# Optimización del patrimonio editorial existente
+# Cierre de la consolidación editorial
 
-Base main a2b7a9a,11-12-2026. Sin sexta tanda, merge, despliegue, mensajes o formularios enviados. Tres PR independientes: A catálogo/descubrimiento y tres guías ES; B este inventario y correcciones prioritarias; C runtime de acciones de GitHub. Las ramas permanecen excluidas del despliegue automático. El mecanismo de protección de futuros borradores no cambia.
+Estado14-12-2026. Sin merge ni despliegue. #35 conserva el head73be1d6; #36 prepara la integración posterior sin depender de #37. B parte del head0ba2658 y completa once revisiones sustanciales (las nueve C y dos D locales) y cinco ajustes menores ES/EN. Las trece correcciones anteriores se preservan exactamente. No hay sexta tanda, nuevas herramientas, redirecciones ni cambio de URLs o fechas de publicación.
 
-## Documentos
+## Documentación actual
 
-- AUDIT_34.md, JSON y CSV:34fichas individuales con intención, público, motor, riesgos, fuentes, idiomas, métricas observadas, SEO, imágenes, autoría, duplicidad y decisión. Clases describen el estado inicial:2A,5B,22C,5D. No son un sello profesional ni una autoevaluación elevada.
-- PRIORITY_CHANGES.json:13artículos ES/EN modificados, con campos afectados y razones; las otras16guías compartidas y los dos artículos Blueprint no se reescriben. Las tres explícitas se corrigen por separado en A.
-- RELATIONSHIPS_53.md/JSON:grafo observado101rutas y propuesta específica para53entradas, páginas comerciales y20herramientas, con anclas y PDFs. Sin recomendación forzada para un ramo sin recurso equivalente.
-- SEARCH_CONSOLE_BASELINE.json, SEARCH_CONSOLE_CLOSING.json y FOLLOW_UP_7_30_90.csv:referencia final, inspección real y fechas para comparar después. Ninguna automatización ni solicitud de indexación.
-- SOURCES_AND_LIMITS.md:vigencia, alcance y confirmaciones pendientes.
-- VALIDATION.md y PERFORMANCE.md:validación y medición, distinguiendo laboratorio y datos reales.
+- FINAL_AUDIT_34.md/JSON/CSV: clasificación final A5/B26/C0/D3. No quedan revisiones sustanciales de texto pendientes. B identifica evidencia de imágenes o sustitución propuesta, no condiciones particulares de clientes.
+- CLOSURE_CHANGES.json y CLOSURE_FACTUAL_REGISTER.md:16nuevas revisiones por campo, idioma y fuente pública; sin precios o garantías no acreditados.
+- CONSOLIDATION_RECOMMENDATIONS.md: cinco recomendaciones concretas; se conservan dos intenciones diferenciadas y quedan tres registros D para decisiones de fusión. Sin canibalización SEO inventada ni acciones de consolidación.
+- PHOTOGRAPHY_INVENTORY.md/JSON:34 entradas;29usan23archivos sin expediente individual localizado. No se afirma falta de derechos. Propuestas y evidencia que pedir a VPI.
+- PERFORMANCE_FINAL.md: nueva comparación sobre el código final, experimento de caché estática y compromiso comercial; separa laboratorio de campo. Medición en producción solo después de publicación autorizada.
+- INTEGRATION_B.md: preparación/reversión de B y unión de configuración con C/A. El procedimiento independiente C/A se mantiene en #36.
+- VALIDATION_FINAL.md: comprobaciones y límites. Galería privada: https://chatgpt.com/space/page_bc33d9ed4bac81918a978904d9053b72 .
 
-## Cambios prioritarios de B
+Los documentos AUDIT_34, PRIORITY_CHANGES, SEARCH_CONSOLE_BASELINE/CLOSING y FOLLOW_UP conservan la fotografía histórica de la primera revisión y sus intervalos. No se sustituyen métricas por estimaciones, ni se solicita indexación. Las actualizaciones de estado figuran en los documentos de cierre.
 
-Se corrigen afirmaciones materiales en salud calidad-precio, reseñas, altas familiares, recién nacidos, vida familiar, dos guías de perros, salud autónomos, hipoteca local, vida riesgo, tipos de vida, ahorro/jubilación y decesos. Se retiran tablas de primas sin fuente, garantías universales y casos hipotéticos mal etiquetados. Se conservan las publicaciones originales; dateModified11-12-2026 corresponde a comprobación de fuentes, sin atribuir revisión humana.
-
-Los cambios no equivalen a reescribir todo el fondo editorial ni acreditan automáticamente85/100. Las fichas C pendientes identifican trabajo concreto aún necesario, especialmente dental, protector solar, convenios y la comparación de salud local. Las D requieren decisión previa; no se eliminan ni redirigen URLs.
-
-Los enlaces se eligen por intención y por publicación efectiva. Máximo dos herramientas reutilizadas en cada guía compartida; no se copian sus cálculos. Relacionados elegidos en servidor y limitados a campos de tarjeta. Se retira la importación de todo lib/blog.ts desde el componente cliente. Los hero conservan su estética, pero crecen con el título para impedir recortes móviles. La imagen social ES usa la misma imagen editorial local que el artículo, evitando una consulta Pexels innecesaria y divergencias entre metadata y cuerpo.
-
-La atribución usa el proveedor Blueprint ya existente, sin cookies ni almacenamiento. Las rutas genéricas ES resuelven partner en la petición como las EN; pasan de force-static a force-dynamic para que Next no vacíe searchParams. Es una decisión con coste potencial de servidor y TTFB, que se declara en PERFORMANCE.md. Los artículos de Blueprint mantienen su rama de renderizado y contenido. No cambia la configuración de contacto, formularios, consentimiento o herramientas.
-
-## Revisión y reversión
-
-Preview local A127.0.0.1:3188 y B127.0.0.1:3189. No se publica una URL abierta. Evidencias privadas: https://chatgpt.com/space/page_bc33d9ed4bac81918a978904d9053b72 . Las capturas son de navegador real y no sustituyen una aprobación profesional.
-
-Antes de integrar, rebase/merge sobre main aprobado, conservar la unión de pasos nuevos de A/B y los SHAs de acciones de C; conservar todas las exclusiones de vercel.json. Verificar los53registros,51rutas ES,50EN,38publicaciones de cohortes,20herramientas y38PDFs. No sobrescribir manifiestos o fechas.
-
-Reversión tras eventual autorización: revertir solo la PR causante y ejecutar CI/build; no desactivar la protección global ni retirar cohortes. A retira sus cambios de índice y sus tres revisiones; B restaura sus13textos, relaciones y componente de artículo; C restaura solo acciones. Al conservar otra PR, mantener sus pasos de workflow y exclusión de rama. Nunca realizar esta reversión en producción por una simulación.
+Se mantienen53registros,101 rutas localizadas,51ES/50EN,20 herramientas,38 PDFs, cinco cohortes y fechas, centro, G2, correo, WhatsApp, Blueprint, formularios, consentimiento y protección de borradores. Las confirmaciones individuales se realizan antes de una oferta concreta; ninguna se usa para posponer una corrección informativa general. No se atribuye revisión profesional humana ni permisos fotográficos no acreditados.

@@ -167,23 +167,28 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
   ]
 },
   'seguro-vida-hipoteca-obligatorio': {
-    title: 'Is life insurance compulsory with a mortgage? What banks do not tell you',
-    excerpt: 'What to review when a mortgage is linked to life insurance: security, provider, sum insured and conditions.',
-    metaTitle: 'Life insurance and mortgages: is it compulsory? | VPI',
-    metaDescription: 'A practical guide to reviewing mortgage-linked life insurance without confusing loan requirements with the conditions of a specific policy.',
-    imageAlt: 'Family feeling secure in their new home',
-    sections: [
-      { heading: 'The Real Estate Credit Contracts Act', content: [
-        'The answer depends on the binding offer, mortgage contract and applicable rules: a lender requiring insurance security is not the same as requiring you to buy it from a particular provider.',
-        'Before changing or cancelling a policy, review the required sum insured, beneficiary designation, loan discounts and notice period. Acceptance of an alternative should be checked in the lender’s documentation.',
-      ] },
-    ],
-    tips: [
-      'Check whether the mortgage allows an alternative policy and which requirements it must meet.',
-      'Compare the sum insured, benefits, duration and premium—not only the initial price.',
-      'Ask for written confirmation before cancelling or replacing a policy.',
-    ],
-  },
+  "title": "Is life insurance compulsory with a Spanish mortgage?",
+  "excerpt": "Distinguish required security, equivalent replacement cover and combined products. Check Article 17 and its temporal scope before switching.",
+  "metaTitle": "Is life insurance compulsory with a Spanish mortgage? | VPI",
+  "metaDescription": "Distinguish required security, equivalent replacement cover and combined products. Check Article 17 and its temporal scope before switching.",
+  "imageAlt": "Family feeling secure in their new home",
+  "sections": [
+    {
+      "heading": "The Real Estate Credit Contracts Act",
+      "content": [
+        "The answer depends on the binding offer, mortgage contract and applicable rules: a lender requiring insurance security is not the same as requiring you to buy it from a particular provider.",
+        "Before changing or cancelling a policy, review the required sum insured, beneficiary designation, loan discounts and notice period. Acceptance of an alternative should be checked in the lender’s documentation.",
+        "Article 17.3 of Law 5/2019 regulates acceptance of equivalent alternative policies, within its scope, for insurance a lender may require. Those circumstances carry safeguards concerning acceptance and loan terms. Switching must not be described as always losing a discount.",
+        "Check whether the law applies to the loan, including its temporal provisions, and distinguish required security from a voluntary combined product. Request written confirmation of equivalence and discount treatment. Use the mortgage simulator for both economic scenarios without assuming which applies."
+      ]
+    }
+  ],
+  "tips": [
+    "Check whether the mortgage allows an alternative policy and which requirements it must meet.",
+    "Compare the sum insured, benefits, duration and premium—not only the initial price.",
+    "Ask for written confirmation before cancelling or replacing a policy."
+  ]
+},
   'seguro-ahorro-jubilacion-madrid': {
   "title": "Retirement savings and insurance in Madrid: how to secure your future in 2026",
   "excerpt": "Worried about retirement in Madrid? An analysis of savings plans, PIAS and savings-linked life insurance in the face of market volatility in 2026.",

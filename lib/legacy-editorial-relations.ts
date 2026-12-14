@@ -1,3 +1,4 @@
+import closure from "./legacy-editorial-closure-sources.json";
 import type { PilotId } from "./editorial-pilot/registry";
 /** Intent-led links to existing published resources, not category-wide backlink insertion. */
 export const legacyResourceTargets: Record<string, PilotId[]> = {
@@ -72,7 +73,7 @@ export const legacyCuratedRelated: Record<string, string[]> = {
     "blog-policy-cover-details",
   ],
 };
-export const reviewedLegacyIds = [
+const initialReviewedLegacyIds = [
   "blog-health-value-2026",
   "blog-insurance-reviews",
   "blog-newborn-health-cover",
@@ -87,8 +88,16 @@ export const reviewedLegacyIds = [
   "blog-add-people-health-policy",
   "blog-mortgage-life-boadilla",
 ] as const;
+export const reviewedLegacyIds = [
+  ...initialReviewedLegacyIds,
+  ...Object.keys(closure),
+] as const;
+export const legacyReviewDateFor = (id: string) =>
+  closure[id as keyof typeof closure]?.reviewedAt ?? "2026-12-11";
 export const legacyReviewDate = "2026-12-11";
 export const legacySources = (id: string) => {
+  const completed = closure[id as keyof typeof closure];
+  if (completed) return completed.sources;
   if (!(reviewedLegacyIds as readonly string[]).includes(id)) return [];
   const base = [
     {

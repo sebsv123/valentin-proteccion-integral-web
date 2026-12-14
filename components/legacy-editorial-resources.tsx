@@ -3,7 +3,7 @@ import { pilotPath } from "@/lib/editorial-pilot/registry";
 import {
   legacyResourceTargets,
   legacySources,
-  legacyReviewDate,
+  legacyReviewDateFor,
 } from "@/lib/legacy-editorial-relations";
 import { ReferralLink } from "@/components/extranjeros/blueprint-referral";
 export function LegacyEditorialResources({
@@ -13,6 +13,7 @@ export function LegacyEditorialResources({
   id: string;
   locale: "es" | "en";
 }) {
+  const legacyReviewDate = legacyReviewDateFor(id);
   const en = locale === "en",
     paths = (legacyResourceTargets[id] ?? []).map((p) => pilotPath(p, locale));
   const tools = publishedTools(locale)

@@ -1,3 +1,5 @@
+> Actualización14-12-2026: las revisiones antes pendientes se completan en CLOSURE_FACTUAL_REGISTER.md y FINAL_AUDIT_34.md. Este documento conserva la referencia de fuentes y límites de la primera revisión; no implica que sigan pendientes esas nueve correcciones.
+
 # Fuentes, decisiones y pendientes
 
 Comprobación de fuentes11-12-2026. No se han leído manuales del proyecto Agente Seguros ni se introducen archivos comerciales internos. Las condiciones individualizadas siguen pendientes de propuesta, póliza y confirmación de canal. No se infiere elegibilidad o aceptación médica, jurídica o financiera desde una guía.
