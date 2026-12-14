@@ -12,3 +12,7 @@
 - Galería privada: https://chatgpt.com/space/page_122b3212370c8191a6b14bcbfdd5d4df . Incluye cuatro láminas de todas las composiciones y capturas actualizadas. Las capturas anteriores se identifican como históricas.
 
 El CI se ejecuta sobre el commit actualizado en main publicado. Los resultados de integración, despliegues efectivos y verificaciones públicas se añaden a la evidencia privada de publicación; una simulación o build local no se presenta como publicación. PERFORMANCE_FINAL fija el método de laboratorio previo/posterior. No se adopta la variante estática que pierde Blueprint.
+
+## Incidencia material detectada al verificar catálogo en producción
+
+Tras recorrer el índice ES y cargar el bloque de opiniones, Axe detecta contraste insuficiente en sus tres fechas relativas(text-gray-400 sobre blanco). La muestra inicial sin desplazar no lo detectaba. Se corrige únicamente ese color a text-gray-600 en GoogleReviewsCarousel; no cambia ninguna opinión, integración, texto o estructura. Es una corrección de accesibilidad del recorrido auditado, sin rediseño. Se repite la verificación tras cargar el bloque y después de publicar.
