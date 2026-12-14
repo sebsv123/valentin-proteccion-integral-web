@@ -1,0 +1,908 @@
+{
+  "checkedAt": "2026-12-14",
+  "scope": "34 originales: 5 recursos acreditados conservados y 29 artículos con ilustraciones originales; 23 archivos heredados intactos. Sin certificación de licencias no aportadas.",
+  "rows": [
+    {
+      "id": "blog-health-value-2026",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/mejor-seguro-medico-calidad-precio-espana",
+        "/en/blog/best-value-health-insurance-spain"
+      ],
+      "image": "/images/products/salud-hero.jpg",
+      "sha256": "045d6a50d8858dcfd3e6fdc5ff9de8f7196c7df4627cdf6e1c7c418223745a77",
+      "bytes": 769465,
+      "width": 2048,
+      "height": 1367,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/health-value-2026.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/health-value-2026.svg",
+        "sha256": "d0fb610192e659839323c7de242db1709474e99b5feaf300443aa2351dc45ad5",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-insurance-reviews",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/fiarse-opiniones-para-elegir-seguro",
+        "/en/blog/insurance-reviews-and-comparisons"
+      ],
+      "image": "/images/home/handshake-real.jpg",
+      "sha256": "33d515268533e4a5894829ad469b3494149e447a8cb771b20198b4c9cdc01877",
+      "bytes": 350403,
+      "width": 1365,
+      "height": 2048,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/insurance-reviews.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/insurance-reviews.svg",
+        "sha256": "db0779a9474d5cc5e13363b78afa5f8eff0b2ba52a86794c273aa3d9ed9a5186",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-add-people-health-policy",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/incluir-personas-poliza-medica",
+        "/en/blog/add-people-to-health-insurance"
+      ],
+      "image": "/images/premium/hero-family.webp",
+      "sha256": "3763c96d0a50d87093b52ed2f4837611f7aa4f92651a3ba059b472470e3f3ba5",
+      "bytes": 117576,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.svg",
+        "sha256": "9101f436de9b4de8a4985831cf455260a594e63ebab777d87a87021e04def49c",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-newborn-health-cover",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguros-salud-cubren-recien-nacidos",
+        "/en/blog/health-insurance-newborn-cover"
+      ],
+      "image": "/images/home/family-window.jpg",
+      "sha256": "a763d3776af039bc3d4fefbf93b0259d9e3456eeb23588ba7c1994f0c9bd4684",
+      "bytes": 480976,
+      "width": 2048,
+      "height": 1367,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.svg",
+        "sha256": "be56c715ac0f86cd0ccc38a1574e59fee55ae23d53f19767aaf5ac54d39b7cba",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-policy-cover-details",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/donde-consultar-que-incluye-mi-poliza",
+        "/en/blog/where-to-check-your-insurance-cover"
+      ],
+      "image": "/images/products/proteccion-juridica.webp",
+      "sha256": "f3192c3e4b8bfb350fe1aa2072456f7b810751a28c5a7a6b6a9ec965b02b2f07",
+      "bytes": 57130,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/policy-cover-details.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/policy-cover-details.svg",
+        "sha256": "09fa59783ad0cd3e505f9d4b905ed3f1cf5692b64cd77918ff3a752b6d57b73c",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-health-travel-assistance",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-medico-asistencia-en-viaje-que-cubre",
+        "/en/blog/travel-medical-assistance-insurance"
+      ],
+      "image": "/images/products/viaje-hero.jpg",
+      "sha256": "d75a613481efa3b4fe2ea6c119919d6c1bea201f9108edd4957ff19ffb34417c",
+      "bytes": 347282,
+      "width": 1365,
+      "height": 2048,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/health-travel-assistance.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/health-travel-assistance.svg",
+        "sha256": "141cb8c088173e01229b989e3ead56d1eb1f9989b18b6bbdcd85c6e316003429",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-term-life-insurance",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-de-vida-riesgo-que-es",
+        "/en/blog/life-insurance-cover-guide"
+      ],
+      "image": "/images/products/vida-hero.jpg",
+      "sha256": "a763d3776af039bc3d4fefbf93b0259d9e3456eeb23588ba7c1994f0c9bd4684",
+      "bytes": 480976,
+      "width": 2048,
+      "height": 1367,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/term-life-insurance.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/term-life-insurance.svg",
+        "sha256": "12f14dae70392c15fa6cddbefdcd2a46b167ee101444fab2dc106b2d27445416",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-life-insurance-types",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/tipos-de-seguros-de-vida",
+        "/en/blog/types-of-life-insurance"
+      ],
+      "image": "/images/products/vida-hero.webp",
+      "sha256": "5978124547ed6fcf9783925c42a8816421e5c7ad288fc5e1ea9fe633df7306d0",
+      "bytes": 129176,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/life-insurance-types.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/life-insurance-types.svg",
+        "sha256": "d6136a83630ad94d65d91390ffd52ca3d4ab8f24f898f84be746e14370f22267",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-insurance-agent-benefits",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/ventajas-agente-de-seguros",
+        "/en/blog/insurance-agent-benefits"
+      ],
+      "image": "/images/blog/ventajas-mediador-de-seguros.webp",
+      "sha256": "f990c63ebc9a01b0af3a204e691139caa58985351551460e9136a969431bb7d0",
+      "bytes": 136648,
+      "width": 1024,
+      "height": 1024,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/insurance-agent-benefits.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/insurance-agent-benefits.svg",
+        "sha256": "c282f34404664b6c9d105014d3d55dd94828b5d0f803f0bd34c05bf935acef18",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-private-health-madrid",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-medico-privado-madrid",
+        "/en/blog/private-health-insurance-madrid"
+      ],
+      "image": "/images/blog/seguro-medico-privado-madrid.webp",
+      "sha256": "78dc20a27730712103400e2693ea106e2c9b85ef485a6a4438ec37bd3dd5ba88",
+      "bytes": 94866,
+      "width": 1600,
+      "height": 1068,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/private-health-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/private-health-madrid.svg",
+        "sha256": "6702bbb800ee51d3dabd2708f2607ebf50e85da9f6edb384b23248219e02e3b1",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-best-health-madrid-2026",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/mejor-seguro-salud-madrid-2026",
+        "/en/blog/best-health-insurance-madrid-2026"
+      ],
+      "image": "/images/blog/blog_salud_madrid_2026_1776077536984.webp",
+      "sha256": "d70d60e1dde25c720834a13692bbbbc2efb920163a28183f7f747893b3a4d1c9",
+      "bytes": 174742,
+      "width": 1024,
+      "height": 1024,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/best-health-madrid-2026.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/best-health-madrid-2026.svg",
+        "sha256": "78f7e9fd72ba10b3e1a6c9ce28263f70f77fc238155675ee59a909b5e890a0a4",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-health-guide-spain-2026",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/guia-seguro-salud-espana-2026",
+        "/en/blog/health-insurance-guide-spain-2026"
+      ],
+      "image": "/images/blog/blog-team.jpg",
+      "sha256": "e258cc45a48e0d09ee425a784b8caa0ce4170ac728c5fa7b877ec395f0b11cc1",
+      "bytes": 625983,
+      "width": 2048,
+      "height": 1366,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/health-guide-spain-2026.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/health-guide-spain-2026.svg",
+        "sha256": "22e923cd41e947f56be1a73cabf2d3bdda99e6e1f5cf36a2d61d591559b6ff8b",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-family-life-insurance",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-vida-esencial-familia",
+        "/en/blog/life-insurance-family-protection"
+      ],
+      "image": "/images/home/family-window.jpg",
+      "sha256": "a763d3776af039bc3d4fefbf93b0259d9e3456eeb23588ba7c1994f0c9bd4684",
+      "bytes": 480976,
+      "width": 2048,
+      "height": 1367,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/family-life-insurance.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/family-life-insurance.svg",
+        "sha256": "5fba9cf74393d84854de452d4c8087bcc18df6391bd9d1cd04d8973daace1414",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-pet-insurance-worth-it",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguros-mascotas-2026-vale-la-pena",
+        "/en/blog/pet-insurance-worth-it-2026"
+      ],
+      "image": "/images/products/mascotas-hero-real.jpg",
+      "sha256": "9539032814b8379130672c906d61edfa3c4e7967cec9efe75872436b53777839",
+      "bytes": 1005776,
+      "width": 1365,
+      "height": 2048,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de un animal sin afirmar que sea cliente; alternativa: ilustración original.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/pet-insurance-worth-it.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/pet-insurance-worth-it.svg",
+        "sha256": "c52faecac83da05351db4b966695aacf7484e233688b1477c413fd09765629ab",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-mortgage-life-insurance",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-vida-hipoteca-obligatorio",
+        "/en/blog/life-insurance-required-with-mortgage"
+      ],
+      "image": "/images/blog/blog_vida_hipoteca_1776077585025.webp",
+      "sha256": "14ea8305dc8470fec2352f9981fea3708fdfe8d29c1202060159905ef6641c6b",
+      "bytes": 122278,
+      "width": 1024,
+      "height": 1024,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-insurance.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/mortgage-life-insurance.svg",
+        "sha256": "74e36f617ec625cb087f99d984915c505e8606349faef69f3298bde3814d9327",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-dog-liability-madrid-law",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-perros-madrid-ley-bienestar-2026",
+        "/en/blog/dog-liability-insurance-madrid-2026"
+      ],
+      "image": "/images/blog/blog_perros_rc_madrid_1776077914058.webp",
+      "sha256": "c83858a34d4452b55c6b5ebe2543466b5672f1859c6d8a51cbf3481e886a6bc1",
+      "bytes": 201530,
+      "width": 1024,
+      "height": 1024,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de un animal sin afirmar que sea cliente; alternativa: ilustración original.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/dog-liability-madrid-law.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/dog-liability-madrid-law.svg",
+        "sha256": "b6373b97a27a42b2599be535546ba7a3af49ced5cdb89824eff8ece489c84eda",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-advisor-vs-comparison-site",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/asesor-seguros-vs-portal-online",
+        "/en/blog/insurance-advisor-vs-comparison-site"
+      ],
+      "image": "/images/blog/blog_asesor_vs_comparador_1776077957194.webp",
+      "sha256": "0d8140c44a1e23c3df9f72aa029d30ac021440108bf7a0956e258764c603fea1",
+      "bytes": 101380,
+      "width": 1024,
+      "height": 1024,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/advisor-vs-comparison-site.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/advisor-vs-comparison-site.svg",
+        "sha256": "57593e96d527455de9f2324baba54e523d62deaf4e0baa789a39006fcfb3d15c",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-insurance-boadilla",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguros-boadilla-del-monte",
+        "/en/blog/insurance-boadilla-del-monte"
+      ],
+      "image": "/images/premium/hero-family.webp",
+      "sha256": "3763c96d0a50d87093b52ed2f4837611f7aa4f92651a3ba059b472470e3f3ba5",
+      "bytes": 117576,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/insurance-boadilla.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/insurance-boadilla.svg",
+        "sha256": "be910f026f288517819a5a133c56bb75fb3fb0211420f3b6a6b14f488782d857",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-mandatory-dog-insurance-madrid",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-perro-obligatorio-madrid",
+        "/en/blog/mandatory-dog-insurance-madrid"
+      ],
+      "image": "/images/products/mascotas-hero.jpg",
+      "sha256": "c4f4c480520f646542028d1dcb890532f90a29e8b1dcb95aa8dcded4b09edd32",
+      "bytes": 35737,
+      "width": 1400,
+      "height": 700,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de un animal sin afirmar que sea cliente; alternativa: ilustración original.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/mandatory-dog-insurance-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/mandatory-dog-insurance-madrid.svg",
+        "sha256": "3944e1c219c470d2cc747dd23985dff5ba215d4ef684dea423b43030d30983dc",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-health-insurance-cost-madrid",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/cuanto-cuesta-seguro-salud-madrid",
+        "/en/blog/health-insurance-cost-madrid"
+      ],
+      "image": "/images/products/salud-hero.jpg",
+      "sha256": "045d6a50d8858dcfd3e6fdc5ff9de8f7196c7df4627cdf6e1c7c418223745a77",
+      "bytes": 769465,
+      "width": 2048,
+      "height": 1367,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/health-insurance-cost-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/health-insurance-cost-madrid.svg",
+        "sha256": "539013f71f154d344eb5f9d60e0b40133044fcec32f8e32d90aedf70825bc707",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-family-dental-madrid",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-dental-familias-madrid",
+        "/en/blog/family-dental-insurance-madrid"
+      ],
+      "image": "/images/products/dental-hero.webp",
+      "sha256": "bc357e49b18489766ba4922f3d82bd04c94103ec2d196c1da8180b88434adf1a",
+      "bytes": 69816,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia/autorizada de material dental o ilustración original de actos incluidos/baremados; no simular pacientes.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/family-dental-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/family-dental-madrid.svg",
+        "sha256": "4c2dba08e605a66feddbfaaeb25d44212d00822ad21ace681720f0b01582e2d8",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-self-employed-health-madrid",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/mejor-seguro-salud-autonomos-madrid",
+        "/en/blog/best-health-insurance-self-employed-madrid"
+      ],
+      "image": "/images/products/negocio.webp",
+      "sha256": "973da78594fd8ac758a1702ca1b438e21ba06734fc0c0025969265fb832c3312",
+      "bytes": 112596,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.svg",
+        "sha256": "b6bf47574a651ed03ff4120097bb38766eb20a76aa0d726ed98a4067a222a9e9",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-mortgage-life-boadilla",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguros-vida-hipoteca-boadilla-madrid",
+        "/en/blog/mortgage-life-insurance-boadilla"
+      ],
+      "image": "/images/products/proteccion-juridica.webp",
+      "sha256": "f3192c3e4b8bfb350fe1aa2072456f7b810751a28c5a7a6b6a9ec965b02b2f07",
+      "bytes": 57130,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-boadilla.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/mortgage-life-boadilla.svg",
+        "sha256": "3a6ee87e2593160e0ab85495bc9aabc8e9b8206daf4972d5bf4ef986b5d3cc13",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-employer-accident-insurance-madrid",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-accidentes-convenio-madrid",
+        "/en/blog/employer-accident-insurance-madrid"
+      ],
+      "image": "/images/products/accidentes-hero.webp",
+      "sha256": "d1a9804174e7882378384cc64e6c167a25b312b4345406e8336b66faa26d79e0",
+      "bytes": 72150,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/employer-accident-insurance-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/employer-accident-insurance-madrid.svg",
+        "sha256": "b3c980a25b3529d28c26ac848aa8870c04e014bde836ff8f7e69c72028274403",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-retirement-savings-madrid",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-ahorro-jubilacion-madrid",
+        "/en/blog/retirement-savings-insurance-madrid"
+      ],
+      "image": "/images/products/viaje-hero.webp",
+      "sha256": "ced86234b03c0ee90d06ce71e664497c803705b4484cbd34ee409920a94786b6",
+      "bytes": 82992,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.svg",
+        "sha256": "3cc2c6b799ce11b645330f6132dd622aaa317fb7703154d20338f29faa2db21f",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-self-employed-health-tax",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-medico-autonomos-madrid-deduccion-fiscal",
+        "/en/blog/self-employed-health-insurance-tax-deduction"
+      ],
+      "image": "/images/products/health-medical-care.webp",
+      "sha256": "206022c25de71b75105621c81a5d09dfe090af1436e55cb1614e37ff50c59524",
+      "bytes": 72286,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.svg",
+        "sha256": "a6602c6485a69b4a6840d5c3810ed0efc9f77b7669ede3499cb8e785a0bdb07e",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-family-funeral-madrid",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-decesos-familiar-madrid-que-cubre",
+        "/en/blog/funeral-insurance-madrid-guide"
+      ],
+      "image": "/images/products/accidentes-hero.webp",
+      "sha256": "d1a9804174e7882378384cc64e6c167a25b312b4345406e8336b66faa26d79e0",
+      "bytes": 72150,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/family-funeral-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/family-funeral-madrid.svg",
+        "sha256": "15ef07cdc554d0d1846d970c26d043957a0ce0dfed64879b0082019f35a44134",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-dental-vs-health-madrid",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/seguro-dental-vs-salud-completa-madrid",
+        "/en/blog/dental-vs-comprehensive-health-insurance"
+      ],
+      "image": "/images/products/dental-hero.webp",
+      "sha256": "bc357e49b18489766ba4922f3d82bd04c94103ec2d196c1da8180b88434adf1a",
+      "bytes": 69816,
+      "width": 640,
+      "height": 640,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Fotografía propia/autorizada de material dental o ilustración original de actos incluidos/baremados; no simular pacientes.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/dental-vs-health-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/dental-vs-health-madrid.svg",
+        "sha256": "5c501751e9149284ea25d24bf8dd2658d16f8fce9f7f4156bccdb7df766fd96c",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-sunscreen-guide",
+      "locales": [
+        "es",
+        "en"
+      ],
+      "urls": [
+        "/blog/como-aplicar-protector-solar-beneficios",
+        "/en/blog/how-to-apply-sunscreen"
+      ],
+      "image": "/images/blog/protector-solar-beneficios.jpg",
+      "sha256": "828b1631ea6d882f74ba87fedbc472f665f3678beaae817faabf453f57f910f6",
+      "bytes": 63064,
+      "width": 612,
+      "height": 408,
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
+      "proposal": "Ilustración original de etiqueta, ropa y sombra con cantidades correctamente atribuidas; o fotografía propia del producto sin pacientes.",
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/sunscreen-guide.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/sunscreen-guide.svg",
+        "sha256": "03fcc6cb02b8322c86bb9554c9a8fe019297bd74425d9cba519656705be23f70",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
+    },
+    {
+      "id": "blog-mortgage-disability-gap-2026",
+      "locales": [
+        "es"
+      ],
+      "urls": [
+        "/blog/cuanto-te-indemniza-realmente-tu-seguro-hipoteca-nomina-en-invalidez-solo-50"
+      ],
+      "image": "/images/editorial-reviewed/document-check.svg",
+      "sha256": "0f278520444a74a4ad3fb5c0cb76ef580beda3afb514c9449e7b7caa41412f9d",
+      "bytes": 480,
+      "width": 1200,
+      "height": 630,
+      "documentation": "docs/editorial-heritage/CATALOGUE_REVIEW.md: esquema SVG original creado para la revisión A",
+      "status": "documentada",
+      "proposal": null,
+      "requiredEvidence": null
+    },
+    {
+      "id": "blog-family-protection-18000-2026",
+      "locales": [
+        "es"
+      ],
+      "urls": [
+        "/blog/por-que-necesitas-mas-de-9-000e-en-proteccion-familiar-madrid-2026-must-have"
+      ],
+      "image": "/images/editorial-reviewed/document-check.svg",
+      "sha256": "0f278520444a74a4ad3fb5c0cb76ef580beda3afb514c9449e7b7caa41412f9d",
+      "bytes": 480,
+      "width": 1200,
+      "height": 630,
+      "documentation": "docs/editorial-heritage/CATALOGUE_REVIEW.md: esquema SVG original creado para la revisión A",
+      "status": "documentada",
+      "proposal": null,
+      "requiredEvidence": null
+    },
+    {
+      "id": "blog-european-pet-passport-2026",
+      "locales": [
+        "es"
+      ],
+      "urls": [
+        "/blog/pasaporte-europeo-mascotas-obligatorio-2026-vacunas-precio-madrid"
+      ],
+      "image": "/images/editorial-reviewed/document-check.svg",
+      "sha256": "0f278520444a74a4ad3fb5c0cb76ef580beda3afb514c9449e7b7caa41412f9d",
+      "bytes": 480,
+      "width": 1200,
+      "height": 630,
+      "documentation": "docs/editorial-heritage/CATALOGUE_REVIEW.md: esquema SVG original creado para la revisión A",
+      "status": "documentada",
+      "proposal": null,
+      "requiredEvidence": null
+    },
+    {
+      "id": "blog-fbi-background-check-spain",
+      "locales": [
+        "en"
+      ],
+      "urls": [
+        "/en/blog/fbi-background-check-spain"
+      ],
+      "image": "/images/editorial/fingerprint-preparation.webp",
+      "sha256": "3792129e1a42b9d5b78e42060b35fa38b21085a25e31cbf0506718ef742df0a3",
+      "bytes": 173088,
+      "width": 1600,
+      "height": 1067,
+      "documentation": "docs/blueprint/ASSETS.md: ilustración original o fotografía Pexels #3722818 con licencia y crédito",
+      "status": "documentada",
+      "proposal": null,
+      "requiredEvidence": null
+    },
+    {
+      "id": "blog-moving-usa-spain-documents-insurance",
+      "locales": [
+        "en"
+      ],
+      "urls": [
+        "/en/blog/moving-usa-spain-documents-insurance"
+      ],
+      "image": "/images/editorial/moving-to-madrid.webp",
+      "sha256": "abd82ea55a459e84b825c20fe9842bba8e5c544bfd123dcedddc03dce15ffabc",
+      "bytes": 173148,
+      "width": 1600,
+      "height": 1067,
+      "documentation": "docs/blueprint/ASSETS.md: ilustración original o fotografía Pexels #3722818 con licencia y crédito",
+      "status": "documentada",
+      "proposal": null,
+      "requiredEvidence": null
+    }
+  ]
+}

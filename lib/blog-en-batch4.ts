@@ -4,213 +4,276 @@ type EnglishContent = Omit<BlogContent, 'image'>;
 
 export const blogEnglishBatch4: Record<string, EnglishContent> = {
   'seguro-accidentes-convenio-madrid': {
-    title: 'Collective agreement accident insurance in Madrid: Guide for SMEs and businesses',
-    excerpt: 'Do you employ people in Madrid or Boadilla? Collective agreement accident insurance may be mandatory, and going without it can lead to serious fines. Here is how to meet the requirement.',
-    metaTitle: 'Collective Agreement Accident Insurance Madrid · Mandatory for SMEs',
-    metaDescription: 'Guide to mandatory collective agreement accident insurance in the Madrid region. Avoid fines of up to €180,000 and protect your employees with expert guidance.',
-    imageAlt: 'Work team in Madrid protected by mandatory collective agreement accident insurance',
-    sections: [
-      { heading: 'The responsibility of being an employer in the Madrid region', content: [
-        'Running a business in Madrid—whether it is a technical office in Pozuelo, a restaurant in the centre or a small construction company in Boadilla—involves legal responsibilities beyond simply billing clients. One of the most critical, and most often overlooked, is the requirement for collective agreement accident insurance. Unlike general accident insurance, this policy is imposed by the collective bargaining agreement for each professional sector. If your company is subject to an agreement requiring this cover and you have not arranged it, you are personally taking on a financial risk that could ultimately close your Madrid SME.',
-        'The Madrid region has some of the most demanding employment agreements in Spain. These legal texts require the employer to guarantee compensation for death or severe disability resulting from a workplace accident for every employee. What many Madrid employers do not know is that the workplace accident mutual insurer (the organisation managing sick leave) is NOT responsible for paying the compensation agreed in the collective agreement; that responsibility belongs exclusively to the company, which must outsource it through private accident insurance. In 2026, labour inspections in Madrid are cross-checking data automatically to identify businesses operating without this mandatory protection.',
-        'In our technical consultancy for companies in Boadilla and Madrid, we analyse your activity code (CNAE) and the applicable collective agreement to ensure that the policy covers exactly the capital amounts required by law. This is not only about avoiding penalties, but also about protecting your employees and ensuring the viability of your business when the unexpected happens. This article explains why this insurance is the most important safeguard for any company director or self-employed person with employees in the Madrid region.'
-      ] },
-      { heading: 'Legal and financial consequences of failing to comply', content: [
-        'Not having collective agreement accident insurance in Madrid is classified as a very serious offence by the Labour and Social Security Inspectorate. Financial penalties are severe and may range from €6,000 to almost €190,000 at the highest levels. But the fine is only the tip of the iceberg. If an employee suffers a serious accident or dies and the company does not have the mandatory insurance, the employer must pay the compensation set by the agreement out of their own pocket; in Madrid this is usually around €30,000 to €60,000 per employee.',
-        'Imagine a small Boadilla SME with five employees covered by the construction or retail agreement. An unexpected workplace accident could create a debt of tens of thousands of euros that the company would struggle to absorb. As advisers specialising in Madrid, we always point out that in cases of serious negligence caused by failing to arrange mandatory cover, a director may sometimes be liable with their own assets. This risk is completely disproportionate when these policies cost so little and are calculated annually according to the average number of employees.',
-        'Corporate reputation is also vital in a connected market such as Madrid. A labour dispute caused by missing mandatory cover after an accident can permanently damage a local brand. Keeping collective agreement accident insurance up to date signals business seriousness and respect for the people who make the company grow. We help you automate renewals so that, whenever the salary tables in your collective agreement are updated, your policy adjusts to the new required capital amounts.'
-      ] },
-      { heading: 'What capital amounts are usually required in Madrid in 2026?', content: [
-        'Each sector in the Madrid region has its own rules. The Madrid Offices and Professional Services agreement, one of the most widespread for service professionals in Boadilla and Pozuelo, requires specific cover for death and total, absolute or severe permanent disability. Hospitality and construction agreements in Madrid, on the other hand, often require higher capital amounts because of greater physical exposure. It is a common mistake to arrange a generic policy that we “think” will work; the law requires the capital to match exactly what was published in the latest Official Gazette of the Madrid Region (BOCM).',
-        'In 2026, these capital amounts are trending upwards to protect employees’ purchasing power against inflation. As your adviser in Boadilla, we monitor these official publications for you. Well-managed collective agreement accident insurance in Madrid must cover accidents during working hours as well as accidents occurring “in itinere”, meaning on the journey to or from work. Given the extensive commuting in the Madrid region, this last point is statistically where many claims occur, so ensuring that the policy responds fully is essential.',
-        'We also analyse exclusions. Many low-cost business offers in Madrid exclude accidents involving certain vehicles or specific working conditions. Our role is to read the small print and suggest only first-rate insurers that will respond when compensation is due. For a Boadilla SME, the peace of mind of avoiding a legal claim from an employee after an accident because the insurance responded quickly and properly is invaluable.'
-      ] },
-      { heading: 'Arranging the policy and costs for an SME', content: [
-        'Arranging this insurance is one of the quickest and simplest processes at our Madrid consultancy. We only need to know the applicable collective agreement and the number of registered employees (TC2). For companies with a changing workforce, annual adjustment options make sure you pay fairly for the staff you actually had during the year, helping to optimise operating costs in Madrid or Boadilla.',
-        'The price depends on the applicable agreement, activity, number of employees, insured capital and policy conditions. Higher-risk sectors can change the cost materially. The tax treatment of the premium also depends on the company, its accounting and the applicable rules, so confirm it with a tax adviser.',
-        'Do not wait for a Labour Inspectorate visit before putting your collective agreement insurance in order. We can help review the documentation and the certificate provided under the selected policy; compliance depends on the applicable agreement and the final contractual terms.'
-      ] },
-      { heading: 'Conclusion: protecting your employees protects your business', content: [
-        'A good Madrid employer knows that the company’s most valuable asset is its people. Protecting them with collective agreement accident insurance that goes beyond the legal minimum is not just an administrative formality; it is a statement of corporate values. At our Boadilla consultancy, we understand the challenges faced by local SMEs, which is why we offer an efficient service without jargon and with maximum protective value. Let us handle the uninteresting BOCM work so you can focus on selling and growing your business in Madrid.',
-        'If you are unsure which collective agreement applies to your activity or whether your current insurance reflects the latest salary tables published in Madrid in 2026, we are available for a free consultation. We will provide a no-obligation comparison, making sure your business protection is robust and efficient. The effort you have invested in Madrid deserves the support of experienced collective agreement insurance professionals.',
-        'Contact us through our business form or call us directly. Find out how we can help make your SME in Boadilla or Madrid a safe, compliant and future-ready workplace.'
-      ] }
-    ],
-    tips: [
-      'Always check that the insured capital matches the latest salary table in your Madrid collective agreement.',
-      'The insurance is mandatory even if you have only one part-time employee.',
-      'Make sure the policy includes “in itinere” accidents, statistically the most common in Madrid.',
-      'Request a collective agreement insurance certificate and keep it available for any inspection.'
-    ],
-    faqs: [
-      { question: 'Does the workplace accident mutual insurer cover the same as collective agreement insurance in Madrid?', answer: 'No. The mutual insurer covers medical care and sick-leave benefits. Collective agreement insurance covers the lump-sum compensation for death or disability required by employment law.' },
-      { question: 'What if my collective agreement does not require accident insurance?', answer: 'In that case it is not mandatory, but arranging voluntary accident insurance is still strongly recommended to protect the company against employer civil-liability claims.' }
-    ]
-  },
+  "title": "Collective-agreement accident insurance in Madrid: checking the requirement",
+  "excerpt": "Identify the agreement, insured workforce and required benefits. Separate accident cover, statutory protection and employer liability.",
+  "metaTitle": "Collective-agreement accident insurance in Madrid: checking the requirement | VPI",
+  "metaDescription": "Identify the agreement, insured workforce and required benefits. Separate accident cover, statutory protection and employer liability.",
+  "imageAlt": "Illustration: checking the collective agreement and workplace accident cover.",
+  "sections": [
+    {
+      "heading": "Find the obligation in the applicable agreement",
+      "content": [
+        "There is no single insured sum or identical mandatory policy for every Madrid business. Identify the activity, functional and geographical scope, affected staff and applicable collective agreement. Check its official publication, amendments and validity; an activity code alone does not settle every classification issue.",
+        "Spain’s Workers’ Statute regulates the binding effect, registration and publication of collective agreements. REGCON, BOE and, where relevant, BOCM help locate the texts. Resolve scope questions with an employment adviser before requesting insurance."
+      ]
+    },
+    {
+      "heading": "Turn the clause into a purchasing record",
+      "content": [
+        "Record the article and each contingency: death, the specified degree of disability, occupational or non-occupational accidents, or illness where relevant. Note the sum for each event, covered people, period and other requirements. Do not substitute a supposedly typical figure.",
+        "Hypothetical example, not an actual agreement: if an identified obligation required €50,000 for an event but a policy provided €30,000, a €20,000 difference would need addressing. Possessing a certificate does not remove that shortfall or establish compliance."
+      ]
+    },
+    {
+      "heading": "Three protections that are not interchangeable",
+      "content": [
+        "Social Security protection and the role of collaborating mutual organisations have their own rules. Additional benefits agreed collectively are a separate issue and must be addressed under the applicable wording.",
+        "Accident insurance may pay capital for an insured event. Employers’ liability cover addresses liability claims on the contracted terms. Buying voluntary accident cover does not automatically cover employer liability or every collective-agreement obligation."
+      ]
+    },
+    {
+      "heading": "Joiners, leavers and effective dates",
+      "content": [
+        "Check how the policy defines the group, which staff it includes and the required notifications for joiners, leavers or changes of activity. Differences between actual staff and the insured group can matter. Ask about limits per person, event or group.",
+        "Confirm the accepted effective date and time. Do not assume retrospective regularisation or cover for an event that has already occurred. A receipt or certificate evidences its stated information, not satisfaction of every employment-law requirement."
+      ]
+    },
+    {
+      "heading": "What to request and retain",
+      "content": [
+        "Prepare the agreement and amendments, activities, workplaces, staff numbers and existing benefits. Share personal data only when necessary through an appropriate channel; do not publish employee documents.",
+        "Request a written match between the obligation and the benefits, capital, group and dates. There are no universal fine, compensation or premium bands in this guide: consequences depend on the breach and applicable framework. VPI can explore a proposal through its channels without issuing automatic legal certification."
+      ]
+    }
+  ],
+  "tips": [
+    "Locate the clause and amendments.",
+    "Compare each contingency and amount separately.",
+    "Confirm the group and start date; do not assume backdating."
+  ],
+  "faqs": [
+    {
+      "question": "Does statutory mutual provision replace agreement cover?",
+      "answer": "Their functions must be distinguished. Check whether the agreement creates additional benefits and how they are provided."
+    },
+    {
+      "question": "Is employers’ liability the same as accident cover?",
+      "answer": "No. Liability and a payment for an insured accident have different triggers."
+    },
+    {
+      "question": "Does a certificate prove compliance?",
+      "answer": "No. The obligation, workforce, contingencies, capital and dates must align, alongside other applicable requirements."
+    }
+  ]
+},
   'ventajas-agente-de-seguros': {
-    title: 'What are the advantages of having an insurance agent? | 2026 Guide',
-    excerpt: 'Taking out insurance is easy. Using it when you need it is not always. Discover what changes when an insurance agent is on your side and why it matters more than you might think.',
-    metaTitle: 'Advantages of Having an Insurance Agent · Honest Guide 2026',
-    metaDescription: 'Should you buy insurance directly or through an agent? We explain the real advantages of having an expert adviser support you with your insurer in 2026.',
-    imageAlt: 'Personal, officially registered insurance advice in Madrid',
-    sections: [
-      { heading: 'What nobody explains when you take out insurance', content: [
-        'There are two very different moments in the life of an insurance policy. The first is when you arrange it: everything flows and there seems to be a willingness to help. The second is when you genuinely need it: when there is a claim, an incident or cover that does not work as you expected. That is when a very different story begins.',
-        'The difference between experiencing either situation with peace of mind has a name: an insurance agent.',
-        'An insurance agent is a registered professional who advises and supports you before, during and after arranging cover. Their service does not end when you sign.'
-      ] },
-      { heading: 'The moment you realise what you are missing', content: [
-        'Many people buy insurance online and everything seems fine until they need to use the policy. They discover that the service number sends them to an automated menu, then to a call centre that does not know their case.',
-        'An insurance agent exists precisely to help prevent that. They are a regulated professional registered with the DGSFP who works to make sure your insurance is the cover you really need and that it works when you need it.'
-      ] },
-      { heading: 'The seven real advantages of having an insurance agent', content: [
-        '1. Personal advice with official DGSFP registration: a registered insurance agent analyses your actual situation and recommends what fits your profile and needs.',
-        '2. Preventive advice: they help avoid costly mistakes before you arrange cover by reviewing waiting periods, limits and pre-existing conditions that often go unnoticed.',
-        '3. Translating technical language: they explain what your policy says in terms that make sense in your real life.',
-        '4. Claims support without telephone mazes: when there is a claim, someone already knows who you are and what you bought, with a clear channel to review the case.',
-        '5. Real savings and duplicate-cover checks: many clients pay for repeated cover, such as death cover in several policies or through banks. An agent can detect this in the first review.',
-        '6. Ongoing after-sales service: if your family situation changes or you have questions about a letter from the insurer, you have someone to contact directly.',
-        '7. Formal support in disputes: if there is a serious disagreement about an assessment or cover, the agent can represent you with technical knowledge before the insurer.'
-      ] },
-      { heading: 'Real situations where we make a difference', content: [
-        '• We stop you having to give up when a busy call centre is not helping, by managing the issue for you.',
-        '• We identify duplicate policies that have been charging you unnecessarily for years.',
-        '• We guide you transparently so you understand what you are buying and why.',
-        '• We clarify what your policy covers before a claim occurs, avoiding last-minute surprises.'
-      ] },
-      { heading: 'Why service matters more than the initial price', content: [
-        'The price is visible from the start, but value is felt over time. Insurance that is poorly managed when you need it is not really protection; it is only a monthly payment.',
-        'The difference between following an automated maze and having a person who knows your name is what defines genuine peace of mind.'
-      ] }
-    ],
-    tips: [
-      'A registered insurance agent advises you with professional judgement.',
-      'The service usually has no additional direct cost for the client; it is paid through commission.',
-      'The agent can formally support you in a dispute with the insurer.',
-      'They clarify policy language so you know what you are signing.'
-    ],
-    faqs: [
-      { question: 'What exactly is an insurance agent?', answer: 'A regulated professional registered with the DGSFP whose role is to advise the client and manage their interests both when arranging cover and if a claim occurs.' },
-      { question: 'How much does it cost to work with an insurance agent?', answer: 'There is usually no direct cost for the client. The agent receives commissions from insurers, with advice and incident management included in their usual service.' },
-      { question: 'What happens if I have an incident?', answer: 'You call your agent. They handle communication with the insurer, follow the case and help resolve the problem, saving you paperwork and telephone waits.' },
-      { question: 'Can an agent help with insurance I already have?', answer: 'Yes. An agent can review all your active policies to identify duplicate cover, gaps or unnecessary payments and organise your protection more efficiently.' },
-      { question: 'Is an insurance agent compatible with buying online?', answer: 'Yes. Many agents manage processes online. The difference is that an experienced person is there to answer for you, rather than an automated portal without context.' },
-      { question: 'How do I know whether an insurance agent is trustworthy?', answer: 'They should be registered with the Directorate-General for Insurance (DGSFP). A trustworthy agent reviews what you already have before suggesting changes and never pressures you in the first conversation.' }
-    ]
-  },
+  "title": "What an insurance agent can do and how to check their role",
+  "excerpt": "Understand tied agents, multi-tied agents and brokers, and what advice, administration and claims support can involve.",
+  "metaTitle": "What an insurance agent can do and how to check their role | VPI",
+  "metaDescription": "Understand tied agents, multi-tied agents and brokers, and what advice, administration and claims support can involve.",
+  "imageAlt": "Illustration: a desk for reviewing and discussing insurance terms.",
+  "sections": [
+    {
+      "heading": "First establish who you are dealing with",
+      "content": [
+        "Spanish distribution law distinguishes agents from brokers. Agents work under agency arrangements with insurers; exclusive and multi-tied agents have different regulatory positions. Brokers provide independent advice based on an objective, personalised analysis within the legal framework. These titles are not interchangeable.",
+        "Valentín Protección Integral is an insurance-intermediation trading name, not an insurer or an independent whole-market brokerage. The website identifies its responsible professionals and their respective exclusive agency relationships with ASISA and SegurCaixa Adeslas. Each proposal must respect the applicable intermediary and sales channel."
+      ]
+    },
+    {
+      "heading": "Before purchase: connect a need with the wording",
+      "content": [
+        "An intermediary can help organise your risks, review existing cover and explain a proposed benefit and its exclusions. Ask which insurers or products they can arrange, whether advice is provided and how they are remunerated. Required pre-contract information matters more than a general promise of the “best deal”.",
+        "Compare specific needs: capital, limits, excesses, exclusions, authorisations, documents and the start date. Initial guidance is not the insurer’s acceptance or a court’s interpretation of a disputed contract."
+      ]
+    },
+    {
+      "heading": "After purchase: support within their authority",
+      "content": [
+        "Support can include obtaining documents, processing changes and following up communications or claims within the intermediary’s portfolio and authority. It is not a promise of a favourable result in every dispute or formal representation against every insurer.",
+        "If you need legal defence, a loss assessment or another form of representation, establish who provides it and on what terms. Keep communications and identify the insurer’s customer-service and complaints channels as well."
+      ]
+    },
+    {
+      "heading": "Hypothetical example: two life policies",
+      "content": [
+        "Two life policies are not automatically wasteful duplication: they can protect different debts or people, with benefits governed by their terms. Check capital and beneficiaries before cancelling. Overlapping property-insurance cover follows different rules.",
+        "A useful review identifies unmet needs or capital counted twice. It does not remove contracts just because they share a word in their names. This is not a VPI client story or a documented client outcome."
+      ]
+    },
+    {
+      "heading": "Check the information",
+      "content": [
+        "Look for the distributor’s identity and category, insurer relationship, registration number and complaints contact. Use the relevant public register. Registration alone does not establish membership of a professional association, years of experience or an undocumented specialism.",
+        "You can ask VPI to explain a proposal and the scope of its role by WhatsApp or email. A general first enquiry does not require medical information or commit you to purchase."
+      ]
+    }
+  ],
+  "tips": [
+    "Check the category and insurer relationship.",
+    "Ask for the scope, limitations and remuneration in writing.",
+    "Do not cancel solely because two policies have similar names."
+  ],
+  "faqs": [
+    {
+      "question": "Is an exclusive agent an independent broker?",
+      "answer": "No. They are distinct regulated categories; the independence associated with a broker must not automatically be attributed to an exclusive agent."
+    },
+    {
+      "question": "Does the agent decide whether a claim is paid?",
+      "answer": "Assessment and resolution follow the contract and law. The intermediary can support the process within their authority."
+    },
+    {
+      "question": "Are two life policies always redundant?",
+      "answer": "No. Review benefits, capital, debts and beneficiaries before deciding."
+    }
+  ]
+},
   'asesor-seguros-vs-portal-online': {
-    title: 'Personal adviser vs online comparison site: why the small print can cost you',
-    excerpt: 'Why do we still need human judgement alongside automated comparison algorithms in 2026?',
-    metaTitle: 'Insurance Adviser vs Online Comparison Site | VPI',
-    metaDescription: 'Why human judgement matters when arranging insurance and why an automated comparison site can sometimes miss critical details.',
-    imageAlt: 'Personal insurance advice from Rosa Valentín',
-    sections: [
-      { heading: 'The limit of algorithms', content: [
-        'Online comparison sites are useful for a first approach, but they lack personalised context.',
-        'An algorithm cannot know that your family or professional situation requires a detailed review before a policy becomes effective.'
-      ] }
-    ],
-    tips: [
-      'An adviser supports you when there is a claim; a comparison site does not.',
-      'The real protection is found in the small print.'
-    ]
-  },
+  "title": "Insurance advice and online comparisons: using both well",
+  "excerpt": "Check what a portal compares, who provides advice and which terms support the price. Distribution channels do not all have the same scope.",
+  "metaTitle": "Insurance advice and online comparisons: using both well | VPI",
+  "metaDescription": "Check what a portal compares, who provides advice and which terms support the price. Distribution channels do not all have the same scope.",
+  "imageAlt": "Illustration: comparing an online offer and reviewing its terms.",
+  "sections": [
+    {
+      "heading": "What an initial comparison can do",
+      "content": [
+        "A comparison site can help find offers and organise features. Its usefulness depends on included products, requested information and the service provided. Online channels do not necessarily lack advice, and personal advice is not automatically independent."
+      ]
+    },
+    {
+      "heading": "Check the distributor’s scope",
+      "content": [
+        "Identify the entity, regulatory category, insurer relationships, remuneration and pre-contract information. VPI operates through its disclosed exclusive agency relationships, not as an independent whole-market brokerage. Comparing several options is not the same as analysing the whole market."
+      ]
+    },
+    {
+      "heading": "Finish the comparison with documents",
+      "content": [
+        "Check annual premiums, benefits, exclusions, limits, networks, acceptance and dates against the quote and wording. Flag unconfirmed points and do not cancel existing cover because of a headline price. An enquiry can clarify the offer without committing you to buy or guaranteeing acceptance or claims payment."
+      ]
+    }
+  ],
+  "tips": [
+    "Identify who compares and which products are included.",
+    "Request the terms supporting the price."
+  ]
+},
   'fiarse-opiniones-para-elegir-seguro': {
-    title: 'Can you trust reviews to decide whether an insurance policy is better?',
-    excerpt: 'Online reviews, the OCU and comparison sites have real limitations that nobody tells you about because everyone benefits from you continuing to use them. Here is the unfiltered truth.',
-    metaTitle: 'Can You Trust Insurance Reviews? 2026 | Valentín',
-    metaDescription: 'Read this before choosing insurance. We reveal the truth about Google reviews, OCU rankings and the limitations of online comparison sites.',
-    imageAlt: 'Expert adviser analysing the reliability of insurance comparisons',
-    sections: [
-      { heading: 'The truth comparison sites and rankings do not usually tell you', content: [
-        'The honest answer is: it depends. Online reviews, OCU rankings and comparison sites are useful tools, but they have limitations that nobody explains.',
-        'The problem is not that they exist, but that all these sources benefit from you continuing to use them. None is 100% neutral because each has declared or hidden conflicts of interest.',
-        'This article explains what they can and cannot tell you, and why none of these sources replaces a professional analysis of your specific situation.'
-      ] },
-      { heading: 'What Google and Trustpilot reviews do tell you', content: [
-        'Reviews from real customers tell you one fundamental thing: how an insurer behaves when something goes wrong. They are useful for identifying patterns.',
-        '• Look for concrete context: a review explaining a claim step by step is worth more than a hundred stars with no text.',
-        '• Identify repeated patterns: if there are many complaints about “slow authorisations” over the last six months, there may be a real operational problem.',
-        'Important: these platforms disproportionately capture negative experiences. Use them as a filter for ruling options out, not as your only selection criterion.'
-      ] },
-      { heading: 'The limits of OCU rankings', content: [
-        'The OCU measures “declared satisfaction among its members”, which involves three traps:',
-        '1. Limited sample profile: OCU members are a profile that does not represent 100% of the insured market.',
-        '2. Inertia bias: many people say they are “satisfied” simply because they have not had serious problems or resist change, not because they have the best policy.',
-        '3. Objective quality versus opinion: being happy with telephone support does not mean that your policy has the best technical cover on the market.'
-      ] },
-      { heading: 'Why do comparison sites not always compare well?', content: [
-        'Comparison sites show indicative prices for standard products. Their real shortcomings are:',
-        '• Commercial interest: they receive a commission for each new policy, so they are incentivised to sell what they display.',
-        '• The base price can mislead: the final amount may change substantially after assessing your actual health questionnaire.',
-        '• They do not include everyone: many high-quality insurers, mutuals and niche providers do not appear because they do not accept the commission model.'
-      ] },
-      { heading: 'What no review can tell you', content: [
-        '• Whether your doctor is in the network: you must check the medical directory for your specific area before arranging cover.',
-        '• Whether your health condition will be accepted: other people’s reviews cannot answer questions about your personal medical history.',
-        '• Whether the policy covers what you need: reviews rarely discuss the small print affecting exclusions and technical waiting periods.',
-        'Your best tool is to speak with a registered insurance agent who knows the real market conditions and works for you, not for the insurer.'
-      ] }
-    ],
-    tips: [
-      'Use negative reviews as an initial filter for ruling options out.',
-      'Check your province’s medical directory by speciality before signing anything.',
-      'Compare real cover and financial limits, not only the monthly premium.',
-      'Always declare everything in the health questionnaire: an omission can invalidate your policy.'
-    ],
-    faqs: [
-      { question: 'Are insurers’ Google ratings reliable?', answer: 'They are a useful signal of customer service, but they say nothing about the technical quality of their contracts or cover.' },
-      { question: 'Can I trust the price shown by a comparison site?', answer: 'Treat it as an indication. The final price is only known once the insurer assesses your actual risk and health.' },
-      { question: 'Why is a registered insurance agent better than a ranking?', answer: 'A registered adviser knows the real market conditions, supports you through each process and defends your case if there is a claim—something no algorithm can do.' },
-      { question: 'What is inertia bias in insurance?', answer: 'It means staying with a company out of habit or because you do not want to deal with paperwork, even when better and cheaper options may be available.' },
-      { question: 'How can I recognise a useful insurance review?', answer: 'It describes a specific process, such as a claim or authorisation, with dates and results rather than only an emotional rating.' },
-      { question: 'Do all insurers appear on comparison sites?', answer: 'No. Many premium insurers and mutuals distribute their products only through specialist agents.' }
-    ]
-  },
+  "title": "Can you trust reviews to decide whether an insurance policy is better?",
+  "excerpt": "Online reviews, the OCU and comparison sites have real limitations that nobody tells you about because everyone benefits from you continuing to use them. Here is the unfiltered truth.",
+  "metaTitle": "Can You Trust Insurance Reviews? 2026 | Valentín",
+  "metaDescription": "Read this before choosing insurance. We reveal the truth about Google reviews, OCU rankings and the limitations of online comparison sites.",
+  "imageAlt": "Illustration: reading reviews alongside policy terms.",
+  "sections": [
+    {
+      "heading": "What a review can tell you",
+      "content": [
+        "A review describes an individual experience, not a policy audit. Check its date, product, context and whether it explains a particular process. A positive or negative rating cannot establish whether your circumstances would be covered."
+      ]
+    },
+    {
+      "heading": "Patterns worth checking",
+      "content": [
+        "Repeated reports can help you ask about authorisations, service or claims. They do not prove a general problem or justify ruling out an insurer without checking context and responses. Do not assume that every platform contains only verified experiences."
+      ]
+    },
+    {
+      "heading": "How to read a ranking",
+      "content": [
+        "Check the methodology, date, sample, products included and any commercial relationship. Satisfaction research and a comparison of cover answer different questions. Do not attribute a method to OCU or another organisation without checking the particular study."
+      ]
+    },
+    {
+      "heading": "Look beyond the first quoted premium",
+      "content": [
+        "Check the distributor, the products compared and the price conditions. A quote may depend on information supplied, risk assessment and acceptance. Compare the benefits, copayments, waiting periods, network and exclusions. Comparison sites do not all operate in the same way; hidden conflicts or commission models should not be assumed."
+      ]
+    },
+    {
+      "heading": "What VPI does",
+      "content": [
+        "VPI is the trading name of an exclusive insurance agency activity, not an insurer or an independent whole-market comparison service. Each agent’s relationship is stated in the corporate information. We can help explain the options we arrange and support policy administration. Acceptance and claim decisions rest with the insurer under the contract."
+      ]
+    }
+  ],
+  "tips": [
+    "Check the methodology, product and date.",
+    "Compare the review with your own policy terms."
+  ],
+  "faqs": [
+    {
+      "question": "Does a review prove that my policy will cover a claim?",
+      "answer": "No. Cover depends on the contract and the circumstances of the event."
+    },
+    {
+      "question": "Does VPI independently compare the whole market?",
+      "answer": "No. VPI operates through its exclusive agents’ channels and explains the options it can arrange."
+    }
+  ]
+},
   'donde-consultar-que-incluye-mi-poliza': {
-    title: 'Where can I check what my insurance policy includes? Complete guide 2026',
-    excerpt: 'Do you not know what your insurance covers? Here is how to find your policy, understand its documents and know what to check before you need it. No jargon, no detours.',
-    metaTitle: 'Where to Check What Your Policy Includes · Practical Guide 2026',
-    metaDescription: 'Do you not know what your insurance covers? We show you how to find your policy, understand the small print and identify duplicate or old insurance.',
-    imageAlt: 'Rosa Valentín carefully analysing insurance policy documents',
-    sections: [
-      { heading: 'Understanding what you have arranged', content: [
-        'The question people ask most often is not “what insurance do I need?”, but “what exactly do I already have in the policy I am paying for?”. Most people do not know for sure.',
-        'This is not a lack of interest; the sector does not always make documents easy to read. A 20-page document full of technical terms does not invite closer study.',
-        'This article explains where the information is, what it is called and what each part means, so there are no surprises when you genuinely need to use the insurance.'
-      ] },
-      { heading: 'The key documents: specific versus general conditions', content: [
-        'Every policy has two main sections that you should be able to tell apart:',
-        '• Specific Conditions: your personalised document. It contains your name, policy number, the exact cover you chose, the price and the beneficiaries.',
-        '• General Conditions: the rules shared by all customers of the same product. They explain how the insurance works in general and the standard exclusions.',
-        'Important: if the two conflict, in Spain the specific conditions prevail. What you signed specifically for yourself is what governs.'
-      ] },
-      { heading: 'Where can you find your policy right now?', content: [
-        '1. Online customer area or app: the quickest route. You log in with your NIF and can download the PDFs immediately.',
-        '2. Insurance email: search your inbox for words such as “policy”, “certificate” or the insurer’s name.',
-        '3. Public Register (MJUS): for life insurance held by deceased people, you can use the Ministry of Justice register to find which company provided the cover.',
-        '4. FIVA: for vehicle insurance, the Insured Vehicles Information File can confirm whether cover is in force using the registration number.'
-      ] },
-      { heading: 'Warning signs when reviewing your insurance', content: [
-        '• The capital is out of date: what you arranged 10 years ago may be insufficient today if your mortgage or family has grown.',
-        '• The beneficiaries are outdated: after a divorce or family changes, the money could end up with the wrong people.',
-        '• You have duplicate cover: it is common to pay for travel assistance in three different policies without knowing it—home, health and credit card.',
-        '• Unnoticed exclusions: identify what your policy does NOT cover before it happens, so you can decide whether to accept the risk or extend the insurance.'
-      ] }
-    ],
-    tips: [
-      'Always keep a digital copy of your specific conditions on your phone.',
-      'Bring your policies together in one customer area to avoid forgetting them.',
-      'Ask your insurance agent to review your policies; this often saves 15% on duplicate premiums.',
-      'Review beneficiaries every two years or after any major life change.'
-    ],
-    faqs: [
-      { question: 'Which document carries more weight in my insurance?', answer: 'The Specific Conditions. They are tailored to you and your particular needs.' },
-      { question: 'Can I check insurance for which I have no paperwork?', answer: 'Yes. You can review bank statements for payments or use official registers such as FIVA for cars or the Life Insurance Register.' },
-      { question: 'What exactly is an exclusion?', answer: 'It is a situation that the policy explicitly says it does not cover. Knowing exclusions is the only way to avoid surprises when there is a claim.' },
-      { question: 'How often should I review my policies?', answer: 'Ideally once a year, around renewal, to check that the price and cover are still appropriate.' },
-      { question: 'Can I change the beneficiaries?', answer: 'Yes. In most life and disability policies you can change them at any time by notifying the insurer in writing.' },
-      { question: 'Why does my price increase if I have made no claims?', answer: 'It is usually due to indexation or age-adjustment clauses for the insured person included in your contract’s general conditions.' }
-    ]
-  }
+  "title": "Where to check your insurance cover: documents and practical checks",
+  "excerpt": "Find the current contract, read benefits alongside exclusions and understand what official insurance registers can tell you.",
+  "metaTitle": "Where to check your insurance cover: documents and practical checks | VPI",
+  "metaDescription": "Find the current contract, read benefits alongside exclusions and understand what official insurance registers can tell you.",
+  "imageAlt": "Illustration: reviewing insurance documents and policy terms.",
+  "sections": [
+    {
+      "heading": "Find the policy that is currently in force",
+      "content": [
+        "Locate the policy number, insurer, policyholder, insured people or property, and start and expiry dates. A bank statement can identify a payment, but it does not replace the contract or establish every benefit in force. Look for later endorsements and amendments too.",
+        "Ask your insurer or the intermediary handling your policy for a copy, or use the customer portal where available. Check the recipient before sharing documents and disclose only what is needed; do not publish health details, bank information or identity documents."
+      ]
+    },
+    {
+      "heading": "Read the contract documents together",
+      "content": [
+        "The policy schedule identifies the insured risk and selected benefits. General conditions explain how the contract works, and special conditions may develop particular benefits. It is unsafe to ignore every other document simply because one is called the schedule or particular conditions.",
+        "Spain’s Insurance Contract Act requires clear wording and regulates clauses limiting an insured person’s rights, including their presentation and acceptance. If two passages appear inconsistent, identify the version, endorsement and exact clause and request a written explanation. Advertising or a sales summary does not replace the full terms."
+      ]
+    },
+    {
+      "heading": "Make a record for each benefit",
+      "content": [
+        "Record the insured event, sum or service, beneficiaries, territory, excess or copayment, sublimits, exclusions, waiting periods and authorisation requirements. A benefit described somewhere in the policy wording is not necessarily included in your chosen plan.",
+        "Hypothetical example: the general wording describes water damage, while another provision excludes a particular cause. Reading only the heading “water” cannot establish that a claim will be paid. The cause, selected benefits and assessment of the claim matter."
+      ]
+    },
+    {
+      "heading": "What official registers can establish",
+      "content": [
+        "The Consorcio’s FIVA database helps people injured or otherwise affected by road accidents identify the insurer of the vehicle involved, subject to the required process and evidence. It is not a general search engine for your policies or their full benefits.",
+        "The Ministry of Justice’s certificate of insurance contracts covering death can identify certain contracts held on a deceased person’s life. Its application requirements and time limits apply. It is not a search for every policy held by a living person, nor does the certificate establish entitlement to payment."
+      ]
+    },
+    {
+      "heading": "Beneficiaries and renewal",
+      "content": [
+        "Changing a life-policy beneficiary must comply with the contract and the Insurance Contract Act; an irrevocable designation restricts revocation. Check any lender designation and the capital remaining for other beneficiaries before making changes.",
+        "At renewal, compare the premium, wording and notices received rather than assuming every increase results from inflation or age. Ask: “Which clause applies? Which endorsement is current? What amount and recipient apply to this benefit?” VPI can help organise a review within the scope of its intermediary role."
+      ]
+    }
+  ],
+  "tips": [
+    "Keep the policy, endorsements and renewal notices together.",
+    "Ask about the exact clause in writing.",
+    "An information register does not establish full cover."
+  ],
+  "faqs": [
+    {
+      "question": "Does the policy schedule always override other documents?",
+      "answer": "The whole contract and applicable law must be considered. A document’s title does not settle every apparent contradiction."
+    },
+    {
+      "question": "Can FIVA find all my insurance policies?",
+      "answer": "No. It provides information about motor insurers to people affected by road accidents, subject to the relevant procedure."
+    },
+    {
+      "question": "Can I change any beneficiary?",
+      "answer": "That depends on the designation and contract. Pay particular attention to irrevocable beneficiaries and loan-related cover."
+    }
+  ]
+}
 };

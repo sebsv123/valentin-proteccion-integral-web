@@ -74,11 +74,17 @@ jobs:
       - name: Editorial discovery contracts
         run: npm run test:editorial-discovery
 
+      - name: Legacy editorial accuracy and preservation contracts
+        run: npm run test:editorial-legacy
+
       - name: Build
         run: npm run build
 
       - name: Editorial catalogue rendered correspondence
         run: npm run test:editorial-discovery:rendered
+
+      - name: Legacy article rendered referral and commercial links
+        run: npm run test:editorial-legacy:rendered
 
       - name: Editorial pilot preview safety and resources
         run: npm run test:editorial-pilot:rendered
