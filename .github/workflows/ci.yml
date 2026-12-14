@@ -71,8 +71,14 @@ jobs:
       - name: Tools centre publication and inventory contract
         run: npm run test:tools-centre
 
+      - name: Editorial discovery contracts
+        run: npm run test:editorial-discovery
+
       - name: Build
         run: npm run build
+
+      - name: Editorial catalogue rendered correspondence
+        run: npm run test:editorial-discovery:rendered
 
       - name: Editorial pilot preview safety and resources
         run: npm run test:editorial-pilot:rendered
