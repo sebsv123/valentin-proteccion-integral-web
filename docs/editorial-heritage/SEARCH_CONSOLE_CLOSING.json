@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-12-14",
+  "period": {
+    "start": "2026-12-10",
+    "end": "2026-12-12",
+    "dataState": "final",
+    "type": "web",
+    "scope": "overall",
+    "dimensions": [
+      "page"
+    ],
+    "filters": [],
+    "hasMore": false,
+    "rowCount": 68
+  },
+  "segments": {
+    "cohortes": {
+      "observedRows": 24,
+      "clicks": 6,
+      "impressions": 731
+    },
+    "comerciales_y_otras": {
+      "observedRows": 28,
+      "clicks": 1,
+      "impressions": 554
+    },
+    "originales": {
+      "observedRows": 16,
+      "clicks": 0,
+      "impressions": 98
+    }
+  },
+  "limits": "Complemento de tres días, separado de la referencia histórica 10 septiembre–9 diciembre. Última fecha final observada 12 diciembre; no se infiere tráfico cero de páginas ausentes ni rendimiento definitivo de cohortes recientes. Inspecciones de indexación corresponden al 11 diciembre y no se extrapolan a hoy."
+}

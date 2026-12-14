@@ -7,7 +7,7 @@ Base main a2b7a9a,11-12-2026. Sin sexta tanda, merge, despliegue, mensajes o for
 - AUDIT_34.md, JSON y CSV:34fichas individuales con intención, público, motor, riesgos, fuentes, idiomas, métricas observadas, SEO, imágenes, autoría, duplicidad y decisión. Clases describen el estado inicial:2A,5B,22C,5D. No son un sello profesional ni una autoevaluación elevada.
 - PRIORITY_CHANGES.json:13artículos ES/EN modificados, con campos afectados y razones; las otras16guías compartidas y los dos artículos Blueprint no se reescriben. Las tres explícitas se corrigen por separado en A.
 - RELATIONSHIPS_53.md/JSON:grafo observado101rutas y propuesta específica para53entradas, páginas comerciales y20herramientas, con anclas y PDFs. Sin recomendación forzada para un ramo sin recurso equivalente.
-- SEARCH_CONSOLE_BASELINE.json y FOLLOW_UP_7_30_90.csv:referencia final, inspección real y fechas para comparar después. Ninguna automatización ni solicitud de indexación.
+- SEARCH_CONSOLE_BASELINE.json, SEARCH_CONSOLE_CLOSING.json y FOLLOW_UP_7_30_90.csv:referencia final, inspección real y fechas para comparar después. Ninguna automatización ni solicitud de indexación.
 - SOURCES_AND_LIMITS.md:vigencia, alcance y confirmaciones pendientes.
 - VALIDATION.md y PERFORMANCE.md:validación y medición, distinguiendo laboratorio y datos reales.
 
