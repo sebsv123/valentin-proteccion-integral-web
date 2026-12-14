@@ -25,16 +25,19 @@ const canonical = (v) =>
           .map((k) => JSON.stringify(k) + ":" + canonical(v[k]))
           .join(",") +
         "}";
+const {sixthArticleIds, sixthPublicationDate}=read("lib/editorial-pilot/release.ts");
+const originalCatalogue=blogCatalog.filter(p=>!sixthArticleIds.some(id=>p.id==='blog-pilot-'+id));
 test("original URLs and dates survive; only the declared priority set receives review dates", () => {
-  assert.equal(blogCatalog.length, 53);
+  assert.equal(originalCatalogue.length, 53);
+  assert.equal(blogCatalog.length, 53 + (sixthPublicationDate() ? 6 : 0));
   const routing = JSON.parse(
     fs.readFileSync("scripts/editorial-heritage/original-routing.json"),
   );
   assert.deepEqual(
-    blogCatalog.map((p) => p.id).sort(),
+    originalCatalogue.map((p) => p.id).sort(),
     Object.keys(routing).sort(),
   );
-  for (const entry of blogCatalog) {
+  for (const entry of originalCatalogue) {
     assert.deepEqual(entry.slug, routing[entry.id].slug, entry.id + " URL");
     assert.equal(
       entry.shared.date,
@@ -109,7 +112,7 @@ test("resources are existing published tools, with localized anchors; no sports 
     for (const id of ids) assert(id in pilotRegistry);
   for (const l of ["es", "en"]) {
     const tools = publishedTools(l);
-    assert.equal(tools.length, 20);
+    assert.equal(tools.length, 20 + (sixthPublicationDate() ? 6 : 0));
     for (const t of tools) {
       assert(t.href.includes("#"));
       assert(t.pdf.endsWith("-" + l + ".pdf"));

@@ -1,0 +1,1 @@
+Generated twelve tagged A4 PDFs and twelve 1200×630 social cards from localized content, official G2 and existing fonts. Sources checked 14 December 2026. Six original SVG illustrations; no stock/client photographs. No external API or runtime dependency.

@@ -1,0 +1,121 @@
+{
+  "baseline": "abdfea2ace22c23c22ae84a8dafe5d94b041784c",
+  "catalogueRecords": 53,
+  "localizedRoutes": 101,
+  "gsc": {
+    "start": "2026-09-10",
+    "end": "2026-12-11",
+    "dataState": "final",
+    "type": "web",
+    "scope": "overall",
+    "dimensions": [
+      "query",
+      "page"
+    ],
+    "rowCount": 955,
+    "hasMore": false,
+    "filters": "Se recupera la muestra completa disponible y se aplican los seis filtros léxicos descritos localmente. Sin filtros de país/dispositivo."
+  },
+  "topics": [
+    {
+      "id": "switch",
+      "intent": "Cambio de seguro particular y continuidad",
+      "existingRelated": [
+        "blog-pilot-job",
+        "blog-pilot-return",
+        "blog-pilot-renewal",
+        "blog-pilot-copays"
+      ],
+      "decision": "Crear una guía de intención diferenciada, conservando todas las URLs publicadas. Sin canibalización perjudicial acreditada.",
+      "informationGain": "Planificador de vencimiento, aceptación escrita, carencias y fechas familiares.",
+      "observedQueryPageRows": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "limitations": "Filtro léxico documentado; ausencia de filas no acredita demanda cero. La suma query/page no es el total de la propiedad; Google puede anonimizar consultas."
+    },
+    {
+      "id": "underwriting",
+      "intent": "Documentación de contratación con antecedentes",
+      "existingRelated": [
+        "blog-pilot-passport",
+        "blog-policy-cover-details"
+      ],
+      "decision": "Crear una guía de intención diferenciada, conservando todas las URLs publicadas. Sin canibalización perjudicial acreditada.",
+      "informationGain": "Orientador documental sin preguntar por salud ni calcular admisión.",
+      "observedQueryPageRows": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "limitations": "Filtro léxico documentado; ausencia de filas no acredita demanda cero. La suma query/page no es el total de la propiedad; Google puede anonimizar consultas."
+    },
+    {
+      "id": "nomad",
+      "intent": "Cobertura del teletrabajador y desplazamientos",
+      "existingRelated": [
+        "blog-pilot-international",
+        "blog-pilot-renewal"
+      ],
+      "decision": "Crear una guía de intención diferenciada, conservando todas las URLs publicadas. Sin canibalización perjudicial acreditada.",
+      "informationGain": "Guía de decisión sanitaria, no duplicado de la landing de visado; deriva a la URL comercial existente.",
+      "observedQueryPageRows": 5,
+      "clicks": 0,
+      "impressions": 36,
+      "limitations": "Filtro léxico documentado; ausencia de filas no acredita demanda cero. La suma query/page no es el total de la propiedad; Google puede anonimizar consultas."
+    },
+    {
+      "id": "income",
+      "intent": "Liquidez de autónomos durante una interrupción",
+      "existingRelated": [
+        "blog-self-employed-health-tax",
+        "blog-pilot-life"
+      ],
+      "decision": "Crear una guía de intención diferenciada, conservando todas las URLs publicadas. Sin canibalización perjudicial acreditada.",
+      "informationGain": "Déficit diario en céntimos, cobros tardíos y reservas; no prestación oficial automática.",
+      "observedQueryPageRows": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "limitations": "Filtro léxico documentado; ausencia de filas no acredita demanda cero. La suma query/page no es el total de la propiedad; Google puede anonimizar consultas."
+    },
+    {
+      "id": "parents",
+      "intent": "Planificación sanitaria de la llegada de padres",
+      "existingRelated": [
+        "blog-pilot-senior",
+        "blog-add-people-health-policy"
+      ],
+      "decision": "Crear una guía de intención diferenciada, conservando todas las URLs publicadas. Sin canibalización perjudicial acreditada.",
+      "informationGain": "Separación de tres regímenes familiares y continuidad; no otra guía de edades de seguros.",
+      "observedQueryPageRows": 25,
+      "clicks": 0,
+      "impressions": 510,
+      "limitations": "Filtro léxico documentado; ausencia de filas no acredita demanda cero. La suma query/page no es el total de la propiedad; Google puede anonimizar consultas."
+    },
+    {
+      "id": "business",
+      "intent": "Mapa de riesgos de una pequeña empresa",
+      "existingRelated": [
+        "blog-employer-accident-insurance-madrid",
+        "blog-pilot-corporate"
+      ],
+      "decision": "Crear una guía de intención diferenciada, conservando todas las URLs publicadas. Sin canibalización perjudicial acreditada.",
+      "informationGain": "Matriz de obligaciones legales, convenio, contratos y opciones voluntarias; sin prometer todos los ramos.",
+      "observedQueryPageRows": 9,
+      "clicks": 0,
+      "impressions": 77,
+      "limitations": "Filtro léxico documentado; ausencia de filas no acredita demanda cero. La suma query/page no es el total de la propiedad; Google puede anonimizar consultas."
+    }
+  ],
+  "generativeAi": {
+    "start": "2026-12-05",
+    "end": "2026-12-12",
+    "dataState": "final",
+    "type": "web",
+    "scope": "generativeAi",
+    "dimensions": [
+      "page"
+    ],
+    "clicks": 3,
+    "impressions": 138,
+    "rows": 46,
+    "meaning": "Resultados generativos de Google exclusivamente; no menciones en ChatGPT, Gemini o Perplexity. Sin posición ni consultas en este scope."
+  }
+}

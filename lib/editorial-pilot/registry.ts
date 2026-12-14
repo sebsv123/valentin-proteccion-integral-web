@@ -1,5 +1,12 @@
 export type PilotLocale = 'es' | 'en';
 export type PilotId =
+  | 'switch'
+  | 'underwriting'
+  | 'nomad'
+  | 'income'
+  | 'parents'
+  | 'business'
+
   | 'mortgage'
   | 'return'
   | 'international'
@@ -21,6 +28,13 @@ export type PilotId =
   | 'latam';
 export const pilotReviewed = '2026-12-04';
 export const pilotRegistry = {
+  switch: { es: 'cambiar-seguro-medico-sin-perder-antiguedad', en: 'switch-health-insurance-spain-waiting-periods' },
+  underwriting: { es: 'seguro-medico-enfermedades-preexistentes', en: 'health-insurance-spain-pre-existing-conditions' },
+  nomad: { es: 'seguro-medico-nomadas-digitales-espana', en: 'digital-nomad-health-insurance-spain-guide' },
+  income: { es: 'proteger-ingresos-autonomo-incapacidad-temporal', en: 'income-protection-self-employed-spain' },
+  parents: { es: 'seguro-medico-traer-padres-espana', en: 'health-insurance-bringing-parents-spain' },
+  business: { es: 'que-seguros-necesita-pequena-empresa', en: 'insurance-small-business-needs-spain' },
+
   mortgage: {
     es: "cambiar-seguro-vida-banco-hipoteca",
     en: "switch-mortgage-life-insurance-bank-spain",
@@ -114,6 +128,7 @@ export function pilotLanguageTarget(pathname: string, locale: PilotLocale) {
 export const pilotAsset = (name: string) => `/editorial-pilot/assets/${name}`;
 
 export const pilotReviewedFor = (id: PilotId) =>
+  ['switch', 'underwriting', 'nomad', 'income', 'parents', 'business'].includes(id) ? '2026-12-14' :
   ['mortgage', 'return', 'international', 'job', 'single', 'landlord'].includes(id) ? '2026-12-10' :
   ['passport', 'sports', 'funeral', 'occupation', 'latam'].includes(id)
     ? '2026-12-09'

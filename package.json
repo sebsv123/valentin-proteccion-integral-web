@@ -50,7 +50,10 @@
     "test:editorial-discovery": "node --test scripts/editorial-heritage/discovery.test.ts",
     "test:editorial-discovery:rendered": "node scripts/editorial-heritage/validate-index.mjs",
     "test:editorial-legacy": "node --test scripts/editorial-heritage/priority.test.cjs",
-    "test:editorial-legacy:rendered": "node scripts/editorial-heritage/validate-legacy-referral.mjs"
+    "test:editorial-legacy:rendered": "node scripts/editorial-heritage/validate-legacy-referral.mjs",
+    "test:editorial-sixth": "node --test scripts/editorial-pilot/sixth-models.test.ts scripts/editorial-pilot/sixth-preservation.test.cjs",
+    "test:editorial-sixth:rendered": "node scripts/editorial-pilot/validate-sixth-rendered.mjs",
+    "test:editorial-sixth:browser": "node scripts/editorial-pilot/review-sixth.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",

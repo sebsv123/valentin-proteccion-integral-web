@@ -1,0 +1,4090 @@
+[
+  {
+    "input": {
+      "net": 200000,
+      "personal": 150000,
+      "business": 50000,
+      "other": 20000,
+      "public": 90000,
+      "private": 0,
+      "reserve": 100000,
+      "days": 60,
+      "publicStart": 4,
+      "publicPay": 30,
+      "publicCycle": 30,
+      "privateStart": 1,
+      "privatePay": 1,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 400000,
+      "resources": 211000,
+      "unpaid": 0,
+      "beforeReserve": 189000,
+      "afterReserve": 89000,
+      "peak": 273000,
+      "peakDay": 59,
+      "peakAfterReserve": 173000
+    }
+  },
+  {
+    "input": {
+      "net": 200000,
+      "personal": 150000,
+      "business": 50000,
+      "other": 20000,
+      "public": 90000,
+      "private": 0,
+      "reserve": 100000,
+      "days": 0,
+      "publicStart": 4,
+      "publicPay": 30,
+      "publicCycle": 30,
+      "privateStart": 1,
+      "privatePay": 1,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 0,
+      "resources": 0,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 200000,
+      "personal": 150000,
+      "business": 50000,
+      "other": 20000,
+      "public": 90000,
+      "private": 0,
+      "reserve": 100000,
+      "days": 60,
+      "publicStart": 4,
+      "publicPay": 100,
+      "publicCycle": 30,
+      "privateStart": 1,
+      "privatePay": 1,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 400000,
+      "resources": 40000,
+      "unpaid": 171000,
+      "beforeReserve": 360000,
+      "afterReserve": 260000,
+      "peak": 360000,
+      "peakDay": 60,
+      "peakAfterReserve": 260000
+    }
+  },
+  {
+    "input": {
+      "net": 200000,
+      "personal": 150000,
+      "business": 50000,
+      "other": 20000,
+      "public": 90000,
+      "private": 0,
+      "reserve": 100000,
+      "days": 60,
+      "publicStart": 4,
+      "publicPay": 30,
+      "publicCycle": 1,
+      "privateStart": 1,
+      "privatePay": 1,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 400000,
+      "resources": 211000,
+      "unpaid": 0,
+      "beforeReserve": 189000,
+      "afterReserve": 89000,
+      "peak": 189000,
+      "peakDay": 60,
+      "peakAfterReserve": 89000
+    }
+  },
+  {
+    "input": {
+      "net": 200000,
+      "personal": 1,
+      "business": 1,
+      "other": 0,
+      "public": 0,
+      "private": 0,
+      "reserve": 100000,
+      "days": 1,
+      "publicStart": 4,
+      "publicPay": 30,
+      "publicCycle": 30,
+      "privateStart": 1,
+      "privatePay": 1,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 0,
+      "resources": 0,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 200000,
+      "personal": 100000000000,
+      "business": 100000000000,
+      "other": 20000,
+      "public": 90000,
+      "private": 0,
+      "reserve": 100000,
+      "days": 3660,
+      "publicStart": 4,
+      "publicPay": 30,
+      "publicCycle": 30,
+      "privateStart": 1,
+      "privatePay": 1,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 24400000000000,
+      "resources": 13411000,
+      "unpaid": 0,
+      "beforeReserve": 24399986589000,
+      "afterReserve": 24399986489000,
+      "peak": 24399986589000,
+      "peakDay": 3660,
+      "peakAfterReserve": 24399986489000
+    }
+  },
+  {
+    "input": {
+      "net": 3087971,
+      "personal": 10224074,
+      "business": 11480839,
+      "other": 2425314,
+      "public": 1274384,
+      "private": 8004982,
+      "reserve": 5536588,
+      "days": 701,
+      "publicStart": 11,
+      "publicPay": 49,
+      "publicCycle": 1,
+      "privateStart": 84,
+      "privatePay": 154,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 507171467,
+      "resources": 250927444,
+      "unpaid": 0,
+      "beforeReserve": 256244023,
+      "afterReserve": 250707435,
+      "peak": 256244023,
+      "peakDay": 701,
+      "peakAfterReserve": 250707435
+    }
+  },
+  {
+    "input": {
+      "net": 3948157,
+      "personal": 3826468,
+      "business": 20597707,
+      "other": 20676612,
+      "public": 24271478,
+      "private": 19190982,
+      "reserve": 1115951,
+      "days": 529,
+      "publicStart": 53,
+      "publicPay": 76,
+      "publicCycle": 1,
+      "privateStart": 22,
+      "privatePay": 35,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 430679619,
+      "resources": 1075481387,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 4247238,
+      "peakDay": 34,
+      "peakAfterReserve": 3131287
+    }
+  },
+  {
+    "input": {
+      "net": 1026319,
+      "personal": 22575850,
+      "business": 17531649,
+      "other": 21093728,
+      "public": 2072884,
+      "private": 7247441,
+      "reserve": 22247922,
+      "days": 204,
+      "publicStart": 73,
+      "publicPay": 154,
+      "publicCycle": 1,
+      "privateStart": 41,
+      "privatePay": 98,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 272730993,
+      "resources": 192177384,
+      "unpaid": 0,
+      "beforeReserve": 80553609,
+      "afterReserve": 58305687,
+      "peak": 80553609,
+      "peakDay": 204,
+      "peakAfterReserve": 58305687
+    }
+  },
+  {
+    "input": {
+      "net": 6226529,
+      "personal": 21727011,
+      "business": 9851240,
+      "other": 1807886,
+      "public": 10197387,
+      "private": 12692290,
+      "reserve": 6967883,
+      "days": 691,
+      "publicStart": 89,
+      "publicPay": 167,
+      "publicCycle": 30,
+      "privateStart": 80,
+      "privatePay": 102,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 727352382,
+      "resources": 500773055,
+      "unpaid": 4758781,
+      "beforeReserve": 226579327,
+      "afterReserve": 219611444,
+      "peak": 228237676,
+      "peakDay": 676,
+      "peakAfterReserve": 221269793
+    }
+  },
+  {
+    "input": {
+      "net": 6720199,
+      "personal": 24378721,
+      "business": 23543916,
+      "other": 17071150,
+      "public": 13549142,
+      "private": 23908928,
+      "reserve": 4172408,
+      "days": 554,
+      "publicStart": 34,
+      "publicPay": 52,
+      "publicCycle": 30,
+      "privateStart": 45,
+      "privatePay": 123,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 884971363,
+      "resources": 947066408,
+      "unpaid": 9936038,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 92020237,
+      "peakDay": 111,
+      "peakAfterReserve": 87847829
+    }
+  },
+  {
+    "input": {
+      "net": 21377667,
+      "personal": 6923385,
+      "business": 24195832,
+      "other": 23209309,
+      "public": 18020723,
+      "private": 11386954,
+      "reserve": 5847947,
+      "days": 371,
+      "publicStart": 84,
+      "publicPay": 95,
+      "publicCycle": 1,
+      "privateStart": 1,
+      "privatePay": 66,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 384840984,
+      "resources": 598941568,
+      "unpaid": 1897825,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 17138135,
+      "peakDay": 65,
+      "peakAfterReserve": 11290188
+    }
+  },
+  {
+    "input": {
+      "net": 12226615,
+      "personal": 21983933,
+      "business": 8851352,
+      "other": 19809341,
+      "public": 21341877,
+      "private": 8782725,
+      "reserve": 13405395,
+      "days": 234,
+      "publicStart": 39,
+      "publicPay": 114,
+      "publicCycle": 1,
+      "privateStart": 102,
+      "privatePay": 183,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 240515223,
+      "resources": 332883204,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 41531057,
+      "peakDay": 113,
+      "peakAfterReserve": 28125662
+    }
+  },
+  {
+    "input": {
+      "net": 11888609,
+      "personal": 21517271,
+      "business": 20357684,
+      "other": 8732496,
+      "public": 8530269,
+      "private": 20438270,
+      "reserve": 8548563,
+      "days": 409,
+      "publicStart": 108,
+      "publicPay": 187,
+      "publicCycle": 30,
+      "privateStart": 91,
+      "privatePay": 113,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 570895220,
+      "resources": 401126066,
+      "unpaid": 21125276,
+      "beforeReserve": 169769154,
+      "afterReserve": 161220591,
+      "peak": 169769154,
+      "peakDay": 409,
+      "peakAfterReserve": 161220591
+    }
+  },
+  {
+    "input": {
+      "net": 3699003,
+      "personal": 15583435,
+      "business": 14407942,
+      "other": 8068231,
+      "public": 1481595,
+      "private": 9880426,
+      "reserve": 10148999,
+      "days": 394,
+      "publicStart": 21,
+      "publicPay": 41,
+      "publicCycle": 30,
+      "privateStart": 103,
+      "privatePay": 161,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 393886751,
+      "resources": 211891915,
+      "unpaid": 8710883,
+      "beforeReserve": 181994836,
+      "afterReserve": 171845837,
+      "peak": 181994836,
+      "peakDay": 394,
+      "peakAfterReserve": 171845837
+    }
+  },
+  {
+    "input": {
+      "net": 14838752,
+      "personal": 19926793,
+      "business": 19299909,
+      "other": 20319380,
+      "public": 9163852,
+      "private": 20540556,
+      "reserve": 10190065,
+      "days": 262,
+      "publicStart": 47,
+      "publicPay": 123,
+      "publicCycle": 30,
+      "privateStart": 56,
+      "privatePay": 71,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 342579865,
+      "resources": 371830179,
+      "unpaid": 13335310,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 52069443,
+      "peakDay": 100,
+      "peakAfterReserve": 41879378
+    }
+  },
+  {
+    "input": {
+      "net": 11727193,
+      "personal": 8772656,
+      "business": 14320404,
+      "other": 5408719,
+      "public": 18209726,
+      "private": 5641564,
+      "reserve": 8178776,
+      "days": 194,
+      "publicStart": 90,
+      "publicPay": 158,
+      "publicCycle": 1,
+      "privateStart": 87,
+      "privatePay": 110,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 149335121,
+      "resources": 119020054,
+      "unpaid": 0,
+      "beforeReserve": 30315067,
+      "afterReserve": 22136291,
+      "peak": 79196351,
+      "peakDay": 157,
+      "peakAfterReserve": 71017575
+    }
+  },
+  {
+    "input": {
+      "net": 8357448,
+      "personal": 24512951,
+      "business": 18727264,
+      "other": 17679063,
+      "public": 7146045,
+      "private": 16178513,
+      "reserve": 7723885,
+      "days": 193,
+      "publicStart": 99,
+      "publicPay": 124,
+      "publicCycle": 1,
+      "privateStart": 55,
+      "privatePay": 116,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 278178717,
+      "resources": 202157068,
+      "unpaid": 9167824,
+      "beforeReserve": 76021649,
+      "afterReserve": 68297764,
+      "peak": 97984415,
+      "peakDay": 115,
+      "peakAfterReserve": 90260530
+    }
+  },
+  {
+    "input": {
+      "net": 9248800,
+      "personal": 17932799,
+      "business": 18024507,
+      "other": 21560486,
+      "public": 17243649,
+      "private": 8478761,
+      "reserve": 6305469,
+      "days": 468,
+      "publicStart": 69,
+      "publicPay": 73,
+      "publicCycle": 30,
+      "privateStart": 85,
+      "privatePay": 158,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 560933973,
+      "resources": 671913102,
+      "unpaid": 2873941,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 46075247,
+      "peakDay": 102,
+      "peakAfterReserve": 39769778
+    }
+  },
+  {
+    "input": {
+      "net": 14029895,
+      "personal": 3668621,
+      "business": 19542099,
+      "other": 3857418,
+      "public": 471579,
+      "private": 16417548,
+      "reserve": 18634870,
+      "days": 713,
+      "publicStart": 101,
+      "publicPay": 109,
+      "publicCycle": 1,
+      "privateStart": 45,
+      "privatePay": 125,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 551641445,
+      "resources": 457574691,
+      "unpaid": 9850528,
+      "beforeReserve": 94066754,
+      "afterReserve": 75431884,
+      "peak": 98525878,
+      "peakDay": 694,
+      "peakAfterReserve": 79891008
+    }
+  },
+  {
+    "input": {
+      "net": 17760234,
+      "personal": 11811501,
+      "business": 5038158,
+      "other": 2215394,
+      "public": 19599252,
+      "private": 21586575,
+      "reserve": 21677886,
+      "days": 535,
+      "publicStart": 102,
+      "publicPay": 159,
+      "publicCycle": 30,
+      "privateStart": 41,
+      "privatePay": 126,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 300485586,
+      "resources": 655097761,
+      "unpaid": 24124433,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 60976105,
+      "peakDay": 125,
+      "peakAfterReserve": 39298219
+    }
+  },
+  {
+    "input": {
+      "net": 12791487,
+      "personal": 1614520,
+      "business": 6259382,
+      "other": 19341438,
+      "public": 14444857,
+      "private": 24388957,
+      "reserve": 19612328,
+      "days": 405,
+      "publicStart": 22,
+      "publicPay": 91,
+      "publicCycle": 1,
+      "privateStart": 71,
+      "privatePay": 84,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 106297677,
+      "resources": 718346936,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 4484947,
+      "personal": 12371883,
+      "business": 14288740,
+      "other": 3040225,
+      "public": 10232819,
+      "private": 20475824,
+      "reserve": 519358,
+      "days": 367,
+      "publicStart": 10,
+      "publicPay": 21,
+      "publicCycle": 1,
+      "privateStart": 9,
+      "privatePay": 25,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 326148288,
+      "resources": 396140757,
+      "unpaid": 8190330,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 15746932,
+      "peakDay": 20,
+      "peakAfterReserve": 15227574
+    }
+  },
+  {
+    "input": {
+      "net": 5814651,
+      "personal": 8904256,
+      "business": 23624097,
+      "other": 13875360,
+      "public": 11643838,
+      "private": 1505664,
+      "reserve": 5827894,
+      "days": 686,
+      "publicStart": 58,
+      "publicPay": 90,
+      "publicCycle": 1,
+      "privateStart": 27,
+      "privatePay": 39,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 743815005,
+      "resources": 593687100,
+      "unpaid": 853210,
+      "beforeReserve": 150127905,
+      "afterReserve": 144300011,
+      "peak": 150127905,
+      "peakDay": 686,
+      "peakAfterReserve": 144300011
+    }
+  },
+  {
+    "input": {
+      "net": 12302801,
+      "personal": 21611321,
+      "business": 16247604,
+      "other": 11418148,
+      "public": 16184335,
+      "private": 21678682,
+      "reserve": 6837666,
+      "days": 8,
+      "publicStart": 7,
+      "publicPay": 15,
+      "publicCycle": 30,
+      "privateStart": 27,
+      "privatePay": 99,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 10095713,
+      "resources": 3044839,
+      "unpaid": 1078956,
+      "beforeReserve": 7050874,
+      "afterReserve": 213208,
+      "peak": 7050874,
+      "peakDay": 8,
+      "peakAfterReserve": 213208
+    }
+  },
+  {
+    "input": {
+      "net": 21398088,
+      "personal": 10172568,
+      "business": 4659536,
+      "other": 14258907,
+      "public": 15254586,
+      "private": 24414732,
+      "reserve": 9287847,
+      "days": 85,
+      "publicStart": 36,
+      "publicPay": 94,
+      "publicCycle": 30,
+      "privateStart": 76,
+      "privatePay": 92,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 42024295,
+      "resources": 40400237,
+      "unpaid": 33562554,
+      "beforeReserve": 1624058,
+      "afterReserve": 0,
+      "peak": 1624058,
+      "peakDay": 85,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 20415315,
+      "personal": 7425600,
+      "business": 3499050,
+      "other": 11325265,
+      "public": 23768233,
+      "private": 2111472,
+      "reserve": 6827116,
+      "days": 431,
+      "publicStart": 16,
+      "publicPay": 42,
+      "publicCycle": 30,
+      "privateStart": 13,
+      "privatePay": 48,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 156950805,
+      "resources": 498806739,
+      "unpaid": 22975958,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 22619826,
+      "personal": 16280613,
+      "business": 24779803,
+      "other": 11565147,
+      "public": 8781210,
+      "private": 24385541,
+      "reserve": 12307048,
+      "days": 689,
+      "publicStart": 33,
+      "publicPay": 70,
+      "publicCycle": 1,
+      "privateStart": 8,
+      "privatePay": 97,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 943020888,
+      "resources": 1012286007,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 75651614,
+      "peakDay": 96,
+      "peakAfterReserve": 63344566
+    }
+  },
+  {
+    "input": {
+      "net": 8137520,
+      "personal": 10786614,
+      "business": 21304930,
+      "other": 11614758,
+      "public": 2179099,
+      "private": 18374598,
+      "reserve": 330113,
+      "days": 730,
+      "publicStart": 105,
+      "publicPay": 155,
+      "publicCycle": 30,
+      "privateStart": 74,
+      "privatePay": 148,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 780894237,
+      "resources": 722786984,
+      "unpaid": 7713022,
+      "beforeReserve": 58107253,
+      "afterReserve": 57777140,
+      "peak": 100336252,
+      "peakDay": 147,
+      "peakAfterReserve": 100006139
+    }
+  },
+  {
+    "input": {
+      "net": 7500843,
+      "personal": 21658910,
+      "business": 4677374,
+      "other": 15502509,
+      "public": 8080969,
+      "private": 12294051,
+      "reserve": 101812,
+      "days": 677,
+      "publicStart": 80,
+      "publicPay": 158,
+      "publicCycle": 1,
+      "privateStart": 8,
+      "privatePay": 16,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 594322142,
+      "resources": 785487741,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 5416887,
+      "peakDay": 15,
+      "peakAfterReserve": 5315075
+    }
+  },
+  {
+    "input": {
+      "net": 19294711,
+      "personal": 1841663,
+      "business": 23802460,
+      "other": 9280164,
+      "public": 20216978,
+      "private": 6591036,
+      "reserve": 592258,
+      "days": 293,
+      "publicStart": 3,
+      "publicPay": 28,
+      "publicCycle": 30,
+      "privateStart": 3,
+      "privatePay": 33,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 250457602,
+      "resources": 329432498,
+      "unpaid": 21241506,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 14727563,
+      "peakDay": 27,
+      "peakAfterReserve": 14135305
+    }
+  },
+  {
+    "input": {
+      "net": 15466014,
+      "personal": 17287903,
+      "business": 9846180,
+      "other": 145232,
+      "public": 24928191,
+      "private": 3878469,
+      "reserve": 4323798,
+      "days": 468,
+      "publicStart": 46,
+      "publicPay": 107,
+      "publicCycle": 1,
+      "privateStart": 15,
+      "privatePay": 24,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 423291695,
+      "resources": 409344501,
+      "unpaid": 3102775,
+      "beforeReserve": 13947194,
+      "afterReserve": 9623396,
+      "peak": 86310846,
+      "peakDay": 106,
+      "peakAfterReserve": 81987048
+    }
+  },
+  {
+    "input": {
+      "net": 12770022,
+      "personal": 4760513,
+      "business": 8307171,
+      "other": 6516469,
+      "public": 15601477,
+      "private": 18906784,
+      "reserve": 2087124,
+      "days": 386,
+      "publicStart": 64,
+      "publicPay": 87,
+      "publicCycle": 1,
+      "privateStart": 44,
+      "privatePay": 64,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 168137534,
+      "resources": 467988700,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 13757551,
+      "peakDay": 63,
+      "peakAfterReserve": 11670427
+    }
+  },
+  {
+    "input": {
+      "net": 16412500,
+      "personal": 12874436,
+      "business": 5489987,
+      "other": 14892853,
+      "public": 17894375,
+      "private": 13232546,
+      "reserve": 826962,
+      "days": 376,
+      "publicStart": 58,
+      "publicPay": 91,
+      "publicCycle": 30,
+      "privateStart": 10,
+      "privatePay": 85,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 230167435,
+      "resources": 529864904,
+      "unpaid": 8947187,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 9720397,
+      "peakDay": 84,
+      "peakAfterReserve": 8893435
+    }
+  },
+  {
+    "input": {
+      "net": 3661081,
+      "personal": 1824726,
+      "business": 5523620,
+      "other": 8009892,
+      "public": 17616524,
+      "private": 1232557,
+      "reserve": 5928281,
+      "days": 21,
+      "publicStart": 78,
+      "publicPay": 132,
+      "publicCycle": 30,
+      "privateStart": 52,
+      "privatePay": 63,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 5143842,
+      "resources": 5606924,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 15054877,
+      "personal": 23821821,
+      "business": 14160657,
+      "other": 23366988,
+      "public": 6704846,
+      "private": 24865319,
+      "reserve": 10577551,
+      "days": 288,
+      "publicStart": 11,
+      "publicPay": 26,
+      "publicCycle": 30,
+      "privateStart": 39,
+      "privatePay": 89,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 364631789,
+      "resources": 488748763,
+      "unpaid": 4916887,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 31129792,
+      "peakDay": 85,
+      "peakAfterReserve": 20552241
+    }
+  },
+  {
+    "input": {
+      "net": 9261751,
+      "personal": 9913280,
+      "business": 16571070,
+      "other": 7716558,
+      "public": 242280,
+      "private": 24525461,
+      "reserve": 24155592,
+      "days": 727,
+      "publicStart": 29,
+      "publicPay": 113,
+      "publicCycle": 1,
+      "privateStart": 109,
+      "privatePay": 117,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 641804082,
+      "resources": 698685058,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 71858107,
+      "peakDay": 116,
+      "peakAfterReserve": 47702515
+    }
+  },
+  {
+    "input": {
+      "net": 22315564,
+      "personal": 6721325,
+      "business": 16626265,
+      "other": 2611838,
+      "public": 22231425,
+      "private": 12328205,
+      "reserve": 24970549,
+      "days": 396,
+      "publicStart": 93,
+      "publicPay": 165,
+      "publicCycle": 30,
+      "privateStart": 19,
+      "privatePay": 98,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 308188188,
+      "resources": 388021763,
+      "unpaid": 27068322,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 67045598,
+      "peakDay": 97,
+      "peakAfterReserve": 42075049
+    }
+  },
+  {
+    "input": {
+      "net": 24189054,
+      "personal": 15192031,
+      "business": 17147149,
+      "other": 7457849,
+      "public": 3701620,
+      "private": 12280282,
+      "reserve": 9621656,
+      "days": 54,
+      "publicStart": 38,
+      "publicPay": 96,
+      "publicCycle": 30,
+      "privateStart": 48,
+      "privatePay": 68,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 58210524,
+      "resources": 13424128,
+      "unpaid": 4962984,
+      "beforeReserve": 44786396,
+      "afterReserve": 35164740,
+      "peak": 44786396,
+      "peakDay": 54,
+      "peakAfterReserve": 35164740
+    }
+  },
+  {
+    "input": {
+      "net": 8132507,
+      "personal": 12047486,
+      "business": 5139347,
+      "other": 6225839,
+      "public": 13660928,
+      "private": 12582065,
+      "reserve": 369441,
+      "days": 666,
+      "publicStart": 34,
+      "publicPay": 47,
+      "publicCycle": 30,
+      "privateStart": 19,
+      "privatePay": 98,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 381547692,
+      "resources": 689579890,
+      "unpaid": 8651921,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 21392752,
+      "peakDay": 76,
+      "peakAfterReserve": 21023311
+    }
+  },
+  {
+    "input": {
+      "net": 4348703,
+      "personal": 19691002,
+      "business": 2702182,
+      "other": 15634685,
+      "public": 2576252,
+      "private": 13156177,
+      "reserve": 10709260,
+      "days": 125,
+      "publicStart": 49,
+      "publicPay": 121,
+      "publicCycle": 30,
+      "privateStart": 44,
+      "privatePay": 62,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 93304934,
+      "resources": 107373618,
+      "unpaid": 343500,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 13742282,
+      "peakDay": 61,
+      "peakAfterReserve": 3033022
+    }
+  },
+  {
+    "input": {
+      "net": 3757221,
+      "personal": 8005174,
+      "business": 19166153,
+      "other": 997555,
+      "public": 24189774,
+      "private": 24676922,
+      "reserve": 18651015,
+      "days": 436,
+      "publicStart": 81,
+      "publicPay": 87,
+      "publicCycle": 1,
+      "privateStart": 50,
+      "privatePay": 89,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 394889952,
+      "resources": 605898489,
+      "unpaid": 13983589,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 75031479,
+      "peakDay": 86,
+      "peakAfterReserve": 56380464
+    }
+  },
+  {
+    "input": {
+      "net": 4685052,
+      "personal": 15216426,
+      "business": 19055088,
+      "other": 5534028,
+      "public": 17166540,
+      "private": 4464124,
+      "reserve": 16558218,
+      "days": 720,
+      "publicStart": 16,
+      "publicPay": 24,
+      "publicCycle": 1,
+      "privateStart": 54,
+      "privatePay": 129,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 822516336,
+      "resources": 632357832,
+      "unpaid": 3124887,
+      "beforeReserve": 190158504,
+      "afterReserve": 173600286,
+      "peak": 190158504,
+      "peakDay": 720,
+      "peakAfterReserve": 173600286
+    }
+  },
+  {
+    "input": {
+      "net": 4122684,
+      "personal": 23313576,
+      "business": 23314241,
+      "other": 15012747,
+      "public": 22553612,
+      "private": 19900277,
+      "reserve": 13326795,
+      "days": 508,
+      "publicStart": 7,
+      "publicPay": 53,
+      "publicCycle": 1,
+      "privateStart": 38,
+      "privatePay": 118,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 789564368,
+      "resources": 944047305,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 54799454,
+      "peakDay": 52,
+      "peakAfterReserve": 41472659
+    }
+  },
+  {
+    "input": {
+      "net": 13048098,
+      "personal": 4091708,
+      "business": 11388719,
+      "other": 23781861,
+      "public": 21289571,
+      "private": 4551317,
+      "reserve": 17624489,
+      "days": 200,
+      "publicStart": 92,
+      "publicPay": 167,
+      "publicCycle": 30,
+      "privateStart": 112,
+      "privatePay": 135,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 103202846,
+      "resources": 247271131,
+      "unpaid": 2128957,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 108363,
+      "personal": 9728077,
+      "business": 5874446,
+      "other": 12547538,
+      "public": 2793162,
+      "private": 6979141,
+      "reserve": 6914370,
+      "days": 354,
+      "publicStart": 109,
+      "publicPay": 150,
+      "publicCycle": 30,
+      "privateStart": 43,
+      "privatePay": 127,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 184109772,
+      "resources": 241313413,
+      "unpaid": 2234529,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 12830936,
+      "peakDay": 126,
+      "peakAfterReserve": 5916566
+    }
+  },
+  {
+    "input": {
+      "net": 969161,
+      "personal": 14265365,
+      "business": 1362973,
+      "other": 7239675,
+      "public": 5759510,
+      "private": 19829267,
+      "reserve": 23628014,
+      "days": 260,
+      "publicStart": 59,
+      "publicPay": 100,
+      "publicCycle": 1,
+      "privateStart": 64,
+      "privatePay": 104,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 135445596,
+      "resources": 227770884,
+      "unpaid": 3965854,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 27682588,
+      "peakDay": 99,
+      "peakAfterReserve": 4054574
+    }
+  },
+  {
+    "input": {
+      "net": 18963495,
+      "personal": 6728195,
+      "business": 7455358,
+      "other": 243717,
+      "public": 7050039,
+      "private": 21096539,
+      "reserve": 2601820,
+      "days": 434,
+      "publicStart": 114,
+      "publicPay": 178,
+      "publicCycle": 1,
+      "privateStart": 86,
+      "privatePay": 132,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 205188733,
+      "resources": 324384260,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 60870617,
+      "peakDay": 131,
+      "peakAfterReserve": 58268797
+    }
+  },
+  {
+    "input": {
+      "net": 22994461,
+      "personal": 5941898,
+      "business": 9345471,
+      "other": 22052052,
+      "public": 18959893,
+      "private": 841838,
+      "reserve": 21430264,
+      "days": 627,
+      "publicStart": 39,
+      "publicPay": 120,
+      "publicCycle": 1,
+      "privateStart": 106,
+      "privatePay": 120,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 319506012,
+      "resources": 847781767,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 22802263,
+      "personal": 8471037,
+      "business": 15409379,
+      "other": 15675403,
+      "public": 2918689,
+      "private": 15739641,
+      "reserve": 5956458,
+      "days": 582,
+      "publicStart": 71,
+      "publicPay": 145,
+      "publicCycle": 30,
+      "privateStart": 81,
+      "privatePay": 85,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 463280071,
+      "resources": 615637846,
+      "unpaid": 1653923,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 22974037,
+      "peakDay": 84,
+      "peakAfterReserve": 17017579
+    }
+  },
+  {
+    "input": {
+      "net": 19357063,
+      "personal": 21158860,
+      "business": 11968007,
+      "other": 5024697,
+      "public": 21835683,
+      "private": 21772254,
+      "reserve": 10833721,
+      "days": 302,
+      "publicStart": 94,
+      "publicPay": 138,
+      "publicCycle": 1,
+      "privateStart": 107,
+      "privatePay": 189,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 333477128,
+      "resources": 328257206,
+      "unpaid": 16692062,
+      "beforeReserve": 5219922,
+      "afterReserve": 0,
+      "peak": 128333244,
+      "peakDay": 137,
+      "peakAfterReserve": 117499523
+    }
+  },
+  {
+    "input": {
+      "net": 2463861,
+      "personal": 19268999,
+      "business": 14191101,
+      "other": 6012707,
+      "public": 7656925,
+      "private": 14829454,
+      "reserve": 15679985,
+      "days": 583,
+      "publicStart": 22,
+      "publicPay": 35,
+      "publicCycle": 1,
+      "privateStart": 53,
+      "privatePay": 75,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 650241277,
+      "resources": 508927179,
+      "unpaid": 13840824,
+      "beforeReserve": 141314098,
+      "afterReserve": 125634113,
+      "peak": 141314098,
+      "peakDay": 583,
+      "peakAfterReserve": 125634113
+    }
+  },
+  {
+    "input": {
+      "net": 9161109,
+      "personal": 719573,
+      "business": 9255002,
+      "other": 23348586,
+      "public": 6643229,
+      "private": 17628593,
+      "reserve": 18758378,
+      "days": 115,
+      "publicStart": 75,
+      "publicPay": 133,
+      "publicCycle": 1,
+      "privateStart": 107,
+      "privatePay": 196,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 38235871,
+      "resources": 89502913,
+      "unpaid": 14367658,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 5691206,
+      "personal": 7462236,
+      "business": 13549501,
+      "other": 232067,
+      "public": 13975803,
+      "private": 23338471,
+      "reserve": 9419526,
+      "days": 713,
+      "publicStart": 96,
+      "publicPay": 105,
+      "publicCycle": 1,
+      "privateStart": 27,
+      "privatePay": 91,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 499378950,
+      "resources": 810753108,
+      "unpaid": 17114879,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 62339010,
+      "peakDay": 90,
+      "peakAfterReserve": 52919484
+    }
+  },
+  {
+    "input": {
+      "net": 22419780,
+      "personal": 18820694,
+      "business": 16804906,
+      "other": 23361095,
+      "public": 9378547,
+      "private": 13987661,
+      "reserve": 11461607,
+      "days": 364,
+      "publicStart": 5,
+      "publicPay": 60,
+      "publicCycle": 1,
+      "privateStart": 64,
+      "privatePay": 96,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 432257280,
+      "resources": 523278232,
+      "unpaid": 13055150,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 24120193,
+      "peakDay": 59,
+      "peakAfterReserve": 12658586
+    }
+  },
+  {
+    "input": {
+      "net": 17532902,
+      "personal": 16682662,
+      "business": 14300299,
+      "other": 6898339,
+      "public": 13387596,
+      "private": 4802131,
+      "reserve": 3905799,
+      "days": 510,
+      "publicStart": 3,
+      "publicPay": 30,
+      "publicCycle": 30,
+      "privateStart": 80,
+      "privatePay": 127,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 526710337,
+      "resources": 412959004,
+      "unpaid": 0,
+      "beforeReserve": 113751333,
+      "afterReserve": 109845534,
+      "peak": 126496179,
+      "peakDay": 509,
+      "peakAfterReserve": 122590380
+    }
+  },
+  {
+    "input": {
+      "net": 24879543,
+      "personal": 3713286,
+      "business": 2325302,
+      "other": 11402824,
+      "public": 15611895,
+      "private": 8057797,
+      "reserve": 12234042,
+      "days": 29,
+      "publicStart": 89,
+      "publicPay": 147,
+      "publicCycle": 30,
+      "privateStart": 110,
+      "privatePay": 156,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 5837302,
+      "resources": 11022730,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 20941902,
+      "personal": 10903096,
+      "business": 21912473,
+      "other": 9653173,
+      "public": 20869567,
+      "private": 13011284,
+      "reserve": 3800456,
+      "days": 101,
+      "publicStart": 70,
+      "publicPay": 73,
+      "publicCycle": 30,
+      "privateStart": 76,
+      "privatePay": 126,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 110479082,
+      "resources": 35281625,
+      "unpaid": 30754708,
+      "beforeReserve": 75197457,
+      "afterReserve": 71397001,
+      "peak": 75197457,
+      "peakDay": 101,
+      "peakAfterReserve": 71397001
+    }
+  },
+  {
+    "input": {
+      "net": 2235542,
+      "personal": 7183773,
+      "business": 6543172,
+      "other": 6498615,
+      "public": 16561019,
+      "private": 2618796,
+      "reserve": 14442185,
+      "days": 77,
+      "publicStart": 50,
+      "publicPay": 88,
+      "publicCycle": 1,
+      "privateStart": 72,
+      "privatePay": 155,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 35232492,
+      "resources": 16679779,
+      "unpaid": 15980710,
+      "beforeReserve": 18552713,
+      "afterReserve": 4110528,
+      "peak": 18552713,
+      "peakDay": 77,
+      "peakAfterReserve": 4110528
+    }
+  },
+  {
+    "input": {
+      "net": 5533069,
+      "personal": 10577382,
+      "business": 2450114,
+      "other": 3052889,
+      "public": 20732192,
+      "private": 6265915,
+      "reserve": 6637692,
+      "days": 594,
+      "publicStart": 93,
+      "publicPay": 163,
+      "publicCycle": 30,
+      "privateStart": 108,
+      "privatePay": 153,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 257944421,
+      "resources": 497094624,
+      "unpaid": 11987944,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 50538009,
+      "peakDay": 152,
+      "peakAfterReserve": 43900317
+    }
+  },
+  {
+    "input": {
+      "net": 11048170,
+      "personal": 24699578,
+      "business": 15834939,
+      "other": 18926457,
+      "public": 9987688,
+      "private": 22880737,
+      "reserve": 438951,
+      "days": 141,
+      "publicStart": 109,
+      "publicPay": 128,
+      "publicCycle": 30,
+      "privateStart": 24,
+      "privatePay": 59,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 190512230,
+      "resources": 168831165,
+      "unpaid": 21107206,
+      "beforeReserve": 21681065,
+      "afterReserve": 21242114,
+      "peak": 41775582,
+      "peakDay": 58,
+      "peakAfterReserve": 41336631
+    }
+  },
+  {
+    "input": {
+      "net": 13487225,
+      "personal": 24804760,
+      "business": 20895577,
+      "other": 4683281,
+      "public": 15106535,
+      "private": 11339831,
+      "reserve": 23023069,
+      "days": 305,
+      "publicStart": 65,
+      "publicPay": 94,
+      "publicCycle": 30,
+      "privateStart": 47,
+      "privatePay": 114,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 464620093,
+      "resources": 266366178,
+      "unpaid": 503551,
+      "beforeReserve": 198253915,
+      "afterReserve": 175230846,
+      "peak": 211381969,
+      "peakDay": 303,
+      "peakAfterReserve": 188358900
+    }
+  },
+  {
+    "input": {
+      "net": 5923028,
+      "personal": 21792099,
+      "business": 15172109,
+      "other": 20751135,
+      "public": 24597429,
+      "private": 1988901,
+      "reserve": 8204292,
+      "days": 707,
+      "publicStart": 39,
+      "publicPay": 39,
+      "publicCycle": 30,
+      "privateStart": 32,
+      "privatePay": 109,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 871123168,
+      "resources": 1075815003,
+      "unpaid": 6559315,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 35929718,
+      "peakDay": 68,
+      "peakAfterReserve": 27725426
+    }
+  },
+  {
+    "input": {
+      "net": 14193012,
+      "personal": 8697642,
+      "business": 16116877,
+      "other": 6427164,
+      "public": 2989596,
+      "private": 10708731,
+      "reserve": 8296278,
+      "days": 17,
+      "publicStart": 42,
+      "publicPay": 74,
+      "publicCycle": 1,
+      "privateStart": 83,
+      "privatePay": 115,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 14061561,
+      "resources": 3642060,
+      "unpaid": 0,
+      "beforeReserve": 10419501,
+      "afterReserve": 2123223,
+      "peak": 10419501,
+      "peakDay": 17,
+      "peakAfterReserve": 2123223
+    }
+  },
+  {
+    "input": {
+      "net": 7523572,
+      "personal": 22540216,
+      "business": 13091048,
+      "other": 3718468,
+      "public": 18556885,
+      "private": 4150028,
+      "reserve": 15836609,
+      "days": 338,
+      "publicStart": 119,
+      "publicPay": 128,
+      "publicCycle": 1,
+      "privateStart": 38,
+      "privatePay": 59,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 401445574,
+      "resources": 218372168,
+      "unpaid": 1245008,
+      "beforeReserve": 183073406,
+      "afterReserve": 167236797,
+      "peak": 183073406,
+      "peakDay": 338,
+      "peakAfterReserve": 167236797
+    }
+  },
+  {
+    "input": {
+      "net": 17585742,
+      "personal": 4881340,
+      "business": 14934338,
+      "other": 20685334,
+      "public": 22145260,
+      "private": 23619524,
+      "reserve": 2450686,
+      "days": 624,
+      "publicStart": 49,
+      "publicPay": 134,
+      "publicCycle": 1,
+      "privateStart": 102,
+      "privatePay": 111,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 412166102,
+      "resources": 1267210974,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 24609411,
+      "personal": 8327312,
+      "business": 3538917,
+      "other": 17443523,
+      "public": 8422460,
+      "private": 4264351,
+      "reserve": 14973458,
+      "days": 243,
+      "publicStart": 64,
+      "publicPay": 131,
+      "publicCycle": 30,
+      "privateStart": 4,
+      "privatePay": 50,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 96116455,
+      "resources": 219765633,
+      "unpaid": 6176471,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 14382315,
+      "personal": 23747808,
+      "business": 13282224,
+      "other": 13078135,
+      "public": 5322386,
+      "private": 12828312,
+      "reserve": 18782621,
+      "days": 347,
+      "publicStart": 20,
+      "publicPay": 51,
+      "publicCycle": 1,
+      "privateStart": 46,
+      "privatePay": 86,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 428314037,
+      "resources": 329620370,
+      "unpaid": 8979819,
+      "beforeReserve": 98693667,
+      "afterReserve": 79911046,
+      "peak": 98693667,
+      "peakDay": 347,
+      "peakAfterReserve": 79911046
+    }
+  },
+  {
+    "input": {
+      "net": 24369598,
+      "personal": 24732638,
+      "business": 13531892,
+      "other": 3522513,
+      "public": 13678450,
+      "private": 9776041,
+      "reserve": 11662910,
+      "days": 307,
+      "publicStart": 43,
+      "publicPay": 45,
+      "publicCycle": 1,
+      "privateStart": 120,
+      "privatePay": 129,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 391573690,
+      "resources": 218136548,
+      "unpaid": 0,
+      "beforeReserve": 173437142,
+      "afterReserve": 161774232,
+      "peak": 173437142,
+      "peakDay": 307,
+      "peakAfterReserve": 161774232
+    }
+  },
+  {
+    "input": {
+      "net": 22880605,
+      "personal": 20126414,
+      "business": 9735576,
+      "other": 12214149,
+      "public": 6501511,
+      "private": 23643162,
+      "reserve": 15083037,
+      "days": 71,
+      "publicStart": 82,
+      "publicPay": 129,
+      "publicCycle": 30,
+      "privateStart": 69,
+      "privatePay": 97,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 70673376,
+      "resources": 28906819,
+      "unpaid": 2364316,
+      "beforeReserve": 41766557,
+      "afterReserve": 26683520,
+      "peak": 41766557,
+      "peakDay": 71,
+      "peakAfterReserve": 26683520
+    }
+  },
+  {
+    "input": {
+      "net": 15926556,
+      "personal": 7951307,
+      "business": 9107556,
+      "other": 22139812,
+      "public": 23725768,
+      "private": 23183644,
+      "reserve": 21693382,
+      "days": 90,
+      "publicStart": 15,
+      "publicPay": 81,
+      "publicCycle": 30,
+      "privateStart": 47,
+      "privatePay": 137,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 51176589,
+      "resources": 119406985,
+      "unpaid": 41120408,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 12772126,
+      "personal": 11063006,
+      "business": 10211030,
+      "other": 4886449,
+      "public": 6756508,
+      "private": 21214303,
+      "reserve": 17710645,
+      "days": 550,
+      "publicStart": 80,
+      "publicPay": 158,
+      "publicCycle": 30,
+      "privateStart": 95,
+      "privatePay": 140,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 390023994,
+      "resources": 503526177,
+      "unpaid": 14593303,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 75929153,
+      "peakDay": 139,
+      "peakAfterReserve": 58218508
+    }
+  },
+  {
+    "input": {
+      "net": 21647780,
+      "personal": 22436543,
+      "business": 13419429,
+      "other": 14261548,
+      "public": 19817721,
+      "private": 20246546,
+      "reserve": 7827651,
+      "days": 121,
+      "publicStart": 6,
+      "publicPay": 33,
+      "publicCycle": 30,
+      "privateStart": 109,
+      "privatePay": 189,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 144619087,
+      "resources": 115653559,
+      "unpaid": 27270042,
+      "beforeReserve": 28965528,
+      "afterReserve": 21137877,
+      "peak": 28965528,
+      "peakDay": 121,
+      "peakAfterReserve": 21137877
+    }
+  },
+  {
+    "input": {
+      "net": 19696523,
+      "personal": 18697856,
+      "business": 21906657,
+      "other": 19405018,
+      "public": 22925621,
+      "private": 23109647,
+      "reserve": 9144413,
+      "days": 163,
+      "publicStart": 6,
+      "publicPay": 73,
+      "publicCycle": 30,
+      "privateStart": 116,
+      "privatePay": 166,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 220617854,
+      "resources": 226175535,
+      "unpaid": 36975435,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 50878788,
+      "peakDay": 72,
+      "peakAfterReserve": 41734375
+    }
+  },
+  {
+    "input": {
+      "net": 14205518,
+      "personal": 16368398,
+      "business": 2248979,
+      "other": 5511158,
+      "public": 13806445,
+      "private": 10010611,
+      "reserve": 21073704,
+      "days": 618,
+      "publicStart": 107,
+      "publicPay": 126,
+      "publicCycle": 1,
+      "privateStart": 8,
+      "privatePay": 36,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 383517966,
+      "resources": 553042627,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 15290589,
+      "peakDay": 35,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 14177646,
+      "personal": 6488657,
+      "business": 12677476,
+      "other": 15072210,
+      "public": 17464042,
+      "private": 15247897,
+      "reserve": 12978339,
+      "days": 61,
+      "publicStart": 95,
+      "publicPay": 96,
+      "publicCycle": 1,
+      "privateStart": 8,
+      "privatePay": 19,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 38971138,
+      "resources": 51993883,
+      "unpaid": 6099159,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 2456354,
+      "peakDay": 18,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 10865705,
+      "personal": 2607476,
+      "business": 18669300,
+      "other": 24688631,
+      "public": 18456172,
+      "private": 14802631,
+      "reserve": 4717864,
+      "days": 103,
+      "publicStart": 92,
+      "publicPay": 125,
+      "publicCycle": 30,
+      "privateStart": 55,
+      "privatePay": 86,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 73050264,
+      "resources": 108941931,
+      "unpaid": 7382469,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 21389339,
+      "personal": 18157541,
+      "business": 10665394,
+      "other": 1156837,
+      "public": 23004536,
+      "private": 15642846,
+      "reserve": 23543565,
+      "days": 478,
+      "publicStart": 20,
+      "publicPay": 76,
+      "publicCycle": 1,
+      "privateStart": 99,
+      "privatePay": 186,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 459245431,
+      "resources": 557072967,
+      "unpaid": 11471420,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 69165245,
+      "peakDay": 75,
+      "peakAfterReserve": 45621680
+    }
+  },
+  {
+    "input": {
+      "net": 5228738,
+      "personal": 23272225,
+      "business": 5983393,
+      "other": 19104208,
+      "public": 22080371,
+      "private": 19903089,
+      "reserve": 22039603,
+      "days": 431,
+      "publicStart": 112,
+      "publicPay": 134,
+      "publicCycle": 1,
+      "privateStart": 37,
+      "privatePay": 119,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 420305712,
+      "resources": 772045084,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 39928879,
+      "peakDay": 118,
+      "peakAfterReserve": 17889276
+    }
+  },
+  {
+    "input": {
+      "net": 1196171,
+      "personal": 6503809,
+      "business": 17144664,
+      "other": 14021341,
+      "public": 8492875,
+      "private": 4417728,
+      "reserve": 12290161,
+      "days": 173,
+      "publicStart": 117,
+      "publicPay": 186,
+      "publicCycle": 30,
+      "privateStart": 93,
+      "privatePay": 117,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 136372861,
+      "resources": 92784266,
+      "unpaid": 16136463,
+      "beforeReserve": 43588595,
+      "afterReserve": 31298434,
+      "peak": 43588595,
+      "peakDay": 173,
+      "peakAfterReserve": 31298434
+    }
+  },
+  {
+    "input": {
+      "net": 7655679,
+      "personal": 15031146,
+      "business": 428984,
+      "other": 13463607,
+      "public": 2825794,
+      "private": 10180637,
+      "reserve": 6963794,
+      "days": 428,
+      "publicStart": 97,
+      "publicPay": 185,
+      "publicCycle": 30,
+      "privateStart": 120,
+      "privatePay": 194,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 220564522,
+      "resources": 327930895,
+      "unpaid": 282579,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 12245341,
+      "peakDay": 184,
+      "peakAfterReserve": 5281547
+    }
+  },
+  {
+    "input": {
+      "net": 11351954,
+      "personal": 11219933,
+      "business": 14245272,
+      "other": 21815432,
+      "public": 17566605,
+      "private": 9701600,
+      "reserve": 13860145,
+      "days": 577,
+      "publicStart": 105,
+      "publicPay": 141,
+      "publicCycle": 1,
+      "privateStart": 59,
+      "privatePay": 76,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 489780776,
+      "resources": 864387961,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 9124433,
+      "peakDay": 75,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 11837344,
+      "personal": 11262660,
+      "business": 22656655,
+      "other": 10221425,
+      "public": 146570,
+      "private": 170411,
+      "reserve": 20154166,
+      "days": 453,
+      "publicStart": 105,
+      "publicPay": 136,
+      "publicCycle": 1,
+      "privateStart": 12,
+      "privatePay": 73,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 512181657,
+      "resources": 158445731,
+      "unpaid": 113607,
+      "beforeReserve": 353735926,
+      "afterReserve": 333581760,
+      "peak": 353735926,
+      "peakDay": 453,
+      "peakAfterReserve": 333581760
+    }
+  },
+  {
+    "input": {
+      "net": 18192285,
+      "personal": 15317586,
+      "business": 972952,
+      "other": 13067683,
+      "public": 5850826,
+      "private": 20498994,
+      "reserve": 22228841,
+      "days": 569,
+      "publicStart": 114,
+      "publicPay": 136,
+      "publicCycle": 30,
+      "privateStart": 17,
+      "privatePay": 19,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 308977204,
+      "resources": 712112374,
+      "unpaid": 2535358,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 1933713,
+      "peakDay": 18,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 10078210,
+      "personal": 22958498,
+      "business": 19962450,
+      "other": 16592530,
+      "public": 9736289,
+      "private": 3185718,
+      "reserve": 13298815,
+      "days": 72,
+      "publicStart": 39,
+      "publicPay": 99,
+      "publicCycle": 1,
+      "privateStart": 62,
+      "privatePay": 103,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 103010275,
+      "resources": 39822072,
+      "unpaid": 12202558,
+      "beforeReserve": 63188203,
+      "afterReserve": 49889388,
+      "peak": 63188203,
+      "peakDay": 72,
+      "peakAfterReserve": 49889388
+    }
+  },
+  {
+    "input": {
+      "net": 3477486,
+      "personal": 9073349,
+      "business": 16974996,
+      "other": 18018678,
+      "public": 5538891,
+      "private": 5183127,
+      "reserve": 12446677,
+      "days": 239,
+      "publicStart": 93,
+      "publicPay": 122,
+      "publicCycle": 1,
+      "privateStart": 108,
+      "privatePay": 160,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 207518482,
+      "resources": 193495126,
+      "unpaid": 0,
+      "beforeReserve": 14023356,
+      "afterReserve": 1576679,
+      "peak": 32386323,
+      "peakDay": 121,
+      "peakAfterReserve": 19939646
+    }
+  },
+  {
+    "input": {
+      "net": 24154508,
+      "personal": 3993102,
+      "business": 7689629,
+      "other": 6602238,
+      "public": 14788614,
+      "private": 16208358,
+      "reserve": 18186650,
+      "days": 424,
+      "publicStart": 68,
+      "publicPay": 142,
+      "publicCycle": 1,
+      "privateStart": 61,
+      "privatePay": 127,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 165115932,
+      "resources": 465957547,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 21338070,
+      "peakDay": 126,
+      "peakAfterReserve": 3151420
+    }
+  },
+  {
+    "input": {
+      "net": 14232425,
+      "personal": 9991463,
+      "business": 3983602,
+      "other": 13841346,
+      "public": 22727589,
+      "private": 10483482,
+      "reserve": 1529816,
+      "days": 491,
+      "publicStart": 49,
+      "publicPay": 112,
+      "publicCycle": 30,
+      "privateStart": 61,
+      "privatePay": 142,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 228725230,
+      "resources": 698365978,
+      "unpaid": 14394140,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 494760,
+      "peakDay": 111,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 18530319,
+      "personal": 10247605,
+      "business": 14849682,
+      "other": 10340908,
+      "public": 3838868,
+      "private": 9508422,
+      "reserve": 10964946,
+      "days": 578,
+      "publicStart": 97,
+      "publicPay": 144,
+      "publicCycle": 30,
+      "privateStart": 45,
+      "privatePay": 106,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 483541063,
+      "resources": 421398237,
+      "unpaid": 8764315,
+      "beforeReserve": 62142826,
+      "afterReserve": 51177880,
+      "peak": 64176892,
+      "peakDay": 555,
+      "peakAfterReserve": 53211946
+    }
+  },
+  {
+    "input": {
+      "net": 18050055,
+      "personal": 4990856,
+      "business": 3988769,
+      "other": 9771370,
+      "public": 17957727,
+      "private": 3013560,
+      "reserve": 4604510,
+      "days": 480,
+      "publicStart": 46,
+      "publicPay": 126,
+      "publicCycle": 1,
+      "privateStart": 94,
+      "privatePay": 121,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 143674000,
+      "resources": 455603886,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 409087,
+      "personal": 13939048,
+      "business": 24453397,
+      "other": 15954385,
+      "public": 18599948,
+      "private": 10646090,
+      "reserve": 22246511,
+      "days": 460,
+      "publicStart": 63,
+      "publicPay": 74,
+      "publicCycle": 1,
+      "privateStart": 57,
+      "privatePay": 108,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 588684156,
+      "resources": 634760558,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 54599279,
+      "peakDay": 73,
+      "peakAfterReserve": 32352768
+    }
+  },
+  {
+    "input": {
+      "net": 18283332,
+      "personal": 8469148,
+      "business": 751296,
+      "other": 3393202,
+      "public": 18268616,
+      "private": 13141549,
+      "reserve": 18921049,
+      "days": 322,
+      "publicStart": 24,
+      "publicPay": 61,
+      "publicCycle": 30,
+      "privateStart": 22,
+      "privatePay": 57,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 98966099,
+      "resources": 326611794,
+      "unpaid": 23739322,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 10877518,
+      "peakDay": 56,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 11743179,
+      "personal": 7525782,
+      "business": 10242001,
+      "other": 12646321,
+      "public": 10893878,
+      "private": 364612,
+      "reserve": 5935319,
+      "days": 429,
+      "publicStart": 1,
+      "publicPay": 81,
+      "publicCycle": 30,
+      "privateStart": 85,
+      "privatePay": 135,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 254079297,
+      "resources": 334281557,
+      "unpaid": 6536326,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 13657232,
+      "peakDay": 80,
+      "peakAfterReserve": 7721913
+    }
+  },
+  {
+    "input": {
+      "net": 1854690,
+      "personal": 21836526,
+      "business": 12430770,
+      "other": 763362,
+      "public": 13077382,
+      "private": 24190080,
+      "reserve": 10198955,
+      "days": 387,
+      "publicStart": 3,
+      "publicPay": 36,
+      "publicCycle": 1,
+      "privateStart": 57,
+      "privatePay": 67,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 442048118,
+      "resources": 444570988,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 45810240,
+      "peakDay": 66,
+      "peakAfterReserve": 35611285
+    }
+  },
+  {
+    "input": {
+      "net": 16596000,
+      "personal": 15715305,
+      "business": 9720816,
+      "other": 13958907,
+      "public": 20015393,
+      "private": 2020343,
+      "reserve": 7996353,
+      "days": 275,
+      "publicStart": 12,
+      "publicPay": 45,
+      "publicCycle": 30,
+      "privateStart": 42,
+      "privatePay": 85,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 233164443,
+      "resources": 306507186,
+      "unpaid": 13343595,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 16833247,
+      "peakDay": 44,
+      "peakAfterReserve": 8836894
+    }
+  },
+  {
+    "input": {
+      "net": 11381994,
+      "personal": 18538603,
+      "business": 21594963,
+      "other": 2817338,
+      "public": 11982174,
+      "private": 8124678,
+      "reserve": 6247451,
+      "days": 383,
+      "publicStart": 103,
+      "publicPay": 182,
+      "publicCycle": 1,
+      "privateStart": 11,
+      "privatePay": 57,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 512371859,
+      "resources": 249217875,
+      "unpaid": 0,
+      "beforeReserve": 263153984,
+      "afterReserve": 256906533,
+      "peak": 263153984,
+      "peakDay": 383,
+      "peakAfterReserve": 256906533
+    }
+  },
+  {
+    "input": {
+      "net": 23952668,
+      "personal": 18420731,
+      "business": 20724869,
+      "other": 19193616,
+      "public": 14192776,
+      "private": 3362806,
+      "reserve": 5669801,
+      "days": 592,
+      "publicStart": 7,
+      "publicPay": 35,
+      "publicCycle": 30,
+      "privateStart": 104,
+      "privatePay": 146,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 772473173,
+      "resources": 699842979,
+      "unpaid": 10957006,
+      "beforeReserve": 72630194,
+      "afterReserve": 66960393,
+      "peak": 74851779,
+      "peakDay": 574,
+      "peakAfterReserve": 69181978
+    }
+  },
+  {
+    "input": {
+      "net": 10525116,
+      "personal": 21993537,
+      "business": 20427145,
+      "other": 13820539,
+      "public": 22002402,
+      "private": 2321190,
+      "reserve": 10367552,
+      "days": 88,
+      "publicStart": 8,
+      "publicPay": 21,
+      "publicCycle": 30,
+      "privateStart": 60,
+      "privatePay": 124,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 124434000,
+      "resources": 94812840,
+      "unpaid": 7377710,
+      "beforeReserve": 29621160,
+      "afterReserve": 19253608,
+      "peak": 43996858,
+      "peakDay": 80,
+      "peakAfterReserve": 33629306
+    }
+  },
+  {
+    "input": {
+      "net": 6927453,
+      "personal": 9978271,
+      "business": 20820919,
+      "other": 22003629,
+      "public": 6828045,
+      "private": 9561238,
+      "reserve": 6010465,
+      "days": 459,
+      "publicStart": 75,
+      "publicPay": 105,
+      "publicCycle": 1,
+      "privateStart": 89,
+      "privatePay": 96,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 471227607,
+      "resources": 541566621,
+      "unpaid": 956124,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 27941615,
+      "peakDay": 104,
+      "peakAfterReserve": 21931150
+    }
+  },
+  {
+    "input": {
+      "net": 5361034,
+      "personal": 14777196,
+      "business": 20936481,
+      "other": 11615696,
+      "public": 5318313,
+      "private": 12998606,
+      "reserve": 16228206,
+      "days": 94,
+      "publicStart": 118,
+      "publicPay": 150,
+      "publicCycle": 30,
+      "privateStart": 76,
+      "privatePay": 109,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 111902855,
+      "resources": 36395847,
+      "unpaid": 8232450,
+      "beforeReserve": 75507008,
+      "afterReserve": 59278802,
+      "peak": 75507008,
+      "peakDay": 94,
+      "peakAfterReserve": 59278802
+    }
+  },
+  {
+    "input": {
+      "net": 15410286,
+      "personal": 21523334,
+      "business": 1614513,
+      "other": 16301637,
+      "public": 10718723,
+      "private": 1132520,
+      "reserve": 24657881,
+      "days": 334,
+      "publicStart": 115,
+      "publicPay": 136,
+      "publicCycle": 1,
+      "privateStart": 27,
+      "privatePay": 73,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 257601363,
+      "resources": 271722733,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 26648122,
+      "peakDay": 135,
+      "peakAfterReserve": 1990241
+    }
+  },
+  {
+    "input": {
+      "net": 5154224,
+      "personal": 24470266,
+      "business": 15104269,
+      "other": 557403,
+      "public": 20973256,
+      "private": 353665,
+      "reserve": 24369719,
+      "days": 46,
+      "publicStart": 13,
+      "publicPay": 76,
+      "publicCycle": 30,
+      "privateStart": 111,
+      "privatePay": 175,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 60680954,
+      "resources": 854685,
+      "unpaid": 23769690,
+      "beforeReserve": 59826269,
+      "afterReserve": 35456550,
+      "peak": 59826269,
+      "peakDay": 46,
+      "peakAfterReserve": 35456550
+    }
+  },
+  {
+    "input": {
+      "net": 11842291,
+      "personal": 17510460,
+      "business": 11749870,
+      "other": 22622537,
+      "public": 2161638,
+      "private": 20668824,
+      "reserve": 7378922,
+      "days": 410,
+      "publicStart": 90,
+      "publicPay": 166,
+      "publicCycle": 1,
+      "privateStart": 11,
+      "privatePay": 15,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 399891177,
+      "resources": 604443715,
+      "unpaid": 3444804,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 6290626,
+      "peakDay": 44,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 7120914,
+      "personal": 23151885,
+      "business": 13822432,
+      "other": 23186468,
+      "public": 10512637,
+      "private": 21708833,
+      "reserve": 8488227,
+      "days": 480,
+      "publicStart": 57,
+      "publicPay": 111,
+      "publicCycle": 1,
+      "privateStart": 85,
+      "privatePay": 137,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 591589072,
+      "resources": 806118687,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 50555447,
+      "peakDay": 110,
+      "peakAfterReserve": 42067220
+    }
+  },
+  {
+    "input": {
+      "net": 7671126,
+      "personal": 8042667,
+      "business": 18559444,
+      "other": 11435274,
+      "public": 1009569,
+      "private": 4722257,
+      "reserve": 10777355,
+      "days": 635,
+      "publicStart": 31,
+      "publicPay": 118,
+      "publicCycle": 30,
+      "privateStart": 91,
+      "privatePay": 116,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 563078017,
+      "resources": 347958377,
+      "unpaid": 235567,
+      "beforeReserve": 215119640,
+      "afterReserve": 204342285,
+      "peak": 215119640,
+      "peakDay": 635,
+      "peakAfterReserve": 204342285
+    }
+  },
+  {
+    "input": {
+      "net": 2474774,
+      "personal": 23896111,
+      "business": 23776183,
+      "other": 24062342,
+      "public": 15547555,
+      "private": 23841344,
+      "reserve": 9673826,
+      "days": 329,
+      "publicStart": 6,
+      "publicPay": 48,
+      "publicCycle": 30,
+      "privateStart": 74,
+      "privatePay": 151,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 522806158,
+      "resources": 607290722,
+      "unpaid": 27952691,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 54438842,
+      "peakDay": 137,
+      "peakAfterReserve": 44765016
+    }
+  },
+  {
+    "input": {
+      "net": 15036529,
+      "personal": 3004083,
+      "business": 12219863,
+      "other": 4650081,
+      "public": 6394808,
+      "private": 7620210,
+      "reserve": 4172287,
+      "days": 128,
+      "publicStart": 67,
+      "publicPay": 116,
+      "publicCycle": 30,
+      "privateStart": 69,
+      "privatePay": 139,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 64955503,
+      "resources": 30498359,
+      "unpaid": 17798344,
+      "beforeReserve": 34457144,
+      "afterReserve": 30284857,
+      "peak": 40533149,
+      "peakDay": 115,
+      "peakAfterReserve": 36360862
+    }
+  },
+  {
+    "input": {
+      "net": 11341415,
+      "personal": 1999569,
+      "business": 5819005,
+      "other": 1099139,
+      "public": 18562,
+      "private": 9212224,
+      "reserve": 13910019,
+      "days": 665,
+      "publicStart": 28,
+      "publicPay": 99,
+      "publicCycle": 30,
+      "privateStart": 113,
+      "privatePay": 137,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 173311724,
+      "resources": 194554909,
+      "unpaid": 16087,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 30398328,
+      "peakDay": 136,
+      "peakAfterReserve": 16488309
+    }
+  },
+  {
+    "input": {
+      "net": 11126150,
+      "personal": 6340164,
+      "business": 3475214,
+      "other": 24357026,
+      "public": 15328619,
+      "private": 17856097,
+      "reserve": 12277219,
+      "days": 29,
+      "publicStart": 23,
+      "publicPay": 65,
+      "publicCycle": 1,
+      "privateStart": 103,
+      "privatePay": 178,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 9488199,
+      "resources": 23545125,
+      "unpaid": 3576678,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 22789056,
+      "personal": 20511208,
+      "business": 17882851,
+      "other": 7705471,
+      "public": 16618159,
+      "private": 23355239,
+      "reserve": 3785527,
+      "days": 688,
+      "publicStart": 115,
+      "publicPay": 164,
+      "publicCycle": 30,
+      "privateStart": 78,
+      "privatePay": 104,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 880503753,
+      "resources": 962586138,
+      "unpaid": 7755141,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 105364152,
+      "peakDay": 103,
+      "peakAfterReserve": 101578625
+    }
+  },
+  {
+    "input": {
+      "net": 12960284,
+      "personal": 15618430,
+      "business": 13775844,
+      "other": 9783645,
+      "public": 3689104,
+      "private": 24234188,
+      "reserve": 12588806,
+      "days": 457,
+      "publicStart": 100,
+      "publicPay": 163,
+      "publicCycle": 1,
+      "privateStart": 97,
+      "privatePay": 131,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 447772774,
+      "resources": 484678896,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 84979392,
+      "peakDay": 130,
+      "peakAfterReserve": 72390586
+    }
+  },
+  {
+    "input": {
+      "net": 2323384,
+      "personal": 17772295,
+      "business": 19126622,
+      "other": 56457,
+      "public": 17803616,
+      "private": 17654362,
+      "reserve": 19969341,
+      "days": 644,
+      "publicStart": 22,
+      "publicPay": 81,
+      "publicCycle": 1,
+      "privateStart": 6,
+      "privatePay": 83,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 792096752,
+      "resources": 734613560,
+      "unpaid": 12358054,
+      "beforeReserve": 57483192,
+      "afterReserve": 37513851,
+      "peak": 98246560,
+      "peakDay": 80,
+      "peakAfterReserve": 78277219
+    }
+  },
+  {
+    "input": {
+      "net": 21397071,
+      "personal": 19046344,
+      "business": 5069126,
+      "other": 16393032,
+      "public": 10995129,
+      "private": 12655030,
+      "reserve": 13672800,
+      "days": 0,
+      "publicStart": 73,
+      "publicPay": 160,
+      "publicCycle": 30,
+      "privateStart": 74,
+      "privatePay": 107,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 0,
+      "resources": 0,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 22709501,
+      "personal": 2977508,
+      "business": 19573634,
+      "other": 22710213,
+      "public": 482753,
+      "private": 10593345,
+      "reserve": 20447668,
+      "days": 5,
+      "publicStart": 5,
+      "publicPay": 93,
+      "publicCycle": 30,
+      "privateStart": 84,
+      "privatePay": 136,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 3758523,
+      "resources": 3785036,
+      "unpaid": 16092,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 20779064,
+      "personal": 17985493,
+      "business": 23571841,
+      "other": 3938125,
+      "public": 5555847,
+      "private": 9334949,
+      "reserve": 15437055,
+      "days": 177,
+      "publicStart": 1,
+      "publicPay": 36,
+      "publicCycle": 30,
+      "privateStart": 75,
+      "privatePay": 135,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 245188271,
+      "resources": 84175334,
+      "unpaid": 3889093,
+      "beforeReserve": 161012937,
+      "afterReserve": 145575882,
+      "peak": 161012937,
+      "peakDay": 177,
+      "peakAfterReserve": 145575882
+    }
+  },
+  {
+    "input": {
+      "net": 14533983,
+      "personal": 20114390,
+      "business": 5580674,
+      "other": 12374285,
+      "public": 6385679,
+      "private": 24164239,
+      "reserve": 81506,
+      "days": 50,
+      "publicStart": 24,
+      "publicPay": 27,
+      "publicCycle": 30,
+      "privateStart": 89,
+      "privatePay": 95,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 42825106,
+      "resources": 21475232,
+      "unpaid": 4895687,
+      "beforeReserve": 21349874,
+      "afterReserve": 21268368,
+      "peak": 21349874,
+      "peakDay": 50,
+      "peakAfterReserve": 21268368
+    }
+  },
+  {
+    "input": {
+      "net": 12172455,
+      "personal": 12939036,
+      "business": 23521446,
+      "other": 880367,
+      "public": 5094198,
+      "private": 12872679,
+      "reserve": 20436236,
+      "days": 331,
+      "publicStart": 54,
+      "publicPay": 72,
+      "publicCycle": 1,
+      "privateStart": 70,
+      "privatePay": 104,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 402280651,
+      "resources": 169341015,
+      "unpaid": 0,
+      "beforeReserve": 232939636,
+      "afterReserve": 212503400,
+      "peak": 232939636,
+      "peakDay": 331,
+      "peakAfterReserve": 212503400
+    }
+  },
+  {
+    "input": {
+      "net": 20498362,
+      "personal": 8349971,
+      "business": 7622329,
+      "other": 18848552,
+      "public": 1980684,
+      "private": 8145853,
+      "reserve": 15214591,
+      "days": 17,
+      "publicStart": 58,
+      "publicPay": 104,
+      "publicCycle": 30,
+      "privateStart": 13,
+      "privatePay": 99,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 9050970,
+      "resources": 10680846,
+      "unpaid": 1357642,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 16527570,
+      "personal": 9884788,
+      "business": 3168476,
+      "other": 9854338,
+      "public": 20873192,
+      "private": 10637469,
+      "reserve": 8366016,
+      "days": 137,
+      "publicStart": 65,
+      "publicPay": 70,
+      "publicCycle": 30,
+      "privateStart": 117,
+      "privatePay": 126,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 59609906,
+      "resources": 98368727,
+      "unpaid": 4870412,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 7357530,
+      "peakDay": 69,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 19770762,
+      "personal": 3666915,
+      "business": 20483110,
+      "other": 5414525,
+      "public": 2272969,
+      "private": 10132862,
+      "reserve": 22819976,
+      "days": 326,
+      "publicStart": 52,
+      "publicPay": 68,
+      "publicCycle": 1,
+      "privateStart": 61,
+      "privatePay": 62,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 262430272,
+      "resources": 161411807,
+      "unpaid": 8106290,
+      "beforeReserve": 101018465,
+      "afterReserve": 78198489,
+      "peak": 101018465,
+      "peakDay": 326,
+      "peakAfterReserve": 78198489
+    }
+  },
+  {
+    "input": {
+      "net": 5661278,
+      "personal": 16704846,
+      "business": 16560206,
+      "other": 14641385,
+      "public": 18854316,
+      "private": 16088660,
+      "reserve": 9545911,
+      "days": 301,
+      "publicStart": 49,
+      "publicPay": 67,
+      "publicCycle": 30,
+      "privateStart": 82,
+      "privatePay": 151,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 333759355,
+      "resources": 408806682,
+      "unpaid": 15083453,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 47654667,
+      "peakDay": 96,
+      "peakAfterReserve": 38108756
+    }
+  },
+  {
+    "input": {
+      "net": 956082,
+      "personal": 18487531,
+      "business": 8526064,
+      "other": 21557417,
+      "public": 14567606,
+      "private": 11061644,
+      "reserve": 18075080,
+      "days": 421,
+      "publicStart": 111,
+      "publicPay": 153,
+      "publicCycle": 1,
+      "privateStart": 97,
+      "privatePay": 151,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 379090783,
+      "resources": 573374412,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 27280890,
+      "peakDay": 150,
+      "peakAfterReserve": 9205810
+    }
+  },
+  {
+    "input": {
+      "net": 6942010,
+      "personal": 625081,
+      "business": 8517450,
+      "other": 22926772,
+      "public": 2434151,
+      "private": 7483409,
+      "reserve": 12654554,
+      "days": 460,
+      "publicStart": 98,
+      "publicPay": 136,
+      "publicCycle": 30,
+      "privateStart": 4,
+      "privatePay": 79,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 140185475,
+      "resources": 487808620,
+      "unpaid": 7185708,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 20576693,
+      "personal": 14271168,
+      "business": 11376260,
+      "other": 11426701,
+      "public": 4846151,
+      "private": 6098590,
+      "reserve": 1096413,
+      "days": 300,
+      "publicStart": 73,
+      "publicPay": 130,
+      "publicCycle": 30,
+      "privateStart": 73,
+      "privatePay": 106,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 256474280,
+      "resources": 194216274,
+      "unpaid": 3230768,
+      "beforeReserve": 62258006,
+      "afterReserve": 61161593,
+      "peak": 62258006,
+      "peakDay": 300,
+      "peakAfterReserve": 61161593
+    }
+  },
+  {
+    "input": {
+      "net": 19427491,
+      "personal": 19131058,
+      "business": 5516878,
+      "other": 1360794,
+      "public": 22975515,
+      "private": 8074707,
+      "reserve": 15554643,
+      "days": 493,
+      "publicStart": 107,
+      "publicPay": 189,
+      "publicCycle": 1,
+      "privateStart": 89,
+      "privatePay": 129,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 405047748,
+      "resources": 427755070,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 119017066,
+      "peakDay": 188,
+      "peakAfterReserve": 103462423
+    }
+  },
+  {
+    "input": {
+      "net": 3244274,
+      "personal": 22595296,
+      "business": 3967853,
+      "other": 14909588,
+      "public": 17566664,
+      "private": 22850865,
+      "reserve": 13000620,
+      "days": 579,
+      "publicStart": 27,
+      "publicPay": 105,
+      "publicCycle": 1,
+      "privateStart": 2,
+      "privatePay": 82,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 512668776,
+      "resources": 1051827220,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 31464614,
+      "peakDay": 81,
+      "peakAfterReserve": 18463994
+    }
+  },
+  {
+    "input": {
+      "net": 23185910,
+      "personal": 13844059,
+      "business": 11627512,
+      "other": 7599742,
+      "public": 2311271,
+      "private": 13422163,
+      "reserve": 20552629,
+      "days": 41,
+      "publicStart": 108,
+      "publicPay": 154,
+      "publicCycle": 1,
+      "privateStart": 63,
+      "privatePay": 71,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 34811147,
+      "resources": 10386314,
+      "unpaid": 0,
+      "beforeReserve": 24424833,
+      "afterReserve": 3872204,
+      "peak": 24424833,
+      "peakDay": 41,
+      "peakAfterReserve": 3872204
+    }
+  },
+  {
+    "input": {
+      "net": 5882737,
+      "personal": 24390281,
+      "business": 22536462,
+      "other": 19702734,
+      "public": 8710157,
+      "private": 24376862,
+      "reserve": 10248895,
+      "days": 19,
+      "publicStart": 65,
+      "publicPay": 131,
+      "publicCycle": 30,
+      "privateStart": 12,
+      "privatePay": 76,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 29720271,
+      "resources": 12478398,
+      "unpaid": 6500497,
+      "beforeReserve": 17241873,
+      "afterReserve": 6992978,
+      "peak": 17241873,
+      "peakDay": 19,
+      "peakAfterReserve": 6992978
+    }
+  },
+  {
+    "input": {
+      "net": 6948381,
+      "personal": 10446880,
+      "business": 16969567,
+      "other": 17620938,
+      "public": 8386145,
+      "private": 99103,
+      "reserve": 7576587,
+      "days": 473,
+      "publicStart": 36,
+      "publicPay": 51,
+      "publicCycle": 30,
+      "privateStart": 91,
+      "privatePay": 154,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 432265981,
+      "resources": 400904547,
+      "unpaid": 621841,
+      "beforeReserve": 31361434,
+      "afterReserve": 23784847,
+      "peak": 38768029,
+      "peakDay": 470,
+      "peakAfterReserve": 31191442
+    }
+  },
+  {
+    "input": {
+      "net": 4363328,
+      "personal": 15563916,
+      "business": 18201055,
+      "other": 22469641,
+      "public": 8720809,
+      "private": 10647091,
+      "reserve": 16285028,
+      "days": 229,
+      "publicStart": 77,
+      "publicPay": 117,
+      "publicCycle": 30,
+      "privateStart": 115,
+      "privatePay": 201,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 257739279,
+      "resources": 240475690,
+      "unpaid": 16332545,
+      "beforeReserve": 17263589,
+      "afterReserve": 978561,
+      "peak": 45942143,
+      "peakDay": 200,
+      "peakAfterReserve": 29657115
+    }
+  },
+  {
+    "input": {
+      "net": 9981362,
+      "personal": 17760884,
+      "business": 5859571,
+      "other": 18312052,
+      "public": 12983513,
+      "private": 16287979,
+      "reserve": 5529656,
+      "days": 588,
+      "publicStart": 35,
+      "publicPay": 85,
+      "publicCycle": 1,
+      "privateStart": 81,
+      "privatePay": 89,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 462960918,
+      "resources": 874488204,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 14863528,
+      "peakDay": 84,
+      "peakAfterReserve": 9333872
+    }
+  },
+  {
+    "input": {
+      "net": 11810027,
+      "personal": 10707077,
+      "business": 24098014,
+      "other": 11156244,
+      "public": 23194921,
+      "private": 3348513,
+      "reserve": 12051150,
+      "days": 622,
+      "publicStart": 103,
+      "publicPay": 165,
+      "publicCycle": 1,
+      "privateStart": 26,
+      "privatePay": 98,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 721625553,
+      "resources": 699986832,
+      "unpaid": 0,
+      "beforeReserve": 21638721,
+      "afterReserve": 9587571,
+      "peak": 113765587,
+      "peakDay": 164,
+      "peakAfterReserve": 101714437
+    }
+  },
+  {
+    "input": {
+      "net": 2756249,
+      "personal": 19572187,
+      "business": 3066976,
+      "other": 23379021,
+      "public": 403004,
+      "private": 23623548,
+      "reserve": 13559761,
+      "days": 191,
+      "publicStart": 75,
+      "publicPay": 118,
+      "publicCycle": 30,
+      "privateStart": 94,
+      "privatePay": 184,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 144136005,
+      "resources": 221901611,
+      "unpaid": 5686796,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 3033206,
+      "personal": 19431865,
+      "business": 23804321,
+      "other": 19055251,
+      "public": 20075103,
+      "private": 5309140,
+      "reserve": 15565414,
+      "days": 620,
+      "publicStart": 91,
+      "publicPay": 139,
+      "publicCycle": 30,
+      "privateStart": 37,
+      "privatePay": 127,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 893547844,
+      "resources": 851150763,
+      "unpaid": 669170,
+      "beforeReserve": 42397081,
+      "afterReserve": 26831667,
+      "peak": 101559927,
+      "peakDay": 126,
+      "peakAfterReserve": 85994513
+    }
+  },
+  {
+    "input": {
+      "net": 10057489,
+      "personal": 4607889,
+      "business": 24295288,
+      "other": 638179,
+      "public": 13420418,
+      "private": 1137396,
+      "reserve": 5675001,
+      "days": 95,
+      "publicStart": 53,
+      "publicPay": 111,
+      "publicCycle": 30,
+      "privateStart": 85,
+      "privatePay": 107,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 91526728,
+      "resources": 2020900,
+      "unpaid": 19652977,
+      "beforeReserve": 89505828,
+      "afterReserve": 83830827,
+      "peak": 89505828,
+      "peakDay": 95,
+      "peakAfterReserve": 83830827
+    }
+  },
+  {
+    "input": {
+      "net": 16845829,
+      "personal": 5144954,
+      "business": 10511242,
+      "other": 22267069,
+      "public": 20968719,
+      "private": 3196441,
+      "reserve": 1173805,
+      "days": 320,
+      "publicStart": 73,
+      "publicPay": 76,
+      "publicCycle": 1,
+      "privateStart": 1,
+      "privatePay": 41,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 166999424,
+      "resources": 444952184,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 1637026,
+      "personal": 21713540,
+      "business": 5420278,
+      "other": 24886700,
+      "public": 8183603,
+      "private": 20061074,
+      "reserve": 7105756,
+      "days": 161,
+      "publicStart": 105,
+      "publicPay": 142,
+      "publicCycle": 30,
+      "privateStart": 99,
+      "privatePay": 122,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 145618156,
+      "resources": 186052775,
+      "unpaid": 5182949,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 9063376,
+      "peakDay": 121,
+      "peakAfterReserve": 1957620
+    }
+  },
+  {
+    "input": {
+      "net": 19948800,
+      "personal": 17243640,
+      "business": 9795105,
+      "other": 8941800,
+      "public": 21800776,
+      "private": 14684448,
+      "reserve": 15519206,
+      "days": 291,
+      "publicStart": 26,
+      "publicPay": 26,
+      "publicCycle": 30,
+      "privateStart": 98,
+      "privatePay": 140,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 262275827,
+      "resources": 356338310,
+      "unpaid": 18656794,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 32451040,
+      "peakDay": 55,
+      "peakAfterReserve": 16931834
+    }
+  },
+  {
+    "input": {
+      "net": 14314855,
+      "personal": 13518008,
+      "business": 23849634,
+      "other": 13392480,
+      "public": 15770792,
+      "private": 6788132,
+      "reserve": 24953151,
+      "days": 579,
+      "publicStart": 12,
+      "publicPay": 39,
+      "publicCycle": 30,
+      "privateStart": 48,
+      "privatePay": 109,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 721195490,
+      "resources": 672919312,
+      "unpaid": 4525421,
+      "beforeReserve": 48276178,
+      "afterReserve": 23323027,
+      "peak": 63247798,
+      "peakDay": 578,
+      "peakAfterReserve": 38294647
+    }
+  },
+  {
+    "input": {
+      "net": 15203872,
+      "personal": 8283209,
+      "business": 3048944,
+      "other": 4097164,
+      "public": 10961185,
+      "private": 14830946,
+      "reserve": 5809375,
+      "days": 539,
+      "publicStart": 73,
+      "publicPay": 73,
+      "publicCycle": 30,
+      "privateStart": 18,
+      "privatePay": 101,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 203601016,
+      "resources": 487555421,
+      "unpaid": 14744532,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 23751258,
+      "peakDay": 100,
+      "peakAfterReserve": 17941883
+    }
+  },
+  {
+    "input": {
+      "net": 17828810,
+      "personal": 11252187,
+      "business": 2818186,
+      "other": 562699,
+      "public": 13714269,
+      "private": 15826269,
+      "reserve": 4058726,
+      "days": 389,
+      "publicStart": 103,
+      "publicPay": 179,
+      "publicCycle": 30,
+      "privateStart": 56,
+      "privatePay": 108,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 182445836,
+      "resources": 308892333,
+      "unpaid": 5802965,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 48177370,
+      "peakDay": 107,
+      "peakAfterReserve": 44118644
+    }
+  },
+  {
+    "input": {
+      "net": 19905117,
+      "personal": 22498544,
+      "business": 15417026,
+      "other": 10973046,
+      "public": 18738191,
+      "private": 23463469,
+      "reserve": 13527413,
+      "days": 594,
+      "publicStart": 108,
+      "publicPay": 144,
+      "publicCycle": 30,
+      "privateStart": 35,
+      "privatePay": 107,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 750728286,
+      "resources": 959434367,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 95196918,
+      "peakDay": 106,
+      "peakAfterReserve": 81669505
+    }
+  },
+  {
+    "input": {
+      "net": 932685,
+      "personal": 11579522,
+      "business": 2221498,
+      "other": 23427901,
+      "public": 3469952,
+      "private": 21720827,
+      "reserve": 4522027,
+      "days": 255,
+      "publicStart": 77,
+      "publicPay": 163,
+      "publicCycle": 1,
+      "privateStart": 100,
+      "privatePay": 165,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 117308670,
+      "resources": 332789506,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 0,
+      "peakDay": 0,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 17657123,
+      "personal": 21467119,
+      "business": 20452598,
+      "other": 15602032,
+      "public": 18454108,
+      "private": 16081915,
+      "reserve": 891363,
+      "days": 516,
+      "publicStart": 75,
+      "publicPay": 149,
+      "publicCycle": 30,
+      "privateStart": 35,
+      "privatePay": 95,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 721019133,
+      "resources": 793786220,
+      "unpaid": 4842023,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 82462080,
+      "peakDay": 94,
+      "peakAfterReserve": 81570717
+    }
+  },
+  {
+    "input": {
+      "net": 19314606,
+      "personal": 8319732,
+      "business": 6336348,
+      "other": 13347432,
+      "public": 20299966,
+      "private": 14276909,
+      "reserve": 7796210,
+      "days": 417,
+      "publicStart": 25,
+      "publicPay": 86,
+      "publicCycle": 1,
+      "privateStart": 88,
+      "privatePay": 114,
+      "privateCycle": 1
+    },
+    "expected": {
+      "expenses": 203719512,
+      "resources": 608504859,
+      "unpaid": 0,
+      "beforeReserve": 0,
+      "afterReserve": 0,
+      "peak": 3707836,
+      "peakDay": 85,
+      "peakAfterReserve": 0
+    }
+  },
+  {
+    "input": {
+      "net": 5983311,
+      "personal": 12360560,
+      "business": 21488397,
+      "other": 3551597,
+      "public": 18346292,
+      "private": 13716246,
+      "reserve": 18153131,
+      "days": 594,
+      "publicStart": 75,
+      "publicPay": 127,
+      "publicCycle": 1,
+      "privateStart": 51,
+      "privatePay": 85,
+      "privateCycle": 30
+    },
+    "expected": {
+      "expenses": 670209349,
+      "resources": 623786239,
+      "unpaid": 13259038,
+      "beforeReserve": 46423110,
+      "afterReserve": 28269979,
+      "peak": 99127681,
+      "peakDay": 114,
+      "peakAfterReserve": 80974550
+    }
+  }
+]

@@ -1,3 +1,7 @@
+import { SixthTool } from '@/components/editorial-pilot/sixth-tools';
+import { SixthContact } from '@/components/editorial-pilot/sixth-contact';
+import { SixthRelated } from '@/components/editorial-pilot/sixth-related';
+import { isSixthArticle } from './release';
 import { FifthTool } from '@/components/editorial-pilot/fifth-tools';
 import { FifthContact } from '@/components/editorial-pilot/fifth-contact';
 import { isFifthArticle } from './release';
@@ -215,8 +219,8 @@ export async function renderPilot(
                 <Image
                   unoptimized
                   src={pilotAsset(`${id}-hero.webp`)}
-                  width={isFourthArticle(id) ? 1440 : 1600}
-                  height={isFourthArticle(id) ? 810 : 1067}
+                  width={isFourthArticle(id) || isSixthArticle(id) ? 1440 : 1600}
+                  height={isFourthArticle(id) || isSixthArticle(id) ? 810 : 1067}
                   priority
                   sizes="(max-width:760px) 100vw, 48vw"
                   alt={p.imageAlt}
@@ -232,6 +236,7 @@ export async function renderPilot(
             </span>
             <p>{p.quick}</p>
           </div>
+          {isSixthArticle(id) && <SixthContact id={id} locale={locale} />}
           {id === 'passport' && <FourthContact id={id} locale={locale} />}
           <div className={styles.reading}>
             <aside className={styles.sidebar}>
@@ -248,7 +253,7 @@ export async function renderPilot(
                   <li>
                     <a
                       href={
-                        isFourthArticle(id)
+                        isSixthArticle(id) ? '#sixth-tool' : isFourthArticle(id)
                           ? '#fourth-tool'
                           : decisionIds.includes(id)
                             ? '#decision-tool'
@@ -304,6 +309,8 @@ export async function renderPilot(
                       ))}
                     </p>
                   )}
+                  {isSixthArticle(id) && section.id === 'herramienta' && <SixthTool id={id} locale={locale}/>}
+                  {isSixthArticle(id) && section.id === 'preguntas' && p.copyQuestions && <CopyQuestions locale={locale} title={en?'Questions you can copy':'Preguntas que puedes copiar'} items={p.copyQuestions}/>}
                   {isFifthArticle(id) && section.id === 'herramienta' && <FifthTool id={id} locale={locale}/>}
                   {isFifthArticle(id) && section.id === 'preguntas' && p.copyQuestions && <CopyQuestions locale={locale} title={en?'Questions you can copy':'Preguntas que puedes copiar'} items={p.copyQuestions}/>}
                   {isFourthArticle(id) && section.id === 'herramienta' && (
@@ -337,7 +344,7 @@ export async function renderPilot(
                       <FourthContact id={id} locale={locale} />
                     </>
                   )}
-                  {((isFourthArticle(id) && section.id === 'comparar') ||
+                  {(((isSixthArticle(id) || isFourthArticle(id)) && section.id === 'comparar') ||
                     (id === 'study' && index === 0) ||
                     (id === 'insurance' && section.id === 'viaje-o-salud') ||
                     ([
@@ -533,7 +540,7 @@ export async function renderPilot(
               <section className={styles.closing}>
                 <h2>{p.closingTitle}</h2>
                 <p>{p.closing}</p>
-                {isFifthArticle(id) ? <FifthContact id={id} locale={locale}/> : isFourthArticle(id) ? (
+                {isSixthArticle(id) ? <SixthContact id={id} locale={locale}/> : isFifthArticle(id) ? <FifthContact id={id} locale={locale}/> : isFourthArticle(id) ? (
                   <FourthContact id={id} locale={locale} />
                 ) : (
                   <>
@@ -630,7 +637,7 @@ export async function renderPilot(
                 <h2>{en ? 'Sources and review' : 'Fuentes y revisión'}</h2>
                 <p>
                   {en ? 'Sources checked on' : 'Fuentes consultadas el'} {date}.{' '}
-                  {isFourthArticle(id) ||
+                  {isSixthArticle(id) || isFourthArticle(id) ||
                   [
                     'senior',
                     'property',
@@ -667,7 +674,7 @@ export async function renderPilot(
                 <h3>
                   {en ? 'Keep preparing' : 'Sigue preparando tu decisión'}
                 </h3>
-                {isFifthArticle(id) ? <><Link href={pilotPath(id==='mortgage'?'life':id==='single'?'funeral':id==='landlord'?'property':'insurance',locale)}>{en?'Explore the related practical guide':'Consultar la guía práctica relacionada'} →</Link><FifthContact id={id} locale={locale}/></> : isFourthArticle(id) ? (
+                {isSixthArticle(id) ? <SixthRelated id={id} locale={locale}/> : isFifthArticle(id) ? <><Link href={pilotPath(id==='mortgage'?'life':id==='single'?'funeral':id==='landlord'?'property':'insurance',locale)}>{en?'Explore the related practical guide':'Consultar la guía práctica relacionada'} →</Link><FifthContact id={id} locale={locale}/></> : isFourthArticle(id) ? (
                   <FourthRelated id={id} locale={locale} />
                 ) : id === 'life' ? (
                   <>
@@ -738,19 +745,19 @@ export async function renderPilot(
                     </Link>
                   </>
                 )}
-                {!isFourthArticle(id) && (
+                {!isSixthArticle(id) && !isFourthArticle(id) && (
                   <FourthPublishedLinks id={id} locale={locale} />
                 )}
                 {(['copays', 'life', 'renewal'] as const)
                   .filter(
-                    (related) => related !== id && isPilotPublished(related),
+                    (related) => !isSixthArticle(id) && related !== id && isPilotPublished(related),
                   )
                   .map((related) => (
                     <Link key={related} href={pilotPath(related, locale)}>
                       {getPilotArticle(related, locale).title} →
                     </Link>
                   ))}
-                {en && id !== 'life' && (
+                {en && !isSixthArticle(id) && id !== 'life' && (
                   <Link href="/en/blog/moving-usa-spain-documents-insurance">
                     Moving from the USA: organising the document sequence →
                   </Link>

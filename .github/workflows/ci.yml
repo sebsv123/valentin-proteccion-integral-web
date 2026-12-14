@@ -77,6 +77,9 @@ jobs:
       - name: Legacy editorial accuracy and preservation contracts
         run: npm run test:editorial-legacy
 
+      - name: Sixth cohort exhaustive guidance, independent cash oracle and preservation
+        run: npm run test:editorial-sixth
+
       - name: Build
         run: npm run build
 
@@ -103,6 +106,9 @@ jobs:
 
       - name: Fifth cohort protected review activation and rollback
         run: npm run test:editorial-fifth:rendered
+      - name: Sixth cohort protected review, isolated activation and rollback
+        run: npm run test:editorial-sixth:rendered
+
       - name: Tools centre protected review activation and rollback
         run: npm run test:tools-centre:rendered
 

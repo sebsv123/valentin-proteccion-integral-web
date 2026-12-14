@@ -760,3 +760,10 @@
 
 /* Fourth cohort: scoped editorial accents; previous articles unchanged. */
 .passport{--accent:#a75c36;--paper:#fff4ea}.sports{--accent:#18746c;--paper:#eaf6f3}.funeral{--accent:#735f6e;--paper:#f5f0f3}.occupation{--accent:#2f687a;--paper:#edf5f7}.latam{--accent:#8c6632;--paper:#fff8e9}
+/* Sixth cohort: quiet topic-specific papers; published cohorts keep their styles. */
+.switch { --paper: #eff5f2; }
+.underwriting { --paper: #f5f2eb; }
+.nomad { --paper: #eff2f8; }
+.income { --paper: #f7efeb; }
+.parents { --paper: #f0f3e9; }
+.business { --paper: #edf3f4; }

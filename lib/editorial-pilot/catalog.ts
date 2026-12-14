@@ -1,3 +1,4 @@
+import sixthContent from './sixth-catalog-content.json';
 import fifthContent from './fifth-catalog-content.json';
 import type { BlogCatalogEntry, BlogContent } from '@/lib/blog-catalog';
 import pilotContent from './catalog-content.json';
@@ -10,6 +11,7 @@ const catalogContent = {
   ...thirdContent,
   ...fourthContent,
   ...fifthContent,
+  ...sixthContent,
 };
 import { pilotRegistry } from './registry';
 import {
@@ -19,6 +21,7 @@ import {
   thirdArticleIds,
   fourthArticleIds,
   fifthArticleIds,
+  sixthArticleIds,
 } from './release';
 export function getPilotCatalogEntries(): BlogCatalogEntry[] {
   return [
@@ -27,6 +30,7 @@ export function getPilotCatalogEntries(): BlogCatalogEntry[] {
     ...thirdArticleIds,
     ...fourthArticleIds,
     ...fifthArticleIds,
+    ...sixthArticleIds,
   ].flatMap((id) => {
     const date = articlePublicationDate(id);
     if (!date) return [];
@@ -41,7 +45,7 @@ export function getPilotCatalogEntries(): BlogCatalogEntry[] {
           dateModified: date,
           readTime: '12 min',
           category:
-            id === 'life' ? 'vida' : id === 'copays' ? 'salud' : 'consejos',
+            ['switch','underwriting','nomad','parents'].includes(id) ? 'salud' : id === 'life' ? 'vida' : id === 'copays' ? 'salud' : 'consejos',
         },
         content: { es: content('es'), en: content('en') },
         renderer: 'practical',
