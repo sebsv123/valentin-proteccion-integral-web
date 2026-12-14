@@ -110,7 +110,7 @@ export default function ReviewsCarousel({ reviews, rating, user_ratings_total, l
                 )}
                 <div>
                   <p className="text-sm font-semibold text-gray-900">{review.author_name}</p>
-                  <p className="text-xs text-gray-400">{review.relative_time_description}</p>
+                  <p className="text-xs text-gray-600">{review.relative_time_description}</p>
                 </div>
               </div>
             </motion.div>
@@ -150,7 +150,7 @@ export default function ReviewsCarousel({ reviews, rating, user_ratings_total, l
               )}
               <div>
                 <p className="text-sm font-semibold text-gray-900">{reviews[current].author_name}</p>
-                <p className="text-xs text-gray-400">{reviews[current].relative_time_description}</p>
+                <p className="text-xs text-gray-600">{reviews[current].relative_time_description}</p>
               </div>
             </div>
           </motion.div>
