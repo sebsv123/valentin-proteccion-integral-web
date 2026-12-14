@@ -62,7 +62,7 @@ export function BlogIndex({
       <main>
         <section className="container-shell pt-8 pb-6 md:pt-12">
           <p className="kicker">Blog VPI</p>
-          <h1 className="mt-3 max-w-4xl font-heading text-4xl leading-tight text-[var(--blue-deep)] md:text-5xl">
+          <h1 className="mt-3 max-w-4xl font-heading text-3xl leading-tight text-[var(--blue-deep)] md:text-5xl">
             {en
               ? "Useful content to help you decide with confidence"
               : "Contenido útil para decidir con más criterio"}
@@ -73,7 +73,7 @@ export function BlogIndex({
               : "Encuentra una explicación clara, compara tus opciones y prepara el siguiente paso a tu ritmo."}
           </p>
           {toolsPublicationDate() && (
-            <aside className="my-6 border-l-4 border-[var(--orange)] bg-[var(--bg-soft)] px-5 py-4">
+            <aside className="mt-5 border-l-4 border-[var(--orange)] bg-[var(--bg-soft)] px-5 py-4">
               <ReferralLink
                 href={en ? "/en/tools" : "/herramientas"}
                 className="font-semibold text-[var(--blue)] underline"

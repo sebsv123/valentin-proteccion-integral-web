@@ -62,8 +62,8 @@ export function BlogGrid({
       className="container-shell pb-12"
       aria-label={en ? "Article catalogue" : "Catálogo de artículos"}
     >
-      <div className="grid gap-5 rounded-xl border border-[var(--border)] bg-[var(--bg-soft)] p-5 md:grid-cols-[1fr_auto]">
-        <div>
+      <div className="grid grid-cols-2 gap-4 rounded-xl border border-[var(--border)] bg-[var(--bg-soft)] p-5 md:grid-cols-[1fr_auto]">
+        <div className="col-span-2 min-w-0 md:col-span-1">
           <label className="block font-semibold" htmlFor="blog-query">
             {en ? "Find an article" : "Buscar un artículo"}
           </label>
@@ -86,7 +86,7 @@ export function BlogGrid({
             id="blog-sort"
             value={sort}
             onChange={(e) => setSort(e.target.value)}
-            className="mt-2 rounded-md border border-[var(--border)] bg-white p-3"
+            className="mt-2 w-full min-w-0 rounded-md border border-[var(--border)] bg-white p-3"
           >
             <option value="newest">
               {en ? "Publication: newest first" : "Publicación: más recientes"}
@@ -97,8 +97,30 @@ export function BlogGrid({
             <option value="title">{en ? "Title A–Z" : "Título A–Z"}</option>
           </select>
         </div>
+        <div className="min-w-0 md:hidden">
+          <label className="block font-semibold" htmlFor="blog-topic">
+            {en ? "Topic" : "Tema"}
+          </label>
+          <select
+            id="blog-topic"
+            value={topic}
+            onChange={(e) => setTopic(e.target.value as EditorialTopic | "")}
+            className="mt-2 w-full min-w-0 rounded-md border border-[var(--border)] bg-white p-3"
+          >
+            <option value="">
+              {en ? "All" : "Todos"} ({posts.length})
+            </option>
+            {Object.keys(editorialTopics)
+              .filter((t) => counts[t])
+              .map((t) => (
+                <option key={t} value={t}>
+                  {editorialTopics[t as EditorialTopic][n]} ({counts[t]})
+                </option>
+              ))}
+          </select>
+        </div>
       </div>
-      <fieldset className="my-6">
+      <fieldset className="my-6 hidden md:block">
         <legend className="mb-3 font-semibold">
           {en ? "Topics" : "Temas"}
         </legend>
