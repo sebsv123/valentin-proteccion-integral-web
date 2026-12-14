@@ -30,5 +30,18 @@
       "impressions": 98
     }
   },
-  "limits": "Complemento de tres días, separado de la referencia histórica 10 septiembre–9 diciembre. Última fecha final observada 12 diciembre; no se infiere tráfico cero de páginas ausentes ni rendimiento definitivo de cohortes recientes. Inspecciones de indexación corresponden al 11 diciembre y no se extrapolan a hoy."
+  "limits": "Complemento de tres días, separado de la referencia histórica 10 septiembre–9 diciembre. Última fecha final observada 12 diciembre; no se infiere tráfico cero de páginas ausentes ni rendimiento definitivo de cohortes recientes. Inspecciones actualizadas el 14 diciembre; la diferencia respecto al 11 diciembre no demuestra un efecto de las PR, que no están publicadas.",
+  "indexInspection": {
+    "checkedAt": "2026-12-14",
+    "cohortUrls": 38,
+    "indexed": 37,
+    "discoveredNotIndexed": [
+      "https://valentinproteccionintegral.com/en/blog/health-insurance-changing-jobs-spain"
+    ],
+    "centreIndexed": [
+      "https://valentinproteccionintegral.com/herramientas",
+      "https://valentinproteccionintegral.com/en/tools"
+    ],
+    "method": "URL Inspection API: estado existente de Google, sin rastreo en vivo ni solicitudes de indexación."
+  }
 }

@@ -21,3 +21,5 @@ Revisión de navegador inicial:93vistas (índices ES/EN y3guías A;13pares B). B
 - Rastreo de referencia101rutas y112destinos internos únicos: sin enlaces rotos. No se confunde esa comprobación con acceso a todos los contenidos de sitios externos.
 
 La galería privada contiene capturas finales y JSON de resultados: https://chatgpt.com/space/page_bc33d9ed4bac81918a978904d9053b72 . Los enlaces de CI de cada head definitivo se mantienen en la descripción de su PR. Ninguna prueba local equivale a despliegue. Los manifiestos de las cinco cohortes y centro, fechas, herramientas/PDFs, consentimiento, Forms/Sheets, email y recorridos comerciales no se modifican.
+
+Comprobación consolidada adicional:101rutas localizadas con200, canonical propio, hreflang recíproco cuando existen ambos idiomas, sin alternativos ficticios para las cinco entradas de un solo idioma, OG/Twitter HTTPS únicos, ausencia del recurso social antiguo, sitemap e indexabilidad técnica:PASS. URL Inspection del14diciembre:37/38cohortes indexadas y ambas páginas del centro indexadas; la URL inglesa sobre cambio de empresa está descubierta sin indexar. No se solicita indexación.
