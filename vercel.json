@@ -11,7 +11,8 @@
       "codex/vpi-tools-centre": false,
       "codex/editorial-catalogue-quality": false,
       "codex/ci-node24-actions": false,
-      "codex/editorial-legacy-quality": false
+      "codex/editorial-legacy-quality": false,
+      "codex/editorial-review-contrast-final": false
     }
   }
 }
