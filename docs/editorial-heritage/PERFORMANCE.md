@@ -12,7 +12,7 @@ Tradeoff: las páginas genéricas ES resuelven partner por petición, como las E
 
 ## Medición local completada el 14-12-2026
 
-Builds de producción locales, mismo host y Chromium153,390×844/DPR1, CPU×4, sin limitación de red, caché de navegador desactivada, consentimiento rechazado y terceros/escrituras bloqueados. Una pasada de calentamiento y tres medidas por variante; mediana. Servidor del laboratorio Node26.14.0 para ambas variantes; CI conserva Node24. El artículo de comparación no pertenece a los trece reescritos: /blog/donde-consultar-que-incluye-mi-poliza. No se comparan tiempos mientras corren otras pruebas de navegador. Resultados detallados adjuntos en la galería privada.
+Muestra medida antes del último ajuste de enlaces de atribución (código e7681ba); no se presenta como benchmark del head final. Builds de producción locales, mismo host y Chromium153,390×844/DPR1, CPU×4, sin limitación de red, caché de navegador desactivada, consentimiento rechazado y terceros/escrituras bloqueados. Una pasada de calentamiento y tres medidas por variante; mediana. Servidor del laboratorio Node26.14.0 para ambas variantes; CI conserva Node24. El artículo de comparación no pertenece a los trece reescritos: /blog/donde-consultar-que-incluye-mi-poliza. No se comparan tiempos mientras corren otras pruebas de navegador. Resultados detallados adjuntos en la galería privada.
 
 | Página | Variante | LCP ms | CLS inicial | TTFB ms | HTML bytes | JS transferidos bytes |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |

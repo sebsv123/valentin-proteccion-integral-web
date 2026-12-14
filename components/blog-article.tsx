@@ -4,7 +4,7 @@ import styles from './blog-article.module.css';
 
 import { EditorialDiscoveryLinks } from '@/components/editorial-pilot/discovery-links';
 import Image from 'next/image';
-import Link from 'next/link';
+import { ReferralLink as Link, useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
 import { ArrowLeft, ArrowRight, Calendar, CheckCircle, Clock, FileText, ChevronRight } from 'lucide-react';
 import type { ReactNode } from 'react';
 import type { BlogPost } from '@/lib/blog';
@@ -15,6 +15,10 @@ import RevealLight from '@/components/ui/reveal-light';
 import { WhatsAppIcon } from '@/components/ui/whatsapp-icon';
 
 export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { post: BlogPost; locale?: BlogLocale; relatedPosts?: Pick<BlogPost, 'slug'|'title'|'excerpt'>[]; resources?: ReactNode }) {
+  const partner = useBlueprintPartner();
+  const whatsAppHref = (message: string) => buildWhatsAppHref(
+    (partner ? (locale === 'en' ? 'Blueprint Spain referred me to VPI. ' : 'Vengo de Blueprint Spain. ') : '') + message,
+  );
   const related = relatedPosts ?? [];
   const copy = locale === 'en' ? {
     back: 'Back to the blog', read: 'reading', faq: 'Frequently asked questions', faqTitle: 'We answer your questions on this topic', useful: 'Was this useful?', readMore: 'Read more',
@@ -82,6 +86,7 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
                     </h2>
                     <div className="bg-white/40 rounded-[24px] p-2 border border-white/60">
                       <FAQAccordion
+                        preserveReferral
                         items={post.faqs.map(f => ({ q: f.question, a: f.answer }))}
                         contextualLinks={true}
                         locale={locale}
@@ -128,7 +133,7 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
                     {/* Right column: buttons */}
                     <div className="flex shrink-0 flex-col gap-4 lg:min-w-[260px]">
                       <a
-                        href={buildWhatsAppHref(locale === 'en' ? `Hello, I have read the article "${post.title}" and would like personalised guidance.` : `Hola, vengo del artículo "${post.title}" y quiero una orientación personalizada.`)}
+                        href={whatsAppHref(locale === 'en' ? `Hello, I have read the article "${post.title}" and would like personalised guidance.` : `Hola, vengo del artículo "${post.title}" y quiero una orientación personalizada.`)}
                         className="inline-flex items-center justify-center gap-3 rounded-2xl bg-white px-8 py-4 text-base font-bold text-[var(--blue-deep)] shadow-lg transition-all hover:bg-white/90 hover:shadow-xl active:scale-[0.98]"
                       >
                         <WhatsAppIcon className="h-5 w-5" />
@@ -183,7 +188,7 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
                 <p className="font-heading text-xl font-bold text-[var(--blue-deep)]">{copy.inPerson}</p>
                 <p className="mt-2 text-sm leading-7 text-[var(--muted)]">{copy.inPersonCopy}</p>
                 <div className="mt-4 grid gap-3">
-                  <a href={buildWhatsAppHref(locale === 'en' ? 'Hello, I have read the blog and would like guidance.' : 'Hola, vengo del blog y quiero una orientación.')} className="btn-whatsapp w-full justify-center"><WhatsAppIcon className="h-4 w-4" /> WhatsApp</a>
+                  <a href={whatsAppHref(locale === 'en' ? 'Hello, I have read the blog and would like guidance.' : 'Hola, vengo del blog y quiero una orientación.')} className="btn-whatsapp w-full justify-center"><WhatsAppIcon className="h-4 w-4" /> WhatsApp</a>
                   <Link href={locale === 'en' ? '/en/contact' : '/contacto'} className="btn-ghost w-full justify-center">{copy.form}</Link>
                 </div>
               </div>

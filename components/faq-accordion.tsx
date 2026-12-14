@@ -1,14 +1,22 @@
 "use client";
 
 import Link from 'next/link';
+import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
+import { withBlueprintReferral } from '@/lib/blueprint-referral';
 import { useId, useState } from 'react';
 import { ChevronDown, CircleHelp } from 'lucide-react';
 import { buildWhatsAppHref } from '@/lib/products';
 import { WhatsAppIcon } from './ui/whatsapp-icon';
 import { getHomeContent, type HomeLocale } from './home-content';
 
-export function FAQAccordion({ items, contextualLinks = false, locale = 'es' }: { items: readonly { q: string; a: string }[]; contextualLinks?: boolean; locale?: HomeLocale }) {
+export function FAQAccordion({ items, contextualLinks = false, locale = 'es', preserveReferral = false }: { items: readonly { q: string; a: string }[]; contextualLinks?: boolean; locale?: HomeLocale; preserveReferral?: boolean }) {
   const [open, setOpen] = useState<number | null>(0);
+  const contextPartner = useBlueprintPartner();
+  const partner = preserveReferral ? contextPartner : undefined;
+  const referralHref = (href: string) => withBlueprintReferral(href, partner);
+  const whatsAppHref = (message: string) => buildWhatsAppHref(
+    (partner ? (locale === 'en' ? 'Blueprint Spain referred me to VPI. ' : 'Vengo de Blueprint Spain. ') : '') + message,
+  );
   const baseId = useId();
   const copy = getHomeContent(locale).faq;
 
@@ -46,12 +54,12 @@ export function FAQAccordion({ items, contextualLinks = false, locale = 'es' }: 
                 </div>
                 {contextualLinks ? (
                   <div className="mt-5 flex flex-wrap gap-3">
-                    <a href={buildWhatsAppHref(locale === 'en' ? `Hello, I have a question about: ${item.q}` : `Hola, tengo una duda sobre: ${item.q}`)} className="btn-whatsapp !px-4 !py-3 text-sm"><WhatsAppIcon className="h-4 w-4" /> {locale === 'en' ? 'Chat on WhatsApp' : 'Hablar por WhatsApp'}</a>
-                    <Link href={locale === 'en' ? '/en/contact' : '/contacto'} className="btn-ghost !px-4 !py-3 text-sm">{copy.ask}</Link>
-                    <Link href={locale === 'en' ? '/en/insurance/health' : '/seguros/salud'} className="btn-ghost !px-4 !py-3 text-sm">{copy.productLinks[0]}</Link>
+                    <a href={whatsAppHref(locale === 'en' ? `Hello, I have a question about: ${item.q}` : `Hola, tengo una duda sobre: ${item.q}`)} className="btn-whatsapp !px-4 !py-3 text-sm"><WhatsAppIcon className="h-4 w-4" /> {locale === 'en' ? 'Chat on WhatsApp' : 'Hablar por WhatsApp'}</a>
+                    <Link href={referralHref(locale === 'en' ? '/en/contact' : '/contacto')} className="btn-ghost !px-4 !py-3 text-sm">{copy.ask}</Link>
+                    <Link href={referralHref(locale === 'en' ? '/en/insurance/health' : '/seguros/salud')} className="btn-ghost !px-4 !py-3 text-sm">{copy.productLinks[0]}</Link>
                     
-                    <Link href={locale === 'en' ? '/en/insurance/pet-insurance' : '/seguros/mascotas'} className="btn-ghost !px-4 !py-3 text-sm">{copy.productLinks[1]}</Link>
-                    <Link href={locale === 'en' ? '/en/insurance/travel-insurance' : '/seguros/viaje'} className="btn-ghost !px-4 !py-3 text-sm">{copy.productLinks[2]}</Link>
+                    <Link href={referralHref(locale === 'en' ? '/en/insurance/pet-insurance' : '/seguros/mascotas')} className="btn-ghost !px-4 !py-3 text-sm">{copy.productLinks[1]}</Link>
+                    <Link href={referralHref(locale === 'en' ? '/en/insurance/travel-insurance' : '/seguros/viaje')} className="btn-ghost !px-4 !py-3 text-sm">{copy.productLinks[2]}</Link>
                   </div>
                 ) : null}
               </div>
