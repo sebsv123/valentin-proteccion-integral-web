@@ -1,5 +1,6 @@
-import styles from './blog-article.module.css';
 "use client";
+
+import styles from './blog-article.module.css';
 
 import { EditorialDiscoveryLinks } from '@/components/editorial-pilot/discovery-links';
 import Image from 'next/image';
