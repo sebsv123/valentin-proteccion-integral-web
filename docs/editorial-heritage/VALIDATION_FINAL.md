@@ -1,3 +1,5 @@
+> Cierre visual posterior autorizado: véase [VISUAL_CLOSURE_VALIDATION.md](VISUAL_CLOSURE_VALIDATION.md). Las referencias a imágenes pendientes o ausencia de autorización en el informe siguiente describen la revisión histórica previa al cierre.
+
 # Validación final del cierre
 
 Comprobación14-12-2026. No merge ni despliegue. Los enlaces del CI de cada head definitivo se mantienen en las descripciones de #35/#36/#37. Preview local privada, sin URL abierta a borradores. Galería de cierre: https://chatgpt.com/space/page_122b3212370c8191a6b14bcbfdd5d4df . La galería anterior conserva su histórico y enlaza el cierre.

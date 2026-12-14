@@ -12,7 +12,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Compare benefits, the medical network, premiums and charges before choosing. Price and acceptance depend on the particular product and applicant.",
   "metaTitle": "How to compare health insurance value in Spain | VPI",
   "metaDescription": "Compare benefits, the medical network, premiums and charges before choosing. Price and acceptance depend on the particular product and applicant.",
-  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "imageAlt": "Illustration: comparing healthcare protection and budget.",
   "sections": [
     {
       "heading": "Start with the care you need",
@@ -65,7 +65,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Check the care you need, where it is provided and when cover begins, without generic tariffs or acceptance promises.",
   "metaTitle": "Private health insurance in Madrid: networks, cover and continuity | VPI",
   "metaDescription": "Check the care you need, where it is provided and when cover begins, without generic tariffs or acceptance promises.",
-  "imageAlt": "Premium medical insurance advice in Madrid",
+  "imageAlt": "Illustration: organising private healthcare in Madrid.",
   "sections": [
     {
       "heading": "What private cover provides and what it does not establish",
@@ -128,7 +128,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Compare provider networks, hospital cover, copayments and acceptance terms without rankings or market-wide figures.",
   "metaTitle": "Comparing health insurance in Madrid: one checklist per offer | VPI",
   "metaDescription": "Compare provider networks, hospital cover, copayments and acceptance terms without rankings or market-wide figures.",
-  "imageAlt": "Premium medical consultation in Madrid",
+  "imageAlt": "Illustration: comparing healthcare cover and terms in Madrid.",
   "sections": [
     {
       "heading": "Choose the criteria before comparing insurers",
@@ -191,7 +191,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Review provider networks, hospital cover, copayments and reimbursement before comparing quotes and terms.",
   "metaTitle": "Choosing health insurance in Spain: a practical guide | VPI",
   "metaDescription": "Review provider networks, hospital cover, copayments and reimbursement before comparing quotes and terms.",
-  "imageAlt": "Medical team reviewing health insurance options",
+  "imageAlt": "Illustration: a document guide to organising healthcare cover in Spain.",
   "sections": [
     {
       "heading": "Start with the care you need",
@@ -249,7 +249,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Compare annual premiums and copayments on equivalent terms, with hypothetical examples and clear acceptance and tax limits.",
   "metaTitle": "Health insurance costs in Madrid: how to compare quotes | VPI",
   "metaDescription": "Compare annual premiums and copayments on equivalent terms, with hypothetical examples and clear acceptance and tax limits.",
-  "imageAlt": "Analysis of health insurance costs in the Community of Madrid",
+  "imageAlt": "Illustration: breaking down premiums and healthcare insurance costs.",
   "sections": [
     {
       "heading": "A general price range is not your quote",
@@ -311,7 +311,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Yes you can, but not to anyone or at any time. We explain who can enter, how to do it, what happens with the price and what happens when someone has to be removed.",
   "metaTitle": "Add people to health insurance · Who can enter and how 2026",
   "metaDescription": "Do you want to include your partner, children or parents in your medical policy? We explain the requirements, deadlines, price changes and how to manage cancellations.",
-  "imageAlt": "Illustrative family scene",
+  "imageAlt": "Illustration: adding people to a policy and coordinating dates.",
   "sections": [
     {
       "heading": "Policyholder and insured people",
@@ -360,7 +360,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Check initial newborn cover, the application deadline and enrolment terms before the birth. Requirements depend on the policy.",
   "metaTitle": "Does health insurance cover newborns? Complete guide 2026",
   "metaDescription": "Check initial newborn cover, the application deadline and enrolment terms before the birth. Requirements depend on the policy.",
-  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "imageAlt": "Illustration: preparing health cover for a newborn.",
   "sections": [
     {
       "heading": "Ask for the terms before the birth",
@@ -413,7 +413,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Review health cover for self-employed professionals in Madrid and keep the insurance decision separate from any tax treatment, which depends on the applicable rules and your circumstances.",
   "metaTitle": "Self-Employed Health Insurance Madrid 2026 · Cover and Tax Scope",
   "metaDescription": "Review health cover for self-employed professionals and the possible treatment of premiums under direct estimation, current rules and individual circumstances.",
-  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "imageAlt": "Illustration: organising healthcare cover for a self-employed person.",
   "sections": [
     {
       "heading": "Health cover and income protection are separate decisions",
@@ -473,7 +473,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "If you are self-employed in Madrid, your private health insurance may be deductible in personal income tax. We explain how much, how and what type of coverage is best for you depending on your situation.",
   "metaTitle": "Self-employed medical insurance Madrid: cover and tax scope",
   "metaDescription": "Review health cover for self-employed professionals and the possible treatment of premiums under direct estimation, current rules and individual circumstances.",
-  "imageAlt": "Self-employed working with peace of mind thanks to your deductible health insurance",
+  "imageAlt": "Illustration: separating healthcare costs and tax deduction conditions.",
   "sections": [
     {
       "heading": "Cover and tax treatment are separate decisions",
@@ -552,7 +552,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Separate dental care, outpatient medicine and hospital cover. Compare procedures, networks and costs without universal promises.",
   "metaTitle": "Dental or comprehensive health insurance: how to compare | VPI",
   "metaDescription": "Separate dental care, outpatient medicine and hospital cover. Compare procedures, networks and costs without universal promises.",
-  "imageAlt": "Comparison between dental insurance and comprehensive health insurance in Madrid",
+  "imageAlt": "Illustration: differences between dental and comprehensive healthcare cover.",
   "sections": [
     {
       "heading": "Start with the need, not a hierarchy",
@@ -614,7 +614,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Understand EHIC, travel assistance and international health insurance, including medical limits, transport and claims procedures.",
   "metaTitle": "Travel medical assistance insurance: cover and practical checks | VPI",
   "metaDescription": "Understand EHIC, travel assistance and international health insurance, including medical limits, transport and claims procedures.",
-  "imageAlt": "Travelers planning their next adventure abroad",
+  "imageAlt": "Illustration: luggage, territory and travel medical assistance.",
   "sections": [
     {
       "heading": "Three different types of protection",
@@ -677,7 +677,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Separate liability requirements from veterinary benefits and compare real quotes without assumed tariffs or guaranteed savings.",
   "metaTitle": "Pet insurance: liability and veterinary care",
   "metaDescription": "Separate liability requirements from veterinary benefits and compare real quotes without assumed tariffs or guaranteed savings.",
-  "imageAlt": "Dog and cat together at home",
+  "imageAlt": "Illustration: veterinary care and liability in pet insurance.",
   "sections": [
     {
       "heading": "Why is there so much talk about pet insurance now?",
@@ -740,7 +740,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "The local requirement, home-policy cover and a separate pet policy are different questions. Check limits, insured people and exclusions.",
   "metaTitle": "Dog liability insurance in Madrid: what to check | VPI",
   "metaDescription": "The local requirement, home-policy cover and a separate pet policy are different questions. Check limits, insured people and exclusions.",
-  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "imageAlt": "Illustration: checking duties and liability cover for dogs.",
   "sections": [
     {
       "heading": "The local rule is not a nationwide change introduced in 2026",
@@ -796,7 +796,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Compare included procedures, treatment fees and dental networks, alongside the public dental care available to your family.",
   "metaTitle": "Family dental insurance in Madrid: benefits, fees and access | VPI",
   "metaDescription": "Compare included procedures, treatment fees and dental networks, alongside the public dental care available to your family.",
-  "imageAlt": "Family in Madrid taking care of their dental health with professional insurance",
+  "imageAlt": "Illustration: planning dental care and services for a family.",
   "sections": [
     {
       "heading": "Identify the care needed",
@@ -858,7 +858,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   "excerpt": "Funeral insurance is not just for the elderly. It covers funeral expenses, manages the procedures and supports the family. We explain everything without euphemisms.",
   "metaTitle": "Funeral insurance in Madrid: what it covers and manages",
   "metaDescription": "Funeral insurance is not just for the elderly. It covers funeral expenses, manages the procedures and supports the family. We explain everything without euphemisms.",
-  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "imageAlt": "Illustration: document preparation and family support following a death.",
   "sections": [
     {
       "heading": "Plan ahead without pressure",

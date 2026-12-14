@@ -2,22 +2,22 @@
   "checkedAt": "2026-12-14",
   "initialAudit": "AUDIT_34.json conserva la fotografía de referencia del 11 diciembre. No se sobrescribe su historia.",
   "classificationMeaning": {
-    "A": "Mantener: texto y procedencia editorial documentados en el alcance revisado; no aprobación profesional humana.",
+    "A": "Mantener tras las correcciones y el cierre visual autorizados; no equivale a revisión profesional humana. Seguimiento SEO separado, sin cambio de URLs.",
     "B": "Texto resuelto; ajuste menor de acreditación de imagen o sustitución propuesta pendiente.",
     "C": "Revisión sustancial de texto pendiente.",
-    "D": "Texto corregido; propuesta concreta de consolidación requiere decisión, además del estado de imágenes."
+    "D": "Ninguna consolidación pendiente bloquea esta publicación: VPI conserva todas las URLs y aplaza las hipótesis a30/90días."
   },
   "counts": {
-    "B": 26,
-    "D": 3,
-    "A": 5,
-    "C": 0
+    "A": 34,
+    "B": 0,
+    "C": 0,
+    "D": 0
   },
   "rows": [
     {
       "id": "blog-health-value-2026",
       "initialClass": "D",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/mejor-seguro-medico-calidad-precio-espana",
@@ -26,14 +26,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-insurance-reviews",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/fiarse-opiniones-para-elegir-seguro",
@@ -42,14 +45,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-add-people-health-policy",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/incluir-personas-poliza-medica",
@@ -58,14 +64,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-newborn-health-cover",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/seguros-salud-cubren-recien-nacidos",
@@ -74,14 +83,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-policy-cover-details",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Revisión sustancial completada ES/EN",
       "urls": {
         "es": "/blog/donde-consultar-que-incluye-mi-poliza",
@@ -90,14 +102,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-health-travel-assistance",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Revisión sustancial completada ES/EN",
       "urls": {
         "es": "/blog/seguro-medico-asistencia-en-viaje-que-cubre",
@@ -106,14 +121,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-term-life-insurance",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/seguro-de-vida-riesgo-que-es",
@@ -122,14 +140,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-life-insurance-types",
       "initialClass": "D",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/tipos-de-seguros-de-vida",
@@ -138,14 +159,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-insurance-agent-benefits",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Revisión sustancial completada ES/EN",
       "urls": {
         "es": "/blog/ventajas-agente-de-seguros",
@@ -154,14 +178,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-private-health-madrid",
       "initialClass": "D",
-      "finalClass": "D",
+      "finalClass": "A",
       "textStatus": "Revisión sustancial completada ES/EN",
       "urls": {
         "es": "/blog/seguro-medico-privado-madrid",
@@ -170,14 +197,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "Propuesta pendiente de aprobación; no ejecutar redirección",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Seguimiento a30/90días desde publicación de versiones corregidas; URLs y canonical conservados. No hay evidencia suficiente de canibalización perjudicial.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "D",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-best-health-madrid-2026",
       "initialClass": "D",
-      "finalClass": "D",
+      "finalClass": "A",
       "textStatus": "Revisión sustancial completada ES/EN",
       "urls": {
         "es": "/blog/mejor-seguro-salud-madrid-2026",
@@ -186,14 +216,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "Propuesta pendiente de aprobación; no ejecutar redirección",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Seguimiento a30/90días desde publicación de versiones corregidas; URLs y canonical conservados. No hay evidencia suficiente de canibalización perjudicial.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "D",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-health-guide-spain-2026",
       "initialClass": "B",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Ajuste menor documentado completado ES/EN",
       "urls": {
         "es": "/blog/guia-seguro-salud-espana-2026",
@@ -202,14 +235,17 @@
       "originalPublicationDate": "2026-02-15",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-family-life-insurance",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/seguro-vida-esencial-familia",
@@ -218,14 +254,17 @@
       "originalPublicationDate": "2026-01-28",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-pet-insurance-worth-it",
       "initialClass": "B",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Ajuste menor documentado completado ES/EN",
       "urls": {
         "es": "/blog/seguros-mascotas-2026-vale-la-pena",
@@ -234,14 +273,17 @@
       "originalPublicationDate": "2026-03-01",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-mortgage-life-insurance",
       "initialClass": "B",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Ajuste menor documentado completado ES/EN",
       "urls": {
         "es": "/blog/seguro-vida-hipoteca-obligatorio",
@@ -250,14 +292,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-dog-liability-madrid-law",
       "initialClass": "D",
-      "finalClass": "D",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/seguro-perros-madrid-ley-bienestar-2026",
@@ -266,14 +311,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "Propuesta pendiente de aprobación; no ejecutar redirección",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Seguimiento a30/90días desde publicación de versiones corregidas; URLs y canonical conservados. No hay evidencia suficiente de canibalización perjudicial.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "D",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-advisor-vs-comparison-site",
       "initialClass": "B",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Ajuste menor documentado completado ES/EN",
       "urls": {
         "es": "/blog/asesor-seguros-vs-portal-online",
@@ -282,14 +330,17 @@
       "originalPublicationDate": "2026-04-13",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-insurance-boadilla",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Revisión sustancial completada ES/EN",
       "urls": {
         "es": "/blog/seguros-boadilla-del-monte",
@@ -298,14 +349,17 @@
       "originalPublicationDate": "2026-04-14",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-mandatory-dog-insurance-madrid",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/seguro-perro-obligatorio-madrid",
@@ -314,14 +368,17 @@
       "originalPublicationDate": "2026-04-14",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-health-insurance-cost-madrid",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Revisión sustancial completada ES/EN",
       "urls": {
         "es": "/blog/cuanto-cuesta-seguro-salud-madrid",
@@ -330,14 +387,17 @@
       "originalPublicationDate": "2026-04-14",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-family-dental-madrid",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Revisión sustancial completada ES/EN",
       "urls": {
         "es": "/blog/seguro-dental-familias-madrid",
@@ -346,14 +406,17 @@
       "originalPublicationDate": "2026-04-14",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-self-employed-health-madrid",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/mejor-seguro-salud-autonomos-madrid",
@@ -362,14 +425,17 @@
       "originalPublicationDate": "2026-04-14",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-mortgage-life-boadilla",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/seguros-vida-hipoteca-boadilla-madrid",
@@ -378,14 +444,17 @@
       "originalPublicationDate": "2026-04-14",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-employer-accident-insurance-madrid",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Revisión sustancial completada ES/EN",
       "urls": {
         "es": "/blog/seguro-accidentes-convenio-madrid",
@@ -394,14 +463,17 @@
       "originalPublicationDate": "2026-04-14",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-retirement-savings-madrid",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/seguro-ahorro-jubilacion-madrid",
@@ -410,14 +482,17 @@
       "originalPublicationDate": "2026-04-14",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-self-employed-health-tax",
       "initialClass": "B",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Ajuste menor documentado completado ES/EN",
       "urls": {
         "es": "/blog/seguro-medico-autonomos-madrid-deduccion-fiscal",
@@ -426,14 +501,17 @@
       "originalPublicationDate": "2026-04-17",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-family-funeral-madrid",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Corrección anterior conservada exactamente",
       "urls": {
         "es": "/blog/seguro-decesos-familiar-madrid-que-cubre",
@@ -442,14 +520,17 @@
       "originalPublicationDate": "2026-04-17",
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-dental-vs-health-madrid",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Revisión sustancial completada ES/EN",
       "urls": {
         "es": "/blog/seguro-dental-vs-salud-completa-madrid",
@@ -458,14 +539,17 @@
       "originalPublicationDate": "2026-04-17",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-sunscreen-guide",
       "initialClass": "C",
-      "finalClass": "B",
+      "finalClass": "A",
       "textStatus": "Revisión sustancial completada ES/EN",
       "urls": {
         "es": "/blog/como-aplicar-protector-solar-beneficios",
@@ -474,9 +558,12 @@
       "originalPublicationDate": "2026-06-03",
       "sourceReviewDate": "2026-12-14",
       "materialEditorialIssuePending": false,
-      "imageEvidence": "Pendiente localizar expediente de procedencia o aprobar sustitución; no se presume falta de derechos.",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Información preventiva pública; no revisión dermatológica ni diagnóstico personal atribuidos."
+      "imageEvidence": "Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado",
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Información preventiva pública; no revisión dermatológica ni diagnóstico personal atribuidos.",
+      "preVisualClass": "B",
+      "visualModifiedAt": "2026-12-14",
+      "actualDateModified": "2026-12-14"
     },
     {
       "id": "blog-mortgage-disability-gap-2026",
@@ -490,8 +577,9 @@
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
       "imageEvidence": "docs/editorial-heritage/CATALOGUE_REVIEW.md: esquema SVG original creado para la revisión A",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "A"
     },
     {
       "id": "blog-family-protection-18000-2026",
@@ -505,8 +593,9 @@
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
       "imageEvidence": "docs/editorial-heritage/CATALOGUE_REVIEW.md: esquema SVG original creado para la revisión A",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "A"
     },
     {
       "id": "blog-european-pet-passport-2026",
@@ -520,8 +609,9 @@
       "sourceReviewDate": "2026-12-11",
       "materialEditorialIssuePending": false,
       "imageEvidence": "docs/editorial-heritage/CATALOGUE_REVIEW.md: esquema SVG original creado para la revisión A",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "A"
     },
     {
       "id": "blog-fbi-background-check-spain",
@@ -535,8 +625,9 @@
       "sourceReviewDate": "2026-11-18",
       "materialEditorialIssuePending": false,
       "imageEvidence": "docs/blueprint/ASSETS.md: ilustración original o fotografía Pexels #3722818 con licencia y crédito",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "A"
     },
     {
       "id": "blog-moving-usa-spain-documents-insurance",
@@ -550,8 +641,15 @@
       "sourceReviewDate": "2026-11-18",
       "materialEditorialIssuePending": false,
       "imageEvidence": "docs/blueprint/ASSETS.md: ilustración original o fotografía Pexels #3722818 con licencia y crédito",
-      "consolidation": "No se propone consolidación en esta entrega",
-      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida."
+      "consolidation": "Conservar URL e intención actual por decisión de VPI.",
+      "professionalConfirmation": "Condiciones del producto y aceptación solo antes de una oferta concreta; no bloquean la guía general. Sin revisión humana atribuida.",
+      "preVisualClass": "A"
     }
-  ]
+  ],
+  "previousClosureCounts": {
+    "B": 26,
+    "D": 3,
+    "A": 5,
+    "C": 0
+  }
 }

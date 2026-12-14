@@ -8,7 +8,7 @@ export const blogEnglishBatch4: Record<string, EnglishContent> = {
   "excerpt": "Identify the agreement, insured workforce and required benefits. Separate accident cover, statutory protection and employer liability.",
   "metaTitle": "Collective-agreement accident insurance in Madrid: checking the requirement | VPI",
   "metaDescription": "Identify the agreement, insured workforce and required benefits. Separate accident cover, statutory protection and employer liability.",
-  "imageAlt": "Work team in Madrid protected by mandatory collective agreement accident insurance",
+  "imageAlt": "Illustration: checking the collective agreement and workplace accident cover.",
   "sections": [
     {
       "heading": "Find the obligation in the applicable agreement",
@@ -71,7 +71,7 @@ export const blogEnglishBatch4: Record<string, EnglishContent> = {
   "excerpt": "Understand tied agents, multi-tied agents and brokers, and what advice, administration and claims support can involve.",
   "metaTitle": "What an insurance agent can do and how to check their role | VPI",
   "metaDescription": "Understand tied agents, multi-tied agents and brokers, and what advice, administration and claims support can involve.",
-  "imageAlt": "Personal, officially registered insurance advice in Madrid",
+  "imageAlt": "Illustration: a desk for reviewing and discussing insurance terms.",
   "sections": [
     {
       "heading": "First establish who you are dealing with",
@@ -134,7 +134,7 @@ export const blogEnglishBatch4: Record<string, EnglishContent> = {
   "excerpt": "Check what a portal compares, who provides advice and which terms support the price. Distribution channels do not all have the same scope.",
   "metaTitle": "Insurance advice and online comparisons: using both well | VPI",
   "metaDescription": "Check what a portal compares, who provides advice and which terms support the price. Distribution channels do not all have the same scope.",
-  "imageAlt": "Illustrative scene involving documents and insurance guidance",
+  "imageAlt": "Illustration: comparing an online offer and reviewing its terms.",
   "sections": [
     {
       "heading": "What an initial comparison can do",
@@ -165,7 +165,7 @@ export const blogEnglishBatch4: Record<string, EnglishContent> = {
   "excerpt": "Online reviews, the OCU and comparison sites have real limitations that nobody tells you about because everyone benefits from you continuing to use them. Here is the unfiltered truth.",
   "metaTitle": "Can You Trust Insurance Reviews? 2026 | Valentín",
   "metaDescription": "Read this before choosing insurance. We reveal the truth about Google reviews, OCU rankings and the limitations of online comparison sites.",
-  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "imageAlt": "Illustration: reading reviews alongside policy terms.",
   "sections": [
     {
       "heading": "What a review can tell you",
@@ -218,7 +218,7 @@ export const blogEnglishBatch4: Record<string, EnglishContent> = {
   "excerpt": "Find the current contract, read benefits alongside exclusions and understand what official insurance registers can tell you.",
   "metaTitle": "Where to check your insurance cover: documents and practical checks | VPI",
   "metaDescription": "Find the current contract, read benefits alongside exclusions and understand what official insurance registers can tell you.",
-  "imageAlt": "Documents and work materials for reviewing an insurance contract; illustrative scene",
+  "imageAlt": "Illustration: reviewing insurance documents and policy terms.",
   "sections": [
     {
       "heading": "Find the policy that is currently in force",

@@ -47,7 +47,8 @@ test("original URLs and dates survive; only the declared priority set receives r
     const p = blogCatalog.find((p) => p.id === id);
     assert(p);
     assert(p.slug.es && p.slug.en);
-    assert.equal(p.shared.dateModified, legacyReviewDateFor(id));
+    assert.equal(p.shared.dateModified, "2026-12-14");
+    assert(p.shared.dateModified >= legacyReviewDateFor(id));
     assert(legacySources(id).length > 0);
     assert.notEqual(p.shared.date, p.shared.dateModified);
     for (const l of ["es", "en"]) assert(p.content[l].sections.length > 0);
@@ -121,19 +122,29 @@ test("resources are existing published tools, with localized anchors; no sports 
   }
 });
 
-test("the thirteen previously reviewed articles are preserved exactly", () => {
-  const hashes = JSON.parse(
-    fs.readFileSync("scripts/editorial-heritage/previous-reviews.json"),
-  );
-  assert.equal(Object.keys(hashes).length, 13);
-  for (const [id, hash] of Object.entries(hashes))
-    assert.equal(
-      createHash("sha256")
-        .update(canonical(blogCatalog.find((p) => p.id === id)))
-        .digest("hex"),
-      hash,
-      id,
-    );
+test("all 29 factual reviews survive the authorised visual closure", () => {
+  const hashes = JSON.parse(fs.readFileSync("scripts/editorial-heritage/pre-visual-content.json"));
+  assert.equal(Object.keys(hashes).length, 29);
+  for (const [id, hash] of Object.entries(hashes)) {
+    const p = structuredClone(blogCatalog.find(p=>p.id===id));
+    delete p.shared.dateModified;
+    for (const content of Object.values(p.content)) if(content) {delete content.image;delete content.imageAlt;}
+    assert.equal(createHash("sha256").update(canonical(p)).digest("hex"), hash, id);
+  }
+});
+test("29 original editorial illustrations replace 23 legacy files without changing those files", () => {
+  const register=JSON.parse(fs.readFileSync("docs/editorial-heritage/ARTWORK_REGISTER.json"));
+  assert.equal(register.length,29);
+  assert.equal(new Set(register.map(r=>r.legacyImage)).size,23);
+  assert.equal(new Set(register.map(r=>r.image)).size,29);
+  for(const r of register) {
+    assert.equal(createHash("sha256").update(fs.readFileSync("public"+r.legacyImage)).digest("hex"),r.legacySha256);
+    assert.equal(createHash("sha256").update(fs.readFileSync("public"+r.image)).digest("hex"),r.sha256);
+    assert(r.bytes<30000);assert.equal(r.width,1200);assert.equal(r.height,630);
+    const source=fs.readFileSync("public"+r.source,"utf8");assert(!/<image|<script|https?:\/\/(?!www.w3.org)/.test(source));
+    const p=blogCatalog.find(p=>p.id===r.id);
+    for(const l of ["es","en"]){assert.equal(p.content[l].image,r.image);assert.equal(p.content[l].imageAlt,r.alt[l]);}
+  }
 });
 test("completed reviews remove documented contractual and medical generalisations in both languages", () => {
   const text = (id) =>

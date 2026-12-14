@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-12-14",
-  "scope": "34 originales; imagen candidata A para las tres explícitas. No se eliminan recursos. No se certifican derechos de archivos sin expediente.",
+  "scope": "34 originales: 5 recursos acreditados conservados y 29 artículos con ilustraciones originales; 23 archivos heredados intactos. Sin certificación de licencias no aportadas.",
   "rows": [
     {
       "id": "blog-health-value-2026",
@@ -17,10 +17,18 @@
       "bytes": 769465,
       "width": 2048,
       "height": 1367,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/health-value-2026.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/health-value-2026.svg",
+        "sha256": "d0fb610192e659839323c7de242db1709474e99b5feaf300443aa2351dc45ad5",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-insurance-reviews",
@@ -37,10 +45,18 @@
       "bytes": 350403,
       "width": 1365,
       "height": 2048,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/insurance-reviews.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/insurance-reviews.svg",
+        "sha256": "db0779a9474d5cc5e13363b78afa5f8eff0b2ba52a86794c273aa3d9ed9a5186",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-add-people-health-policy",
@@ -57,10 +73,18 @@
       "bytes": 117576,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.svg",
+        "sha256": "9101f436de9b4de8a4985831cf455260a594e63ebab777d87a87021e04def49c",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-newborn-health-cover",
@@ -77,10 +101,18 @@
       "bytes": 480976,
       "width": 2048,
       "height": 1367,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.svg",
+        "sha256": "be56c715ac0f86cd0ccc38a1574e59fee55ae23d53f19767aaf5ac54d39b7cba",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-policy-cover-details",
@@ -97,10 +129,18 @@
       "bytes": 57130,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/policy-cover-details.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/policy-cover-details.svg",
+        "sha256": "09fa59783ad0cd3e505f9d4b905ed3f1cf5692b64cd77918ff3a752b6d57b73c",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-health-travel-assistance",
@@ -117,10 +157,18 @@
       "bytes": 347282,
       "width": 1365,
       "height": 2048,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/health-travel-assistance.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/health-travel-assistance.svg",
+        "sha256": "141cb8c088173e01229b989e3ead56d1eb1f9989b18b6bbdcd85c6e316003429",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-term-life-insurance",
@@ -137,10 +185,18 @@
       "bytes": 480976,
       "width": 2048,
       "height": 1367,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/term-life-insurance.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/term-life-insurance.svg",
+        "sha256": "12f14dae70392c15fa6cddbefdcd2a46b167ee101444fab2dc106b2d27445416",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-life-insurance-types",
@@ -157,10 +213,18 @@
       "bytes": 129176,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/life-insurance-types.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/life-insurance-types.svg",
+        "sha256": "d6136a83630ad94d65d91390ffd52ca3d4ab8f24f898f84be746e14370f22267",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-insurance-agent-benefits",
@@ -177,10 +241,18 @@
       "bytes": 136648,
       "width": 1024,
       "height": 1024,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/insurance-agent-benefits.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/insurance-agent-benefits.svg",
+        "sha256": "c282f34404664b6c9d105014d3d55dd94828b5d0f803f0bd34c05bf935acef18",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-private-health-madrid",
@@ -197,10 +269,18 @@
       "bytes": 94866,
       "width": 1600,
       "height": 1068,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/private-health-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/private-health-madrid.svg",
+        "sha256": "6702bbb800ee51d3dabd2708f2607ebf50e85da9f6edb384b23248219e02e3b1",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-best-health-madrid-2026",
@@ -217,10 +297,18 @@
       "bytes": 174742,
       "width": 1024,
       "height": 1024,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/best-health-madrid-2026.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/best-health-madrid-2026.svg",
+        "sha256": "78f7e9fd72ba10b3e1a6c9ce28263f70f77fc238155675ee59a909b5e890a0a4",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-health-guide-spain-2026",
@@ -237,10 +325,18 @@
       "bytes": 625983,
       "width": 2048,
       "height": 1366,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/health-guide-spain-2026.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/health-guide-spain-2026.svg",
+        "sha256": "22e923cd41e947f56be1a73cabf2d3bdda99e6e1f5cf36a2d61d591559b6ff8b",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-family-life-insurance",
@@ -257,10 +353,18 @@
       "bytes": 480976,
       "width": 2048,
       "height": 1367,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/family-life-insurance.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/family-life-insurance.svg",
+        "sha256": "5fba9cf74393d84854de452d4c8087bcc18df6391bd9d1cd04d8973daace1414",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-pet-insurance-worth-it",
@@ -277,10 +381,18 @@
       "bytes": 1005776,
       "width": 1365,
       "height": 2048,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de un animal sin afirmar que sea cliente; alternativa: ilustración original.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/pet-insurance-worth-it.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/pet-insurance-worth-it.svg",
+        "sha256": "c52faecac83da05351db4b966695aacf7484e233688b1477c413fd09765629ab",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-mortgage-life-insurance",
@@ -297,10 +409,18 @@
       "bytes": 122278,
       "width": 1024,
       "height": 1024,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-insurance.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/mortgage-life-insurance.svg",
+        "sha256": "74e36f617ec625cb087f99d984915c505e8606349faef69f3298bde3814d9327",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-dog-liability-madrid-law",
@@ -317,10 +437,18 @@
       "bytes": 201530,
       "width": 1024,
       "height": 1024,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de un animal sin afirmar que sea cliente; alternativa: ilustración original.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/dog-liability-madrid-law.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/dog-liability-madrid-law.svg",
+        "sha256": "b6373b97a27a42b2599be535546ba7a3af49ced5cdb89824eff8ece489c84eda",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-advisor-vs-comparison-site",
@@ -337,10 +465,18 @@
       "bytes": 101380,
       "width": 1024,
       "height": 1024,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/advisor-vs-comparison-site.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/advisor-vs-comparison-site.svg",
+        "sha256": "57593e96d527455de9f2324baba54e523d62deaf4e0baa789a39006fcfb3d15c",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-insurance-boadilla",
@@ -357,10 +493,18 @@
       "bytes": 117576,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/insurance-boadilla.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/insurance-boadilla.svg",
+        "sha256": "be910f026f288517819a5a133c56bb75fb3fb0211420f3b6a6b14f488782d857",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-mandatory-dog-insurance-madrid",
@@ -377,10 +521,18 @@
       "bytes": 35737,
       "width": 1400,
       "height": 700,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de un animal sin afirmar que sea cliente; alternativa: ilustración original.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/mandatory-dog-insurance-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/mandatory-dog-insurance-madrid.svg",
+        "sha256": "3944e1c219c470d2cc747dd23985dff5ba215d4ef684dea423b43030d30983dc",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-health-insurance-cost-madrid",
@@ -397,10 +549,18 @@
       "bytes": 769465,
       "width": 2048,
       "height": 1367,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/health-insurance-cost-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/health-insurance-cost-madrid.svg",
+        "sha256": "539013f71f154d344eb5f9d60e0b40133044fcec32f8e32d90aedf70825bc707",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-family-dental-madrid",
@@ -417,10 +577,18 @@
       "bytes": 69816,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia/autorizada de material dental o ilustración original de actos incluidos/baremados; no simular pacientes.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/family-dental-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/family-dental-madrid.svg",
+        "sha256": "4c2dba08e605a66feddbfaaeb25d44212d00822ad21ace681720f0b01582e2d8",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-self-employed-health-madrid",
@@ -437,10 +605,18 @@
       "bytes": 112596,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.svg",
+        "sha256": "b6bf47574a651ed03ff4120097bb38766eb20a76aa0d726ed98a4067a222a9e9",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-mortgage-life-boadilla",
@@ -457,10 +633,18 @@
       "bytes": 57130,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-boadilla.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/mortgage-life-boadilla.svg",
+        "sha256": "3a6ee87e2593160e0ab85495bc9aabc8e9b8206daf4972d5bf4ef986b5d3cc13",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-employer-accident-insurance-madrid",
@@ -477,10 +661,18 @@
       "bytes": 72150,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/employer-accident-insurance-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/employer-accident-insurance-madrid.svg",
+        "sha256": "b3c980a25b3529d28c26ac848aa8870c04e014bde836ff8f7e69c72028274403",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-retirement-savings-madrid",
@@ -497,10 +689,18 @@
       "bytes": 82992,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.svg",
+        "sha256": "3cc2c6b799ce11b645330f6132dd622aaa317fb7703154d20338f29faa2db21f",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-self-employed-health-tax",
@@ -517,10 +717,18 @@
       "bytes": 72286,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.svg",
+        "sha256": "a6602c6485a69b4a6840d5c3810ed0efc9f77b7669ede3499cb8e785a0bdb07e",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-family-funeral-madrid",
@@ -537,10 +745,18 @@
       "bytes": 72150,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/family-funeral-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/family-funeral-madrid.svg",
+        "sha256": "15ef07cdc554d0d1846d970c26d043957a0ce0dfed64879b0082019f35a44134",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-dental-vs-health-madrid",
@@ -557,10 +773,18 @@
       "bytes": 69816,
       "width": 640,
       "height": 640,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Fotografía propia/autorizada de material dental o ilustración original de actos incluidos/baremados; no simular pacientes.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/dental-vs-health-madrid.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/dental-vs-health-madrid.svg",
+        "sha256": "5c501751e9149284ea25d24bf8dd2658d16f8fce9f7f4156bccdb7df766fd96c",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-sunscreen-guide",
@@ -577,10 +801,18 @@
       "bytes": 63064,
       "width": 612,
       "height": 408,
-      "documentation": null,
-      "status": "procedencia no suficientemente documentada en el repositorio",
+      "documentation": "ARTWORK_REGISTER.json; SVG original versionado y generador reproducible",
+      "status": "Cerrada por sustitución editorial; archivo heredado conservado",
       "proposal": "Ilustración original de etiqueta, ropa y sombra con cantidades correctamente atribuidas; o fotografía propia del producto sin pacientes.",
-      "requiredEvidence": "Archivo original o URL/ID de origen y autor; licencia/cesión aplicable, fecha de adquisición y permisos necesarios. La ausencia del justificante no acredita falta de derechos."
+      "requiredEvidence": null,
+      "resolution": {
+        "status": "Sustituido solo en artículos por ilustración original documentada",
+        "image": "/images/editorial-reviewed/legacy-v1/sunscreen-guide.webp",
+        "source": "/images/editorial-reviewed/legacy-v1/sunscreen-guide.svg",
+        "sha256": "03fcc6cb02b8322c86bb9554c9a8fe019297bd74425d9cba519656705be23f70",
+        "legacyPreserved": true,
+        "register": "ARTWORK_REGISTER.json"
+      }
     },
     {
       "id": "blog-mortgage-disability-gap-2026",

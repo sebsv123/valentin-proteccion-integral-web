@@ -1,3 +1,5 @@
+> Ejecución autorizada14-12-2026: [PUBLICATION_CONSOLIDATION.md](PUBLICATION_CONSOLIDATION.md) registra el orden y las referencias efectivas. Este documento conserva la preparación anterior; ya no falta autorización para el alcance estricto descrito por VPI.
+
 # Candidata de cierre #37
 
 Base revisada0ba26581769ef32ee8c5f433dbbb7af7738c7ce9. No autorización de merge/despliegue. Conserva las trece correcciones anteriores y completa16revisiones ES/EN. No cambia53registros,101 rutas,fechas de publicación,20 herramientas,38 PDFs,cohortes,centro,canales de contacto o consentimiento.

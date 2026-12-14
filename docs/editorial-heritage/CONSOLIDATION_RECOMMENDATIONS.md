@@ -1,3 +1,13 @@
+# Decisión de VPI para el cierre autorizado
+
+14-12-2026: se conservan todas las URLs y canonicals. Las guías nacionales de calidad-precio y tipos de vida mantienen sus intenciones. Las hipótesis de salud privada Madrid y responsabilidad civil de perros se aplazan a30/90días desde la publicación de las versiones corregidas. No se eliminan páginas, redirigen URLs ni cambia el sitemap por consolidación. No hay evidencia suficiente para afirmar canibalización perjudicial. Las propuestas siguientes son el análisis histórico, no instrucciones de ejecución ni un bloqueo de publicación. La procedencia visual se ha cerrado mediante ilustraciones originales.
+
+## Seguimiento
+
+A los30y90días: comparar consultas/página por intervalos equivalentes, CTR, clics, impresiones, intención, enlaces conocidos y utilidad comercial, separando cambios editoriales de variación de demanda. Registrar ausencia de filas como dato no observado. Revisar cualquier fusión solo con nueva evidencia y aprobación específica; no solicitar indexación masiva. Las fechas concretas se calculan desde el despliegue efectivo registrado en la evidencia de publicación.
+
+---
+
 # Cinco entradas D: recomendación concreta, sin ejecutar
 
 Decisión preparada14-12-2026. Se estudia solapamiento editorial, no se declara canibalización SEO acreditada. Referencia GSC:10septiembre–9diciembre2026,91 días,web/overall/final,sin filtros de país/dispositivo. Las posiciones son medias observadas, no posiciones actuales en una búsqueda. Las filas ausentes no equivalen a cero tráfico. No hay un inventario completo de enlaces entrantes externos ni se inventa uno.

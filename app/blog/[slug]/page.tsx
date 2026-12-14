@@ -27,21 +27,23 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getBlogPost(slug);
   if (!post) return {};
 
-  // Obtener imagen de Pexels (reemplaza TODAS las imágenes)
+  // Preserve the article-specific local illustration in social metadata.
   const imageUrl = post.image.startsWith('/') ? post.image : await getPexelsImage(slug);
 
   return {
     title: post.metaTitle,
     description: post.metaDescription,
     alternates: { canonical: `${site.domain}/blog/${post.slug}`, ...(getBlogPostBySlug('es', post.slug)?.slug.en ? { languages: { es: `${site.domain}/blog/${post.slug}`, en: `${site.domain}/en/blog/${getBlogPostBySlug('es', post.slug)?.slug.en}`, 'x-default': `${site.domain}/blog/${post.slug}` } } : {}) },
+    twitter: { card: 'summary_large_image', title: post.metaTitle, description: post.metaDescription, images: [{ url: imageUrl.startsWith('http') ? imageUrl : `${site.domain}${imageUrl}`, alt: post.imageAlt }] },
     openGraph: {
       title: post.metaTitle,
       description: post.metaDescription,
       type: 'article',
       siteName: 'Valentín Protección Integral',
       locale: 'es_ES',
-      images: [{ url: imageUrl.startsWith('http') ? imageUrl : `${site.domain}${imageUrl}`, alt: post.imageAlt }],
+      images: [{ url: imageUrl.startsWith('http') ? imageUrl : `${site.domain}${imageUrl}`, alt: post.imageAlt, width: 1200, height: 630 }],
       publishedTime: post.date,
+      modifiedTime: post.dateModified,
     },
   };
 }

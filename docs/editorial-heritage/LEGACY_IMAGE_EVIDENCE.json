@@ -1,0 +1,444 @@
+{
+  "checkedAt": "2026-12-14",
+  "files": [
+    {
+      "image": "/images/products/salud-hero.jpg",
+      "sha256": "045d6a50d8858dcfd3e6fdc5ff9de8f7196c7df4627cdf6e1c7c418223745a77",
+      "history": [
+        "336d0cd950c3059ff20b28c40b96ac009febc762 2026-03-07 v13 next upgrade blog sobre-mi comparador"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-health-value-2026",
+        "blog-health-insurance-cost-madrid"
+      ]
+    },
+    {
+      "image": "/images/home/handshake-real.jpg",
+      "sha256": "33d515268533e4a5894829ad469b3494149e447a8cb771b20198b4c9cdc01877",
+      "history": [
+        "2172ea3ece475b319a5d6ac9738ad8a962cf5dae 2026-06-19 fix(extranjeros): include referenced release images",
+        "336d0cd950c3059ff20b28c40b96ac009febc762 2026-03-07 v13 next upgrade blog sobre-mi comparador"
+      ],
+      "existingReferences": [
+        "app/como-te-ayudamos/page.tsx",
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-insurance-reviews"
+      ]
+    },
+    {
+      "image": "/images/premium/hero-family.webp",
+      "sha256": "3763c96d0a50d87093b52ed2f4837611f7aa4f92651a3ba059b472470e3f3ba5",
+      "history": [
+        "193f780334e93c8e231dfe296a71b1b0575fb053 2026-09-02 fix(blog): repair missing article image asset",
+        "8424c69f80b4db34b1fa70ecc61242652818a5fd 2026-04-17 perf: remove heavy images, force cache clear",
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md",
+        "lib/products.ts"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-add-people-health-policy",
+        "blog-insurance-boadilla"
+      ]
+    },
+    {
+      "image": "/images/home/family-window.jpg",
+      "sha256": "a763d3776af039bc3d4fefbf93b0259d9e3456eeb23588ba7c1994f0c9bd4684",
+      "history": [
+        "336d0cd950c3059ff20b28c40b96ac009febc762 2026-03-07 v13 next upgrade blog sobre-mi comparador"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-newborn-health-cover",
+        "blog-family-life-insurance"
+      ]
+    },
+    {
+      "image": "/images/products/proteccion-juridica.webp",
+      "sha256": "f3192c3e4b8bfb350fe1aa2072456f7b810751a28c5a7a6b6a9ec965b02b2f07",
+      "history": [
+        "8d331e4d7b11db29e5e60744821416c36e83dba9 2026-06-16 fix(images): remove Gemini logo watermark from 77 images",
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-policy-cover-details",
+        "blog-mortgage-life-boadilla"
+      ]
+    },
+    {
+      "image": "/images/products/viaje-hero.jpg",
+      "sha256": "d75a613481efa3b4fe2ea6c119919d6c1bea201f9108edd4957ff19ffb34417c",
+      "history": [
+        "336d0cd950c3059ff20b28c40b96ac009febc762 2026-03-07 v13 next upgrade blog sobre-mi comparador"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-health-travel-assistance"
+      ]
+    },
+    {
+      "image": "/images/products/vida-hero.jpg",
+      "sha256": "a763d3776af039bc3d4fefbf93b0259d9e3456eeb23588ba7c1994f0c9bd4684",
+      "history": [
+        "336d0cd950c3059ff20b28c40b96ac009febc762 2026-03-07 v13 next upgrade blog sobre-mi comparador"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-term-life-insurance"
+      ]
+    },
+    {
+      "image": "/images/products/vida-hero.webp",
+      "sha256": "5978124547ed6fcf9783925c42a8816421e5c7ad288fc5e1ea9fe633df7306d0",
+      "history": [
+        "8d331e4d7b11db29e5e60744821416c36e83dba9 2026-06-16 fix(images): remove Gemini logo watermark from 77 images",
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-life-insurance-types"
+      ]
+    },
+    {
+      "image": "/images/blog/ventajas-mediador-de-seguros.webp",
+      "sha256": "f990c63ebc9a01b0af3a204e691139caa58985351551460e9136a969431bb7d0",
+      "history": [
+        "8d331e4d7b11db29e5e60744821416c36e83dba9 2026-06-16 fix(images): remove Gemini logo watermark from 77 images",
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-insurance-agent-benefits"
+      ]
+    },
+    {
+      "image": "/images/blog/seguro-medico-privado-madrid.webp",
+      "sha256": "78dc20a27730712103400e2693ea106e2c9b85ef485a6a4438ec37bd3dd5ba88",
+      "history": [
+        "70f05ba11303aade8ee73cff6bab747d7b7b24aa 2026-09-02 fix(blog): add private health article image"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-private-health-madrid"
+      ]
+    },
+    {
+      "image": "/images/blog/blog_salud_madrid_2026_1776077536984.webp",
+      "sha256": "d70d60e1dde25c720834a13692bbbbc2efb920163a28183f7f747893b3a4d1c9",
+      "history": [
+        "8d331e4d7b11db29e5e60744821416c36e83dba9 2026-06-16 fix(images): remove Gemini logo watermark from 77 images",
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-best-health-madrid-2026"
+      ]
+    },
+    {
+      "image": "/images/blog/blog-team.jpg",
+      "sha256": "e258cc45a48e0d09ee425a784b8caa0ce4170ac728c5fa7b877ec395f0b11cc1",
+      "history": [
+        "336d0cd950c3059ff20b28c40b96ac009febc762 2026-03-07 v13 next upgrade blog sobre-mi comparador"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-health-guide-spain-2026"
+      ]
+    },
+    {
+      "image": "/images/products/mascotas-hero-real.jpg",
+      "sha256": "9539032814b8379130672c906d61edfa3c4e7967cec9efe75872436b53777839",
+      "history": [
+        "336d0cd950c3059ff20b28c40b96ac009febc762 2026-03-07 v13 next upgrade blog sobre-mi comparador"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-pet-insurance-worth-it"
+      ]
+    },
+    {
+      "image": "/images/blog/blog_vida_hipoteca_1776077585025.webp",
+      "sha256": "14ea8305dc8470fec2352f9981fea3708fdfe8d29c1202060159905ef6641c6b",
+      "history": [
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-mortgage-life-insurance"
+      ]
+    },
+    {
+      "image": "/images/blog/blog_perros_rc_madrid_1776077914058.webp",
+      "sha256": "c83858a34d4452b55c6b5ebe2543466b5672f1859c6d8a51cbf3481e886a6bc1",
+      "history": [
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-dog-liability-madrid-law"
+      ]
+    },
+    {
+      "image": "/images/blog/blog_asesor_vs_comparador_1776077957194.webp",
+      "sha256": "0d8140c44a1e23c3df9f72aa029d30ac021440108bf7a0956e258764c603fea1",
+      "history": [
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-advisor-vs-comparison-site"
+      ]
+    },
+    {
+      "image": "/images/products/mascotas-hero.jpg",
+      "sha256": "c4f4c480520f646542028d1dcb890532f90a29e8b1dcb95aa8dcded4b09edd32",
+      "history": [
+        "336d0cd950c3059ff20b28c40b96ac009febc762 2026-03-07 v13 next upgrade blog sobre-mi comparador"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-mandatory-dog-insurance-madrid"
+      ]
+    },
+    {
+      "image": "/images/products/dental-hero.webp",
+      "sha256": "bc357e49b18489766ba4922f3d82bd04c94103ec2d196c1da8180b88434adf1a",
+      "history": [
+        "8d331e4d7b11db29e5e60744821416c36e83dba9 2026-06-16 fix(images): remove Gemini logo watermark from 77 images",
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md",
+        "lib/products.ts"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-family-dental-madrid",
+        "blog-dental-vs-health-madrid"
+      ]
+    },
+    {
+      "image": "/images/products/negocio.webp",
+      "sha256": "973da78594fd8ac758a1702ca1b438e21ba06734fc0c0025969265fb832c3312",
+      "history": [
+        "8d331e4d7b11db29e5e60744821416c36e83dba9 2026-06-16 fix(images): remove Gemini logo watermark from 77 images",
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-self-employed-health-madrid"
+      ]
+    },
+    {
+      "image": "/images/products/accidentes-hero.webp",
+      "sha256": "d1a9804174e7882378384cc64e6c167a25b312b4345406e8336b66faa26d79e0",
+      "history": [
+        "8d331e4d7b11db29e5e60744821416c36e83dba9 2026-06-16 fix(images): remove Gemini logo watermark from 77 images",
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md",
+        "lib/products.ts"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-employer-accident-insurance-madrid",
+        "blog-family-funeral-madrid"
+      ]
+    },
+    {
+      "image": "/images/products/viaje-hero.webp",
+      "sha256": "ced86234b03c0ee90d06ce71e664497c803705b4484cbd34ee409920a94786b6",
+      "history": [
+        "8d331e4d7b11db29e5e60744821416c36e83dba9 2026-06-16 fix(images): remove Gemini logo watermark from 77 images",
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md",
+        "lib/products.ts"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-retirement-savings-madrid"
+      ]
+    },
+    {
+      "image": "/images/products/health-medical-care.webp",
+      "sha256": "206022c25de71b75105621c81a5d09dfe090af1436e55cb1614e37ff50c59524",
+      "history": [
+        "8d331e4d7b11db29e5e60744821416c36e83dba9 2026-06-16 fix(images): remove Gemini logo watermark from 77 images",
+        "c18775b3aad8635f837fc92865667c8a820c32a2 2026-04-14 feat: Phase 2 Technical SEO - WebP optimization, anchor texts and image attributes"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md",
+        "lib/products.ts"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-self-employed-health-tax"
+      ]
+    },
+    {
+      "image": "/images/blog/protector-solar-beneficios.jpg",
+      "sha256": "828b1631ea6d882f74ba87fedbc472f665f3678beaae817faabf453f57f910f6",
+      "history": [
+        "8d331e4d7b11db29e5e60744821416c36e83dba9 2026-06-16 fix(images): remove Gemini logo watermark from 77 images",
+        "852883bd4a6177f60a54f333ab5b239fb3f52f3f 2026-06-03 feat(blog): improve protector solar article - new hero image and premium CTA redesign"
+      ],
+      "existingReferences": [
+        "docs/editorial-heritage/AUDIT_34.json",
+        "docs/editorial-heritage/AUDIT_34.md",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.json",
+        "docs/editorial-heritage/PHOTOGRAPHY_INVENTORY.md"
+      ],
+      "search": "Rutas exactas, historial --follow, docs/scripts/pexels y recursos originales/derivados existentes; no se obtiene una ficha individual de autor, licencia o cesión suficiente.",
+      "conclusion": "Procedencia no confirmada suficientemente para uso editorial; no implica inexistencia de derechos. Original conservado, sin modificación global.",
+      "replacementIds": [
+        "blog-sunscreen-guide"
+      ]
+    }
+  ]
+}

@@ -8,7 +8,7 @@ export const blogEnglishBatch6: Record<string, EnglishContent> = {
   "excerpt": "Local rules, liability cover and documents to check in Madrid.",
   "metaTitle": "Dog Insurance Madrid 2026: Animal Welfare Act | VPI",
   "metaDescription": "Local rules, liability cover and documents to check in Madrid.",
-  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "imageAlt": "Illustration: liability and insurance documents for a dog.",
   "sections": [
     {
       "heading": "Check the applicable rule and cover",
@@ -29,7 +29,7 @@ export const blogEnglishBatch6: Record<string, EnglishContent> = {
   "excerpt": "Local checks for health, home, life and professional protection, without universal prices or coverage promises.",
   "metaTitle": "Insurance in Boadilla del Monte: reviewing your protection | VPI",
   "metaDescription": "Local checks for health, home, life and professional protection, without universal prices or coverage promises.",
-  "imageAlt": "Insurance advice for families in Boadilla del Monte",
+  "imageAlt": "Illustration: home and family protection in a neighbourhood.",
   "sections": [
     {
       "heading": "Start with the risk, not the postcode",
@@ -90,7 +90,7 @@ export const blogEnglishBatch6: Record<string, EnglishContent> = {
   "excerpt": "A practical guide to reviewing the sum insured, benefits, renewal and conditions when life insurance is linked to a mortgage.",
   "metaTitle": "Mortgage-linked life insurance in Boadilla · What to review",
   "metaDescription": "What to review in mortgage-linked life insurance: sum insured, benefits, renewal and replacement conditions.",
-  "imageAlt": "Home in Boadilla del Monte protected by independent life insurance",
+  "imageAlt": "Illustration: comparing life insurance and protection for a mortgaged home.",
   "sections": [
     {
       "heading": "Decreasing cover and family protection",
@@ -145,7 +145,7 @@ export const blogEnglishBatch6: Record<string, EnglishContent> = {
   "excerpt": "Public-health guidance on sunscreen, clothing and shade, without claims of total protection or one product suitable for everyone.",
   "metaTitle": "How to apply sunscreen: amount, reapplication and common mistakes | VPI",
   "metaDescription": "Public-health guidance on sunscreen, clothing and shade, without claims of total protection or one product suitable for everyone.",
-  "imageAlt": "Young woman applying sunscreen to her face in front of a mirror for daily skin care and photoprotection",
+  "imageAlt": "Illustration: sun protection through shade, clothing and sunscreen.",
   "sections": [
     {
       "heading": "Sunscreen is one part of protection",

@@ -1,37 +1,37 @@
-# Procedencia de fotografías heredadas
+# Cierre del patrimonio visual
 
-Inventario14-12-2026 de los34originales:5 entradas con recurso documentado (tres esquemas originales A y dos piezas Blueprint);29 entradas usan23archivos sin expediente individual localizado. No se afirma que esos archivos carezcan de derechos. No se elimina ni sustituye ninguno en esta entrega. Las imágenes de las cohortes y G2 no se alteran.
+Revisión técnica del 14-12-2026. La autorización de VPI permite sustituir recursos no acreditados; no se atribuye una revisión profesional humana.
 
-Se revisaron las carpetas de documentación de assets, referencias de código y lib/pexels.ts. Una búsqueda configurada o un proveedor genérico no acredita qué fotografía concreta produjo los bytes locales, su autor ni licencia: no se asigna retroactivamente una licencia Pexels a un archivo por su nombre. PHOTOGRAPHY_INVENTORY.json contiene hashes, dimensiones, peso, artículos y propuestas.
+Se revisaron las 23 rutas, su historial Git, referencias en documentación y scripts, correspondencias Pexels y posibles originales/derivados. No se encontró un expediente individual suficiente. El historial de alguna transformación o una búsqueda temática no demuestra por sí solo autoría/licencia. Tampoco se concluye que los recursos carezcan de derechos. El detalle está en [LEGACY_IMAGE_EVIDENCE.json](LEGACY_IMAGE_EVIDENCE.json).
 
-| Archivo pendiente | Dimensiones / bytes | Artículos que lo usan | Sustitución propuesta si no se acredita |
-| --- | --- | --- | --- |
-| /images/products/salud-hero.jpg | 2048×1367 / 769465 | blog-health-value-2026, blog-health-insurance-cost-madrid | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/home/handshake-real.jpg | 1365×2048 / 350403 | blog-insurance-reviews | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/premium/hero-family.webp | 640×640 / 117576 | blog-add-people-health-policy, blog-insurance-boadilla | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/home/family-window.jpg | 2048×1367 / 480976 | blog-newborn-health-cover, blog-family-life-insurance | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/products/proteccion-juridica.webp | 640×640 / 57130 | blog-policy-cover-details, blog-mortgage-life-boadilla | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/products/viaje-hero.jpg | 1365×2048 / 347282 | blog-health-travel-assistance | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/products/vida-hero.jpg | 2048×1367 / 480976 | blog-term-life-insurance | Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente. |
-| /images/products/vida-hero.webp | 640×640 / 129176 | blog-life-insurance-types | Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente. |
-| /images/blog/ventajas-mediador-de-seguros.webp | 1024×1024 / 136648 | blog-insurance-agent-benefits | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/blog/seguro-medico-privado-madrid.webp | 1600×1068 / 94866 | blog-private-health-madrid | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/blog/blog_salud_madrid_2026_1776077536984.webp | 1024×1024 / 174742 | blog-best-health-madrid-2026 | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/blog/blog-team.jpg | 2048×1366 / 625983 | blog-health-guide-spain-2026 | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/products/mascotas-hero-real.jpg | 1365×2048 / 1005776 | blog-pet-insurance-worth-it | Fotografía propia autorizada de un animal sin afirmar que sea cliente; alternativa: ilustración original. |
-| /images/blog/blog_vida_hipoteca_1776077585025.webp | 1024×1024 / 122278 | blog-mortgage-life-insurance | Ilustración original de necesidades, deuda y beneficiarios; alternativa: foto con autor/licencia verificables, sin presentarla como familia cliente. |
-| /images/blog/blog_perros_rc_madrid_1776077914058.webp | 1024×1024 / 201530 | blog-dog-liability-madrid-law | Fotografía propia autorizada de un animal sin afirmar que sea cliente; alternativa: ilustración original. |
-| /images/blog/blog_asesor_vs_comparador_1776077957194.webp | 1024×1024 / 101380 | blog-advisor-vs-comparison-site | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/products/mascotas-hero.jpg | 1400×700 / 35737 | blog-mandatory-dog-insurance-madrid | Fotografía propia autorizada de un animal sin afirmar que sea cliente; alternativa: ilustración original. |
-| /images/products/dental-hero.webp | 640×640 / 69816 | blog-family-dental-madrid, blog-dental-vs-health-madrid | Fotografía propia/autorizada de material dental o ilustración original de actos incluidos/baremados; no simular pacientes. |
-| /images/products/negocio.webp | 640×640 / 112596 | blog-self-employed-health-madrid | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/products/accidentes-hero.webp | 640×640 / 72150 | blog-employer-accident-insurance-madrid, blog-family-funeral-madrid | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/products/viaje-hero.webp | 640×640 / 82992 | blog-retirement-savings-madrid | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/products/health-medical-care.webp | 640×640 / 72286 | blog-self-employed-health-tax | Fotografía propia autorizada de documentos o espacio de trabajo; alternativa: ilustración original pertinente, sin logotipo como sustituto editorial. |
-| /images/blog/protector-solar-beneficios.jpg | 612×408 / 63064 | blog-sunscreen-guide | Ilustración original de etiqueta, ropa y sombra con cantidades correctamente atribuidas; o fotografía propia del producto sin pacientes. |
+Se conservan los cinco recursos acreditados de las tres guías españolas y Blueprint. Las cinco cohortes, sus 38 PDFs y sus imágenes no cambian. Para los otros 29 artículos se crean 29 composiciones vectoriales originales y temáticas, sin fotografías, tipografías, logotipos o iconos de terceros, ni representación de personas reales. Se diseñan mediante código con asistencia de Codex, no se afirma autoría humana independiente ni una licencia/cesión que no exista. Los SVG son la fuente editable y los WebP de 1200×630 sirven como hero, tarjeta y OG/Twitter. Todos pesan menos de30KB. El generador es scripts/editorial-heritage/generate-artwork.cjs. El registro de autoría, proceso, usos, dimensiones y hashes está en [ARTWORK_REGISTER.json](ARTWORK_REGISTER.json).
 
-## Qué pedir y cómo cerrar
+Los 23 archivos heredados mantienen sus hashes y sus dependencias comerciales. No se borran ni se modifican globalmente. Se cambian únicamente las referencias de los 29 artículos ES/EN y sus alt, identificados como ilustraciones, junto con una leyenda discreta. La modificación visual tiene fecha real14-12-2026; las comprobaciones factuales conservan sus fechas11/14diciembre. No se reinician publicaciones ni se introduce una nueva revisión humana.
 
-Para cada hash/ruta, aportar original o URL/ID, autor, fecha y licencia/cesión, incluidos permisos de uso de personas o marcas cuando sean necesarios. VPI puede conservar esos justificantes de forma privada; al repositorio solo irá un registro no confidencial. Si no puede acreditarse, seleccionar una fotografía propia autorizada, una ilustración original pertinente o una foto con ficha y licencia verificables. No reutilizar un mismo stock indiscriminadamente, no sustituir toda fotografía por G2 y no presentar escenas ilustrativas como clientes o empleados reales.
+| Archivo heredado preservado | Artículos con sustitución editorial |
+| --- | --- |
+| /images/products/salud-hero.jpg | blog-health-value-2026, blog-health-insurance-cost-madrid |
+| /images/home/handshake-real.jpg | blog-insurance-reviews |
+| /images/premium/hero-family.webp | blog-add-people-health-policy, blog-insurance-boadilla |
+| /images/home/family-window.jpg | blog-newborn-health-cover, blog-family-life-insurance |
+| /images/products/proteccion-juridica.webp | blog-policy-cover-details, blog-mortgage-life-boadilla |
+| /images/products/viaje-hero.jpg | blog-health-travel-assistance |
+| /images/products/vida-hero.jpg | blog-term-life-insurance |
+| /images/products/vida-hero.webp | blog-life-insurance-types |
+| /images/blog/ventajas-mediador-de-seguros.webp | blog-insurance-agent-benefits |
+| /images/blog/seguro-medico-privado-madrid.webp | blog-private-health-madrid |
+| /images/blog/blog_salud_madrid_2026_1776077536984.webp | blog-best-health-madrid-2026 |
+| /images/blog/blog-team.jpg | blog-health-guide-spain-2026 |
+| /images/products/mascotas-hero-real.jpg | blog-pet-insurance-worth-it |
+| /images/blog/blog_vida_hipoteca_1776077585025.webp | blog-mortgage-life-insurance |
+| /images/blog/blog_perros_rc_madrid_1776077914058.webp | blog-dog-liability-madrid-law |
+| /images/blog/blog_asesor_vs_comparador_1776077957194.webp | blog-advisor-vs-comparison-site |
+| /images/products/mascotas-hero.jpg | blog-mandatory-dog-insurance-madrid |
+| /images/products/dental-hero.webp | blog-family-dental-madrid, blog-dental-vs-health-madrid |
+| /images/products/negocio.webp | blog-self-employed-health-madrid |
+| /images/products/accidentes-hero.webp | blog-employer-accident-insurance-madrid, blog-family-funeral-madrid |
+| /images/products/viaje-hero.webp | blog-retirement-savings-madrid |
+| /images/products/health-medical-care.webp | blog-self-employed-health-tax |
+| /images/blog/protector-solar-beneficios.jpg | blog-sunscreen-guide |
 
-Las propuestas son decisiones de recurso, no reemplazos ya ejecutados. Al sustituir, conservar tamaño/proporción, optimización, alt ES/EN y metadatos coherentes; ejecutar validación visual y recursos. No borrar el archivo anterior hasta localizar todas sus dependencias. Se neutralizan únicamente atribuciones personales no acreditadas en los alt modificados, sin negar que VPI pueda acreditar una fotografía.
+Reversión: restaurar únicamente referencias/alt/metadatos del cierre visual mediante una reversión del commit de #37 y verificar la procedencia antes de volver a activar recursos pendientes. No revertir manifiestos de cohortes, catálogo #36 ni mantenimiento #35. El registro de despliegues estables permite restaurar el estado técnico anterior; no convierte un recurso de procedencia pendiente en autorizado.

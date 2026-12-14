@@ -1,50 +1,46 @@
-# Clasificación final de los 34 originales
+# Clasificación definitiva de los 34 originales
 
-Comprobación 14-12-2026. A5/B26/C0/D3. No quedan las nueve revisiones sustanciales pendientes ni los riesgos factuales de las dos guías locales D. Se conservan las trece revisiones anteriores exactamente y las tres guías ES se corrigen por separado en A; dos piezas Blueprint permanecen intactas. Ninguna URL se elimina o redirige.
+Cierre técnico y editorial14-12-2026 con autorización de VPI: **A34/B0/C0/D0**. La clasificación inicial permanece en AUDIT_34 y la clasificación previa al cierre visual en preVisualClass del JSON. A significa mantener la versión corregida, con procedencia visual resuelta dentro de este alcance; no una revisión profesional humana atribuida.
 
-A significa mantener con procedencia documentada en el alcance revisado; B señala texto resuelto y acreditación fotográfica/sustitución pendiente; C señala una revisión sustancial de texto pendiente; D reserva una decisión de consolidación, con texto corregido. No son un sello profesional ni autorización para publicar. No se consideran necesarias condiciones de un futuro cliente para corregir generalizaciones.
+Se conservan las29correcciones bilingües, las tres guías españolas de #36 y las dos referencias Blueprint. Los29artículos reciben ilustraciones originales; los otros cinco conservan recursos acreditados. Se mantienen todas las URLs, canonicals y fechas de publicación. La modificación visual real es14-12-2026; la fecha de comprobación factual sigue siendo11/14diciembre según la entrada.
 
-| Entrada | Inicial → final | Trabajo de texto | Pendiente real |
+| Entrada | Inicial → previa → final | Texto | Imagen |
 | --- | --- | --- | --- |
-| blog-health-value-2026 | D → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-insurance-reviews | C → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-add-people-health-policy | C → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-newborn-health-cover | C → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-policy-cover-details | C → B | Revisión sustancial completada ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-health-travel-assistance | C → B | Revisión sustancial completada ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-term-life-insurance | C → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-life-insurance-types | D → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-insurance-agent-benefits | C → B | Revisión sustancial completada ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-private-health-madrid | D → D | Revisión sustancial completada ES/EN | Expediente de imagen o sustitución propuesta; decisión de consolidación |
-| blog-best-health-madrid-2026 | D → D | Revisión sustancial completada ES/EN | Expediente de imagen o sustitución propuesta; decisión de consolidación |
-| blog-health-guide-spain-2026 | B → B | Ajuste menor documentado completado ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-family-life-insurance | C → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-pet-insurance-worth-it | B → B | Ajuste menor documentado completado ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-mortgage-life-insurance | B → B | Ajuste menor documentado completado ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-dog-liability-madrid-law | D → D | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta; decisión de consolidación |
-| blog-advisor-vs-comparison-site | B → B | Ajuste menor documentado completado ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-insurance-boadilla | C → B | Revisión sustancial completada ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-mandatory-dog-insurance-madrid | C → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-health-insurance-cost-madrid | C → B | Revisión sustancial completada ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-family-dental-madrid | C → B | Revisión sustancial completada ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-self-employed-health-madrid | C → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-mortgage-life-boadilla | C → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-employer-accident-insurance-madrid | C → B | Revisión sustancial completada ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-retirement-savings-madrid | C → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-self-employed-health-tax | B → B | Ajuste menor documentado completado ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-family-funeral-madrid | C → B | Corrección anterior conservada exactamente | Expediente de imagen o sustitución propuesta |
-| blog-dental-vs-health-madrid | C → B | Revisión sustancial completada ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-sunscreen-guide | C → B | Revisión sustancial completada ES/EN | Expediente de imagen o sustitución propuesta |
-| blog-mortgage-disability-gap-2026 | C → A | Revisado en A; contenido real y rutas exclusivamente ES | Procedencia documentada |
-| blog-family-protection-18000-2026 | C → A | Revisado en A; contenido real y rutas exclusivamente ES | Procedencia documentada |
-| blog-european-pet-passport-2026 | C → A | Revisado en A; contenido real y rutas exclusivamente ES | Procedencia documentada |
-| blog-fbi-background-check-spain | A → A | Conservado sin cambios: referencia Blueprint documentada | Procedencia documentada |
-| blog-moving-usa-spain-documents-insurance | A → A | Conservado sin cambios: referencia Blueprint documentada | Procedencia documentada |
+| blog-health-value-2026 | D → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-insurance-reviews | C → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-add-people-health-policy | C → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-newborn-health-cover | C → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-policy-cover-details | C → B → A | Revisión sustancial completada ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-health-travel-assistance | C → B → A | Revisión sustancial completada ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-term-life-insurance | C → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-life-insurance-types | D → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-insurance-agent-benefits | C → B → A | Revisión sustancial completada ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-private-health-madrid | D → D → A | Revisión sustancial completada ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-best-health-madrid-2026 | D → D → A | Revisión sustancial completada ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-health-guide-spain-2026 | B → B → A | Ajuste menor documentado completado ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-family-life-insurance | C → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-pet-insurance-worth-it | B → B → A | Ajuste menor documentado completado ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-mortgage-life-insurance | B → B → A | Ajuste menor documentado completado ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-dog-liability-madrid-law | D → D → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-advisor-vs-comparison-site | B → B → A | Ajuste menor documentado completado ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-insurance-boadilla | C → B → A | Revisión sustancial completada ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-mandatory-dog-insurance-madrid | C → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-health-insurance-cost-madrid | C → B → A | Revisión sustancial completada ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-family-dental-madrid | C → B → A | Revisión sustancial completada ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-self-employed-health-madrid | C → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-mortgage-life-boadilla | C → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-employer-accident-insurance-madrid | C → B → A | Revisión sustancial completada ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-retirement-savings-madrid | C → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-self-employed-health-tax | B → B → A | Ajuste menor documentado completado ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-family-funeral-madrid | C → B → A | Corrección anterior conservada exactamente | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-dental-vs-health-madrid | C → B → A | Revisión sustancial completada ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-sunscreen-guide | C → B → A | Revisión sustancial completada ES/EN | Cerrada: ilustración original documentada en ARTWORK_REGISTER.json; legado preservado |
+| blog-mortgage-disability-gap-2026 | C → A → A | Revisado en A; contenido real y rutas exclusivamente ES | docs/editorial-heritage/CATALOGUE_REVIEW.md: esquema SVG original creado para la revisión A |
+| blog-family-protection-18000-2026 | C → A → A | Revisado en A; contenido real y rutas exclusivamente ES | docs/editorial-heritage/CATALOGUE_REVIEW.md: esquema SVG original creado para la revisión A |
+| blog-european-pet-passport-2026 | C → A → A | Revisado en A; contenido real y rutas exclusivamente ES | docs/editorial-heritage/CATALOGUE_REVIEW.md: esquema SVG original creado para la revisión A |
+| blog-fbi-background-check-spain | A → A → A | Conservado sin cambios: referencia Blueprint documentada | docs/blueprint/ASSETS.md: ilustración original o fotografía Pexels #3722818 con licencia y crédito |
+| blog-moving-usa-spain-documents-insurance | A → A → A | Conservado sin cambios: referencia Blueprint documentada | docs/blueprint/ASSETS.md: ilustración original o fotografía Pexels #3722818 con licencia y crédito |
 
-Los registros JSON/CSV conservan rutas, fechas y confirmaciones por entrada. Las fechas originales no se reinician. Las dieciséis revisiones nuevas llevan dateModified14-12-2026 por comprobación factual real; las trece anteriores mantienen11-12-2026. Las tres explícitas mantienen23-04-2026 como publicación y la revisión de A.
+Las guías nacionales de calidad-precio y tipos de vida mantienen intenciones diferenciadas. Salud privada Madrid y responsabilidad civil de perros se observan a30/90días desde la publicación de las correcciones, sin redirección, retirada ni cambio de canonical. No se acredita canibalización perjudicial.
 
-## Confirmaciones que sí siguen siendo necesarias
-
-- Imagen: para29entradas que usan23archivos heredados no se encontró expediente individual de procedencia. No se afirma que carezcan de derechos. PHOTOGRAPHY_INVENTORY contiene hash, ruta, usos y evidencia concreta que pedir; puede acreditarse el recurso existente o aprobar una sustitución. No se retiran imágenes automáticamente.
-- Propuestas individuales: versión de condicionado, canal disponible, aceptación, fechas y tarifa vigente solo cuando se emita una oferta. No es un bloqueo para la explicación general ya corregida. No se han leído manuales privados del proyecto Agente Seguros ni se atribuye revisión profesional humana.
-- Consolidaciones: autorización específica para las propuestas de los tres registros D, tras comprobar enlaces externos y señal histórica suficiente. Mantener el resto no requiere inventar canibalización.
+Las condiciones individuales de contratación, aceptación, tarifa y modalidad solo se confirman al preparar una propuesta concreta. No bloquean las guías generales delimitadas; no se inventan manuales inspeccionados ni revisión humana.

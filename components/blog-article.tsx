@@ -52,6 +52,7 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
               </div>
             </div>
           </div>
+          {post.image.startsWith('/images/editorial-reviewed/legacy-v1/') && <p className="mt-3 text-xs text-slate-600">{locale === 'en' ? 'Original editorial illustration for VPI.' : 'Ilustración editorial original para VPI.'}</p>}
         </div>
       </header>
 

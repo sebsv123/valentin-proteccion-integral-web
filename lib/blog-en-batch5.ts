@@ -8,7 +8,7 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
   "excerpt": "Keep death, disability and savings separate. Check the sum insured, beneficiaries, exclusions and a current quote for your circumstances.",
   "metaTitle": "Term life insurance: benefits and questions before you buy | VPI",
   "metaDescription": "Keep death, disability and savings separate. Check the sum insured, beneficiaries, exclusions and a current quote for your circumstances.",
-  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "imageAlt": "Illustration: financial protection for a household through term life insurance.",
   "sections": [
     {
       "heading": "What it covers, what it excludes and when to take it out",
@@ -65,7 +65,7 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
   "excerpt": "Term, whole life, mortgage, savings, disability… Every type of life insurance explained without brands or jargon, including what nobody usually tells you before you buy.",
   "metaTitle": "Types of life insurance in Spain · Which one to choose in 2026",
   "metaDescription": "Term, savings, whole life and mortgage insurance explained clearly so you can choose the life cover you actually need today.",
-  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "imageAlt": "Illustration: different purposes of life insurance: protection and savings.",
   "sections": [
     {
       "heading": "Everything you need to know before taking out a policy",
@@ -119,7 +119,7 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
   "excerpt": "Hypothetical examples to identify debts, income needs and financial dependants, while keeping death and disability cover separate.",
   "metaTitle": "Life insurance and family protection: examples and practical decisions | VPI",
   "metaDescription": "Hypothetical examples to identify debts, income needs and financial dependants, while keeping death and disability cover separate.",
-  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "imageAlt": "Illustration: financial needs and protection for a family household.",
   "sections": [
     {
       "heading": "What is life insurance really for?",
@@ -171,7 +171,7 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
   "excerpt": "Distinguish required security, equivalent replacement cover and combined products. Check Article 17 and its temporal scope before switching.",
   "metaTitle": "Is life insurance compulsory with a Spanish mortgage? | VPI",
   "metaDescription": "Distinguish required security, equivalent replacement cover and combined products. Check Article 17 and its temporal scope before switching.",
-  "imageAlt": "Family feeling secure in their new home",
+  "imageAlt": "Illustration: the relationship between a home, a loan and life insurance.",
   "sections": [
     {
       "heading": "The Real Estate Credit Contracts Act",
@@ -194,7 +194,7 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
   "excerpt": "Worried about retirement in Madrid? An analysis of savings plans, PIAS and savings-linked life insurance in the face of market volatility in 2026.",
   "metaTitle": "Retirement savings insurance in Madrid · Secure your future 2026",
   "metaDescription": "Looking for retirement security in Madrid? An analysis of PIAS, savings insurance and pension plans for 2026, with guidance in Boadilla del Monte.",
-  "imageAlt": "Illustrative image; it does not depict a VPI client case",
+  "imageAlt": "Illustration: gradual savings planning and a retirement horizon.",
   "sections": [
     {
       "heading": "Define the goal before choosing a product",

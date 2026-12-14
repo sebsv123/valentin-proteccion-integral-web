@@ -39,8 +39,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Cómo comparar la relación calidad-precio de un seguro médico",
   "excerpt": "Compara garantías, red, prima y coste por uso antes de elegir. El precio y la aceptación se comprueban para el producto y perfil concretos.",
-  "image": "/images/products/salud-hero.jpg",
-  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "image": "/images/editorial-reviewed/legacy-v1/health-value-2026.webp",
+  "imageAlt": "Ilustración: comparación de protección sanitaria y presupuesto.",
   "metaTitle": "Cómo comparar la relación calidad-precio de un seguro médico | VPI",
   "metaDescription": "Compara garantías, red, prima y coste por uso antes de elegir. El precio y la aceptación se comprueban para el producto y perfil concretos.",
   "sections": [
@@ -90,7 +90,7 @@ export const blogPosts: BlogPost[] = [
     }
   ],
   "date": "2026-04-13",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "readTime": "22 min",
   "category": "consejos",
   "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
@@ -100,8 +100,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "¿Me puedo fiar de las opiniones para saber si un seguro es mejor?",
   "excerpt": "Las opiniones online, la OCU y los comparadores tienen límites reales que nadie te cuenta porque a todos les interesa que sigas usándolos. Aquí está la verdad sin filtros.",
-  "image": "/images/home/handshake-real.jpg",
-  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "image": "/images/editorial-reviewed/legacy-v1/insurance-reviews.webp",
+  "imageAlt": "Ilustración: lectura crítica de opiniones y condiciones de una póliza.",
   "metaTitle": "¿Son fiables las opiniones de seguros? 2026 | Valentín",
   "metaDescription": "Antes de elegir seguro, lee esto. Desvelamos la verdad sobre las reseñas de Google, rankings de la OCU y los límites de los comparadores online.",
   "sections": [
@@ -151,7 +151,7 @@ export const blogPosts: BlogPost[] = [
     }
   ],
   "date": "2026-04-13",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "readTime": "21 min",
   "category": "consejos",
   "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
@@ -161,8 +161,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "¿Puedo incluir en la póliza médica a más personas? Guía completa 2026",
   "excerpt": "Sí puedes, pero no a cualquiera ni en cualquier momento. Te explicamos quién puede entrar, cómo hacerlo, qué pasa con el precio y qué ocurre cuando hay que retirar a alguien.",
-  "image": "/images/premium/hero-family.webp",
-  "imageAlt": "Escena ilustrativa familiar",
+  "image": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.webp",
+  "imageAlt": "Ilustración: incorporación de personas a una póliza y coordinación de fechas.",
   "metaTitle": "Añadir personas al seguro médico · Quién puede entrar y cómo 2026",
   "metaDescription": "¿Quieres incluir a tu pareja, hijos o padres en tu póliza médica? Te explicamos los requisitos, plazos, cambios en el precio y cómo gestionar las bajas.",
   "sections": [
@@ -208,7 +208,7 @@ export const blogPosts: BlogPost[] = [
     }
   ],
   "date": "2026-04-13",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "readTime": "19 min",
   "category": "familia",
   "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
@@ -218,8 +218,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "¿Los seguros de salud cubren a los recién nacidos? Guía completa 2026",
   "excerpt": "Revisa la cobertura inicial, el plazo de solicitud y la aceptación del alta antes del nacimiento. Los requisitos dependen del producto.",
-  "image": "/images/home/family-window.jpg",
-  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "image": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.webp",
+  "imageAlt": "Ilustración: preparación de la cobertura sanitaria de un recién nacido.",
   "metaTitle": "¿Los seguros de salud cubren a recién nacidos? Guía completa 2026",
   "metaDescription": "Revisa la cobertura inicial, el plazo de solicitud y la aceptación del alta antes del nacimiento. Los requisitos dependen del producto.",
   "sections": [
@@ -269,7 +269,7 @@ export const blogPosts: BlogPost[] = [
     }
   ],
   "date": "2026-04-13",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "readTime": "20 min",
   "category": "consejos",
   "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
@@ -279,8 +279,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Dónde consultar qué incluye tu póliza: documentos y comprobaciones",
   "excerpt": "Localiza tu contrato, cruza coberturas y exclusiones y conoce los límites de los registros oficiales de seguros.",
-  "image": "/images/products/proteccion-juridica.webp",
-  "imageAlt": "Documentos y material de trabajo para revisar un contrato de seguro; escena ilustrativa",
+  "image": "/images/editorial-reviewed/legacy-v1/policy-cover-details.webp",
+  "imageAlt": "Ilustración: revisión de la documentación y las condiciones del seguro.",
   "metaTitle": "Dónde consultar qué incluye tu póliza: documentos y comprobaciones | VPI",
   "metaDescription": "Localiza tu contrato, cruza coberturas y exclusiones y conoce los límites de los registros oficiales de seguros.",
   "sections": [
@@ -350,8 +350,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Seguro de asistencia médica en viaje: qué cubre y qué comprobar",
   "excerpt": "Distingue TSE, asistencia en viaje y salud internacional. Revisa urgencias, traslados, exclusiones y cómo comunicar un incidente.",
-  "image": "/images/products/viaje-hero.jpg",
-  "imageAlt": "Viajeros planificando su próxima aventura en el extranjero",
+  "image": "/images/editorial-reviewed/legacy-v1/health-travel-assistance.webp",
+  "imageAlt": "Ilustración: equipaje, territorio y alcance de la asistencia sanitaria en viaje.",
   "metaTitle": "Seguro de asistencia médica en viaje: qué cubre y qué comprobar | VPI",
   "metaDescription": "Distingue TSE, asistencia en viaje y salud internacional. Revisa urgencias, traslados, exclusiones y cómo comunicar un incidente.",
   "sections": [
@@ -421,8 +421,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Seguro de vida riesgo: garantías y preguntas antes de contratar",
   "excerpt": "Separa fallecimiento, incapacidad y ahorro. Revisa capital, beneficiarios, exclusiones y un presupuesto vigente para tu perfil.",
-  "image": "/images/products/vida-hero.jpg",
-  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "image": "/images/editorial-reviewed/legacy-v1/term-life-insurance.webp",
+  "imageAlt": "Ilustración: protección económica del hogar mediante un seguro de vida riesgo.",
   "metaTitle": "Seguro de vida riesgo: garantías y preguntas antes de contratar | VPI",
   "metaDescription": "Separa fallecimiento, incapacidad y ahorro. Revisa capital, beneficiarios, exclusiones y un presupuesto vigente para tu perfil.",
   "sections": [
@@ -476,7 +476,7 @@ export const blogPosts: BlogPost[] = [
     }
   ],
   "date": "2026-04-13",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "readTime": "20 min",
   "category": "consejos",
   "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
@@ -486,8 +486,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "¿Qué tipos de seguros de vida existen? Guía honesta 2026",
   "excerpt": "Temporal, vida entera, hipotecario, ahorro, invalidez... Todos los tipos de seguro de vida explicados sin marcas ni jerga, con lo que nadie te suele contar antes de contratar.",
-  "image": "/images/products/vida-hero.webp",
-  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "image": "/images/editorial-reviewed/legacy-v1/life-insurance-types.webp",
+  "imageAlt": "Ilustración: distintas finalidades de los seguros de vida: protección y ahorro.",
   "metaTitle": "Tipos de seguros de vida en España · Cuál elegir en 2026",
   "metaDescription": "Temporal, ahorro, vida entera, hipotecario... Te explicamos todos los tipos de seguro de vida para que elijas el que realmente necesitas hoy.",
   "sections": [
@@ -538,7 +538,7 @@ export const blogPosts: BlogPost[] = [
     }
   ],
   "date": "2026-04-13",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "readTime": "18 min",
   "category": "consejos",
   "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
@@ -548,8 +548,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Qué puede hacer un agente de seguros y cómo comprobar su función",
   "excerpt": "Diferencia agente exclusivo, agente vinculado y corredor. Identifica qué asesoramiento, gestión y seguimiento puedes esperar.",
-  "image": "/images/blog/ventajas-mediador-de-seguros.webp",
-  "imageAlt": "Asesoría con registro oficial y cercana de seguros en Madrid",
+  "image": "/images/editorial-reviewed/legacy-v1/insurance-agent-benefits.webp",
+  "imageAlt": "Ilustración: mesa de asesoramiento para revisar y comparar condiciones.",
   "metaTitle": "Qué puede hacer un agente de seguros y cómo comprobar su función | VPI",
   "metaDescription": "Diferencia agente exclusivo, agente vinculado y corredor. Identifica qué asesoramiento, gestión y seguimiento puedes esperar.",
   "sections": [
@@ -619,8 +619,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Seguro médico privado en Madrid: red, cobertura y continuidad",
   "excerpt": "Revisa qué asistencia necesitas, dónde se presta y cómo comienza la cobertura. Sin tarifas genéricas ni promesas de aceptación.",
-  "image": "/images/blog/seguro-medico-privado-madrid.webp",
-  "imageAlt": "Asesoramiento premium de seguros médicos en Madrid",
+  "image": "/images/editorial-reviewed/legacy-v1/private-health-madrid.webp",
+  "imageAlt": "Ilustración: organización de la asistencia médica privada en Madrid.",
   "metaTitle": "Seguro médico privado en Madrid: red, cobertura y continuidad | VPI",
   "metaDescription": "Revisa qué asistencia necesitas, dónde se presta y cómo comienza la cobertura. Sin tarifas genéricas ni promesas de aceptación.",
   "sections": [
@@ -690,8 +690,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Cómo comparar seguros de salud en Madrid: una ficha por oferta",
   "excerpt": "Compara red, hospitalización, copagos y condiciones de contratación. Sin rankings ni cifras universales para todo el mercado.",
-  "image": "/images/blog/blog_salud_madrid_2026_1776077536984.webp",
-  "imageAlt": "Consulta médica premium en Madrid",
+  "image": "/images/editorial-reviewed/legacy-v1/best-health-madrid-2026.webp",
+  "imageAlt": "Ilustración: comparación de cobertura y condiciones sanitarias en Madrid.",
   "metaTitle": "Cómo comparar seguros de salud en Madrid: una ficha por oferta | VPI",
   "metaDescription": "Compara red, hospitalización, copagos y condiciones de contratación. Sin rankings ni cifras universales para todo el mercado.",
   "sections": [
@@ -761,8 +761,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Guía para elegir seguro de salud en España",
   "excerpt": "Ordena red médica, hospitalización, copagos y reembolso antes de comparar presupuestos y condiciones.",
-  "image": "/images/blog/blog-team.jpg",
-  "imageAlt": "Equipo médico revisando opciones de seguro de salud",
+  "image": "/images/editorial-reviewed/legacy-v1/health-guide-spain-2026.webp",
+  "imageAlt": "Ilustración: guía documental para organizar la cobertura sanitaria en España.",
   "metaTitle": "Guía para elegir seguro de salud en España | VPI",
   "metaDescription": "Ordena red médica, hospitalización, copagos y reembolso antes de comparar presupuestos y condiciones.",
   "sections": [
@@ -825,8 +825,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Seguro de vida y protección familiar: ejemplos y criterios para decidir",
   "excerpt": "Ejemplos hipotéticos para identificar deudas, ingresos y personas dependientes, sin confundir fallecimiento e incapacidad.",
-  "image": "/images/home/family-window.jpg",
-  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "image": "/images/editorial-reviewed/legacy-v1/family-life-insurance.webp",
+  "imageAlt": "Ilustración: necesidades económicas y protección de un hogar familiar.",
   "metaTitle": "Seguro de vida y protección familiar: ejemplos y criterios para decidir | VPI",
   "metaDescription": "Ejemplos hipotéticos para identificar deudas, ingresos y personas dependientes, sin confundir fallecimiento e incapacidad.",
   "sections": [
@@ -877,14 +877,14 @@ export const blogPosts: BlogPost[] = [
   "date": "2026-01-28",
   "readTime": "7 min",
   "category": "consejos",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "slug": "seguro-vida-esencial-familia"
 },
   {
   "title": "Seguro para mascotas: responsabilidad civil y asistencia veterinaria",
   "excerpt": "Distingue obligaciones de responsabilidad civil y cobertura veterinaria; compara presupuestos reales sin tarifas ni ahorro garantizado.",
-  "image": "/images/products/mascotas-hero-real.jpg",
-  "imageAlt": "Perro y gato juntos en casa",
+  "image": "/images/editorial-reviewed/legacy-v1/pet-insurance-worth-it.webp",
+  "imageAlt": "Ilustración: cuidados veterinarios y responsabilidad en seguros de mascotas.",
   "metaTitle": "Seguro para mascotas: responsabilidad civil y asistencia veterinaria",
   "metaDescription": "Distingue obligaciones de responsabilidad civil y cobertura veterinaria; compara presupuestos reales sin tarifas ni ahorro garantizado.",
   "sections": [
@@ -952,8 +952,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "¿Es obligatorio el seguro de vida con la hipoteca?",
   "excerpt": "Distingue garantía exigida, póliza alternativa y producto combinado. Revisa el artículo 17 y el ámbito temporal antes de cambiar.",
-  "image": "/images/blog/blog_vida_hipoteca_1776077585025.webp",
-  "imageAlt": "Familia segura en su nuevo hogar",
+  "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-insurance.webp",
+  "imageAlt": "Ilustración: relación entre la vivienda, el préstamo y el seguro de vida.",
   "metaTitle": "¿Es obligatorio el seguro de vida con la hipoteca? | VPI",
   "metaDescription": "Distingue garantía exigida, póliza alternativa y producto combinado. Revisa el artículo 17 y el ámbito temporal antes de cambiar.",
   "sections": [
@@ -981,8 +981,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Responsabilidad Civil para Perros en Madrid: Guía de la Ley de Bienestar Animal",
   "excerpt": "Norma local, responsabilidad civil y documentación que conviene comprobar en Madrid.",
-  "image": "/images/blog/blog_perros_rc_madrid_1776077914058.webp",
-  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "image": "/images/editorial-reviewed/legacy-v1/dog-liability-madrid-law.webp",
+  "imageAlt": "Ilustración: responsabilidad civil y documentación del seguro de un perro.",
   "metaTitle": "Seguro Perros Madrid 2026: Ley Bienestar Animal | VPI",
   "metaDescription": "Norma local, responsabilidad civil y documentación que conviene comprobar en Madrid.",
   "sections": [
@@ -1002,14 +1002,14 @@ export const blogPosts: BlogPost[] = [
   "date": "2026-04-13",
   "readTime": "6 min",
   "category": "consejos",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "slug": "seguro-perros-madrid-ley-bienestar-2026"
 },
   {
   "title": "Asesoramiento y comparador online: cómo combinar la información",
   "excerpt": "Comprueba qué compara un portal, quién te asesora y qué condiciones respaldan el precio. No todos los canales tienen el mismo alcance.",
-  "image": "/images/blog/blog_asesor_vs_comparador_1776077957194.webp",
-  "imageAlt": "Escena ilustrativa relacionada con documentos y asesoramiento de seguros",
+  "image": "/images/editorial-reviewed/legacy-v1/advisor-vs-comparison-site.webp",
+  "imageAlt": "Ilustración: comparación de una oferta digital y revisión de sus condiciones.",
   "metaTitle": "Asesoramiento y comparador online: cómo combinar la información | VPI",
   "metaDescription": "Comprueba qué compara un portal, quién te asesora y qué condiciones respaldan el precio. No todos los canales tienen el mismo alcance.",
   "sections": [
@@ -1045,8 +1045,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Seguros en Boadilla del Monte: cómo revisar tu protección",
   "excerpt": "Comprobaciones locales para salud, hogar, vida y actividad profesional, sin prometer precios ni coberturas universales.",
-  "image": "/images/premium/hero-family.webp",
-  "imageAlt": "Asesoramiento de seguros para familias en Boadilla del Monte",
+  "image": "/images/editorial-reviewed/legacy-v1/insurance-boadilla.webp",
+  "imageAlt": "Ilustración: protección de vivienda y familia en un entorno urbano.",
   "metaTitle": "Seguros en Boadilla del Monte: cómo revisar tu protección | VPI",
   "metaDescription": "Comprobaciones locales para salud, hogar, vida y actividad profesional, sin prometer precios ni coberturas universales.",
   "sections": [
@@ -1112,8 +1112,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Seguro de responsabilidad civil para perros en Madrid: qué comprobar",
   "excerpt": "La obligación local, la cobertura de hogar y una póliza específica son cuestiones distintas. Revisa límites, personas cubiertas y exclusiones.",
-  "image": "/images/products/mascotas-hero.jpg",
-  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "image": "/images/editorial-reviewed/legacy-v1/mandatory-dog-insurance-madrid.webp",
+  "imageAlt": "Ilustración: comprobación de obligaciones y cobertura de responsabilidad de perros.",
   "metaTitle": "Seguro de responsabilidad civil para perros en Madrid: qué comprobar | VPI",
   "metaDescription": "La obligación local, la cobertura de hogar y una póliza específica son cuestiones distintas. Revisa límites, personas cubiertas y exclusiones.",
   "sections": [
@@ -1168,14 +1168,14 @@ export const blogPosts: BlogPost[] = [
   "date": "2026-04-14",
   "readTime": "20 min",
   "category": "consejos",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "slug": "seguro-perro-obligatorio-madrid"
 },
   {
   "title": "Cuánto cuesta un seguro de salud en Madrid: cómo comparar presupuestos",
   "excerpt": "Compara prima anual y copagos con ofertas equivalentes. Ejemplos hipotéticos, aceptación y fiscalidad sin promesas de ahorro.",
-  "image": "/images/products/salud-hero.jpg",
-  "imageAlt": "Análisis de costes de seguros de salud en la Comunidad de Madrid",
+  "image": "/images/editorial-reviewed/legacy-v1/health-insurance-cost-madrid.webp",
+  "imageAlt": "Ilustración: desglose de prima y gastos de un seguro de salud.",
   "metaTitle": "Cuánto cuesta un seguro de salud en Madrid: cómo comparar presupuestos | VPI",
   "metaDescription": "Compara prima anual y copagos con ofertas equivalentes. Ejemplos hipotéticos, aceptación y fiscalidad sin promesas de ahorro.",
   "sections": [
@@ -1242,8 +1242,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Seguro dental para familias en Madrid: actos, precios y acceso",
   "excerpt": "Compara actos incluidos, tarifas por tratamiento y red dental. Revisa también la asistencia pública bucodental disponible.",
-  "image": "/images/products/dental-hero.webp",
-  "imageAlt": "Familia en Madrid cuidando su salud dental con un seguro profesional",
+  "image": "/images/editorial-reviewed/legacy-v1/family-dental-madrid.webp",
+  "imageAlt": "Ilustración: planificación de cuidados y actos dentales para una familia.",
   "metaTitle": "Seguro dental para familias en Madrid: actos, precios y acceso | VPI",
   "metaDescription": "Compara actos incluidos, tarifas por tratamiento y red dental. Revisa también la asistencia pública bucodental disponible.",
   "sections": [
@@ -1310,8 +1310,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Mejor seguro de salud para autónomos en Madrid: Guía fiscal y médica 2026",
   "excerpt": "¿Eres autónomo en Madrid? Aprovecha las ventajas fiscales y elige el seguro médico que de verdad te proteja ante bajas laborales e imprevistos.",
-  "image": "/images/products/negocio.webp",
-  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.webp",
+  "imageAlt": "Ilustración: organización de la cobertura médica para una persona autónoma.",
   "metaTitle": "Seguro Salud Autónomos Madrid 2026 · Guía Fiscal y Precios",
   "metaDescription": "Buscas seguro de salud para autónomos en Madrid? Revisa qué coberturas pueden encajar y cómo comprobar, de forma condicional, el tratamiento fiscal de la prima.",
   "sections": [
@@ -1370,14 +1370,14 @@ export const blogPosts: BlogPost[] = [
   "date": "2026-04-14",
   "readTime": "24 min",
   "category": "consejos",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "slug": "mejor-seguro-salud-autonomos-madrid"
 },
   {
   "title": "Seguro de vida vinculado a la hipoteca en Boadilla: qué revisar",
   "excerpt": "Una guía para revisar capital, garantías, renovación y condiciones cuando el seguro de vida está vinculado a una hipoteca.",
-  "image": "/images/products/proteccion-juridica.webp",
-  "imageAlt": "Vivienda en Boadilla del Monte protegida con un seguro de vida independiente",
+  "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-boadilla.webp",
+  "imageAlt": "Ilustración: comparación del seguro de vida y la protección de una vivienda hipotecada.",
   "metaTitle": "Seguro de vida e hipoteca en Boadilla · Qué revisar",
   "metaDescription": "Qué revisar en un seguro de vida vinculado a una hipoteca: capital, garantías, renovación y condiciones de sustitución.",
   "sections": [
@@ -1431,14 +1431,14 @@ export const blogPosts: BlogPost[] = [
   "date": "2026-04-14",
   "readTime": "21 min",
   "category": "consejos",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "slug": "seguros-vida-hipoteca-boadilla-madrid"
 },
   {
   "title": "Seguro de accidentes de convenio en Madrid: cómo comprobar la obligación",
   "excerpt": "Identifica convenio, personas y capitales exigidos. Distingue seguro de convenio, mutua y responsabilidad civil patronal.",
-  "image": "/images/products/accidentes-hero.webp",
-  "imageAlt": "Equipo de trabajo en Madrid protegido con seguro de accidentes de convenio obligatorio",
+  "image": "/images/editorial-reviewed/legacy-v1/employer-accident-insurance-madrid.webp",
+  "imageAlt": "Ilustración: comprobación del convenio y de las coberturas de accidentes laborales.",
   "metaTitle": "Seguro de accidentes de convenio en Madrid: cómo comprobar la obligación | VPI",
   "metaDescription": "Identifica convenio, personas y capitales exigidos. Distingue seguro de convenio, mutua y responsabilidad civil patronal.",
   "sections": [
@@ -1506,8 +1506,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Seguros de ahorro y jubilación en Madrid: Cómo asegurar tu futuro 2026",
   "excerpt": "¿Preocupado por la jubilación en Madrid? Análisis de los mejores planes de ahorro, PIAS y seguros de vida-ahorro frente a la volatilidad del mercado en 2026.",
-  "image": "/images/products/viaje-hero.webp",
-  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "image": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.webp",
+  "imageAlt": "Ilustración: planificación gradual del ahorro y horizonte de jubilación.",
   "metaTitle": "Seguro Ahorro Jubilación Madrid · Tu Futuro Seguro 2026",
   "metaDescription": "Buscas seguridad para tu jubilación en Madrid? Análisis de PIAS, seguros de ahorro y planes de pensiones 2026. Asesoramiento financiero experto en Boadilla.",
   "sections": [
@@ -1559,14 +1559,14 @@ export const blogPosts: BlogPost[] = [
   "date": "2026-04-14",
   "readTime": "23 min",
   "category": "consejos",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "slug": "seguro-ahorro-jubilacion-madrid"
 },
   {
   "title": "Seguro médico para autónomos en Madrid: cobertura y alcance fiscal",
   "excerpt": "Si eres autónomo en Madrid, tu seguro médico privado puede ser deducible en el IRPF. Te explicamos cuánto, cómo y qué tipo de cobertura te conviene según tu situación.",
-  "image": "/images/products/health-medical-care.webp",
-  "imageAlt": "Autónomo revisando opciones de seguro médico y su documentación fiscal",
+  "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.webp",
+  "imageAlt": "Ilustración: separación de gasto sanitario y condiciones de deducción fiscal.",
   "metaTitle": "Seguro médico para autónomos en Madrid: cobertura y fiscalidad",
   "metaDescription": "Revisa la cobertura de salud para autónomos y el alcance fiscal de las primas según la estimación directa, la normativa y tus circunstancias.",
   "sections": [
@@ -1652,8 +1652,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Seguro de decesos en Madrid: qué cubre, qué gestiona y por qué importa antes de necesitarlo",
   "excerpt": "El seguro de decesos no es solo para mayores. Cubre los gastos del sepelio, gestiona los trámites y acompaña a la familia. Te explicamos todo sin eufemismos.",
-  "image": "/images/products/accidentes-hero.webp",
-  "imageAlt": "Imagen ilustrativa del tema; no representa un caso de cliente de VPI",
+  "image": "/images/editorial-reviewed/legacy-v1/family-funeral-madrid.webp",
+  "imageAlt": "Ilustración: preparación documental y acompañamiento familiar ante un fallecimiento.",
   "metaTitle": "Seguro de decesos en Madrid: qué cubre y gestiona",
   "metaDescription": "El seguro de decesos no es solo para mayores. Cubre los gastos del sepelio, gestiona los trámites y acompaña a la familia. Te explicamos todo sin eufemismos.",
   "sections": [
@@ -1709,7 +1709,7 @@ export const blogPosts: BlogPost[] = [
     }
   ],
   "date": "2026-04-17",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-14",
   "readTime": "20 min",
   "category": "consejos",
   "googleReviewsUrl": "https://www.google.com/search?q=Valent%C3%ADn+Protecci%C3%B3n+Integral+Rese%C3%B1as&tbm=lcl#lkt=LocalPoiReviews",
@@ -1719,8 +1719,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Seguro dental o salud completa: diferencias y cómo comparar",
   "excerpt": "Separa atención dental, asistencia ambulatoria y hospitalización. Compara actos, red y coste total sin garantías universales.",
-  "image": "/images/products/dental-hero.webp",
-  "imageAlt": "Comparación entre seguro dental y seguro de salud completo en Madrid",
+  "image": "/images/editorial-reviewed/legacy-v1/dental-vs-health-madrid.webp",
+  "imageAlt": "Ilustración: diferencias entre cobertura dental y asistencia sanitaria completa.",
   "metaTitle": "Seguro dental o salud completa: diferencias y cómo comparar | VPI",
   "metaDescription": "Separa atención dental, asistencia ambulatoria y hospitalización. Compara actos, red y coste total sin garantías universales.",
   "sections": [
@@ -1789,8 +1789,8 @@ export const blogPosts: BlogPost[] = [
   {
   "title": "Cómo aplicar protector solar: cantidad, reaplicación y errores",
   "excerpt": "Consejos de fuentes sanitarias públicas para combinar protector solar, ropa y sombra. Sin protección total ni recomendaciones universales de producto.",
-  "image": "/images/blog/protector-solar-beneficios.jpg",
-  "imageAlt": "Mujer joven aplicándose protector solar en la cara frente a un espejo, cuidado de la piel y fotoprotección diaria",
+  "image": "/images/editorial-reviewed/legacy-v1/sunscreen-guide.webp",
+  "imageAlt": "Ilustración: protección solar mediante sombra, ropa y fotoprotector.",
   "metaTitle": "Cómo aplicar protector solar: cantidad, reaplicación y errores | VPI",
   "metaDescription": "Consejos de fuentes sanitarias públicas para combinar protector solar, ropa y sombra. Sin protección total ni recomendaciones universales de producto.",
   "sections": [

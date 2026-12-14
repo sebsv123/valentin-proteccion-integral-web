@@ -1,0 +1,669 @@
+[
+  {
+    "id": "blog-health-value-2026",
+    "legacyImage": "/images/products/salud-hero.jpg",
+    "legacySha256": "045d6a50d8858dcfd3e6fdc5ff9de8f7196c7df4627cdf6e1c7c418223745a77",
+    "image": "/images/editorial-reviewed/legacy-v1/health-value-2026.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/health-value-2026.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 10512,
+    "sha256": "d0fb610192e659839323c7de242db1709474e99b5feaf300443aa2351dc45ad5",
+    "alt": {
+      "es": "Ilustración: comparación de protección sanitaria y presupuesto.",
+      "en": "Illustration: comparing healthcare protection and budget."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/mejor-seguro-medico-calidad-precio-espana",
+      "/en/blog/best-value-health-insurance-spain"
+    ]
+  },
+  {
+    "id": "blog-insurance-reviews",
+    "legacyImage": "/images/home/handshake-real.jpg",
+    "legacySha256": "33d515268533e4a5894829ad469b3494149e447a8cb771b20198b4c9cdc01877",
+    "image": "/images/editorial-reviewed/legacy-v1/insurance-reviews.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/insurance-reviews.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 8294,
+    "sha256": "db0779a9474d5cc5e13363b78afa5f8eff0b2ba52a86794c273aa3d9ed9a5186",
+    "alt": {
+      "es": "Ilustración: lectura crítica de opiniones y condiciones de una póliza.",
+      "en": "Illustration: reading reviews alongside policy terms."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/fiarse-opiniones-para-elegir-seguro",
+      "/en/blog/insurance-reviews-and-comparisons"
+    ]
+  },
+  {
+    "id": "blog-add-people-health-policy",
+    "legacyImage": "/images/premium/hero-family.webp",
+    "legacySha256": "3763c96d0a50d87093b52ed2f4837611f7aa4f92651a3ba059b472470e3f3ba5",
+    "image": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 7552,
+    "sha256": "9101f436de9b4de8a4985831cf455260a594e63ebab777d87a87021e04def49c",
+    "alt": {
+      "es": "Ilustración: incorporación de personas a una póliza y coordinación de fechas.",
+      "en": "Illustration: adding people to a policy and coordinating dates."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/incluir-personas-poliza-medica",
+      "/en/blog/add-people-to-health-insurance"
+    ]
+  },
+  {
+    "id": "blog-newborn-health-cover",
+    "legacyImage": "/images/home/family-window.jpg",
+    "legacySha256": "a763d3776af039bc3d4fefbf93b0259d9e3456eeb23588ba7c1994f0c9bd4684",
+    "image": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 8444,
+    "sha256": "be56c715ac0f86cd0ccc38a1574e59fee55ae23d53f19767aaf5ac54d39b7cba",
+    "alt": {
+      "es": "Ilustración: preparación de la cobertura sanitaria de un recién nacido.",
+      "en": "Illustration: preparing health cover for a newborn."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguros-salud-cubren-recien-nacidos",
+      "/en/blog/health-insurance-newborn-cover"
+    ]
+  },
+  {
+    "id": "blog-policy-cover-details",
+    "legacyImage": "/images/products/proteccion-juridica.webp",
+    "legacySha256": "f3192c3e4b8bfb350fe1aa2072456f7b810751a28c5a7a6b6a9ec965b02b2f07",
+    "image": "/images/editorial-reviewed/legacy-v1/policy-cover-details.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/policy-cover-details.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 7040,
+    "sha256": "09fa59783ad0cd3e505f9d4b905ed3f1cf5692b64cd77918ff3a752b6d57b73c",
+    "alt": {
+      "es": "Ilustración: revisión de la documentación y las condiciones del seguro.",
+      "en": "Illustration: reviewing insurance documents and policy terms."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/donde-consultar-que-incluye-mi-poliza",
+      "/en/blog/where-to-check-your-insurance-cover"
+    ]
+  },
+  {
+    "id": "blog-health-travel-assistance",
+    "legacyImage": "/images/products/viaje-hero.jpg",
+    "legacySha256": "d75a613481efa3b4fe2ea6c119919d6c1bea201f9108edd4957ff19ffb34417c",
+    "image": "/images/editorial-reviewed/legacy-v1/health-travel-assistance.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/health-travel-assistance.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 9232,
+    "sha256": "141cb8c088173e01229b989e3ead56d1eb1f9989b18b6bbdcd85c6e316003429",
+    "alt": {
+      "es": "Ilustración: equipaje, territorio y alcance de la asistencia sanitaria en viaje.",
+      "en": "Illustration: luggage, territory and travel medical assistance."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-medico-asistencia-en-viaje-que-cubre",
+      "/en/blog/travel-medical-assistance-insurance"
+    ]
+  },
+  {
+    "id": "blog-term-life-insurance",
+    "legacyImage": "/images/products/vida-hero.jpg",
+    "legacySha256": "a763d3776af039bc3d4fefbf93b0259d9e3456eeb23588ba7c1994f0c9bd4684",
+    "image": "/images/editorial-reviewed/legacy-v1/term-life-insurance.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/term-life-insurance.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 9454,
+    "sha256": "12f14dae70392c15fa6cddbefdcd2a46b167ee101444fab2dc106b2d27445416",
+    "alt": {
+      "es": "Ilustración: protección económica del hogar mediante un seguro de vida riesgo.",
+      "en": "Illustration: financial protection for a household through term life insurance."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-de-vida-riesgo-que-es",
+      "/en/blog/life-insurance-cover-guide"
+    ]
+  },
+  {
+    "id": "blog-life-insurance-types",
+    "legacyImage": "/images/products/vida-hero.webp",
+    "legacySha256": "5978124547ed6fcf9783925c42a8816421e5c7ad288fc5e1ea9fe633df7306d0",
+    "image": "/images/editorial-reviewed/legacy-v1/life-insurance-types.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/life-insurance-types.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 7768,
+    "sha256": "d6136a83630ad94d65d91390ffd52ca3d4ab8f24f898f84be746e14370f22267",
+    "alt": {
+      "es": "Ilustración: distintas finalidades de los seguros de vida: protección y ahorro.",
+      "en": "Illustration: different purposes of life insurance: protection and savings."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/tipos-de-seguros-de-vida",
+      "/en/blog/types-of-life-insurance"
+    ]
+  },
+  {
+    "id": "blog-insurance-agent-benefits",
+    "legacyImage": "/images/blog/ventajas-mediador-de-seguros.webp",
+    "legacySha256": "f990c63ebc9a01b0af3a204e691139caa58985351551460e9136a969431bb7d0",
+    "image": "/images/editorial-reviewed/legacy-v1/insurance-agent-benefits.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/insurance-agent-benefits.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 7634,
+    "sha256": "c282f34404664b6c9d105014d3d55dd94828b5d0f803f0bd34c05bf935acef18",
+    "alt": {
+      "es": "Ilustración: mesa de asesoramiento para revisar y comparar condiciones.",
+      "en": "Illustration: a desk for reviewing and discussing insurance terms."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/ventajas-agente-de-seguros",
+      "/en/blog/insurance-agent-benefits"
+    ]
+  },
+  {
+    "id": "blog-private-health-madrid",
+    "legacyImage": "/images/blog/seguro-medico-privado-madrid.webp",
+    "legacySha256": "78dc20a27730712103400e2693ea106e2c9b85ef485a6a4438ec37bd3dd5ba88",
+    "image": "/images/editorial-reviewed/legacy-v1/private-health-madrid.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/private-health-madrid.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 7508,
+    "sha256": "6702bbb800ee51d3dabd2708f2607ebf50e85da9f6edb384b23248219e02e3b1",
+    "alt": {
+      "es": "Ilustración: organización de la asistencia médica privada en Madrid.",
+      "en": "Illustration: organising private healthcare in Madrid."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-medico-privado-madrid",
+      "/en/blog/private-health-insurance-madrid"
+    ]
+  },
+  {
+    "id": "blog-best-health-madrid-2026",
+    "legacyImage": "/images/blog/blog_salud_madrid_2026_1776077536984.webp",
+    "legacySha256": "d70d60e1dde25c720834a13692bbbbc2efb920163a28183f7f747893b3a4d1c9",
+    "image": "/images/editorial-reviewed/legacy-v1/best-health-madrid-2026.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/best-health-madrid-2026.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 8992,
+    "sha256": "78f7e9fd72ba10b3e1a6c9ce28263f70f77fc238155675ee59a909b5e890a0a4",
+    "alt": {
+      "es": "Ilustración: comparación de cobertura y condiciones sanitarias en Madrid.",
+      "en": "Illustration: comparing healthcare cover and terms in Madrid."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/mejor-seguro-salud-madrid-2026",
+      "/en/blog/best-health-insurance-madrid-2026"
+    ]
+  },
+  {
+    "id": "blog-health-guide-spain-2026",
+    "legacyImage": "/images/blog/blog-team.jpg",
+    "legacySha256": "e258cc45a48e0d09ee425a784b8caa0ce4170ac728c5fa7b877ec395f0b11cc1",
+    "image": "/images/editorial-reviewed/legacy-v1/health-guide-spain-2026.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/health-guide-spain-2026.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 9238,
+    "sha256": "22e923cd41e947f56be1a73cabf2d3bdda99e6e1f5cf36a2d61d591559b6ff8b",
+    "alt": {
+      "es": "Ilustración: guía documental para organizar la cobertura sanitaria en España.",
+      "en": "Illustration: a document guide to organising healthcare cover in Spain."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/guia-seguro-salud-espana-2026",
+      "/en/blog/health-insurance-guide-spain-2026"
+    ]
+  },
+  {
+    "id": "blog-family-life-insurance",
+    "legacyImage": "/images/home/family-window.jpg",
+    "legacySha256": "a763d3776af039bc3d4fefbf93b0259d9e3456eeb23588ba7c1994f0c9bd4684",
+    "image": "/images/editorial-reviewed/legacy-v1/family-life-insurance.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/family-life-insurance.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 10276,
+    "sha256": "5fba9cf74393d84854de452d4c8087bcc18df6391bd9d1cd04d8973daace1414",
+    "alt": {
+      "es": "Ilustración: necesidades económicas y protección de un hogar familiar.",
+      "en": "Illustration: financial needs and protection for a family household."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-vida-esencial-familia",
+      "/en/blog/life-insurance-family-protection"
+    ]
+  },
+  {
+    "id": "blog-pet-insurance-worth-it",
+    "legacyImage": "/images/products/mascotas-hero-real.jpg",
+    "legacySha256": "9539032814b8379130672c906d61edfa3c4e7967cec9efe75872436b53777839",
+    "image": "/images/editorial-reviewed/legacy-v1/pet-insurance-worth-it.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/pet-insurance-worth-it.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 8018,
+    "sha256": "c52faecac83da05351db4b966695aacf7484e233688b1477c413fd09765629ab",
+    "alt": {
+      "es": "Ilustración: cuidados veterinarios y responsabilidad en seguros de mascotas.",
+      "en": "Illustration: veterinary care and liability in pet insurance."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguros-mascotas-2026-vale-la-pena",
+      "/en/blog/pet-insurance-worth-it-2026"
+    ]
+  },
+  {
+    "id": "blog-mortgage-life-insurance",
+    "legacyImage": "/images/blog/blog_vida_hipoteca_1776077585025.webp",
+    "legacySha256": "14ea8305dc8470fec2352f9981fea3708fdfe8d29c1202060159905ef6641c6b",
+    "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-insurance.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/mortgage-life-insurance.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 9094,
+    "sha256": "74e36f617ec625cb087f99d984915c505e8606349faef69f3298bde3814d9327",
+    "alt": {
+      "es": "Ilustración: relación entre la vivienda, el préstamo y el seguro de vida.",
+      "en": "Illustration: the relationship between a home, a loan and life insurance."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-vida-hipoteca-obligatorio",
+      "/en/blog/life-insurance-required-with-mortgage"
+    ]
+  },
+  {
+    "id": "blog-dog-liability-madrid-law",
+    "legacyImage": "/images/blog/blog_perros_rc_madrid_1776077914058.webp",
+    "legacySha256": "c83858a34d4452b55c6b5ebe2543466b5672f1859c6d8a51cbf3481e886a6bc1",
+    "image": "/images/editorial-reviewed/legacy-v1/dog-liability-madrid-law.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/dog-liability-madrid-law.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 7156,
+    "sha256": "b6373b97a27a42b2599be535546ba7a3af49ced5cdb89824eff8ece489c84eda",
+    "alt": {
+      "es": "Ilustración: responsabilidad civil y documentación del seguro de un perro.",
+      "en": "Illustration: liability and insurance documents for a dog."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-perros-madrid-ley-bienestar-2026",
+      "/en/blog/dog-liability-insurance-madrid-2026"
+    ]
+  },
+  {
+    "id": "blog-advisor-vs-comparison-site",
+    "legacyImage": "/images/blog/blog_asesor_vs_comparador_1776077957194.webp",
+    "legacySha256": "0d8140c44a1e23c3df9f72aa029d30ac021440108bf7a0956e258764c603fea1",
+    "image": "/images/editorial-reviewed/legacy-v1/advisor-vs-comparison-site.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/advisor-vs-comparison-site.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 7916,
+    "sha256": "57593e96d527455de9f2324baba54e523d62deaf4e0baa789a39006fcfb3d15c",
+    "alt": {
+      "es": "Ilustración: comparación de una oferta digital y revisión de sus condiciones.",
+      "en": "Illustration: comparing an online offer and reviewing its terms."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/asesor-seguros-vs-portal-online",
+      "/en/blog/insurance-advisor-vs-comparison-site"
+    ]
+  },
+  {
+    "id": "blog-insurance-boadilla",
+    "legacyImage": "/images/premium/hero-family.webp",
+    "legacySha256": "3763c96d0a50d87093b52ed2f4837611f7aa4f92651a3ba059b472470e3f3ba5",
+    "image": "/images/editorial-reviewed/legacy-v1/insurance-boadilla.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/insurance-boadilla.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 8500,
+    "sha256": "be910f026f288517819a5a133c56bb75fb3fb0211420f3b6a6b14f488782d857",
+    "alt": {
+      "es": "Ilustración: protección de vivienda y familia en un entorno urbano.",
+      "en": "Illustration: home and family protection in a neighbourhood."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguros-boadilla-del-monte",
+      "/en/blog/insurance-boadilla-del-monte"
+    ]
+  },
+  {
+    "id": "blog-mandatory-dog-insurance-madrid",
+    "legacyImage": "/images/products/mascotas-hero.jpg",
+    "legacySha256": "c4f4c480520f646542028d1dcb890532f90a29e8b1dcb95aa8dcded4b09edd32",
+    "image": "/images/editorial-reviewed/legacy-v1/mandatory-dog-insurance-madrid.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/mandatory-dog-insurance-madrid.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 6906,
+    "sha256": "3944e1c219c470d2cc747dd23985dff5ba215d4ef684dea423b43030d30983dc",
+    "alt": {
+      "es": "Ilustración: comprobación de obligaciones y cobertura de responsabilidad de perros.",
+      "en": "Illustration: checking duties and liability cover for dogs."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-perro-obligatorio-madrid",
+      "/en/blog/mandatory-dog-insurance-madrid"
+    ]
+  },
+  {
+    "id": "blog-health-insurance-cost-madrid",
+    "legacyImage": "/images/products/salud-hero.jpg",
+    "legacySha256": "045d6a50d8858dcfd3e6fdc5ff9de8f7196c7df4627cdf6e1c7c418223745a77",
+    "image": "/images/editorial-reviewed/legacy-v1/health-insurance-cost-madrid.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/health-insurance-cost-madrid.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 7284,
+    "sha256": "539013f71f154d344eb5f9d60e0b40133044fcec32f8e32d90aedf70825bc707",
+    "alt": {
+      "es": "Ilustración: desglose de prima y gastos de un seguro de salud.",
+      "en": "Illustration: breaking down premiums and healthcare insurance costs."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/cuanto-cuesta-seguro-salud-madrid",
+      "/en/blog/health-insurance-cost-madrid"
+    ]
+  },
+  {
+    "id": "blog-family-dental-madrid",
+    "legacyImage": "/images/products/dental-hero.webp",
+    "legacySha256": "bc357e49b18489766ba4922f3d82bd04c94103ec2d196c1da8180b88434adf1a",
+    "image": "/images/editorial-reviewed/legacy-v1/family-dental-madrid.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/family-dental-madrid.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 11650,
+    "sha256": "4c2dba08e605a66feddbfaaeb25d44212d00822ad21ace681720f0b01582e2d8",
+    "alt": {
+      "es": "Ilustración: planificación de cuidados y actos dentales para una familia.",
+      "en": "Illustration: planning dental care and services for a family."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-dental-familias-madrid",
+      "/en/blog/family-dental-insurance-madrid"
+    ]
+  },
+  {
+    "id": "blog-self-employed-health-madrid",
+    "legacyImage": "/images/products/negocio.webp",
+    "legacySha256": "973da78594fd8ac758a1702ca1b438e21ba06734fc0c0025969265fb832c3312",
+    "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 7664,
+    "sha256": "b6bf47574a651ed03ff4120097bb38766eb20a76aa0d726ed98a4067a222a9e9",
+    "alt": {
+      "es": "Ilustración: organización de la cobertura médica para una persona autónoma.",
+      "en": "Illustration: organising healthcare cover for a self-employed person."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/mejor-seguro-salud-autonomos-madrid",
+      "/en/blog/best-health-insurance-self-employed-madrid"
+    ]
+  },
+  {
+    "id": "blog-mortgage-life-boadilla",
+    "legacyImage": "/images/products/proteccion-juridica.webp",
+    "legacySha256": "f3192c3e4b8bfb350fe1aa2072456f7b810751a28c5a7a6b6a9ec965b02b2f07",
+    "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-boadilla.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/mortgage-life-boadilla.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 9740,
+    "sha256": "3a6ee87e2593160e0ab85495bc9aabc8e9b8206daf4972d5bf4ef986b5d3cc13",
+    "alt": {
+      "es": "Ilustración: comparación del seguro de vida y la protección de una vivienda hipotecada.",
+      "en": "Illustration: comparing life insurance and protection for a mortgaged home."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguros-vida-hipoteca-boadilla-madrid",
+      "/en/blog/mortgage-life-insurance-boadilla"
+    ]
+  },
+  {
+    "id": "blog-employer-accident-insurance-madrid",
+    "legacyImage": "/images/products/accidentes-hero.webp",
+    "legacySha256": "d1a9804174e7882378384cc64e6c167a25b312b4345406e8336b66faa26d79e0",
+    "image": "/images/editorial-reviewed/legacy-v1/employer-accident-insurance-madrid.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/employer-accident-insurance-madrid.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 6110,
+    "sha256": "b3c980a25b3529d28c26ac848aa8870c04e014bde836ff8f7e69c72028274403",
+    "alt": {
+      "es": "Ilustración: comprobación del convenio y de las coberturas de accidentes laborales.",
+      "en": "Illustration: checking the collective agreement and workplace accident cover."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-accidentes-convenio-madrid",
+      "/en/blog/employer-accident-insurance-madrid"
+    ]
+  },
+  {
+    "id": "blog-retirement-savings-madrid",
+    "legacyImage": "/images/products/viaje-hero.webp",
+    "legacySha256": "ced86234b03c0ee90d06ce71e664497c803705b4484cbd34ee409920a94786b6",
+    "image": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 9146,
+    "sha256": "3cc2c6b799ce11b645330f6132dd622aaa317fb7703154d20338f29faa2db21f",
+    "alt": {
+      "es": "Ilustración: planificación gradual del ahorro y horizonte de jubilación.",
+      "en": "Illustration: gradual savings planning and a retirement horizon."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-ahorro-jubilacion-madrid",
+      "/en/blog/retirement-savings-insurance-madrid"
+    ]
+  },
+  {
+    "id": "blog-self-employed-health-tax",
+    "legacyImage": "/images/products/health-medical-care.webp",
+    "legacySha256": "206022c25de71b75105621c81a5d09dfe090af1436e55cb1614e37ff50c59524",
+    "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 7466,
+    "sha256": "a6602c6485a69b4a6840d5c3810ed0efc9f77b7669ede3499cb8e785a0bdb07e",
+    "alt": {
+      "es": "Ilustración: separación de gasto sanitario y condiciones de deducción fiscal.",
+      "en": "Illustration: separating healthcare costs and tax deduction conditions."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-medico-autonomos-madrid-deduccion-fiscal",
+      "/en/blog/self-employed-health-insurance-tax-deduction"
+    ]
+  },
+  {
+    "id": "blog-family-funeral-madrid",
+    "legacyImage": "/images/products/accidentes-hero.webp",
+    "legacySha256": "d1a9804174e7882378384cc64e6c167a25b312b4345406e8336b66faa26d79e0",
+    "image": "/images/editorial-reviewed/legacy-v1/family-funeral-madrid.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/family-funeral-madrid.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 10540,
+    "sha256": "15ef07cdc554d0d1846d970c26d043957a0ce0dfed64879b0082019f35a44134",
+    "alt": {
+      "es": "Ilustración: preparación documental y acompañamiento familiar ante un fallecimiento.",
+      "en": "Illustration: document preparation and family support following a death."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-decesos-familiar-madrid-que-cubre",
+      "/en/blog/funeral-insurance-madrid-guide"
+    ]
+  },
+  {
+    "id": "blog-dental-vs-health-madrid",
+    "legacyImage": "/images/products/dental-hero.webp",
+    "legacySha256": "bc357e49b18489766ba4922f3d82bd04c94103ec2d196c1da8180b88434adf1a",
+    "image": "/images/editorial-reviewed/legacy-v1/dental-vs-health-madrid.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/dental-vs-health-madrid.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 10464,
+    "sha256": "5c501751e9149284ea25d24bf8dd2658d16f8fce9f7f4156bccdb7df766fd96c",
+    "alt": {
+      "es": "Ilustración: diferencias entre cobertura dental y asistencia sanitaria completa.",
+      "en": "Illustration: differences between dental and comprehensive healthcare cover."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/seguro-dental-vs-salud-completa-madrid",
+      "/en/blog/dental-vs-comprehensive-health-insurance"
+    ]
+  },
+  {
+    "id": "blog-sunscreen-guide",
+    "legacyImage": "/images/blog/protector-solar-beneficios.jpg",
+    "legacySha256": "828b1631ea6d882f74ba87fedbc472f665f3678beaae817faabf453f57f910f6",
+    "image": "/images/editorial-reviewed/legacy-v1/sunscreen-guide.webp",
+    "source": "/images/editorial-reviewed/legacy-v1/sunscreen-guide.svg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 7948,
+    "sha256": "03fcc6cb02b8322c86bb9554c9a8fe019297bd74425d9cba519656705be23f70",
+    "alt": {
+      "es": "Ilustración: protección solar mediante sombra, ropa y fotoprotector.",
+      "en": "Illustration: sun protection through shade, clothing and sunscreen."
+    },
+    "createdAt": "2026-12-14",
+    "author": "Ilustración vectorial original creada mediante código con asistencia de Codex para VPI",
+    "provenance": "SVG original incluido; construcción geométrica sin fotografías, fuentes, iconos o recursos externos",
+    "rights": "Recurso original del proyecto; sin licencia de terceros ni atribución de personas reales; no se afirma una cesión humana independiente.",
+    "uses": [
+      "/blog/como-aplicar-protector-solar-beneficios",
+      "/en/blog/how-to-apply-sunscreen"
+    ]
+  }
+]
