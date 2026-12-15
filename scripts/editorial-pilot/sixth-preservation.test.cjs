@@ -3,6 +3,7 @@ const { test } = require("node:test"),
   fs = require("node:fs"),
   { createHash } = require("node:crypto"),
   read = require("../editorial-heritage/load-catalogue.cjs");
+const restorePreviousVisuals = require("../editorial-photography/restore-previous-visuals.cjs");
 const sha = (s) => createHash("sha256").update(s).digest("hex");
 test("all 53 prior records, their localized content and original dates remain identical", () => {
   const expected = JSON.parse(
@@ -12,7 +13,7 @@ test("all 53 prior records, their localized content and original dates remain id
   for (const [id, hash] of Object.entries(expected)) {
     const p = catalogue.find((x) => x.id === id);
     assert(p, id);
-    assert.equal(sha(JSON.stringify(p)), hash, id);
+    assert.equal(sha(JSON.stringify(restorePreviousVisuals(p))), hash, id);
   }
   assert.equal(Object.keys(expected).length, 53);
   const extras = catalogue.filter((p) => !expected[p.id]);

@@ -1,3 +1,4 @@
+import { editorialPhotograph } from '@/lib/editorial-photography';
 import { SixthTool } from '@/components/editorial-pilot/sixth-tools';
 import { SixthContact } from '@/components/editorial-pilot/sixth-contact';
 import { SixthRelated } from '@/components/editorial-pilot/sixth-related';
@@ -102,7 +103,7 @@ export function pilotMetadata(id: PilotId, locale: PilotLocale): Metadata {
         : reviewed,
       images: [
         {
-          url: domain + pilotAsset(`${id}-${locale}-social.jpg`),
+          url: domain + (editorialPhotograph(`blog-pilot-${id}`)?.social[locale] ?? pilotAsset(`${id}-${locale}-social.jpg`)),
           width: 1200,
           height: 630,
           alt: p.imageAlt,
@@ -113,7 +114,7 @@ export function pilotMetadata(id: PilotId, locale: PilotLocale): Metadata {
       card: 'summary_large_image',
       title: p.metaTitle,
       description: p.metaDescription,
-      images: [domain + pilotAsset(`${id}-${locale}-social.jpg`)],
+      images: [domain + (editorialPhotograph(`blog-pilot-${id}`)?.social[locale] ?? pilotAsset(`${id}-${locale}-social.jpg`))],
     },
   };
 }
@@ -146,7 +147,7 @@ export async function renderPilot(
     ...(published ? { datePublished: published } : {}),
     dateModified: isPilotPublished(id) ? articlePublicationDate(id)! : reviewed,
     mainEntityOfPage: domain + pilotPath(id, locale),
-    image: domain + pilotAsset(`${id}-${locale}-social.jpg`),
+    image: domain + (editorialPhotograph(`blog-pilot-${id}`)?.social[locale] ?? pilotAsset(`${id}-${locale}-social.jpg`)),
     author: { '@type': 'Organization', ...editorialAuthor },
     publisher: {
       '@type': 'Organization',
@@ -217,10 +218,10 @@ export async function renderPilot(
               </div>
               <figure>
                 <Image
-                  unoptimized
-                  src={pilotAsset(`${id}-hero.webp`)}
-                  width={isFourthArticle(id) || isSixthArticle(id) ? 1440 : 1600}
-                  height={isFourthArticle(id) || isSixthArticle(id) ? 810 : 1067}
+                  unoptimized={!editorialPhotograph(`blog-pilot-${id}`)}
+                  src={editorialPhotograph(`blog-pilot-${id}`)?.src ?? pilotAsset(`${id}-hero.webp`)}
+                  width={!editorialPhotograph(`blog-pilot-${id}`) && (isFourthArticle(id) || isSixthArticle(id)) ? 1440 : 1600}
+                  height={!editorialPhotograph(`blog-pilot-${id}`) && (isFourthArticle(id) || isSixthArticle(id)) ? 810 : 1067}
                   priority
                   sizes="(max-width:760px) 100vw, 48vw"
                   alt={p.imageAlt}

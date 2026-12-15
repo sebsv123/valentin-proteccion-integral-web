@@ -13,6 +13,8 @@ const { blogCatalog } = read("lib/blog-catalog.ts"),
   { publishedTools } = read("lib/tools-centre/registry.ts"),
   { pilotRegistry } = read("lib/editorial-pilot/registry.ts"),
   { getIntentRelatedPosts } = read("lib/legacy-editorial-discovery.ts");
+const restorePreviousVisuals = require("../editorial-photography/restore-previous-visuals.cjs");
+const photographs = read("lib/editorial-photography.ts");
 const canonical = (v) =>
   v === null || typeof v !== "object"
     ? JSON.stringify(v)
@@ -65,7 +67,7 @@ test("21 untouched records and all published cohorts remain unchanged", () => {
   for (const [id, hash] of Object.entries(expected))
     assert.equal(
       createHash("sha256")
-        .update(canonical(blogCatalog.find((p) => p.id === id)))
+        .update(canonical(restorePreviousVisuals(blogCatalog.find((p) => p.id === id))))
         .digest("hex"),
       hash,
       id,
@@ -131,11 +133,11 @@ test("all 29 factual reviews survive the authorised visual closure", () => {
   for (const [id, hash] of Object.entries(hashes)) {
     const p = structuredClone(blogCatalog.find(p=>p.id===id));
     delete p.shared.dateModified;
-    for (const content of Object.values(p.content)) if(content) {delete content.image;delete content.imageAlt;}
+    for (const content of Object.values(p.content)) if(content) {delete content.image;delete content.imageAlt;delete content.imageCredit;}
     assert.equal(createHash("sha256").update(canonical(p)).digest("hex"), hash, id);
   }
 });
-test("29 original editorial illustrations replace 23 legacy files without changing those files", () => {
+test("29 archived illustrations and 23 legacy files remain intact; active covers use licensed photography", () => {
   const register=JSON.parse(fs.readFileSync("docs/editorial-heritage/ARTWORK_REGISTER.json"));
   assert.equal(register.length,29);
   assert.equal(new Set(register.map(r=>r.legacyImage)).size,23);
@@ -146,7 +148,7 @@ test("29 original editorial illustrations replace 23 legacy files without changi
     assert(r.bytes<30000);assert.equal(r.width,1200);assert.equal(r.height,630);
     const source=fs.readFileSync("public"+r.source,"utf8");assert(!/<image|<script|https?:\/\/(?!www.w3.org)/.test(source));
     const p=blogCatalog.find(p=>p.id===r.id);
-    for(const l of ["es","en"]){assert.equal(p.content[l].image,r.image);assert.equal(p.content[l].imageAlt,r.alt[l]);}
+    for(const l of ["es","en"]){const photo = photographs.editorialPhotograph(r.id); assert(photo); assert.equal(p.content[l].image,photo.src);assert.equal(p.content[l].imageAlt,photo.alt[l]);}
   }
 });
 test("completed reviews remove documented contractual and medical generalisations in both languages", () => {

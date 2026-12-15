@@ -3,13 +3,14 @@ import { getPilotCatalogEntries } from '@/lib/editorial-pilot/catalog';
 import { blueprintEditorialArticles } from '@/lib/blueprint-editorial-content';
 import type { BlogPost } from '@/lib/blog';
 import { blogPosts } from '@/lib/blog';
+import { editorialPhotograph, withEditorialPhotograph } from '@/lib/editorial-photography';
 import { blogEnglishContent } from '@/lib/blog-en-content';
 
 export type BlogLocale = 'es' | 'en';
 
 export type BlogContent = Pick<
   BlogPost,
-  'title' | 'excerpt' | 'image' | 'imageAlt' | 'metaTitle' | 'metaDescription' | 'sections' | 'tips' | 'faqs'
+  'title' | 'excerpt' | 'image' | 'imageAlt' | 'imageCredit' | 'metaTitle' | 'metaDescription' | 'sections' | 'tips' | 'faqs'
 >;
 
 export type BlogInternalLink =
@@ -147,7 +148,7 @@ const explicitEntries: BlogCatalogEntry[] = reviewedExplicitArticles.map(post =>
 }));
 
 const pilotEntries = getPilotCatalogEntries();
-export const blogCatalog: BlogCatalogEntry[] = [
+const originalBlogCatalog: BlogCatalogEntry[] = [
   ...pilotEntries,
   ...blogPosts.filter((post) => !explicitEntries.some((entry) => entry.slug.es === post.slug)).map(fromBlogPost),
   ...explicitEntries,
@@ -165,6 +166,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     sitemap: { indexableEs: false, priority: 0.6 },
   })),
 ];
+export const blogCatalog: BlogCatalogEntry[] = originalBlogCatalog.map(entry => ({ ...entry, content: {
+  ...entry.content,
+  ...(entry.content.es ? { es: withEditorialPhotograph(entry.content.es, 'es', editorialPhotograph(entry.id)) } : {}),
+  ...(entry.content.en ? { en: withEditorialPhotograph(entry.content.en, 'en', editorialPhotograph(entry.id)) } : {}),
+} }));
 
 export function getBlogPostBySlug(locale: BlogLocale, slug: string) {
   return blogCatalog.find((post) => post.slug[locale] === slug);

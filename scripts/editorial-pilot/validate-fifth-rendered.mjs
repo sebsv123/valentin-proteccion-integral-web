@@ -1,3 +1,4 @@
+import { editorialPhotograph } from '../../lib/editorial-photography.ts';
 /** Protected local review + isolated fifth activation and rebuilt rollback. No remote writes. */
 import assert from "node:assert/strict";
 import { spawn, execFileSync } from "node:child_process";
@@ -151,7 +152,7 @@ async function check(base, active, { preview = false, rollback = false } = {}) {
           const head = h.split("</head>")[0];
           const image =
             "https://valentinproteccionintegral.com" +
-            pilotAsset(`${id}-${locale}-social.jpg`);
+            (editorialPhotograph(`blog-pilot-${id}`)?.social[locale] ?? pilotAsset(`${id}-${locale}-social.jpg`));
           assert.deepEqual(meta(head, "og:image"), [image]);
           assert.deepEqual(meta(head, "twitter:image"), [image]);
           assert.deepEqual(meta(head, "og:image:width"), ["1200"]);

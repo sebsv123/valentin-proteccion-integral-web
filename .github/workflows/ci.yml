@@ -80,8 +80,14 @@ jobs:
       - name: Sixth cohort exhaustive guidance, independent cash oracle and preservation
         run: npm run test:editorial-sixth
 
+      - name: Photographic provenance and nonvisual preservation
+        run: npm run test:editorial-photography
+
       - name: Build
         run: npm run build
+
+      - name: Photographic article HTML, social metadata and resource integrity
+        run: npm run test:editorial-photography:rendered
 
       - name: Editorial catalogue rendered correspondence
         run: npm run test:editorial-discovery:rendered
