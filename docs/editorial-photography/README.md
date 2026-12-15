@@ -9,6 +9,7 @@ La auditoría cubre las 59 entradas y sus 113 versiones: se conservan nueve foto
 - [Registro de procedencia y licencias](REGISTER.json).
 - [Huellas, dimensiones y peso de los 146 recursos nuevos](asset-manifest.json): 50 WebP y 96 JPG sociales localizados.
 - [Condiciones de utilización y comprobación](LICENSE_REVIEW.md).
+- [Decisiones de selección y recorte](SELECTION_DECISIONS.md).
 - [Preparación de publicación y reversión](PUBLICATION_PHOTOGRAPHY.md).
 
 El registro visual tipado aplica exclusivamente imagen, alt, crédito y recurso social. Catálogo, tarjetas, portadas, versiones ES/EN, datos estructurados y OG/Twitter consumen la misma selección. Los textos comerciales, H1/títulos, metadescripciones, rutas, fechas, herramientas y PDFs funcionales se conservan. Se añaden créditos de archivo para que las escenas no se interpreten como clientes o instalaciones de VPI.

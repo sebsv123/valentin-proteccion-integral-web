@@ -4,6 +4,7 @@ type Locale = "es" | "en";
 export type EditorialPhotograph = {
   src: string;
   position?: string;
+  socialFit?: string;
   alt: Record<Locale, string>;
   credit: Record<Locale, string>;
   social: Partial<Record<Locale, string>>;

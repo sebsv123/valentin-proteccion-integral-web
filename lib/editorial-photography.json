@@ -541,8 +541,8 @@
       "en": "A person applying sunscreen to their legs beside the sea"
     },
     "credit": {
-      "es": "Fotografía de archivo: RF._.studio _ / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
-      "en": "Stock photograph: RF._.studio _ / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+      "es": "Fotografía de archivo: R F / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: R F / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
     },
     "social": {
       "es": "/images/editorial-photography/v1/sunscreen-guide-es-social.jpg",
@@ -926,22 +926,23 @@
     }
   },
   "blog-pilot-business": {
-    "src": "/images/editorial-photography/v1/pilot-business.webp",
+    "src": "/images/editorial-photography/v1/pilot-business-30911804.webp",
     "alt": {
-      "es": "Una florista prepara arreglos en el banco de trabajo de su tienda",
-      "en": "A florist preparing arrangements at a workbench in a flower shop"
+      "es": "Dos profesionales preparan pan en el obrador de una panadería",
+      "en": "Two bakers preparing bread in a bakery"
     },
     "credit": {
-      "es": "Fotografía de archivo: Ali Soheil / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
-      "en": "Stock photograph: Ali Soheil / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+      "es": "Fotografía de archivo: Şüheda Yassıkaya / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Şüheda Yassıkaya / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
     },
     "social": {
-      "es": "/images/editorial-photography/v1/pilot-business-es-social.jpg",
-      "en": "/images/editorial-photography/v1/pilot-business-en-social.jpg"
+      "es": "/images/editorial-photography/v1/pilot-business-30911804-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-business-30911804-en-social.jpg"
     },
     "slugs": {
       "es": "que-seguros-necesita-pequena-empresa",
       "en": "insurance-small-business-needs-spain"
-    }
+    },
+    "socialFit": "contain"
   }
 }

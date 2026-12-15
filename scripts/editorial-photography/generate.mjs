@@ -86,13 +86,13 @@ try {
     for (const locale of Object.keys(post.slug)) {
       const title = post.content[locale].title;
       await page.setContent(
-        `<html lang="${locale}"><meta charset="utf-8"><style>${fonts}*{box-sizing:border-box}body{margin:0;background:#f8fafc;color:#0b2e6b}.photo{height:630px;background:url(data:image/webp;base64,${b64(`public${photo.src}`)}) center 25%/cover}.copy{position:absolute;bottom:0;background:#f8fafc;width:1200px;height:234px;padding:24px 44px;display:flex;align-items:center;gap:26px}.symbol{width:98px;height:68px;flex-shrink:0}.text{width:984px}h1{font:700 43px/1.12 Playfair;margin:0 0 12px;max-height:150px}p{font:600 16px Montserrat;margin:0}</style><div class="photo"></div><div class="copy"><img class="symbol" src="${symbol}" alt=""><div class="text"><h1>${esc(title)}</h1><p>Valentín Protección Integral</p></div></div></html>`,
+        `<html lang="${locale}"><meta charset="utf-8"><style>${fonts}*{box-sizing:border-box}body{margin:0;background:#f8fafc;color:#0b2e6b}.photo{position:absolute;left:0;top:0;width:690px;height:630px;background:url(data:image/webp;base64,${b64(`public${photo.src}`)}) center/${photo.socialFit ?? "cover"};background-repeat:no-repeat;background-color:#eef0f2}.copy{position:absolute;left:690px;top:0;background:#f8fafc;width:510px;height:630px;padding:32px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:22px}.symbol{width:98px;height:62px;flex-shrink:0}.text{width:446px}h1{font:700 36px/1.12 Playfair;margin:0 0 22px;max-height:380px}p{font:600 16px/1.5 Montserrat;margin:0}</style><div class="photo"></div><div class="copy"><img class="symbol" src="${symbol}" alt=""><div class="text"><h1>${esc(title)}</h1><p>Valentín Protección Integral</p></div></div></html>`,
       );
       await page.evaluate(() => document.fonts.ready);
       await page.evaluate(() => {
         const h = document.querySelector("h1");
-        let size = 43;
-        while (h.scrollHeight > 150 && size > 26) {
+        let size = 36;
+        while (h.scrollHeight > 380 && size > 24) {
           h.style.fontSize = --size + "px";
         }
       });

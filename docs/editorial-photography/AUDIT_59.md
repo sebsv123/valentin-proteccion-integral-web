@@ -28,7 +28,7 @@ Comprobación de fuentes: 15 de diciembre de 2026. 113 versiones (57 ES y 56 EN)
 | `blog-pilot-nomad` | Sustituir | [Julio Lopez](https://www.pexels.com/photo/woman-working-on-laptop-with-city-view-34211772/) | [Pexels](https://www.pexels.com/license/) |
 | `blog-pilot-income` | Sustituir | [Antoni Shkraba](https://www.pexels.com/photo/a-man-holding-a-wood-plank-5466227/) | [Pexels](https://www.pexels.com/license/) |
 | `blog-pilot-parents` | Sustituir | [Sergey Makashin](https://www.pexels.com/photo/grandmother-playing-with-grandson-near-daughters-on-carpet-5444898/) | [Pexels](https://www.pexels.com/license/) |
-| `blog-pilot-business` | Sustituir | [Ali Soheil](https://www.pexels.com/photo/florist-arranging-flowers-in-a-shop-interior-40815534/) | [Pexels](https://www.pexels.com/license/) |
+| `blog-pilot-business` | Sustituir | [Şüheda Yassıkaya](https://www.pexels.com/photo/traditional-bakery-with-bakers-preparing-bread-30911804/) | [Pexels](https://www.pexels.com/license/) |
 | `blog-health-value-2026` | Sustituir | [Cedric Fauntleroy](https://www.pexels.com/photo/a-doctor-talking-to-a-patient-while-holding-a-tablet-4266936/) | [Pexels](https://www.pexels.com/license/) |
 | `blog-insurance-reviews` | Sustituir | [Ivan S](https://www.pexels.com/photo/women-reviewing-documents-8962368/) | [Pexels](https://www.pexels.com/license/) |
 | `blog-add-people-health-policy` | Sustituir | [Dziana Hasanbekava](https://www.pexels.com/photo/a-family-spending-time-together-at-home-8213218/) | [Pexels](https://www.pexels.com/license/) |
@@ -57,7 +57,7 @@ Comprobación de fuentes: 15 de diciembre de 2026. 113 versiones (57 ES y 56 EN)
 | `blog-self-employed-health-tax` | Sustituir | [Kampus Production](https://www.pexels.com/photo/woman-sitting-in-a-cafe-drinking-coffee-and-using-a-laptop-6684802/) | [Pexels](https://www.pexels.com/license/) |
 | `blog-family-funeral-madrid` | Sustituir | [Edanur Sonkaya](https://www.pexels.com/photo/flowers-among-tombstones-17352822/) | [Pexels](https://www.pexels.com/license/) |
 | `blog-dental-vs-health-madrid` | Sustituir | [Arda Kaykısız](https://www.pexels.com/photo/dentists-examining-a-patient-at-a-dental-clinic-19976601/) | [Pexels](https://www.pexels.com/license/) |
-| `blog-sunscreen-guide` | Sustituir | [RF._.studio _](https://www.pexels.com/photo/woman-seated-on-textile-applying-suncsreen-3618606/) | [Pexels](https://www.pexels.com/license/) |
+| `blog-sunscreen-guide` | Sustituir | [R F](https://www.pexels.com/photo/woman-seated-on-textile-applying-suncsreen-3618606/) | [Pexels](https://www.pexels.com/license/) |
 | `blog-mortgage-disability-gap-2026` | Sustituir | [RDNE Stock project](https://www.pexels.com/photo/man-and-woman-sitting-on-the-floor-while-holding-keys-8293691/) | [Pexels](https://www.pexels.com/license/) |
 | `blog-family-protection-18000-2026` | Sustituir | [Anastasia Shuraeva](https://www.pexels.com/photo/a-family-playing-together-8944248/) | [Pexels](https://www.pexels.com/license/) |
 | `blog-european-pet-passport-2026` | Sustituir | [Tima Miroshnichenko](https://www.pexels.com/photo/man-in-blue-scrub-suit-checking-up-a-dog-6235114/) | [Pexels](https://www.pexels.com/license/) |

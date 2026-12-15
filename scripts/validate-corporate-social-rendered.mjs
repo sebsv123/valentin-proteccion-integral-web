@@ -15,7 +15,7 @@ const imageUrl = 'https://valentinproteccionintegral.com/brand/social/vpi-social
 assert.equal(corporateSocialImage.url, imageUrl);
 const corporate = ['/', '/en', '/extranjeros', '/en/foreigners', '/mutualistas/isfas', '/empresas/ciberseguridad', '/en/business/cybersecurity'];
 const editorial = {
-  '/en/blog/fbi-background-check-spain': '/images/editorial/fbi-background-check-spain-social.jpg',
+  '/en/blog/fbi-background-check-spain': '/images/editorial-photography/v1/fbi-background-check-spain-en-social.jpg',
   '/en/blog/moving-usa-spain-documents-insurance': '/images/editorial/moving-usa-spain-documents-insurance-social.jpg',
   '/internacional/peru': '/images/internacional/peru/peru-hero-lima.jpg',
 };

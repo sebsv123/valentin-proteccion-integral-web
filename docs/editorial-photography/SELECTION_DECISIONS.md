@@ -1,0 +1,12 @@
+# Decisiones de selección y revisión visual
+
+- Se conserva la fotografía de nueve piezas con evidencia existente y pertinencia visual. Se sustituyen 50 portadas, no las 59 de forma indiscriminada.
+- Se consultaron las fichas primarias de las 50 sustituciones, además de sus licencias. La candidata Pexels 40815534 seguía apareciendo en resultados de búsqueda, pero su ficha redirigía a una búsqueda indicando que ya no estaba disponible. Se descartó de la selección final y se eligió Pexels 30911804, con ficha primaria, autor, cámara y licencia comprobables. Esta decisión no afirma que la candidata descartada careciese de derechos.
+- La ficha de protector solar Pexels 3618606 muestra actualmente al fotógrafo como «R F». Se registra también el nombre anterior encontrado en resultados, «RF._.studio _», para mantener la trazabilidad.
+- Se descartaron fotografías de presupuestos que presentaban personas visiblemente angustiadas, retratos publicitarios repetitivos y escenas con marcas utilizadas como reclamo. Las imágenes de preexistencias y contratación con pasaporte muestran documentos/manos sin atribuir circunstancias personales a personas identificables.
+- Los primeros recortes sociales horizontales ocultaban motivos importantes en varias escenas. La composición definitiva reserva un panel fotográfico de 690×630 y un panel tipográfico con G2 de 510×630: mantiene mejor los motivos en escenas familiares, mascotas y consultas, sin cambiar los titulares. La revisión comprende las dos lenguas.
+- Se ajustó el recorte de las conversaciones para preservar rostros y se distinguieron oficios: taller de madera, trabajo con metal y panadería. No se representan establecimientos como instalaciones de VPI ni se atribuye al lugar una ubicación española que la ficha no acredite.
+- La revisión de navegador rechaza cookies opcionales mediante la interfaz existente antes de capturar. Así la galería permite ver las fotografías sin que el aviso de consentimiento las oculte; no se modifica el consentimiento del producto.
+- No se utiliza generación de imágenes ni retoque generativo. Las ilustraciones funcionales de herramientas, G2, PDFs y archivos anteriores se conservan. Se retiraron únicamente candidatos nuevos descartados durante esta tarea, sin dependencias en la base publicada.
+
+La aprobación estética definitiva corresponde a VPI. No se presenta la selección automática/asistida como una revisión profesional humana.
