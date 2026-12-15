@@ -1,0 +1,734 @@
+[
+  {
+    "id": "blog-pilot-insurance",
+    "slug": {
+      "es": "seguro-medico-antes-de-mudarse-a-espana",
+      "en": "health-insurance-before-moving-to-spain"
+    },
+    "title": {
+      "es": "Cómo preparar tu seguro médico antes de mudarte a España: guía práctica",
+      "en": "How to Arrange Health Insurance Before Moving to Spain: A Practical Guide"
+    },
+    "renderer": "practical",
+    "date": "2026-12-05T17:34:32.199Z",
+    "dateModified": "2026-12-05T17:34:32.199Z"
+  },
+  {
+    "id": "blog-pilot-study",
+    "slug": {
+      "es": "que-estudiar-en-espana-extranjeros",
+      "en": "what-to-study-in-spain-international-students"
+    },
+    "title": {
+      "es": "Qué estudiar en España siendo extranjero: guía para elegir tu formación en 2027",
+      "en": "What to Study in Spain as an International Student in 2027"
+    },
+    "renderer": "practical",
+    "date": "2026-12-05T17:34:32.199Z",
+    "dateModified": "2026-12-05T17:34:32.199Z"
+  },
+  {
+    "id": "blog-pilot-senior",
+    "slug": {
+      "es": "seguro-medico-extranjeros-mayores-70-espana",
+      "en": "health-insurance-expats-over-70-spain"
+    },
+    "title": {
+      "es": "Seguro médico para extranjeros mayores de 70 años en España: opciones y aspectos que debes conocer",
+      "en": "Health Insurance for Expats Over 70 in Spain: A Practical Guide"
+    },
+    "renderer": "practical",
+    "date": "2026-12-08T12:37:37.051Z",
+    "dateModified": "2026-12-08T12:37:37.051Z"
+  },
+  {
+    "id": "blog-pilot-property",
+    "slug": {
+      "es": "comprar-vivienda-espana-extranjero-proteger-propiedad",
+      "en": "buying-property-spain-foreigner-protect-home"
+    },
+    "title": {
+      "es": "Comprar una vivienda en España siendo extranjero: cómo proteger tu nueva propiedad",
+      "en": "Buying Property in Spain as a Foreigner: How to Protect Your New Home"
+    },
+    "renderer": "practical",
+    "date": "2026-12-08T12:37:37.051Z",
+    "dateModified": "2026-12-08T12:37:37.051Z"
+  },
+  {
+    "id": "blog-pilot-corporate",
+    "slug": {
+      "es": "seguro-medico-empresas-internacionales-empleados-espana",
+      "en": "health-insurance-international-companies-employees-spain"
+    },
+    "title": {
+      "es": "Seguro médico para empresas internacionales con empleados en España",
+      "en": "Health Insurance for International Companies with Employees in Spain"
+    },
+    "renderer": "practical",
+    "date": "2026-12-08T12:37:37.051Z",
+    "dateModified": "2026-12-08T12:37:37.051Z"
+  },
+  {
+    "id": "blog-pilot-copays",
+    "slug": {
+      "es": "seguro-medico-con-o-sin-copagos",
+      "en": "health-insurance-with-or-without-copayments-spain"
+    },
+    "title": {
+      "es": "Seguro médico con o sin copagos: ¿cuándo compensa cada uno?",
+      "en": "Health Insurance With or Without Copayments in Spain: Which Costs Less?"
+    },
+    "renderer": "practical",
+    "date": "2026-12-09T13:49:13.000Z",
+    "dateModified": "2026-12-09T13:49:13.000Z"
+  },
+  {
+    "id": "blog-pilot-life",
+    "slug": {
+      "es": "calcular-capital-seguro-vida",
+      "en": "calculate-life-insurance-cover-spain"
+    },
+    "title": {
+      "es": "¿Cuánto capital necesitas en tu seguro de vida? Calcula la protección de tu familia.",
+      "en": "How Much Life Insurance Cover Do You Need in Spain?"
+    },
+    "renderer": "practical",
+    "date": "2026-12-09T13:49:13.000Z",
+    "dateModified": "2026-12-09T13:49:13.000Z"
+  },
+  {
+    "id": "blog-pilot-renewal",
+    "slug": {
+      "es": "renovar-residencia-espana-seguro-medico",
+      "en": "renewing-spanish-residency-health-insurance"
+    },
+    "title": {
+      "es": "Renovar tu residencia en España: cómo revisar tu seguro médico.",
+      "en": "Renewing Your Spanish Residency: How to Review Your Health Insurance."
+    },
+    "renderer": "practical",
+    "date": "2026-12-09T13:49:13.000Z",
+    "dateModified": "2026-12-09T13:49:13.000Z"
+  },
+  {
+    "id": "blog-pilot-passport",
+    "slug": {
+      "es": "seguro-medico-con-pasaporte-sin-nie",
+      "en": "health-insurance-spain-passport-without-nie"
+    },
+    "title": {
+      "es": "¿Puedo contratar un seguro médico en España solo con mi pasaporte? Guía para extranjeros sin NIE.",
+      "en": "Can You Get Health Insurance in Spain With Just a Passport? A Guide for Foreigners Without a NIE."
+    },
+    "renderer": "practical",
+    "date": "2026-12-10T11:38:43.875Z",
+    "dateModified": "2026-12-10T11:38:43.875Z"
+  },
+  {
+    "id": "blog-pilot-sports",
+    "slug": {
+      "es": "seguro-accidentes-deportistas-clubes",
+      "en": "sports-accident-insurance-athletes-clubs-spain"
+    },
+    "title": {
+      "es": "Seguros de accidentes para deportistas y clubes deportivos en España.",
+      "en": "Sports Accident Insurance in Spain: A Guide for Athletes and Clubs."
+    },
+    "renderer": "practical",
+    "date": "2026-12-10T11:38:43.875Z",
+    "dateModified": "2026-12-10T11:38:43.875Z"
+  },
+  {
+    "id": "blog-pilot-funeral",
+    "slug": {
+      "es": "cuanto-cuesta-funeral-espana",
+      "en": "funeral-costs-spain-planning-guide"
+    },
+    "title": {
+      "es": "¿Cuánto cuesta un fallecimiento en España? Cómo preparar la protección de tu familia.",
+      "en": "How Much Does a Funeral Cost in Spain? A Practical Planning Guide."
+    },
+    "renderer": "practical",
+    "date": "2026-12-10T11:38:43.875Z",
+    "dateModified": "2026-12-10T11:38:43.875Z"
+  },
+  {
+    "id": "blog-pilot-occupation",
+    "slug": {
+      "es": "seguro-hogar-ocupacion-ilegal",
+      "en": "home-insurance-illegal-occupation-spain"
+    },
+    "title": {
+      "es": "Cómo proteger tu vivienda frente a la ocupación ilegal: qué cubre realmente un seguro de hogar.",
+      "en": "How to Protect Your Spanish Property Against Illegal Occupation."
+    },
+    "renderer": "practical",
+    "date": "2026-12-10T11:38:43.875Z",
+    "dateModified": "2026-12-10T11:38:43.875Z"
+  },
+  {
+    "id": "blog-pilot-latam",
+    "slug": {
+      "es": "estudiar-espana-desde-latinoamerica",
+      "en": "studying-spain-from-latin-america"
+    },
+    "title": {
+      "es": "Estudiar en España desde Latinoamérica en 2027: guía de preparación y llegada.",
+      "en": "Studying in Spain From Latin America in 2027: A Preparation Guide."
+    },
+    "renderer": "practical",
+    "date": "2026-12-10T11:38:43.875Z",
+    "dateModified": "2026-12-10T11:38:43.875Z"
+  },
+  {
+    "id": "blog-pilot-mortgage",
+    "slug": {
+      "es": "cambiar-seguro-vida-banco-hipoteca",
+      "en": "switch-mortgage-life-insurance-bank-spain"
+    },
+    "title": {
+      "es": "¿Compensa sacar el seguro de vida de tu banco? Calcula el ahorro real de tu hipoteca.",
+      "en": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?"
+    },
+    "renderer": "practical",
+    "date": "2026-12-11T11:34:48.000Z",
+    "dateModified": "2026-12-11T11:34:48.000Z"
+  },
+  {
+    "id": "blog-pilot-return",
+    "slug": {
+      "es": "volver-a-espana-cobertura-medica",
+      "en": "moving-back-to-spain-healthcare-cover"
+    },
+    "title": {
+      "es": "Volver a vivir en España después de años en el extranjero: cómo organizar tu cobertura médica.",
+      "en": "Moving Back to Spain: How to Arrange Your Healthcare Cover."
+    },
+    "renderer": "practical",
+    "date": "2026-12-11T11:34:48.000Z",
+    "dateModified": "2026-12-11T11:34:48.000Z"
+  },
+  {
+    "id": "blog-pilot-international",
+    "slug": {
+      "es": "seguro-medico-internacional-expatriados-familias",
+      "en": "international-health-insurance-expats-families"
+    },
+    "title": {
+      "es": "Seguro médico internacional para expatriados y sus familias: qué debes comparar.",
+      "en": "International Health Insurance for Expats and Their Families."
+    },
+    "renderer": "practical",
+    "date": "2026-12-11T11:34:48.000Z",
+    "dateModified": "2026-12-11T11:34:48.000Z"
+  },
+  {
+    "id": "blog-pilot-job",
+    "slug": {
+      "es": "seguro-medico-cambiar-empresa",
+      "en": "health-insurance-changing-jobs-spain"
+    },
+    "title": {
+      "es": "¿Qué pasa con tu seguro médico cuando cambias de empresa?",
+      "en": "What Happens to Your Health Insurance When You Change Jobs in Spain?"
+    },
+    "renderer": "practical",
+    "date": "2026-12-11T11:34:48.000Z",
+    "dateModified": "2026-12-11T11:34:48.000Z"
+  },
+  {
+    "id": "blog-pilot-single",
+    "slug": {
+      "es": "seguro-decesos-prima-unica",
+      "en": "single-premium-funeral-insurance-spain"
+    },
+    "title": {
+      "es": "Seguro de decesos de prima única: cómo funciona y cuándo puede interesar.",
+      "en": "Single-Premium Funeral Insurance in Spain: How Does It Work?"
+    },
+    "renderer": "practical",
+    "date": "2026-12-11T11:34:48.000Z",
+    "dateModified": "2026-12-11T11:34:48.000Z"
+  },
+  {
+    "id": "blog-pilot-landlord",
+    "slug": {
+      "es": "seguro-vivienda-alquilada-propietarios",
+      "en": "landlord-insurance-rental-property-spain"
+    },
+    "title": {
+      "es": "Cómo asegurar una vivienda que tienes alquilada: guía para propietarios.",
+      "en": "Landlord Insurance in Spain: How to Protect Your Rental Property."
+    },
+    "renderer": "practical",
+    "date": "2026-12-11T11:34:48.000Z",
+    "dateModified": "2026-12-11T11:34:48.000Z"
+  },
+  {
+    "id": "blog-health-value-2026",
+    "slug": {
+      "es": "mejor-seguro-medico-calidad-precio-espana",
+      "en": "best-value-health-insurance-spain"
+    },
+    "title": {
+      "es": "Cómo comparar la relación calidad-precio de un seguro médico",
+      "en": "How to compare health insurance value in Spain"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-insurance-reviews",
+    "slug": {
+      "es": "fiarse-opiniones-para-elegir-seguro",
+      "en": "insurance-reviews-and-comparisons"
+    },
+    "title": {
+      "es": "¿Me puedo fiar de las opiniones para saber si un seguro es mejor?",
+      "en": "Can you trust reviews to decide whether an insurance policy is better?"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-add-people-health-policy",
+    "slug": {
+      "es": "incluir-personas-poliza-medica",
+      "en": "add-people-to-health-insurance"
+    },
+    "title": {
+      "es": "¿Puedo incluir en la póliza médica a más personas? Guía completa 2026",
+      "en": "Can I include more people in the medical policy? Complete guide 2026"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-newborn-health-cover",
+    "slug": {
+      "es": "seguros-salud-cubren-recien-nacidos",
+      "en": "health-insurance-newborn-cover"
+    },
+    "title": {
+      "es": "¿Los seguros de salud cubren a los recién nacidos? Guía completa 2026",
+      "en": "Does health insurance cover newborns? Complete guide 2026"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-policy-cover-details",
+    "slug": {
+      "es": "donde-consultar-que-incluye-mi-poliza",
+      "en": "where-to-check-your-insurance-cover"
+    },
+    "title": {
+      "es": "Dónde consultar qué incluye tu póliza: documentos y comprobaciones",
+      "en": "Where to check your insurance cover: documents and practical checks"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-health-travel-assistance",
+    "slug": {
+      "es": "seguro-medico-asistencia-en-viaje-que-cubre",
+      "en": "travel-medical-assistance-insurance"
+    },
+    "title": {
+      "es": "Seguro de asistencia médica en viaje: qué cubre y qué comprobar",
+      "en": "Travel medical assistance insurance: cover and practical checks"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-term-life-insurance",
+    "slug": {
+      "es": "seguro-de-vida-riesgo-que-es",
+      "en": "life-insurance-cover-guide"
+    },
+    "title": {
+      "es": "Seguro de vida riesgo: garantías y preguntas antes de contratar",
+      "en": "Term life insurance: benefits and questions before you buy"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-life-insurance-types",
+    "slug": {
+      "es": "tipos-de-seguros-de-vida",
+      "en": "types-of-life-insurance"
+    },
+    "title": {
+      "es": "¿Qué tipos de seguros de vida existen? Guía honesta 2026",
+      "en": "What types of life insurance are there? An honest guide for 2026"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-insurance-agent-benefits",
+    "slug": {
+      "es": "ventajas-agente-de-seguros",
+      "en": "insurance-agent-benefits"
+    },
+    "title": {
+      "es": "Qué puede hacer un agente de seguros y cómo comprobar su función",
+      "en": "What an insurance agent can do and how to check their role"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-private-health-madrid",
+    "slug": {
+      "es": "seguro-medico-privado-madrid",
+      "en": "private-health-insurance-madrid"
+    },
+    "title": {
+      "es": "Seguro médico privado en Madrid: red, cobertura y continuidad",
+      "en": "Private health insurance in Madrid: networks, cover and continuity"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-best-health-madrid-2026",
+    "slug": {
+      "es": "mejor-seguro-salud-madrid-2026",
+      "en": "best-health-insurance-madrid-2026"
+    },
+    "title": {
+      "es": "Cómo comparar seguros de salud en Madrid: una ficha por oferta",
+      "en": "Comparing health insurance in Madrid: one checklist per offer"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-health-guide-spain-2026",
+    "slug": {
+      "es": "guia-seguro-salud-espana-2026",
+      "en": "health-insurance-guide-spain-2026"
+    },
+    "title": {
+      "es": "Guía para elegir seguro de salud en España",
+      "en": "Choosing health insurance in Spain: a practical guide"
+    },
+    "renderer": "shared",
+    "date": "2026-02-15",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-family-life-insurance",
+    "slug": {
+      "es": "seguro-vida-esencial-familia",
+      "en": "life-insurance-family-protection"
+    },
+    "title": {
+      "es": "Seguro de vida y protección familiar: ejemplos y criterios para decidir",
+      "en": "Life insurance and family protection: examples and practical decisions"
+    },
+    "renderer": "shared",
+    "date": "2026-01-28",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-pet-insurance-worth-it",
+    "slug": {
+      "es": "seguros-mascotas-2026-vale-la-pena",
+      "en": "pet-insurance-worth-it-2026"
+    },
+    "title": {
+      "es": "Seguro para mascotas: responsabilidad civil y asistencia veterinaria",
+      "en": "Pet insurance: liability and veterinary care"
+    },
+    "renderer": "shared",
+    "date": "2026-03-01",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-mortgage-life-insurance",
+    "slug": {
+      "es": "seguro-vida-hipoteca-obligatorio",
+      "en": "life-insurance-required-with-mortgage"
+    },
+    "title": {
+      "es": "¿Es obligatorio el seguro de vida con la hipoteca?",
+      "en": "Is life insurance compulsory with a Spanish mortgage?"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-dog-liability-madrid-law",
+    "slug": {
+      "es": "seguro-perros-madrid-ley-bienestar-2026",
+      "en": "dog-liability-insurance-madrid-2026"
+    },
+    "title": {
+      "es": "Responsabilidad Civil para Perros en Madrid: Guía de la Ley de Bienestar Animal",
+      "en": "Dog liability insurance in Madrid: Animal Welfare Act guide"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-advisor-vs-comparison-site",
+    "slug": {
+      "es": "asesor-seguros-vs-portal-online",
+      "en": "insurance-advisor-vs-comparison-site"
+    },
+    "title": {
+      "es": "Asesoramiento y comparador online: cómo combinar la información",
+      "en": "Insurance advice and online comparisons: using both well"
+    },
+    "renderer": "shared",
+    "date": "2026-04-13",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-insurance-boadilla",
+    "slug": {
+      "es": "seguros-boadilla-del-monte",
+      "en": "insurance-boadilla-del-monte"
+    },
+    "title": {
+      "es": "Seguros en Boadilla del Monte: cómo revisar tu protección",
+      "en": "Insurance in Boadilla del Monte: reviewing your protection"
+    },
+    "renderer": "shared",
+    "date": "2026-04-14",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-mandatory-dog-insurance-madrid",
+    "slug": {
+      "es": "seguro-perro-obligatorio-madrid",
+      "en": "mandatory-dog-insurance-madrid"
+    },
+    "title": {
+      "es": "Seguro de responsabilidad civil para perros en Madrid: qué comprobar",
+      "en": "Dog liability insurance in Madrid: what to check"
+    },
+    "renderer": "shared",
+    "date": "2026-04-14",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-health-insurance-cost-madrid",
+    "slug": {
+      "es": "cuanto-cuesta-seguro-salud-madrid",
+      "en": "health-insurance-cost-madrid"
+    },
+    "title": {
+      "es": "Cuánto cuesta un seguro de salud en Madrid: cómo comparar presupuestos",
+      "en": "Health insurance costs in Madrid: how to compare quotes"
+    },
+    "renderer": "shared",
+    "date": "2026-04-14",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-family-dental-madrid",
+    "slug": {
+      "es": "seguro-dental-familias-madrid",
+      "en": "family-dental-insurance-madrid"
+    },
+    "title": {
+      "es": "Seguro dental para familias en Madrid: actos, precios y acceso",
+      "en": "Family dental insurance in Madrid: benefits, fees and access"
+    },
+    "renderer": "shared",
+    "date": "2026-04-14",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-self-employed-health-madrid",
+    "slug": {
+      "es": "mejor-seguro-salud-autonomos-madrid",
+      "en": "best-health-insurance-self-employed-madrid"
+    },
+    "title": {
+      "es": "Mejor seguro de salud para autónomos en Madrid: Guía fiscal y médica 2026",
+      "en": "Best health insurance for the self-employed in Madrid: cover and tax scope"
+    },
+    "renderer": "shared",
+    "date": "2026-04-14",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-mortgage-life-boadilla",
+    "slug": {
+      "es": "seguros-vida-hipoteca-boadilla-madrid",
+      "en": "mortgage-life-insurance-boadilla"
+    },
+    "title": {
+      "es": "Seguro de vida vinculado a la hipoteca en Boadilla: qué revisar",
+      "en": "Mortgage-linked life insurance in Boadilla: what to review"
+    },
+    "renderer": "shared",
+    "date": "2026-04-14",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-employer-accident-insurance-madrid",
+    "slug": {
+      "es": "seguro-accidentes-convenio-madrid",
+      "en": "employer-accident-insurance-madrid"
+    },
+    "title": {
+      "es": "Seguro de accidentes de convenio en Madrid: cómo comprobar la obligación",
+      "en": "Collective-agreement accident insurance in Madrid: checking the requirement"
+    },
+    "renderer": "shared",
+    "date": "2026-04-14",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-retirement-savings-madrid",
+    "slug": {
+      "es": "seguro-ahorro-jubilacion-madrid",
+      "en": "retirement-savings-insurance-madrid"
+    },
+    "title": {
+      "es": "Seguros de ahorro y jubilación en Madrid: Cómo asegurar tu futuro 2026",
+      "en": "Retirement savings and insurance in Madrid: how to secure your future in 2026"
+    },
+    "renderer": "shared",
+    "date": "2026-04-14",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-self-employed-health-tax",
+    "slug": {
+      "es": "seguro-medico-autonomos-madrid-deduccion-fiscal",
+      "en": "self-employed-health-insurance-tax-deduction"
+    },
+    "title": {
+      "es": "Seguro médico para autónomos en Madrid: cobertura y alcance fiscal",
+      "en": "Medical insurance for the self-employed in Madrid: cover and tax scope"
+    },
+    "renderer": "shared",
+    "date": "2026-04-17",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-family-funeral-madrid",
+    "slug": {
+      "es": "seguro-decesos-familiar-madrid-que-cubre",
+      "en": "funeral-insurance-madrid-guide"
+    },
+    "title": {
+      "es": "Seguro de decesos en Madrid: qué cubre, qué gestiona y por qué importa antes de necesitarlo",
+      "en": "Funeral insurance in Madrid: what it covers, what it manages and why it matters before you need it"
+    },
+    "renderer": "shared",
+    "date": "2026-04-17",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-dental-vs-health-madrid",
+    "slug": {
+      "es": "seguro-dental-vs-salud-completa-madrid",
+      "en": "dental-vs-comprehensive-health-insurance"
+    },
+    "title": {
+      "es": "Seguro dental o salud completa: diferencias y cómo comparar",
+      "en": "Dental or comprehensive health insurance: how to compare"
+    },
+    "renderer": "shared",
+    "date": "2026-04-17",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-sunscreen-guide",
+    "slug": {
+      "es": "como-aplicar-protector-solar-beneficios",
+      "en": "how-to-apply-sunscreen"
+    },
+    "title": {
+      "es": "Cómo aplicar protector solar: cantidad, reaplicación y errores",
+      "en": "How to apply sunscreen: amount, reapplication and common mistakes"
+    },
+    "renderer": "shared",
+    "date": "2026-06-03",
+    "dateModified": "2026-12-14"
+  },
+  {
+    "id": "blog-mortgage-disability-gap-2026",
+    "slug": {
+      "es": "cuanto-te-indemniza-realmente-tu-seguro-hipoteca-nomina-en-invalidez-solo-50"
+    },
+    "title": {
+      "es": "Invalidez y seguro de hipoteca: cómo comprobar qué cobrarías realmente"
+    },
+    "renderer": "explicit",
+    "date": "2026-04-23",
+    "dateModified": "2026-12-11"
+  },
+  {
+    "id": "blog-family-protection-18000-2026",
+    "slug": {
+      "es": "por-que-necesitas-mas-de-9-000e-en-proteccion-familiar-madrid-2026-must-have"
+    },
+    "title": {
+      "es": "Protección familiar: cómo calcular un capital sin mínimos universales"
+    },
+    "renderer": "explicit",
+    "date": "2026-04-23",
+    "dateModified": "2026-12-11"
+  },
+  {
+    "id": "blog-european-pet-passport-2026",
+    "slug": {
+      "es": "pasaporte-europeo-mascotas-obligatorio-2026-vacunas-precio-madrid"
+    },
+    "title": {
+      "es": "Viajar con tu mascota por la UE: pasaporte, vacunas y comprobaciones"
+    },
+    "renderer": "explicit",
+    "date": "2026-04-23",
+    "dateModified": "2026-12-11"
+  },
+  {
+    "id": "blog-fbi-background-check-spain",
+    "slug": {
+      "en": "fbi-background-check-spain"
+    },
+    "title": {
+      "en": "FBI background checks for Spanish residence: plan the whole file"
+    },
+    "renderer": "editorial",
+    "date": "2026-11-18",
+    "dateModified": "2026-11-18"
+  },
+  {
+    "id": "blog-moving-usa-spain-documents-insurance",
+    "slug": {
+      "en": "moving-usa-spain-documents-insurance"
+    },
+    "title": {
+      "en": "Moving from the USA to Spain: your documents & insurance plan"
+    },
+    "renderer": "editorial",
+    "date": "2026-11-18",
+    "dateModified": "2026-11-18"
+  }
+]

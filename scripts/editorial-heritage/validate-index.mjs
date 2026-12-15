@@ -1,3 +1,4 @@
+import { sixthPublicationDate } from '../../lib/editorial-pilot/release.ts';
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { createServer } from "node:net";
@@ -38,8 +39,8 @@ try {
     }
   }
   for (const [l, count] of [
-    ["es", 51],
-    ["en", 50],
+    ["es", 51 + (sixthPublicationDate() ? 6 : 0)],
+    ["en", 50 + (sixthPublicationDate() ? 6 : 0)],
   ]) {
     const path = l === "es" ? "/blog" : "/en/blog",
       res = await fetch(base + path),
@@ -86,7 +87,7 @@ try {
     404,
   );
   console.log(
-    "PASS ES51 / EN50, exact real article register, original dates, modified dates, ES-only SEO and G2 metadata",
+    "PASS localized baseline ES51 / EN50 plus explicit published cohort, exact real article register, original dates, modified dates, ES-only SEO and G2 metadata",
   );
 } catch (e) {
   console.error(log.slice(-2000));

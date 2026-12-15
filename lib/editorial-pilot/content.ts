@@ -1,3 +1,4 @@
+import sixthData from './sixth-articles.json' with { type: 'json' };
 import fifthData from './fifth-articles.json' with { type: 'json' };
 import 'server-only';
 import data from './articles.json' with { type: 'json' };
@@ -8,6 +9,7 @@ const articles = {
   ...thirdData.articles,
   ...fourthData.articles,
   ...fifthData.articles,
+  ...sixthData.articles,
 };
 import type { PilotId, PilotLocale } from './registry';
 export type EditorialToolDescriptor = {
@@ -55,4 +57,5 @@ export const pilotSources = [
   ...thirdData.sources,
   ...fourthData.sources,
   ...fifthData.sources,
+  ...sixthData.sources,
 ];

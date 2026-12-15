@@ -40,6 +40,7 @@ const groups: [EditorialTopic, string[]][] = [
       "pilot-return",
       "pilot-international",
       "pilot-job",
+      "pilot-switch", "pilot-underwriting", "pilot-nomad", "pilot-parents",
     ],
   ],
   [
@@ -70,6 +71,7 @@ const groups: [EditorialTopic, string[]][] = [
   [
     "business",
     [
+      "pilot-income", "pilot-business",
       "self-employed-health-madrid",
       "self-employed-health-tax",
       "employer-accident-insurance-madrid",
@@ -80,6 +82,7 @@ const groups: [EditorialTopic, string[]][] = [
   [
     "foreigners",
     [
+      "pilot-nomad", "pilot-parents",
       "fbi-background-check-spain",
       "moving-usa-spain-documents-insurance",
       "pilot-insurance",
@@ -97,6 +100,7 @@ const groups: [EditorialTopic, string[]][] = [
   [
     "accidents",
     [
+      "pilot-business",
       "employer-accident-insurance-madrid",
       "pilot-sports",
       "mortgage-disability-gap-2026",
@@ -123,6 +127,7 @@ const groups: [EditorialTopic, string[]][] = [
   [
     "documents",
     [
+      "pilot-switch", "pilot-underwriting", "pilot-nomad", "pilot-parents",
       "insurance-reviews",
       "policy-cover-details",
       "insurance-agent-benefits",

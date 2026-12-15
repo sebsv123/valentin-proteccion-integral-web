@@ -1,0 +1,52 @@
+{
+  "browser": {
+    "views": 36,
+    "cases": 180,
+    "coveredCategoricalPairs": 1460,
+    "pdfs": 12,
+    "pdfPages": [
+      2
+    ],
+    "axeRuns": 24,
+    "axeViolations": 0,
+    "consoleErrors": [],
+    "networkWrites": [],
+    "copy": 12,
+    "printedResultPdfs": 12,
+    "internalLinkChecks": 92
+  },
+  "consentRejected": {
+    "cases": 12,
+    "writes": []
+  },
+  "preservation": {
+    "catalogue": 53,
+    "localizedRoutes": 101,
+    "tools": 20,
+    "pdfs": 38,
+    "fileHashes": 162
+  },
+  "logic": {
+    "unitContracts": 18,
+    "orienterCombinationsBothLocales": 21960,
+    "independentIncomeFixtures": 146
+  },
+  "regressions": {
+    "tools": 20,
+    "combinations": 5336,
+    "pdfs": 38,
+    "responsiveViews": 114
+  },
+  "releaseSimulation": {
+    "previewPages": 12,
+    "protectedPages": 12,
+    "activatedPages": 12,
+    "priorPages": 152,
+    "assets": 440,
+    "pdfs": 176,
+    "rollbackPages": 12,
+    "catalogues": 12,
+    "metadata": 48,
+    "preservedManifests": true
+  }
+}

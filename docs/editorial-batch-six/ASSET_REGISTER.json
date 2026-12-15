@@ -1,0 +1,272 @@
+[
+  {
+    "article": "switch",
+    "file": "content/editorial-pilot/assets/switch-hero.webp",
+    "source": "docs/editorial-batch-six/illustrations/switch.svg",
+    "sha256": "78458db7b4f27d7205875a0c8a0ab557440944539e55d1cb08a29ec33f2b4c87",
+    "bytes": 11358,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Hero y tarjeta editorial",
+    "dimensions": [
+      1440,
+      810
+    ]
+  },
+  {
+    "article": "switch",
+    "file": "content/editorial-pilot/assets/switch-es-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/switch.svg",
+    "sha256": "42ae1ed9f5b75a6c3f1445307875ebbf3dee756bd560582d5ca861c1211a63e7",
+    "bytes": 43567,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "article": "switch",
+    "file": "content/editorial-pilot/assets/switch-en-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/switch.svg",
+    "sha256": "5e692a414d04759bfae7de9fa3dbfb9d73909e10670eb63ea61f6dbeda59d13f",
+    "bytes": 43217,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "article": "underwriting",
+    "file": "content/editorial-pilot/assets/underwriting-hero.webp",
+    "source": "docs/editorial-batch-six/illustrations/underwriting.svg",
+    "sha256": "98e108a5adc92b144eac74e02669f4c5d65d15d9a9632c760b0f9ea1a3741207",
+    "bytes": 10608,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Hero y tarjeta editorial",
+    "dimensions": [
+      1440,
+      810
+    ]
+  },
+  {
+    "article": "underwriting",
+    "file": "content/editorial-pilot/assets/underwriting-es-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/underwriting.svg",
+    "sha256": "d84f1cbf92d4eec6d49b61a2fb3a8150bc091fbe13e60a426b4e46473d9d9677",
+    "bytes": 40250,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "article": "underwriting",
+    "file": "content/editorial-pilot/assets/underwriting-en-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/underwriting.svg",
+    "sha256": "93e0833f3c2ce97287354f6af91f82f92eccee8733a96159d8cbe5a7ca34f28a",
+    "bytes": 40652,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "article": "nomad",
+    "file": "content/editorial-pilot/assets/nomad-hero.webp",
+    "source": "docs/editorial-batch-six/illustrations/nomad.svg",
+    "sha256": "a4548673325f913e2d77a453dd76e8db8b781b519c5d5552d8478da11166d156",
+    "bytes": 18364,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Hero y tarjeta editorial",
+    "dimensions": [
+      1440,
+      810
+    ]
+  },
+  {
+    "article": "nomad",
+    "file": "content/editorial-pilot/assets/nomad-es-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/nomad.svg",
+    "sha256": "aaa3998390ffa8276ae19beda396183c67bb9d361d3d93a83ee40cae6d4eb422",
+    "bytes": 46012,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "article": "nomad",
+    "file": "content/editorial-pilot/assets/nomad-en-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/nomad.svg",
+    "sha256": "f902e4d2501246bea53c05143924c0df01dd4bae4ac279420c915f4b10137256",
+    "bytes": 49829,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "article": "income",
+    "file": "content/editorial-pilot/assets/income-hero.webp",
+    "source": "docs/editorial-batch-six/illustrations/income.svg",
+    "sha256": "af636153c8670764eab2f12c6c8e55557187a8e43b280c0bf9e6c2fe29897bff",
+    "bytes": 7648,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Hero y tarjeta editorial",
+    "dimensions": [
+      1440,
+      810
+    ]
+  },
+  {
+    "article": "income",
+    "file": "content/editorial-pilot/assets/income-es-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/income.svg",
+    "sha256": "b09d097c26780ea7c3a39c987a100409da35e3ef84c25a62b8bd2ac2fda7ef97",
+    "bytes": 44406,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "article": "income",
+    "file": "content/editorial-pilot/assets/income-en-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/income.svg",
+    "sha256": "7ca05ca1a3149df6e4a6d8e385cf605e0ec217bf621a2e68603dfdace020cdba",
+    "bytes": 38955,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "article": "parents",
+    "file": "content/editorial-pilot/assets/parents-hero.webp",
+    "source": "docs/editorial-batch-six/illustrations/parents.svg",
+    "sha256": "d090bdb5cbb734b5375462baeda79e58b33d136e990e305745a02517a4d589ef",
+    "bytes": 14330,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Hero y tarjeta editorial",
+    "dimensions": [
+      1440,
+      810
+    ]
+  },
+  {
+    "article": "parents",
+    "file": "content/editorial-pilot/assets/parents-es-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/parents.svg",
+    "sha256": "43607a54a1da63c86db4d96da82c8fae6e1a978ec0716a8d6ab0a67754b5afdd",
+    "bytes": 42546,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "article": "parents",
+    "file": "content/editorial-pilot/assets/parents-en-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/parents.svg",
+    "sha256": "31c2d5e55df48a7ba96c1b6861624ebe0d6eb5e161500f8635273d898a316ceb",
+    "bytes": 42098,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "article": "business",
+    "file": "content/editorial-pilot/assets/business-hero.webp",
+    "source": "docs/editorial-batch-six/illustrations/business.svg",
+    "sha256": "d3bee7ed2a30119c2aadc969d745c11ca8732d24f00bfd12220846e53a144b3b",
+    "bytes": 16664,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Hero y tarjeta editorial",
+    "dimensions": [
+      1440,
+      810
+    ]
+  },
+  {
+    "article": "business",
+    "file": "content/editorial-pilot/assets/business-es-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/business.svg",
+    "sha256": "caeb68da798d8803f81660abc5ee70d88b87b22c82b227da3294398eafdac2bf",
+    "bytes": 43395,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "article": "business",
+    "file": "content/editorial-pilot/assets/business-en-social.jpg",
+    "source": "docs/editorial-batch-six/illustrations/business.svg",
+    "sha256": "afdab1960453ada8601ab9926a828b2a430c1f8bfe9aecf51aea0857b269c6a0",
+    "bytes": 44119,
+    "creator": "Composición vectorial original creada con Codex para VPI",
+    "provenance": "Código SVG original de esta PR; sin fotografías, stock, personas identificables o recursos de aseguradoras",
+    "rights": "Sin material editorial de terceros. G2 y fuentes corporativas preexistentes solo en tarjetas sociales; se conservan sus condiciones originales.",
+    "use": "Open Graph/Twitter localizado",
+    "dimensions": [
+      1200,
+      630
+    ]
+  }
+]
