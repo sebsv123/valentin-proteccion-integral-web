@@ -1,0 +1,9 @@
+# Galería privada y revisión visual
+
+[Galería de la sexta cohorte](https://chatgpt.com/space/page_d0a6201ab8648191a37756d5e841d70a). Page personal privada, sin activar acceso público. Seis secciones, con archivos persistentes y lectura de vuelta de sus referencias. El PDF de ingresos EN se volvió a leer mediante el conector y su SHA-256 coincide con el archivo subido.
+
+Se conservan 36 capturas completas (doce artículos × 1440/820/390 px), 24 estados resueltos, doce vistas de PDF, doce PDFs completos y doce tarjetas sociales. La galería reúne 95 adjuntos accesibles: las 36 páginas completas, 23 resultados, doce vistas PDF, doce PDFs y doce tarjetas. Una captura adicional de resultado escritorio ES de pequeña empresa permanece en la evidencia local: el servicio falló al confirmar la transferencia y no se repitió una escritura de resultado incierto. El resultado ES está accesible en móvil y el EN también en escritorio; los artículos completos ES/EN tienen los tres tamaños.
+
+El enlace del artículo empresarial se corrigió para usar accidentes de convenio, sin sustituirlos por accidentes deportivos, y protección de ingresos. Sus seis capturas se regeneraron sobre el build final. Se revisan H1, jerarquía, espacio, ilustraciones propias diferenciadas, tablas con scroll contenido, CTAs, datos vacíos, resultados y documentos A4. Las tarjetas sociales mantienen G2 y dimensiones 1200 × 630; las composiciones no representan clientes reales.
+
+La revisión visual/técnica por Codex no se atribuye a un profesional humano de seguros o extranjería. La aprobación final de VPI y la publicación siguen pendientes. No hay enlaces relativos a imágenes no versionadas ni una preview de borradores expuesta en Internet. El servidor de revisión escucha solo en 127.0.0.1 mediante el mecanismo existente.

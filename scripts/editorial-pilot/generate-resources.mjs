@@ -1,3 +1,4 @@
+import { sixthWorksheet } from './sixth-worksheets.mjs';
 import { fourthWorksheet } from './fourth-worksheets.mjs';
 import { decisionWorksheet } from './decision-worksheets.mjs';
 import { siteConfig } from '../../lib/site-config.ts';
@@ -213,7 +214,8 @@ try {
         worksheet = decisionWorksheet(id, post, locale, esc);
       if (fourthIds.includes(id)) worksheet = fourthWorksheet(id, locale, post);
       if(fifthIds.includes(id)||sixthIds.includes(id)) worksheet = `<h2>${en?'Compare the documents':'Compara los documentos'}</h2><table><tr><th>${en?'Check':'Comprobación'}</th><th>A</th><th>B</th></tr>${post.checklist.map(item=>`<tr><td>${esc(item.title)}</td><td>&nbsp;</td><td></td></tr>`).join('')}</table><h2>${en?'Questions to copy':'Preguntas para copiar'}</h2><ul>${post.copyQuestions.map(q=>`<li>${esc(q)}</li>`).join('')}</ul><h2>${en?'Next step and written confirmation':'Siguiente paso y confirmación escrita'}</h2><div class="writing"></div><p>${esc(post.note)}</p>`;
-      const fieldLabel = fourthIds.includes(id)
+      if(sixthIds.includes(id)) worksheet=sixthWorksheet(id,post,locale,esc);
+      const fieldLabel = sixthIds.includes(id) ? (en?'Planning topic / next document':'Tema de planificación / siguiente documento') : fourthIds.includes(id)
         ? {
             passport: en
               ? 'Product / proposal reference'

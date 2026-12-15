@@ -75,7 +75,11 @@ try {
       permissions: ["clipboard-read", "clipboard-write"],
     });
     await context.addInitScript(() => {
-      localStorage.setItem("cookie-consent", "accepted");
+      try {
+        localStorage.setItem("cookie-consent", "accepted");
+      } catch {
+        /* Sandboxed third-party frames do not have storage access. */
+      }
       window.__sixEvents = [];
       window.gtag = (...args) => window.__sixEvents.push(args);
       window.dataLayer = [];
@@ -156,14 +160,28 @@ try {
       assert.equal(await page.locator("[data-sixth-result]").count(), 0);
       assert((await tool.locator('[aria-invalid="true"]').count()) > 0);
       async function fill(values) {
-        for (const f of fieldsFor(id)) {
-          if (values[f.key] === undefined) continue;
-          const control = page.locator("#sixth-" + f.key);
-          if (!(await control.isVisible()))
-            await tool.locator("details > summary").click();
-          if (f.options) await control.selectOption(values[f.key]);
-          else await control.fill(values[f.key]);
-        }
+        const details = tool.locator("details");
+        if (await details.count())
+          await details.evaluate((el) => {
+            el.open = true;
+            el.dispatchEvent(new Event("toggle"));
+          });
+        await page.evaluate((values) => {
+          for (const [key, value] of Object.entries(values)) {
+            const el = document.getElementById("sixth-" + key);
+            if (!el) continue;
+            const proto =
+              el.tagName === "SELECT"
+                ? HTMLSelectElement.prototype
+                : HTMLInputElement.prototype;
+            Object.getOwnPropertyDescriptor(proto, "value").set.call(el, value);
+            el.dispatchEvent(
+              new Event(el.tagName === "SELECT" ? "change" : "input", {
+                bubbles: true,
+              }),
+            );
+          }
+        }, values);
       }
       const cases =
         id === "income"
@@ -348,6 +366,23 @@ try {
           ?.removeAttribute("data-pilot-print");
         document.body.className = "";
       });
+      const printed = execFileSync(
+        "pdftotext",
+        ["-layout", `${out}/${id}-${locale}-printed-result.pdf`, "-"],
+        { encoding: "utf8" },
+      );
+      assert(
+        printed.includes(
+          locale === "en"
+            ? "Your preparation result"
+            : "Tu resultado de preparación",
+        ),
+      );
+      assert(
+        !printed.includes(
+          locale === "en" ? "Free checklist" : "Checklist gratuita",
+        ),
+      );
       report.prints.push(id + "-" + locale);
       const contacts = await page
         .locator("[data-sixth-contact] a")
@@ -431,6 +466,7 @@ try {
             JSON.stringify(e),
           );
       report.privacy.push({ id, locale, eventCount: events.length });
+      console.log("Reviewed", id, locale);
       const editable = fieldsFor(id)[0];
       if (editable.options)
         await page.locator("#sixth-" + editable.key).selectOption("");

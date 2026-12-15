@@ -1,3 +1,4 @@
+import { blogCatalog } from "@/lib/blog-catalog";
 import { ReferralLink as Link } from "@/components/extranjeros/blueprint-referral";
 import { pilotPath, type PilotId } from "@/lib/editorial-pilot/registry";
 import { getPilotArticle } from "@/lib/editorial-pilot/content";
@@ -8,7 +9,7 @@ const related: Record<SixthId, PilotId[]> = {
   nomad: ["international", "renewal", "return"],
   income: ["life", "corporate"],
   parents: ["senior", "insurance", "passport"],
-  business: ["corporate", "sports"],
+  business: ["corporate", "income"],
 };
 export function SixthRelated({
   id,
@@ -17,6 +18,13 @@ export function SixthRelated({
   id: SixthId;
   locale: SixthLocale;
 }) {
+  const agreement =
+    id === "business"
+      ? blogCatalog.find(
+          (p) => p.id === "blog-employer-accident-insurance-madrid",
+        )
+      : undefined;
+  const agreementSlug = agreement?.slug[locale];
   return (
     <>
       {related[id].map((other) => (
@@ -24,6 +32,11 @@ export function SixthRelated({
           {getPilotArticle(other, locale).title} →
         </Link>
       ))}
+      {agreement && agreementSlug && (
+        <Link href={(locale === "en" ? "/en/blog/" : "/blog/") + agreementSlug}>
+          {agreement.content[locale]?.title} →
+        </Link>
+      )}
       <Link href={locale === "en" ? "/en/tools" : "/herramientas"}>
         {locale === "en"
           ? "Explore VPI’s published decision tools"

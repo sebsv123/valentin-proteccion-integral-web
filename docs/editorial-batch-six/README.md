@@ -7,6 +7,9 @@ Doce publicaciones ES/EN, seis herramientas locales, doce PDFs A4 y seis composi
 - AUDIT.md / AUDIT.json y CATALOGUE_53.json: inventario, decisiones de intención y Search Console real, con periodos y límites.
 - BRIEFS.md / SOURCES.md: fichas, fuentes primarias y confirmaciones de canal pendientes.
 - ASSETS.md / ASSET_REGISTER.json: procedencia y usos de seis ilustraciones y doce tarjetas.
+- PUBLIC_BASELINE.md: comprobación de solo lectura de HTTP, robots, sitemap y protección actual.
+- VISUAL_REVIEW.md: cobertura visual y acceso a los archivos privados.
+- TEST_RESULTS.json: agregados finales de pruebas y preservación.
 - EVALUATION.md: evaluación crítica localizada, separada de revisión profesional humana.
 - VALIDATION.md: resultados, alcance y limitaciones de pruebas.
 - COMMERCIAL_ACTIVATION.md: matriz interna de 26 herramientas; no mensajes enviados.

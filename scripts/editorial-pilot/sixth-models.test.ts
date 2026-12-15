@@ -228,3 +228,13 @@ test("sixth release is strict, independent and initially protected", () => {
   assert.equal(articlePublicationDate("future"), null);
   assert.equal(isReleasedAsset("future-es.pdf"), false);
 });
+
+test("small business discovery separates agreement accidents from sport and links income protection", () => {
+  const related = readFileSync(
+    "components/editorial-pilot/sixth-related.tsx",
+    "utf8",
+  );
+  assert.match(related, /business: \["corporate", "income"\]/);
+  assert.match(related, /blog-employer-accident-insurance-madrid/);
+  assert.doesNotMatch(related, /business: \[[^\]]*"sports"/);
+});
