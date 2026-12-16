@@ -45,6 +45,17 @@
   },
   {
     "device": "desktop",
+    "locale": "es",
+    "partner": "gottalovespain&partner=blueprint",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "desktop",
     "locale": "en",
     "partner": "general",
     "actualApiAndSchema": true,
@@ -88,6 +99,17 @@
     "thankYouPreservesReferral": false
   },
   {
+    "device": "desktop",
+    "locale": "en",
+    "partner": "gottalovespain&partner=blueprint",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
     "device": "mobile",
     "locale": "es",
     "partner": "general",
@@ -133,6 +155,17 @@
   },
   {
     "device": "mobile",
+    "locale": "es",
+    "partner": "gottalovespain&partner=blueprint",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "mobile",
     "locale": "en",
     "partner": "general",
     "actualApiAndSchema": true,
@@ -168,6 +201,17 @@
     "device": "mobile",
     "locale": "en",
     "partner": "unknown",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "mobile",
+    "locale": "en",
+    "partner": "gottalovespain&partner=blueprint",
     "actualApiAndSchema": true,
     "actualMailFormatter": true,
     "inMemoryRecipient": "sink@example.test",
