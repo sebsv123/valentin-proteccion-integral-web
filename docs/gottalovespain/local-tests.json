@@ -1,0 +1,67 @@
+[
+  {
+    "command": "npm run lint",
+    "exitCode": 0,
+    "seconds": 0.22
+  },
+  {
+    "command": "npm run test:isfas",
+    "exitCode": 0,
+    "seconds": 0.2
+  },
+  {
+    "command": "npm run test:health-money",
+    "exitCode": 0,
+    "seconds": 0.36
+  },
+  {
+    "command": "npm run test:lcp-delivery",
+    "exitCode": 0,
+    "seconds": 0.72
+  },
+  {
+    "command": "npm run test:related:contract",
+    "exitCode": 0,
+    "seconds": 0.3
+  },
+  {
+    "command": "npm run test:related",
+    "exitCode": 0,
+    "seconds": 0.2
+  },
+  {
+    "command": "npm run test:hardening",
+    "exitCode": 0,
+    "seconds": 0.4
+  },
+  {
+    "command": "npm run test:leads",
+    "exitCode": 0,
+    "seconds": 0.55
+  },
+  {
+    "command": "npm run test:leadform",
+    "exitCode": 0,
+    "seconds": 0.79
+  },
+  {
+    "command": "npm run test:security-images",
+    "exitCode": 0,
+    "seconds": 0.42
+  },
+  {
+    "command": "npm run test:blueprint",
+    "exitCode": 0,
+    "seconds": 0.33
+  },
+  {
+    "command": "npm run test:email-contact",
+    "exitCode": 0,
+    "seconds": 0.36
+  },
+  {
+    "command": "npm run test:gottalovespain",
+    "exitCode": 0,
+    "seconds": 0.83
+  }
+]

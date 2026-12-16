@@ -1,0 +1,279 @@
+{
+  "pages": [
+    {
+      "device": "desktop",
+      "locale": "en",
+      "partner": "general",
+      "seo": true,
+      "journeyLinks": 18,
+      "whatsapp": 9,
+      "attributedWhatsApp": 0,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "desktop",
+      "locale": "en",
+      "partner": "blueprint",
+      "seo": true,
+      "journeyLinks": 21,
+      "whatsapp": 9,
+      "attributedWhatsApp": 8,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "desktop",
+      "locale": "en",
+      "partner": "gottalovespain",
+      "seo": true,
+      "journeyLinks": 21,
+      "whatsapp": 9,
+      "attributedWhatsApp": 9,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "desktop",
+      "locale": "en",
+      "partner": "unknown",
+      "seo": true,
+      "journeyLinks": 18,
+      "whatsapp": 9,
+      "attributedWhatsApp": 0,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "partner": "general",
+      "seo": true,
+      "journeyLinks": 18,
+      "whatsapp": 9,
+      "attributedWhatsApp": 0,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "partner": "blueprint",
+      "seo": true,
+      "journeyLinks": 21,
+      "whatsapp": 9,
+      "attributedWhatsApp": 8,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "partner": "gottalovespain",
+      "seo": true,
+      "journeyLinks": 21,
+      "whatsapp": 9,
+      "attributedWhatsApp": 9,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "partner": "unknown",
+      "seo": true,
+      "journeyLinks": 18,
+      "whatsapp": 9,
+      "attributedWhatsApp": 0,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "mobile",
+      "locale": "en",
+      "partner": "general",
+      "seo": true,
+      "journeyLinks": 18,
+      "whatsapp": 9,
+      "attributedWhatsApp": 0,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "mobile",
+      "locale": "en",
+      "partner": "blueprint",
+      "seo": true,
+      "journeyLinks": 21,
+      "whatsapp": 9,
+      "attributedWhatsApp": 8,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "mobile",
+      "locale": "en",
+      "partner": "gottalovespain",
+      "seo": true,
+      "journeyLinks": 21,
+      "whatsapp": 9,
+      "attributedWhatsApp": 9,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "mobile",
+      "locale": "en",
+      "partner": "unknown",
+      "seo": true,
+      "journeyLinks": 18,
+      "whatsapp": 9,
+      "attributedWhatsApp": 0,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "mobile",
+      "locale": "es",
+      "partner": "general",
+      "seo": true,
+      "journeyLinks": 18,
+      "whatsapp": 9,
+      "attributedWhatsApp": 0,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "mobile",
+      "locale": "es",
+      "partner": "blueprint",
+      "seo": true,
+      "journeyLinks": 21,
+      "whatsapp": 9,
+      "attributedWhatsApp": 8,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "mobile",
+      "locale": "es",
+      "partner": "gottalovespain",
+      "seo": true,
+      "journeyLinks": 21,
+      "whatsapp": 9,
+      "attributedWhatsApp": 9,
+      "language": true,
+      "errors": []
+    },
+    {
+      "device": "mobile",
+      "locale": "es",
+      "partner": "unknown",
+      "seo": true,
+      "journeyLinks": 18,
+      "whatsapp": 9,
+      "attributedWhatsApp": 0,
+      "language": true,
+      "errors": []
+    }
+  ],
+  "unchanged": [
+    {
+      "device": "desktop",
+      "locale": "en",
+      "partner": "general",
+      "content": true,
+      "links": true,
+      "metadata": true
+    },
+    {
+      "device": "desktop",
+      "locale": "en",
+      "partner": "blueprint",
+      "content": true,
+      "links": true,
+      "metadata": true
+    },
+    {
+      "device": "desktop",
+      "locale": "en",
+      "partner": "unknown",
+      "content": true,
+      "links": true,
+      "metadata": true
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "partner": "general",
+      "content": true,
+      "links": true,
+      "metadata": true
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "partner": "blueprint",
+      "content": true,
+      "links": true,
+      "metadata": true
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "partner": "unknown",
+      "content": true,
+      "links": true,
+      "metadata": true
+    },
+    {
+      "device": "mobile",
+      "locale": "en",
+      "partner": "general",
+      "content": true,
+      "links": true,
+      "metadata": true
+    },
+    {
+      "device": "mobile",
+      "locale": "en",
+      "partner": "blueprint",
+      "content": true,
+      "links": true,
+      "metadata": true
+    },
+    {
+      "device": "mobile",
+      "locale": "en",
+      "partner": "unknown",
+      "content": true,
+      "links": true,
+      "metadata": true
+    },
+    {
+      "device": "mobile",
+      "locale": "es",
+      "partner": "general",
+      "content": true,
+      "links": true,
+      "metadata": true
+    },
+    {
+      "device": "mobile",
+      "locale": "es",
+      "partner": "blueprint",
+      "content": true,
+      "links": true,
+      "metadata": true
+    },
+    {
+      "device": "mobile",
+      "locale": "es",
+      "partner": "unknown",
+      "content": true,
+      "links": true,
+      "metadata": true
+    }
+  ],
+  "externalSubmissions": false
+}

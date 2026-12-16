@@ -91,7 +91,7 @@ function VisaPageBody({ page, locale, pageKey, partner }: { page: VisaKnowledgeP
   const current = page.path[locale];
   const situation: ForeignersIntakeSituation | undefined = pageKey === 'student' ? 'studies' : pageKey === 'nonLucrative' || pageKey === 'digitalNomad' ? 'residence' : undefined;
   const quoteHref = getForeignersIntakePath(locale, situation);
-  const whatsAppHref = buildWhatsAppHref(partner ? blueprintWhatsAppMessage(locale) : en
+  const whatsAppHref = buildWhatsAppHref(partner ? blueprintWhatsAppMessage(locale, partner) : en
     ? `Hello, I would like advice about health insurance for ${page.title.en}.`
     : `Hola, quisiera asesoramiento sobre un seguro médico para ${page.title.es}.`);
   const breadcrumb = [

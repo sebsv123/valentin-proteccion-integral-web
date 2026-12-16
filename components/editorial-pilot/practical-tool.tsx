@@ -1,4 +1,5 @@
 'use client';
+import { referralPartnerName } from '@/lib/blueprint-referral';
 import { ProgrammeList } from './programme-list';
 import { printPilotResult } from '@/lib/editorial-pilot/print-result';
 
@@ -159,7 +160,7 @@ export function PracticalTool({
               <a
                 className={styles.primary}
                 href={buildWhatsAppHref(
-                  result.message + (partner ? ' Blueprint Spain.' : ''),
+                  result.message + (partner ? ` ${referralPartnerName(partner)}.` : ''),
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

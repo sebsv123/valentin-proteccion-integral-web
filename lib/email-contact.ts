@@ -1,3 +1,4 @@
+import { getBlueprintPartner, referralPartnerName } from './blueprint-referral.ts';
 import { siteConfig } from './site-config.ts';
 export const corporateEmail = siteConfig.contact.email;
 export type EmailLocale = 'es' | 'en';
@@ -38,12 +39,12 @@ export function buildEmailHref(
   const query = new URLSearchParams({
     subject: `VPI · ${subjects[locale][context]}`,
   });
-  if (partner === 'blueprint')
+  if (getBlueprintPartner(partner))
     query.set(
       'body',
       locale === 'es'
-        ? 'Procedencia de la consulta: Blueprint Spain.'
-        : 'Enquiry source: Blueprint Spain.',
+        ? `Procedencia de la consulta: ${referralPartnerName(getBlueprintPartner(partner))}.`
+        : `Enquiry source: ${referralPartnerName(getBlueprintPartner(partner))}.`,
     );
   return `mailto:${corporateEmail}?${query.toString().replace(/\+/g, '%20')}`;
 }

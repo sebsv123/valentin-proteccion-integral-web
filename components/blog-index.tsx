@@ -110,7 +110,7 @@ export function BlogIndex({
               className="text-[var(--blue)] underline"
               href={buildWhatsAppHref(
                 partnerForContact(input)
-                  ? blueprintWhatsAppMessage(locale)
+                  ? blueprintWhatsAppMessage(locale, getBlueprintPartner(input))
                   : en
                     ? "Hello, I have read your blog and would like insurance guidance."
                     : "Hola, vengo del blog y quiero una orientación sobre seguros.",

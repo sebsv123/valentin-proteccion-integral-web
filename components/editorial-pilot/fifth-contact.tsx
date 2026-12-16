@@ -1,4 +1,5 @@
 "use client";
+import { referralPartnerName } from '@/lib/blueprint-referral';
 import { PilotTrackedLink } from "./tracked-link";
 import { EmailContact } from "@/components/email-contact";
 import {
@@ -46,7 +47,7 @@ export function FifthContact({
               : "Hola, me gustaría recibir orientación sobre ") +
               subject +
               "." +
-              (partner ? " Blueprint Spain." : ""),
+              (partner ? ` ${referralPartnerName(partner)}.` : ""),
           )}
         >
           {en ? "Ask VPI on WhatsApp" : "Consultar a VPI por WhatsApp"} →

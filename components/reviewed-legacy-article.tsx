@@ -166,7 +166,7 @@ export function ReviewedLegacyArticle({
                 className="text-[var(--blue)] underline"
                 href={buildWhatsAppHref(
                   partner
-                    ? blueprintWhatsAppMessage("es")
+                    ? blueprintWhatsAppMessage("es", partner)
                     : "Hola, me gustaría recibir orientación sobre mis seguros.",
                 )}
               >
@@ -185,7 +185,7 @@ export function ReviewedLegacyArticle({
           </div>
         </article>
       </main>
-      <Footer />
+      <Footer partner={partner === 'gottalovespain' ? partner : undefined} />
       <StickyWhatsApp />
     </BlueprintReferralProvider>
   );

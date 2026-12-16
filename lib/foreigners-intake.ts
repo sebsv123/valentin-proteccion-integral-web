@@ -58,6 +58,8 @@ export function getForeignersIntakeUrl(
   _situation?: ForeignersIntakeSituation,
   partner?: BlueprintPartner,
 ) {
+  // Reuse VPI's existing contact form until the collaborator's external intake is ready.
+  if (partner === 'gottalovespain') return `${locale === 'en' ? '/en/contact' : '/contacto'}?partner=gottalovespain`;
   return safeConfiguredUrl(partner === 'blueprint' ? blueprintQuoteForm : foreignersIntakeForms[locale])?.toString() ?? null;
 }
 

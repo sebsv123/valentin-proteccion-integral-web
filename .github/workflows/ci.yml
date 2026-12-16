@@ -60,6 +60,9 @@ jobs:
       - name: Blueprint referral contracts
         run: npm run test:blueprint
 
+      - name: gottaloveSpain referral and effective mail attribution
+        run: npm run test:gottalovespain
+
       - name: Email contact destination and privacy contracts
         run: npm run test:email-contact
 
@@ -129,6 +132,9 @@ jobs:
 
       - name: Blueprint referral navigation and redirects
         run: npm run test:blueprint:rendered
+
+      - name: gottaloveSpain published contact destinations and metadata
+        run: npm run test:gottalovespain:rendered
 
       - name: Blueprint published editorial contract
         run: npm run test:blueprint:editorial

@@ -1,3 +1,5 @@
+import { BlueprintReferralProvider } from '@/components/extranjeros/blueprint-referral';
+import { getBlueprintPartner, blueprintWhatsAppMessage, type BlueprintPartner } from '@/lib/blueprint-referral';
 import { EmailContact } from '@/components/email-contact';
 import { siteConfig } from '@/lib/site-config';
 import type { Metadata } from 'next';
@@ -32,9 +34,8 @@ export const metadata: Metadata = {
   },
 };
 
-export const dynamic = 'force-static';
 
-export function ContactoPageView({ locale = 'es' }: { locale?: 'es' | 'en' } = {}) {
+export function ContactoPageView({ locale = 'es', partner }: { locale?: 'es' | 'en'; partner?: BlueprintPartner } = {}) {
   const en = locale === 'en';
   const copy = en ? {
     home: 'Home', crumb: 'Contact', kicker: 'Contact — Boadilla del Monte, Madrid', title: 'Contact us — Valentín Protección Integral', body: <>We are based in Boadilla del Monte, Madrid. Call us on <strong>603 44 87 65</strong> or message us on WhatsApp. Rosa and Sebastián Valentín reply during opening hours.</>, whatsapp: 'No-obligation consultation', phone: 'Call', response: <>We reply during our opening hours.<br />No call centres. No forms nobody reads.</>, reviews: 'Complete trust from our clients', alt: 'Rosa and Sebastián Valentín, insurance advisers in Boadilla del Monte', adeslasTitle: 'You can also contact us through the official Adeslas channel', adeslasDescription: 'Before leaving VPI, you can check that the link opens the official agent directory with Rosa Valentín’s associated channel in Boadilla del Monte.', adeslasCta: 'Open official channel'
@@ -42,7 +43,7 @@ export function ContactoPageView({ locale = 'es' }: { locale?: 'es' | 'en' } = {
     home: 'Inicio', crumb: 'Contacto', kicker: 'Contacto — Boadilla del Monte, Madrid', title: 'Contacta con Nosotros — Valentín Protección Integral', body: <>Estamos en Boadilla del Monte, Madrid. Llámanos al <strong>603 44 87 65</strong> o escríbenos por WhatsApp. Rosa y Sebastián Valentín responden en horario de atención.</>, whatsapp: 'Consulta sin compromiso', phone: 'Llamar al', response: <>Respondemos en nuestro horario de atención.<br />Sin call centers. Sin formularios que nadie lee.</>, reviews: 'Confianza total de nuestros clientes', alt: 'Rosa y Sebastián Valentín, asesores de seguros en Boadilla del Monte', adeslasTitle: 'También puedes solicitar contacto desde el canal oficial de Adeslas', adeslasDescription: 'Antes de salir de VPI, puedes comprobar que el enlace abre el buscador oficial de agentes con el canal asociado a Rosa Valentín en Boadilla del Monte.', adeslasCta: 'Abrir canal oficial'
   };
   return (
-    <>
+    <BlueprintReferralProvider partner={partner}>
       <SchemaBreadcrumb
         items={[
           { name: copy.home, item: en ? `${site.domain}/en` : site.domain, position: 1 },
@@ -107,8 +108,8 @@ export function ContactoPageView({ locale = 'es' }: { locale?: 'es' | 'en' } = {
                   </p>
                   <div className="mt-6 grid gap-3">
                     <EmailContact locale={locale} context="general" />
-                    <a href={buildWhatsAppHref(en ? 'Hello, I would like to resolve an insurance question.' : 'Hola, quiero resolver una duda sobre seguros.')} className="btn-whatsapp justify-center"><WhatsAppIcon className="h-4 w-4" /> {copy.whatsapp}</a>
-                    <a href={`tel:${site.phoneHref}`} className="btn-secondary justify-center">{copy.phone} {site.phone}</a>
+                    <a href={buildWhatsAppHref(partner === 'gottalovespain' ? blueprintWhatsAppMessage(locale, partner) : en ? 'Hello, I would like to resolve an insurance question.' : 'Hola, quiero resolver una duda sobre seguros.')} className="btn-whatsapp justify-center"><WhatsAppIcon className="h-4 w-4" /> {copy.whatsapp}</a>
+                    <a href={partner === 'gottalovespain' ? undefined : `tel:${site.phoneHref}`} aria-disabled={partner === 'gottalovespain' ? true : undefined} className="btn-secondary justify-center">{copy.phone} {site.phone}</a>
                   </div>
                 </div>
               </div>
@@ -138,10 +139,13 @@ export function ContactoPageView({ locale = 'es' }: { locale?: 'es' | 'en' } = {
           </div>
         </div>
       </main>
-      <Footer />
+      <Footer partner={partner} />
       <StickyWhatsApp />
-    </>
+    </BlueprintReferralProvider>
   );
 }
 
-export default function ContactoPage() { return <ContactoPageView locale="es" />; }
+export default async function ContactoPage({ searchParams }: { searchParams: Promise<{ partner?: string | string[] }> }) {
+  const partner = getBlueprintPartner((await searchParams).partner);
+  return <ContactoPageView locale="es" partner={partner === 'gottalovespain' ? partner : undefined} />;
+}
