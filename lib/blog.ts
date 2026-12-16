@@ -1,3 +1,5 @@
+import { photographForSlug, withEditorialPhotograph } from './editorial-photography.ts';
+
 export type FaqItem = {
   question: string;
   answer: string;
@@ -9,6 +11,7 @@ export type BlogPost = {
   excerpt: string;
   image: string;
   imageAlt: string;
+  imageCredit?: string;
   date: string;
   dateModified?: string;        // ← NUEVO: para mostrar "Actualizado: abril 2026"
   readTime: string;
@@ -35,7 +38,7 @@ export const blogCategories = [
   { id: 'legal', label: 'Legal' },
 ] as const;
 
-export const blogPosts: BlogPost[] = [
+const originalBlogPosts: BlogPost[] = [
   {
   "title": "Cómo comparar la relación calidad-precio de un seguro médico",
   "excerpt": "Compara garantías, red, prima y coste por uso antes de elegir. El precio y la aceptación se comprueban para el producto y perfil concretos.",
@@ -1857,6 +1860,10 @@ export const blogPosts: BlogPost[] = [
 },
 ];
 
+
+export const blogPosts: BlogPost[] = originalBlogPosts.map(post =>
+  withEditorialPhotograph(post, 'es', photographForSlug(post.slug)),
+);
 
 export function getBlogPost(slug: string) {
   return blogPosts.find((post) => post.slug === slug);

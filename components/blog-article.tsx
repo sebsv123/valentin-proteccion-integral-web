@@ -40,7 +40,7 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
           </Link>
           <div className="mt-4 glass-card-premium overflow-hidden border-none shadow-2xl">
             <div className="relative min-h-[30rem] md:min-h-[34rem]">
-              <Image src={post.image} alt={post.imageAlt} fill className="object-cover transition-transform duration-1000 group-hover:scale-105" priority />
+              <Image src={post.image} alt={post.imageAlt} fill sizes="(max-width: 1280px) 100vw, 1200px" className="object-cover transition-transform duration-1000 group-hover:scale-105" priority />
               <div className="absolute inset-0 bg-gradient-to-t from-[rgba(0,34,68,0.95)] via-[rgba(0,34,68,0.4)] to-transparent" />
               <div className="relative px-6 pb-8 pt-32 md:p-12 md:pt-40">
                 <div className="flex flex-wrap items-center gap-6 text-sm font-bold text-white/90 uppercase tracking-widest">
@@ -52,7 +52,7 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
               </div>
             </div>
           </div>
-          {post.image.startsWith('/images/editorial-reviewed/legacy-v1/') && <p className="mt-3 text-xs text-slate-600">{locale === 'en' ? 'Original editorial illustration for VPI.' : 'Ilustración editorial original para VPI.'}</p>}
+          {post.imageCredit && <p className="mt-3 text-xs text-slate-600">{post.imageCredit}</p>}
         </div>
       </header>
 

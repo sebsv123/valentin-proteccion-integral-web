@@ -53,7 +53,9 @@
     "test:editorial-legacy:rendered": "node scripts/editorial-heritage/validate-legacy-referral.mjs",
     "test:editorial-sixth": "node --test scripts/editorial-pilot/sixth-models.test.ts scripts/editorial-pilot/sixth-preservation.test.cjs",
     "test:editorial-sixth:rendered": "node scripts/editorial-pilot/validate-sixth-rendered.mjs",
-    "test:editorial-sixth:browser": "node scripts/editorial-pilot/review-sixth.mjs && node scripts/editorial-pilot/review-sixth-privacy.mjs"
+    "test:editorial-sixth:browser": "node scripts/editorial-pilot/review-sixth.mjs && node scripts/editorial-pilot/review-sixth-privacy.mjs",
+    "test:editorial-photography": "node --test scripts/editorial-photography/photography.test.cjs",
+    "test:editorial-photography:rendered": "node scripts/editorial-photography/validate-rendered.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",

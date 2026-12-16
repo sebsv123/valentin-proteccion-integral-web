@@ -1,0 +1,572 @@
+{
+  "blog-pilot-insurance": {
+    "es": {
+      "image": "/editorial-pilot/assets/insurance-hero.webp",
+      "imageAlt": "Cajas de mudanza preparadas en una habitación luminosa, como escena ilustrativa de un traslado"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/insurance-hero.webp",
+      "imageAlt": "Moving boxes in a bright room, illustrating the practical preparation for a move"
+    }
+  },
+  "blog-pilot-study": {
+    "es": {
+      "image": "/editorial-pilot/assets/study-hero.webp",
+      "imageAlt": "Trabajo práctico sobre cableado y un cuadro eléctrico en un entorno técnico"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/study-hero.webp",
+      "imageAlt": "Practical wiring work on an electrical panel in a technical environment"
+    }
+  },
+  "blog-pilot-senior": {
+    "es": {
+      "image": "/editorial-pilot/assets/senior-hero.webp",
+      "imageAlt": "Pareja mayor paseando por una calle, fotografía ilustrativa de vida cotidiana"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/senior-hero.webp",
+      "imageAlt": "Older couple walking along a street, illustrating everyday life"
+    }
+  },
+  "blog-pilot-property": {
+    "es": {
+      "image": "/editorial-pilot/assets/property-hero.webp",
+      "imageAlt": "Mano con llaves junto a una maqueta de vivienda."
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/property-hero.webp",
+      "imageAlt": "Hand holding keys beside a model house."
+    }
+  },
+  "blog-pilot-corporate": {
+    "es": {
+      "image": "/editorial-pilot/assets/corporate-hero.webp",
+      "imageAlt": "Equipo reunido alrededor de una mesa de trabajo"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/corporate-hero.webp",
+      "imageAlt": "Team meeting around an office table"
+    }
+  },
+  "blog-pilot-copays": {
+    "es": {
+      "image": "/editorial-pilot/assets/copays-hero.webp",
+      "imageAlt": "Calculadora y cuaderno sobre una mesa de trabajo para organizar un presupuesto"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/copays-hero.webp",
+      "imageAlt": "Calculator and notebook on a work desk for planning a budget"
+    }
+  },
+  "blog-pilot-life": {
+    "es": {
+      "image": "/editorial-pilot/assets/life-hero.webp",
+      "imageAlt": "Personas conversando en el patio de una vivienda, escena ilustrativa de convivencia"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/life-hero.webp",
+      "imageAlt": "People talking on a home patio, an illustrative scene of life together"
+    }
+  },
+  "blog-pilot-renewal": {
+    "es": {
+      "image": "/editorial-pilot/assets/renewal-hero.webp",
+      "imageAlt": "Dos personas revisando documentación sobre una mesa"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/renewal-hero.webp",
+      "imageAlt": "Two people reviewing documents together at a table"
+    }
+  },
+  "blog-pilot-passport": {
+    "es": {
+      "image": "/editorial-pilot/assets/passport-hero.webp",
+      "imageAlt": "Ilustración editorial de una carpeta de identificación sin datos y una puerta abierta a la asistencia médica"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/passport-hero.webp",
+      "imageAlt": "Editorial illustration of an unlabelled identity folder and an open doorway to medical care"
+    }
+  },
+  "blog-pilot-sports": {
+    "es": {
+      "image": "/editorial-pilot/assets/sports-hero.webp",
+      "imageAlt": "Ilustración de un tatami, cinturones y material de entrenamiento, sin representar un club real"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/sports-hero.webp",
+      "imageAlt": "Illustration of a training mat, belts and equipment, without depicting a real club"
+    }
+  },
+  "blog-pilot-funeral": {
+    "es": {
+      "image": "/editorial-pilot/assets/funeral-hero.webp",
+      "imageAlt": "Ilustración serena de flores y un cuaderno para organizar decisiones familiares"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/funeral-hero.webp",
+      "imageAlt": "Quiet illustration of flowers and a notebook for family planning"
+    }
+  },
+  "blog-pilot-occupation": {
+    "es": {
+      "image": "/editorial-pilot/assets/occupation-hero.webp",
+      "imageAlt": "Ilustración de una vivienda, llaves y documentos de protección patrimonial"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/occupation-hero.webp",
+      "imageAlt": "Illustration of a home, keys and property protection documents"
+    }
+  },
+  "blog-pilot-latam": {
+    "es": {
+      "image": "/editorial-pilot/assets/latam-hero.webp",
+      "imageAlt": "Ilustración de una maleta, libros y una ruta de preparación de estudios"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/latam-hero.webp",
+      "imageAlt": "Illustration of luggage, books and a route for preparing to study"
+    }
+  },
+  "blog-pilot-mortgage": {
+    "es": {
+      "image": "/editorial-pilot/assets/mortgage-hero.webp",
+      "imageAlt": "Ilustración editorial de ¿compensa sacar el seguro de vida de tu banco? calcula el ahorro real de tu hipoteca."
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/mortgage-hero.webp",
+      "imageAlt": "Original editorial illustration for is it worth switching your mortgage life insurance away from your bank?"
+    }
+  },
+  "blog-pilot-return": {
+    "es": {
+      "image": "/editorial-pilot/assets/return-hero.webp",
+      "imageAlt": "Ilustración editorial de volver a vivir en españa después de años en el extranjero"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/return-hero.webp",
+      "imageAlt": "Original editorial illustration for moving back to spain"
+    }
+  },
+  "blog-pilot-international": {
+    "es": {
+      "image": "/editorial-pilot/assets/international-hero.webp",
+      "imageAlt": "Ilustración editorial de seguro médico internacional para expatriados y sus familias"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/international-hero.webp",
+      "imageAlt": "Original editorial illustration for international health insurance for expats and their families."
+    }
+  },
+  "blog-pilot-job": {
+    "es": {
+      "image": "/editorial-pilot/assets/job-hero.webp",
+      "imageAlt": "Ilustración editorial de ¿qué pasa con tu seguro médico cuando cambias de empresa?"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/job-hero.webp",
+      "imageAlt": "Original editorial illustration for what happens to your health insurance when you change jobs in spain?"
+    }
+  },
+  "blog-pilot-single": {
+    "es": {
+      "image": "/editorial-pilot/assets/single-hero.webp",
+      "imageAlt": "Ilustración editorial de seguro de decesos de prima única"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/single-hero.webp",
+      "imageAlt": "Original editorial illustration for single-premium funeral insurance in spain"
+    }
+  },
+  "blog-pilot-landlord": {
+    "es": {
+      "image": "/editorial-pilot/assets/landlord-hero.webp",
+      "imageAlt": "Ilustración editorial de cómo asegurar una vivienda que tienes alquilada"
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/landlord-hero.webp",
+      "imageAlt": "Original editorial illustration for landlord insurance in spain"
+    }
+  },
+  "blog-pilot-switch": {
+    "es": {
+      "image": "/editorial-pilot/assets/switch-hero.webp",
+      "imageAlt": "Ilustración original: dos calendarios unidos por un recorrido continuo."
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/switch-hero.webp",
+      "imageAlt": "Original illustration: two calendars joined by a continuous route."
+    }
+  },
+  "blog-pilot-underwriting": {
+    "es": {
+      "image": "/editorial-pilot/assets/underwriting-hero.webp",
+      "imageAlt": "Ilustración original: una carpeta y una secuencia de comprobaciones documentales."
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/underwriting-hero.webp",
+      "imageAlt": "Original illustration: a folder and a sequence of document checks."
+    }
+  },
+  "blog-pilot-nomad": {
+    "es": {
+      "image": "/editorial-pilot/assets/nomad-hero.webp",
+      "imageAlt": "Ilustración original: un portátil, un globo y ámbitos de cobertura distintos."
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/nomad-hero.webp",
+      "imageAlt": "Original illustration: a laptop, a globe and different areas of cover."
+    }
+  },
+  "blog-pilot-income": {
+    "es": {
+      "image": "/editorial-pilot/assets/income-hero.webp",
+      "imageAlt": "Ilustración original: gastos, cobros diferidos y una reserva de liquidez."
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/income-hero.webp",
+      "imageAlt": "Original illustration: expenses, delayed receipts and a liquidity reserve."
+    }
+  },
+  "blog-pilot-parents": {
+    "es": {
+      "image": "/editorial-pilot/assets/parents-hero.webp",
+      "imageAlt": "Ilustración original: equipaje que llega a un hogar y un documento sanitario."
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/parents-hero.webp",
+      "imageAlt": "Original illustration: luggage arriving at a home and a healthcare document."
+    }
+  },
+  "blog-pilot-business": {
+    "es": {
+      "image": "/editorial-pilot/assets/business-hero.webp",
+      "imageAlt": "Ilustración original: una pequeña empresa y sus distintas áreas de riesgo."
+    },
+    "en": {
+      "image": "/editorial-pilot/assets/business-hero.webp",
+      "imageAlt": "Original illustration: a small business and its different areas of risk."
+    }
+  },
+  "blog-health-value-2026": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/health-value-2026.webp",
+      "imageAlt": "Ilustración: comparación de protección sanitaria y presupuesto."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/health-value-2026.webp",
+      "imageAlt": "Illustration: comparing healthcare protection and budget."
+    }
+  },
+  "blog-insurance-reviews": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/insurance-reviews.webp",
+      "imageAlt": "Ilustración: lectura crítica de opiniones y condiciones de una póliza."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/insurance-reviews.webp",
+      "imageAlt": "Illustration: reading reviews alongside policy terms."
+    }
+  },
+  "blog-add-people-health-policy": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.webp",
+      "imageAlt": "Ilustración: incorporación de personas a una póliza y coordinación de fechas."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.webp",
+      "imageAlt": "Illustration: adding people to a policy and coordinating dates."
+    }
+  },
+  "blog-newborn-health-cover": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.webp",
+      "imageAlt": "Ilustración: preparación de la cobertura sanitaria de un recién nacido."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.webp",
+      "imageAlt": "Illustration: preparing health cover for a newborn."
+    }
+  },
+  "blog-policy-cover-details": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/policy-cover-details.webp",
+      "imageAlt": "Ilustración: revisión de la documentación y las condiciones del seguro."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/policy-cover-details.webp",
+      "imageAlt": "Illustration: reviewing insurance documents and policy terms."
+    }
+  },
+  "blog-health-travel-assistance": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/health-travel-assistance.webp",
+      "imageAlt": "Ilustración: equipaje, territorio y alcance de la asistencia sanitaria en viaje."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/health-travel-assistance.webp",
+      "imageAlt": "Illustration: luggage, territory and travel medical assistance."
+    }
+  },
+  "blog-term-life-insurance": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/term-life-insurance.webp",
+      "imageAlt": "Ilustración: protección económica del hogar mediante un seguro de vida riesgo."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/term-life-insurance.webp",
+      "imageAlt": "Illustration: financial protection for a household through term life insurance."
+    }
+  },
+  "blog-life-insurance-types": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/life-insurance-types.webp",
+      "imageAlt": "Ilustración: distintas finalidades de los seguros de vida: protección y ahorro."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/life-insurance-types.webp",
+      "imageAlt": "Illustration: different purposes of life insurance: protection and savings."
+    }
+  },
+  "blog-insurance-agent-benefits": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/insurance-agent-benefits.webp",
+      "imageAlt": "Ilustración: mesa de asesoramiento para revisar y comparar condiciones."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/insurance-agent-benefits.webp",
+      "imageAlt": "Illustration: a desk for reviewing and discussing insurance terms."
+    }
+  },
+  "blog-private-health-madrid": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/private-health-madrid.webp",
+      "imageAlt": "Ilustración: organización de la asistencia médica privada en Madrid."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/private-health-madrid.webp",
+      "imageAlt": "Illustration: organising private healthcare in Madrid."
+    }
+  },
+  "blog-best-health-madrid-2026": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/best-health-madrid-2026.webp",
+      "imageAlt": "Ilustración: comparación de cobertura y condiciones sanitarias en Madrid."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/best-health-madrid-2026.webp",
+      "imageAlt": "Illustration: comparing healthcare cover and terms in Madrid."
+    }
+  },
+  "blog-health-guide-spain-2026": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/health-guide-spain-2026.webp",
+      "imageAlt": "Ilustración: guía documental para organizar la cobertura sanitaria en España."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/health-guide-spain-2026.webp",
+      "imageAlt": "Illustration: a document guide to organising healthcare cover in Spain."
+    }
+  },
+  "blog-family-life-insurance": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/family-life-insurance.webp",
+      "imageAlt": "Ilustración: necesidades económicas y protección de un hogar familiar."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/family-life-insurance.webp",
+      "imageAlt": "Illustration: financial needs and protection for a family household."
+    }
+  },
+  "blog-pet-insurance-worth-it": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/pet-insurance-worth-it.webp",
+      "imageAlt": "Ilustración: cuidados veterinarios y responsabilidad en seguros de mascotas."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/pet-insurance-worth-it.webp",
+      "imageAlt": "Illustration: veterinary care and liability in pet insurance."
+    }
+  },
+  "blog-mortgage-life-insurance": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-insurance.webp",
+      "imageAlt": "Ilustración: relación entre la vivienda, el préstamo y el seguro de vida."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-insurance.webp",
+      "imageAlt": "Illustration: the relationship between a home, a loan and life insurance."
+    }
+  },
+  "blog-dog-liability-madrid-law": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/dog-liability-madrid-law.webp",
+      "imageAlt": "Ilustración: responsabilidad civil y documentación del seguro de un perro."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/dog-liability-madrid-law.webp",
+      "imageAlt": "Illustration: liability and insurance documents for a dog."
+    }
+  },
+  "blog-advisor-vs-comparison-site": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/advisor-vs-comparison-site.webp",
+      "imageAlt": "Ilustración: comparación de una oferta digital y revisión de sus condiciones."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/advisor-vs-comparison-site.webp",
+      "imageAlt": "Illustration: comparing an online offer and reviewing its terms."
+    }
+  },
+  "blog-insurance-boadilla": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/insurance-boadilla.webp",
+      "imageAlt": "Ilustración: protección de vivienda y familia en un entorno urbano."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/insurance-boadilla.webp",
+      "imageAlt": "Illustration: home and family protection in a neighbourhood."
+    }
+  },
+  "blog-mandatory-dog-insurance-madrid": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/mandatory-dog-insurance-madrid.webp",
+      "imageAlt": "Ilustración: comprobación de obligaciones y cobertura de responsabilidad de perros."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/mandatory-dog-insurance-madrid.webp",
+      "imageAlt": "Illustration: checking duties and liability cover for dogs."
+    }
+  },
+  "blog-health-insurance-cost-madrid": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/health-insurance-cost-madrid.webp",
+      "imageAlt": "Ilustración: desglose de prima y gastos de un seguro de salud."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/health-insurance-cost-madrid.webp",
+      "imageAlt": "Illustration: breaking down premiums and healthcare insurance costs."
+    }
+  },
+  "blog-family-dental-madrid": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/family-dental-madrid.webp",
+      "imageAlt": "Ilustración: planificación de cuidados y actos dentales para una familia."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/family-dental-madrid.webp",
+      "imageAlt": "Illustration: planning dental care and services for a family."
+    }
+  },
+  "blog-self-employed-health-madrid": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.webp",
+      "imageAlt": "Ilustración: organización de la cobertura médica para una persona autónoma."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.webp",
+      "imageAlt": "Illustration: organising healthcare cover for a self-employed person."
+    }
+  },
+  "blog-mortgage-life-boadilla": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-boadilla.webp",
+      "imageAlt": "Ilustración: comparación del seguro de vida y la protección de una vivienda hipotecada."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/mortgage-life-boadilla.webp",
+      "imageAlt": "Illustration: comparing life insurance and protection for a mortgaged home."
+    }
+  },
+  "blog-employer-accident-insurance-madrid": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/employer-accident-insurance-madrid.webp",
+      "imageAlt": "Ilustración: comprobación del convenio y de las coberturas de accidentes laborales."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/employer-accident-insurance-madrid.webp",
+      "imageAlt": "Illustration: checking the collective agreement and workplace accident cover."
+    }
+  },
+  "blog-retirement-savings-madrid": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.webp",
+      "imageAlt": "Ilustración: planificación gradual del ahorro y horizonte de jubilación."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.webp",
+      "imageAlt": "Illustration: gradual savings planning and a retirement horizon."
+    }
+  },
+  "blog-self-employed-health-tax": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.webp",
+      "imageAlt": "Ilustración: separación de gasto sanitario y condiciones de deducción fiscal."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.webp",
+      "imageAlt": "Illustration: separating healthcare costs and tax deduction conditions."
+    }
+  },
+  "blog-family-funeral-madrid": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/family-funeral-madrid.webp",
+      "imageAlt": "Ilustración: preparación documental y acompañamiento familiar ante un fallecimiento."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/family-funeral-madrid.webp",
+      "imageAlt": "Illustration: document preparation and family support following a death."
+    }
+  },
+  "blog-dental-vs-health-madrid": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/dental-vs-health-madrid.webp",
+      "imageAlt": "Ilustración: diferencias entre cobertura dental y asistencia sanitaria completa."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/dental-vs-health-madrid.webp",
+      "imageAlt": "Illustration: differences between dental and comprehensive healthcare cover."
+    }
+  },
+  "blog-sunscreen-guide": {
+    "es": {
+      "image": "/images/editorial-reviewed/legacy-v1/sunscreen-guide.webp",
+      "imageAlt": "Ilustración: protección solar mediante sombra, ropa y fotoprotector."
+    },
+    "en": {
+      "image": "/images/editorial-reviewed/legacy-v1/sunscreen-guide.webp",
+      "imageAlt": "Illustration: sun protection through shade, clothing and sunscreen."
+    }
+  },
+  "blog-mortgage-disability-gap-2026": {
+    "es": {
+      "image": "/images/editorial-reviewed/document-check.svg",
+      "imageAlt": "Esquema ilustrativo de documentación y comprobaciones; no representa clientes de VPI"
+    }
+  },
+  "blog-family-protection-18000-2026": {
+    "es": {
+      "image": "/images/editorial-reviewed/document-check.svg",
+      "imageAlt": "Esquema ilustrativo de documentación y comprobaciones; no representa clientes de VPI"
+    }
+  },
+  "blog-european-pet-passport-2026": {
+    "es": {
+      "image": "/images/editorial-reviewed/document-check.svg",
+      "imageAlt": "Esquema ilustrativo de documentación y comprobaciones; no representa clientes de VPI"
+    }
+  },
+  "blog-fbi-background-check-spain": {
+    "en": {
+      "image": "/images/editorial/fingerprint-preparation.webp",
+      "imageAlt": "Original editorial illustration of a hand on a fingerprint reader"
+    }
+  },
+  "blog-moving-usa-spain-documents-insurance": {
+    "en": {
+      "image": "/images/editorial/moving-to-madrid.webp",
+      "imageAlt": "Madrid rooftops and the Metropolis Building in warm evening light"
+    }
+  }
+}

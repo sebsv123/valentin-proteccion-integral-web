@@ -1,5 +1,6 @@
 import { BlueprintReferralProvider } from '@/components/extranjeros/blueprint-referral';
 import { getBlueprintPartner } from '@/lib/blueprint-referral';
+import { editorialSocialImage } from '@/lib/editorial-photography';
 import { LegacyEditorialResources } from '@/components/legacy-editorial-resources';
 import { getIntentRelatedPosts } from '@/lib/legacy-editorial-discovery';
 import { toLegacyBlogPost } from '@/lib/blog-catalog';
@@ -27,8 +28,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getBlogPost(slug);
   if (!post) return {};
 
-  // Preserve the article-specific local illustration in social metadata.
-  const imageUrl = post.image.startsWith('/') ? post.image : await getPexelsImage(slug);
+  // Use the versioned photographic social crop; retain existing metadata text.
+  const imageUrl = editorialSocialImage(slug, 'es', post.image.startsWith('/') ? post.image : await getPexelsImage(slug));
 
   return {
     title: post.metaTitle,

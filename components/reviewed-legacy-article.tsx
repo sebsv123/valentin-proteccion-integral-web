@@ -4,6 +4,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { EmailContact } from "@/components/email-contact";
 import { explicitArticle } from "@/lib/blog-explicit";
+import { editorialSocialImage } from '@/lib/editorial-photography';
 import { corporateSocialImage } from "@/lib/social-image";
 import {
   BlueprintReferralProvider,
@@ -34,7 +35,7 @@ export function ReviewedLegacyArticle({
     datePublished: p.date,
     dateModified: p.dateModified,
     inLanguage: "es",
-    image: corporateSocialImage.url,
+    image: new URL(editorialSocialImage(slug, 'es', corporateSocialImage.url), url).href,
     author: {
       "@type": "Organization",
       name: "Valentín Protección Integral",
@@ -72,12 +73,13 @@ export function ReviewedLegacyArticle({
             <Image
               src={p.image}
               alt={p.imageAlt}
-              width={1200}
-              height={630}
+              width={1600}
+              height={1067}
               className="my-7 h-auto w-full rounded-xl"
               priority
               sizes="(max-width: 768px) 100vw, 768px"
             />
+            {p.imageCredit && <p className="text-xs text-slate-600">{p.imageCredit}</p>}
             <nav
               aria-label="En esta guía"
               className="my-8 border-y border-[var(--border)] py-5"

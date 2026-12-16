@@ -1,0 +1,1946 @@
+[
+  {
+    "id": "blog-pilot-insurance",
+    "slugs": {
+      "es": "seguro-medico-antes-de-mudarse-a-espana",
+      "en": "health-insurance-before-moving-to-spain"
+    },
+    "decision": "keep",
+    "reason": "Fotografía real pertinente, distinta y con procedencia documentada; revisada en el conjunto del catálogo.",
+    "previous": {
+      "es": "/editorial-pilot/assets/insurance-hero.webp",
+      "en": "/editorial-pilot/assets/insurance-hero.webp"
+    },
+    "originalFile": "pexels-photo-7203788.jpeg",
+    "photographer": "SHVETS production",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/pile-of-cardboard-boxes-scattered-on-floor-during-relocation-7203788/",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "previousEvidence": "docs/editorial-pilot/ASSETS.md",
+    "transformations": "Ninguna modificación nueva. Se conserva el recorte, archivo y tarjetas sociales publicados.",
+    "output": "/editorial-pilot/assets/insurance-hero.webp",
+    "outputSha256": "ec6a16f65661b176899fa3b26365d1b255cc20771d6ec34127bce466515437bb",
+    "usageReview": "Escena ilustrativa de archivo; no se atribuyen clientes, instalaciones ni respaldo a VPI. No se afirma acceso a cesiones individuales de imagen."
+  },
+  {
+    "id": "blog-pilot-study",
+    "slugs": {
+      "es": "que-estudiar-en-espana-extranjeros",
+      "en": "what-to-study-in-spain-international-students"
+    },
+    "decision": "keep",
+    "reason": "Fotografía real pertinente, distinta y con procedencia documentada; revisada en el conjunto del catálogo.",
+    "previous": {
+      "es": "/editorial-pilot/assets/study-hero.webp",
+      "en": "/editorial-pilot/assets/study-hero.webp"
+    },
+    "originalFile": "pexels-photo-27928762.jpeg",
+    "photographer": "ranjeet.",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-man-is-working-on-an-electrical-panel-27928762/",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "previousEvidence": "docs/editorial-pilot/ASSETS.md",
+    "transformations": "Ninguna modificación nueva. Se conserva el recorte, archivo y tarjetas sociales publicados.",
+    "output": "/editorial-pilot/assets/study-hero.webp",
+    "outputSha256": "34431ba722964952dcb3dd701d3010ab9cae1edd799a5f598cb3982083056ce9",
+    "usageReview": "Escena ilustrativa de archivo; no se atribuyen clientes, instalaciones ni respaldo a VPI. No se afirma acceso a cesiones individuales de imagen."
+  },
+  {
+    "id": "blog-pilot-senior",
+    "slugs": {
+      "es": "seguro-medico-extranjeros-mayores-70-espana",
+      "en": "health-insurance-expats-over-70-spain"
+    },
+    "decision": "keep",
+    "reason": "Fotografía real pertinente, distinta y con procedencia documentada; revisada en el conjunto del catálogo.",
+    "previous": {
+      "es": "/editorial-pilot/assets/senior-hero.webp",
+      "en": "/editorial-pilot/assets/senior-hero.webp"
+    },
+    "originalFile": "pexels-photo-23995605.jpeg",
+    "photographer": "Altamart",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/elderly-couple-on-street-in-back-view-23995605/",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "previousEvidence": "docs/editorial-batch-two/ASSETS.md",
+    "transformations": "Ninguna modificación nueva. Se conserva el recorte, archivo y tarjetas sociales publicados.",
+    "output": "/editorial-pilot/assets/senior-hero.webp",
+    "outputSha256": "b69f6dd810a18b23fc493acb65dc09ced29880a6028481d53d73dbfd86bd28b9",
+    "usageReview": "Escena ilustrativa de archivo; no se atribuyen clientes, instalaciones ni respaldo a VPI. No se afirma acceso a cesiones individuales de imagen."
+  },
+  {
+    "id": "blog-pilot-property",
+    "slugs": {
+      "es": "comprar-vivienda-espana-extranjero-proteger-propiedad",
+      "en": "buying-property-spain-foreigner-protect-home"
+    },
+    "decision": "keep",
+    "reason": "Fotografía real pertinente, distinta y con procedencia documentada; revisada en el conjunto del catálogo.",
+    "previous": {
+      "es": "/editorial-pilot/assets/property-hero.webp",
+      "en": "/editorial-pilot/assets/property-hero.webp"
+    },
+    "originalFile": "pexels-photo-7599735.jpeg",
+    "photographer": "Atlantic Ambience",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/person-with-keys-for-real-estate-7599735/",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "previousEvidence": "docs/editorial-batch-two/ASSETS.md",
+    "transformations": "Ninguna modificación nueva. Se conserva el recorte, archivo y tarjetas sociales publicados.",
+    "output": "/editorial-pilot/assets/property-hero.webp",
+    "outputSha256": "56f61a20825ffe26072feabcf169d374ab176278b84a77871b2c640293015815",
+    "usageReview": "Escena ilustrativa de archivo; no se atribuyen clientes, instalaciones ni respaldo a VPI. No se afirma acceso a cesiones individuales de imagen."
+  },
+  {
+    "id": "blog-pilot-corporate",
+    "slugs": {
+      "es": "seguro-medico-empresas-internacionales-empleados-espana",
+      "en": "health-insurance-international-companies-employees-spain"
+    },
+    "decision": "keep",
+    "reason": "Fotografía real pertinente, distinta y con procedencia documentada; revisada en el conjunto del catálogo.",
+    "previous": {
+      "es": "/editorial-pilot/assets/corporate-hero.webp",
+      "en": "/editorial-pilot/assets/corporate-hero.webp"
+    },
+    "originalFile": "pexels-photo-3182764.jpeg",
+    "photographer": "fauxels",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/photo-of-people-sitting-near-wooden-table-3182764/",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "previousEvidence": "docs/editorial-batch-two/ASSETS.md",
+    "transformations": "Ninguna modificación nueva. Se conserva el recorte, archivo y tarjetas sociales publicados.",
+    "output": "/editorial-pilot/assets/corporate-hero.webp",
+    "outputSha256": "50ae0dd7866a39c993a8949d5d3b1481520574f5c2973e86a900a0f7f95c6be7",
+    "usageReview": "Escena ilustrativa de archivo; no se atribuyen clientes, instalaciones ni respaldo a VPI. No se afirma acceso a cesiones individuales de imagen."
+  },
+  {
+    "id": "blog-pilot-copays",
+    "slugs": {
+      "es": "seguro-medico-con-o-sin-copagos",
+      "en": "health-insurance-with-or-without-copayments-spain"
+    },
+    "decision": "keep",
+    "reason": "Fotografía real pertinente, distinta y con procedencia documentada; revisada en el conjunto del catálogo.",
+    "previous": {
+      "es": "/editorial-pilot/assets/copays-hero.webp",
+      "en": "/editorial-pilot/assets/copays-hero.webp"
+    },
+    "originalFile": "https://images.unsplash.com/photo-1762831063004-bbd3ea38ba3a?auto=format&fit=crop&w=1600&h=1067&q=86",
+    "photographer": "Cht Gsml",
+    "platform": "Unsplash",
+    "source": "https://unsplash.com/photos/desk-with-calculator-notebook-pencil-and-plant-QfQW294I8sQ",
+    "license": "https://unsplash.com/license",
+    "checked": "2026-12-15",
+    "previousEvidence": "docs/editorial-batch-three/asset-manifest.json",
+    "transformations": "Ninguna modificación nueva. Se conserva el recorte, archivo y tarjetas sociales publicados.",
+    "output": "/editorial-pilot/assets/copays-hero.webp",
+    "outputSha256": "c48a9a4c7106d286fbb01dc76482b23f3a34700e58092508d281c12ec5d2f04e",
+    "usageReview": "Escena ilustrativa de archivo; no se atribuyen clientes, instalaciones ni respaldo a VPI. No se afirma acceso a cesiones individuales de imagen."
+  },
+  {
+    "id": "blog-pilot-life",
+    "slugs": {
+      "es": "calcular-capital-seguro-vida",
+      "en": "calculate-life-insurance-cover-spain"
+    },
+    "decision": "keep",
+    "reason": "Fotografía real pertinente, distinta y con procedencia documentada; revisada en el conjunto del catálogo.",
+    "previous": {
+      "es": "/editorial-pilot/assets/life-hero.webp",
+      "en": "/editorial-pilot/assets/life-hero.webp"
+    },
+    "originalFile": "https://images.unsplash.com/photo-1657143378406-a9f97bc0e6e8?auto=format&fit=crop&w=1600&h=1067&q=86",
+    "photographer": "Hybrid Storytellers",
+    "platform": "Unsplash",
+    "source": "https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-with-a-fire-in-it-nEQY2vfKnt4",
+    "license": "https://unsplash.com/license",
+    "checked": "2026-12-15",
+    "previousEvidence": "docs/editorial-batch-three/asset-manifest.json",
+    "transformations": "Ninguna modificación nueva. Se conserva el recorte, archivo y tarjetas sociales publicados.",
+    "output": "/editorial-pilot/assets/life-hero.webp",
+    "outputSha256": "df8f65f70d8a2af777de4225d752833fea86f0315f994abd3bc4b93ed1764849",
+    "usageReview": "Escena ilustrativa de archivo; no se atribuyen clientes, instalaciones ni respaldo a VPI. No se afirma acceso a cesiones individuales de imagen."
+  },
+  {
+    "id": "blog-pilot-renewal",
+    "slugs": {
+      "es": "renovar-residencia-espana-seguro-medico",
+      "en": "renewing-spanish-residency-health-insurance"
+    },
+    "decision": "keep",
+    "reason": "Fotografía real pertinente, distinta y con procedencia documentada; revisada en el conjunto del catálogo.",
+    "previous": {
+      "es": "/editorial-pilot/assets/renewal-hero.webp",
+      "en": "/editorial-pilot/assets/renewal-hero.webp"
+    },
+    "originalFile": "https://images.unsplash.com/photo-1775163024488-e88e4a71179f?auto=format&fit=crop&w=1600&h=1067&q=86",
+    "photographer": "Olena Kholina",
+    "platform": "Unsplash",
+    "source": "https://unsplash.com/photos/two-people-reviewing-documents-at-a-table-MhqUBTxQ3Hw",
+    "license": "https://unsplash.com/license",
+    "checked": "2026-12-15",
+    "previousEvidence": "docs/editorial-batch-three/asset-manifest.json",
+    "transformations": "Ninguna modificación nueva. Se conserva el recorte, archivo y tarjetas sociales publicados.",
+    "output": "/editorial-pilot/assets/renewal-hero.webp",
+    "outputSha256": "84e26efc4734fc5b21720080eefa6c94b6514cc93661e0ea8aebc13e4f6cb72b",
+    "usageReview": "Escena ilustrativa de archivo; no se atribuyen clientes, instalaciones ni respaldo a VPI. No se afirma acceso a cesiones individuales de imagen."
+  },
+  {
+    "id": "blog-pilot-passport",
+    "slugs": {
+      "es": "seguro-medico-con-pasaporte-sin-nie",
+      "en": "health-insurance-spain-passport-without-nie"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/passport-hero.webp",
+      "en": "/editorial-pilot/assets/passport-hero.webp"
+    },
+    "originalFile": "pexels-photo-7088834.jpeg",
+    "photographer": "MART PRODUCTION",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/hands-doctor-health-anonymous-7088834/",
+    "download": "https://images.pexels.com/photos/7088834/pexels-photo-7088834.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6000 x 4000",
+      "uploaded": "Mar 9, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-passport.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-passport-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-passport-en-social.jpg"
+    },
+    "originalSha256": "6462e42e3fd69a97c5cda6544254b07d33f0c9f8a4c7b9d0a328770b081a270f",
+    "outputSha256": "5a88cbd52543562ed82327c496e818fbf70a45506eb4726c879d3c97946bce33"
+  },
+  {
+    "id": "blog-pilot-sports",
+    "slugs": {
+      "es": "seguro-accidentes-deportistas-clubes",
+      "en": "sports-accident-insurance-athletes-clubs-spain"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/sports-hero.webp",
+      "en": "/editorial-pilot/assets/sports-hero.webp"
+    },
+    "originalFile": "pexels-photo-6253296.jpeg",
+    "photographer": "Artem Podrez",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/athletes-having-their-training-6253296/",
+    "download": "https://images.pexels.com/photos/6253296/pexels-photo-6253296.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5940 x 3341",
+      "uploaded": "Dec 21, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-sports.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-sports-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-sports-en-social.jpg"
+    },
+    "originalSha256": "b05b2e2f48cd7477b2b74848bbd3d43439f3af8f7867686b91780f67221235f2",
+    "outputSha256": "79395224b0595f8b664ffda4f4220f7c11f18dfab7032616fc01b86ad9813f16"
+  },
+  {
+    "id": "blog-pilot-funeral",
+    "slugs": {
+      "es": "cuanto-cuesta-funeral-espana",
+      "en": "funeral-costs-spain-planning-guide"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/funeral-hero.webp",
+      "en": "/editorial-pilot/assets/funeral-hero.webp"
+    },
+    "originalFile": "pexels-photo-13121779.jpeg",
+    "photographer": "Kris Møklebust",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/grayscale-photo-of-a-flower-vase-on-the-window-13121779/",
+    "download": "https://images.pexels.com/photos/13121779/pexels-photo-13121779.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6000 x 4000",
+      "camera": "Canon EOS 77D",
+      "takenAt": "Jul 13, 2022",
+      "uploaded": "Aug 6, 2022"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-funeral.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-funeral-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-funeral-en-social.jpg"
+    },
+    "originalSha256": "ff0572c48119daa60054a1f401a4cda47c6047caadc2b9d18967bde9535ccd2b",
+    "outputSha256": "7c2e27cb2bcf6849edf03ea4177f20db546cb8dc0460888ac1051211cc1a6741"
+  },
+  {
+    "id": "blog-pilot-occupation",
+    "slugs": {
+      "es": "seguro-hogar-ocupacion-ilegal",
+      "en": "home-insurance-illegal-occupation-spain"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/occupation-hero.webp",
+      "en": "/editorial-pilot/assets/occupation-hero.webp"
+    },
+    "originalFile": "pexels-photo-7173672.jpeg",
+    "photographer": "Max Vakhtbovych",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/interior-of-living-room-in-apartment-7173672/",
+    "download": "https://images.pexels.com/photos/7173672/pexels-photo-7173672.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "7338 x 4898",
+      "camera": "NIKON D800",
+      "takenAt": "Sep 4, 2018",
+      "uploaded": "Mar 17, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-occupation.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-occupation-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-occupation-en-social.jpg"
+    },
+    "originalSha256": "5d70fc512ea03b1667eb99aa6b3bc62453d2fb8d00652c1b1e7d8f681be213dc",
+    "outputSha256": "2ef5ea375211a92697e4ceb9fd0c83e493d396c02151d39d2d0b76c5715bcf37"
+  },
+  {
+    "id": "blog-pilot-latam",
+    "slugs": {
+      "es": "estudiar-espana-desde-latinoamerica",
+      "en": "studying-spain-from-latin-america"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/latam-hero.webp",
+      "en": "/editorial-pilot/assets/latam-hero.webp"
+    },
+    "originalFile": "pexels-photo-7972653.jpeg",
+    "photographer": "George Pak",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/students-walking-on-the-campus-7972653/",
+    "download": "https://images.pexels.com/photos/7972653/pexels-photo-7972653.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6000 x 4000",
+      "camera": "ILCE-7M3",
+      "takenAt": "Apr 19, 2021",
+      "uploaded": "May 20, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-latam.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-latam-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-latam-en-social.jpg"
+    },
+    "originalSha256": "01d063a8fdcd4a97707e8d231add408d02e235bd8e9b35bc87e9b5ce57c89976",
+    "outputSha256": "dc9cfcb93df70dd4941c149cea4eb327f5aa05eb716bc585e769cf3c3c53bff5"
+  },
+  {
+    "id": "blog-pilot-mortgage",
+    "slugs": {
+      "es": "cambiar-seguro-vida-banco-hipoteca",
+      "en": "switch-mortgage-life-insurance-bank-spain"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/mortgage-hero.webp",
+      "en": "/editorial-pilot/assets/mortgage-hero.webp"
+    },
+    "originalFile": "pexels-photo-7641838.jpeg",
+    "photographer": "Alena Darmel",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/man-in-gray-jacket-showing-documents-to-a-couple-7641838/",
+    "download": "https://images.pexels.com/photos/7641838/pexels-photo-7641838.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "3299 x 4948",
+      "camera": "Canon EOS 5D Mark IV",
+      "takenAt": "Apr 14, 2021",
+      "uploaded": "Apr 25, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-mortgage.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-mortgage-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-mortgage-en-social.jpg"
+    },
+    "originalSha256": "9384d41e04d9ed9d3126eb3780415e3777ca73b565d78b0b3c78cbea4f87cd30",
+    "outputSha256": "efb802a20c210e76cb0fa4b3968b98bc8becbd334dc57f32e8ecd536a4a1ac2a"
+  },
+  {
+    "id": "blog-pilot-return",
+    "slugs": {
+      "es": "volver-a-espana-cobertura-medica",
+      "en": "moving-back-to-spain-healthcare-cover"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/return-hero.webp",
+      "en": "/editorial-pilot/assets/return-hero.webp"
+    },
+    "originalFile": "pexels-photo-3885493.jpeg",
+    "photographer": "Gustavo Fring",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/stylish-woman-with-suitcase-and-bag-walking-on-street-near-modern-airport-terminal-3885493/",
+    "download": "https://images.pexels.com/photos/3885493/pexels-photo-3885493.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6720 x 4480",
+      "camera": "Canon EOS 5D Mark IV",
+      "takenAt": "Feb 1, 2020",
+      "uploaded": "Mar 8, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-return.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-return-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-return-en-social.jpg"
+    },
+    "originalSha256": "fdb1b9d10941a621dc45701256b5f1af3835b639b598f0d979c031a8f2ed4dca",
+    "outputSha256": "270c2b945451743107c93f490a65947014134a69585996c5266222c6acb99bb9"
+  },
+  {
+    "id": "blog-pilot-international",
+    "slugs": {
+      "es": "seguro-medico-internacional-expatriados-familias",
+      "en": "international-health-insurance-expats-families"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/international-hero.webp",
+      "en": "/editorial-pilot/assets/international-hero.webp"
+    },
+    "originalFile": "pexels-photo-4213044.jpeg",
+    "photographer": "Marcelo Renda",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/anonymous-traveler-with-suitcase-walking-on-fenced-corridor-in-airport-4213044/",
+    "download": "https://images.pexels.com/photos/4213044/pexels-photo-4213044.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5355 x 3570",
+      "camera": "Canon EOS 70D",
+      "takenAt": "Apr 16, 2020",
+      "uploaded": "Apr 22, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-international.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-international-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-international-en-social.jpg"
+    },
+    "originalSha256": "a6d7d5606652586f6a64df215c8dc94a69ee1a48a77c0c1fade464c8c5b8cce3",
+    "outputSha256": "007d639dcadc1bcf530e4e6feeabe89d33145a162d5e0e266851235ea1c6d52d"
+  },
+  {
+    "id": "blog-pilot-job",
+    "slugs": {
+      "es": "seguro-medico-cambiar-empresa",
+      "en": "health-insurance-changing-jobs-spain"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/job-hero.webp",
+      "en": "/editorial-pilot/assets/job-hero.webp"
+    },
+    "originalFile": "pexels-photo-5945809.jpeg",
+    "photographer": "Theo Decker",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-group-of-people-having-a-meeting-in-the-office-5945809/",
+    "download": "https://images.pexels.com/photos/5945809/pexels-photo-5945809.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5260 x 3507",
+      "camera": "Canon EOS 5D Mark IV",
+      "takenAt": "Nov 6, 2020",
+      "uploaded": "Nov 21, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-job.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-job-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-job-en-social.jpg"
+    },
+    "originalSha256": "ff66510c6596ad8fa40e544d5aa85c4dea1a600d479b2018f61e71e5e4c92087",
+    "outputSha256": "6741b2ecc48280821cb713a6ef9a7d08e7fc09178658d821d473d6c8e42a0e08"
+  },
+  {
+    "id": "blog-pilot-single",
+    "slugs": {
+      "es": "seguro-decesos-prima-unica",
+      "en": "single-premium-funeral-insurance-spain"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/single-hero.webp",
+      "en": "/editorial-pilot/assets/single-hero.webp"
+    },
+    "originalFile": "pexels-photo-8796060.jpeg",
+    "photographer": "Anastasia Shuraeva",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/elderly-couple-walking-together-8796060/",
+    "download": "https://images.pexels.com/photos/8796060/pexels-photo-8796060.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6720 x 4480",
+      "camera": "Canon EOS R",
+      "takenAt": "Jul 15, 2021",
+      "uploaded": "Jul 17, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-single.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-single-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-single-en-social.jpg"
+    },
+    "originalSha256": "0e068dc68d0d41372cba1860bd3fb6aab79a9fb25cdcc26cc5680badeb5431b7",
+    "outputSha256": "483180e6d364cced806fd28b28f46830deef3da137c8333c05f43352db8343a5"
+  },
+  {
+    "id": "blog-pilot-landlord",
+    "slugs": {
+      "es": "seguro-vivienda-alquilada-propietarios",
+      "en": "landlord-insurance-rental-property-spain"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/landlord-hero.webp",
+      "en": "/editorial-pilot/assets/landlord-hero.webp"
+    },
+    "originalFile": "pexels-photo-6370024.jpeg",
+    "photographer": "Skylar Kang",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/interior-of-modern-apartment-with-full-wall-window-6370024/",
+    "download": "https://images.pexels.com/photos/6370024/pexels-photo-6370024.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "2358 x 3560",
+      "camera": "NIKON D7000",
+      "takenAt": "Dec 29, 2020",
+      "uploaded": "Jan 2, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-landlord.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-landlord-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-landlord-en-social.jpg"
+    },
+    "originalSha256": "98a91d1bf3d9db40a1807c1aa3a639f94fd194002b966f7446fc842bea2f42a2",
+    "outputSha256": "d3e7b4777b7e2e7da2619d46655fae5fb946a66ba3db9c5cae1b15f4d906b0fb"
+  },
+  {
+    "id": "blog-pilot-switch",
+    "slugs": {
+      "es": "cambiar-seguro-medico-sin-perder-antiguedad",
+      "en": "switch-health-insurance-spain-waiting-periods"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/switch-hero.webp",
+      "en": "/editorial-pilot/assets/switch-hero.webp"
+    },
+    "originalFile": "pexels-photo-6084123.jpeg",
+    "photographer": "Keira Burton",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/student-sitting-at-table-and-reading-report-in-folder-in-daytime-6084123/",
+    "download": "https://images.pexels.com/photos/6084123/pexels-photo-6084123.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6000 x 4000",
+      "camera": "ILCE-7M3",
+      "takenAt": "Nov 20, 2020",
+      "uploaded": "Dec 5, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-switch.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-switch-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-switch-en-social.jpg"
+    },
+    "originalSha256": "bbb05714f2daed1bd1477a5917d85b5d27dc70fdef5d17b833c392a5e1dd566e",
+    "outputSha256": "4b90121bf5efaa97b0c16929a3a97077ca723e391e5bc2665ad609f214439114"
+  },
+  {
+    "id": "blog-pilot-underwriting",
+    "slugs": {
+      "es": "seguro-medico-enfermedades-preexistentes",
+      "en": "health-insurance-spain-pre-existing-conditions"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/underwriting-hero.webp",
+      "en": "/editorial-pilot/assets/underwriting-hero.webp"
+    },
+    "originalFile": "pexels-photo-8413294.jpeg",
+    "photographer": "SHVETS production",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/doctor-handing-a-document-8413294/",
+    "download": "https://images.pexels.com/photos/8413294/pexels-photo-8413294.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6000 x 4000",
+      "camera": "ILCE-7M3",
+      "takenAt": "May 16, 2021",
+      "uploaded": "Jun 20, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-underwriting.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-underwriting-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-underwriting-en-social.jpg"
+    },
+    "originalSha256": "22a0461a14cc7245bda659870cd159c9e3ec28a7a31674dd8e156aa1f328b42c",
+    "outputSha256": "fe147834dc5fd0506742f9da7ea88d0be74ebf3dc8d7f01571816cbf7e45bafd"
+  },
+  {
+    "id": "blog-pilot-nomad",
+    "slugs": {
+      "es": "seguro-medico-nomadas-digitales-espana",
+      "en": "digital-nomad-health-insurance-spain-guide"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/nomad-hero.webp",
+      "en": "/editorial-pilot/assets/nomad-hero.webp"
+    },
+    "originalFile": "pexels-photo-34211772.jpeg",
+    "photographer": "Julio Lopez",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/woman-working-on-laptop-with-city-view-34211772/",
+    "download": "https://images.pexels.com/photos/34211772/pexels-photo-34211772.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6813 x 4542",
+      "camera": "ILCE-7M4",
+      "takenAt": "Oct 7, 2025",
+      "uploaded": "Oct 8, 2025"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-nomad.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-nomad-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-nomad-en-social.jpg"
+    },
+    "originalSha256": "4a009dc5f33cf4fe73569e96a848c607fa27ee27047495cef2d82e8de10339e1",
+    "outputSha256": "4fcd4cebbffeb317da4a3620621c25cb8cc99f2fbd02b0b383c3c92682b9fec3"
+  },
+  {
+    "id": "blog-pilot-income",
+    "slugs": {
+      "es": "proteger-ingresos-autonomo-incapacidad-temporal",
+      "en": "income-protection-self-employed-spain"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/income-hero.webp",
+      "en": "/editorial-pilot/assets/income-hero.webp"
+    },
+    "originalFile": "pexels-photo-5466227.jpeg",
+    "photographer": "Antoni Shkraba",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-man-holding-a-wood-plank-5466227/",
+    "download": "https://images.pexels.com/photos/5466227/pexels-photo-5466227.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "4000 x 2667",
+      "camera": "ILCE-7M3",
+      "takenAt": "Aug 16, 2020",
+      "uploaded": "Sep 28, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-income.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-income-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-income-en-social.jpg"
+    },
+    "originalSha256": "f16302363fb0a074f287687dffe4e3663d4e9bce867099c882aa2dd0e396c9c6",
+    "outputSha256": "c071a86fc41c5d218228a62e0e51750dc6369fe78fbc9b9d2a63c4b676f8e0d2"
+  },
+  {
+    "id": "blog-pilot-parents",
+    "slugs": {
+      "es": "seguro-medico-traer-padres-espana",
+      "en": "health-insurance-bringing-parents-spain"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/parents-hero.webp",
+      "en": "/editorial-pilot/assets/parents-hero.webp"
+    },
+    "originalFile": "pexels-photo-5444898.jpeg",
+    "photographer": "Sergey Makashin",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/grandmother-playing-with-grandson-near-daughters-on-carpet-5444898/",
+    "download": "https://images.pexels.com/photos/5444898/pexels-photo-5444898.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5223 x 3657",
+      "uploaded": "Sep 25, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-parents.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-parents-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-parents-en-social.jpg"
+    },
+    "originalSha256": "1d792d13e42aea03fb9f71583e619e51bb15e6db9017ffe45fe8c708f60943db",
+    "outputSha256": "8b46c5d3e9ee3300806581df00d33405ba7ae5ff9054aca52b4498b648a511a6"
+  },
+  {
+    "id": "blog-pilot-business",
+    "slugs": {
+      "es": "que-seguros-necesita-pequena-empresa",
+      "en": "insurance-small-business-needs-spain"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/editorial-pilot/assets/business-hero.webp",
+      "en": "/editorial-pilot/assets/business-hero.webp"
+    },
+    "originalFile": "pexels-photo-30911804.jpeg",
+    "photographer": "Şüheda Yassıkaya",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/traditional-bakery-with-bakers-preparing-bread-30911804/",
+    "download": "https://images.pexels.com/photos/30911804/pexels-photo-30911804.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6240 x 4160",
+      "camera": "X-S10",
+      "takenAt": "Feb 26, 2025",
+      "uploaded": "Feb 26, 2025"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pilot-business-30911804.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-business-30911804-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-business-30911804-en-social.jpg"
+    },
+    "originalSha256": "4ba4ad990066c274ad164bef0e83e9ab6fadea80fe4c2309b60e4dd6cebc6bef",
+    "outputSha256": "024b0aca81c908c772623ce041dc434973acb4ef674a1daad160ed83a55c9d7a"
+  },
+  {
+    "id": "blog-health-value-2026",
+    "slugs": {
+      "es": "mejor-seguro-medico-calidad-precio-espana",
+      "en": "best-value-health-insurance-spain"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/health-value-2026.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/health-value-2026.webp"
+    },
+    "originalFile": "pexels-photo-4266936.jpeg",
+    "photographer": "Cedric Fauntleroy",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-doctor-talking-to-a-patient-while-holding-a-tablet-4266936/",
+    "download": "https://images.pexels.com/photos/4266936/pexels-photo-4266936.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "8182 x 5454",
+      "camera": "NIKON D850",
+      "takenAt": "Mar 7, 2020",
+      "uploaded": "Apr 29, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/health-value-2026.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/health-value-2026-es-social.jpg",
+      "en": "/images/editorial-photography/v1/health-value-2026-en-social.jpg"
+    },
+    "originalSha256": "6ccb83df870cde4bd3b4f1ca0b61a89f90f12841369e6c0e27c3bc22d4564973",
+    "outputSha256": "46d13b1ba6942c8e926e785a5595b3f132caec46314028cccc9bf5f3c08e7cd0"
+  },
+  {
+    "id": "blog-insurance-reviews",
+    "slugs": {
+      "es": "fiarse-opiniones-para-elegir-seguro",
+      "en": "insurance-reviews-and-comparisons"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/insurance-reviews.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/insurance-reviews.webp"
+    },
+    "originalFile": "pexels-photo-8962368.jpeg",
+    "photographer": "Ivan S",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/women-reviewing-documents-8962368/",
+    "download": "https://images.pexels.com/photos/8962368/pexels-photo-8962368.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "3285 x 4927",
+      "camera": "Canon EOS R6",
+      "takenAt": "Apr 23, 2021",
+      "uploaded": "Jul 28, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (north), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/insurance-reviews.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/insurance-reviews-es-social.jpg",
+      "en": "/images/editorial-photography/v1/insurance-reviews-en-social.jpg"
+    },
+    "originalSha256": "4eda5484e44505e8176588102ab8eddb319188577b3ed37e8a11c74bf67ae5c4",
+    "outputSha256": "9acce1b5a7776d966cae9b87ca0a4c6fb773ea83a376a083f7a58d345f7e687c"
+  },
+  {
+    "id": "blog-add-people-health-policy",
+    "slugs": {
+      "es": "incluir-personas-poliza-medica",
+      "en": "add-people-to-health-insurance"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.webp"
+    },
+    "originalFile": "pexels-photo-8213218.jpeg",
+    "photographer": "Dziana Hasanbekava",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-family-spending-time-together-at-home-8213218/",
+    "download": "https://images.pexels.com/photos/8213218/pexels-photo-8213218.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "4240 x 2832",
+      "camera": "ILCE-7SM2",
+      "takenAt": "May 22, 2021",
+      "uploaded": "Jun 4, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/add-people-health-policy.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/add-people-health-policy-es-social.jpg",
+      "en": "/images/editorial-photography/v1/add-people-health-policy-en-social.jpg"
+    },
+    "originalSha256": "d5429b250bf7fd00461165b21a2963069628c74d63fb3d21e8aec91d52fb8dff",
+    "outputSha256": "9124fb7d73b788b34d8e931225fc63c41b4f7252af136f086d9d1beb99d3d1b7"
+  },
+  {
+    "id": "blog-newborn-health-cover",
+    "slugs": {
+      "es": "seguros-salud-cubren-recien-nacidos",
+      "en": "health-insurance-newborn-cover"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.webp"
+    },
+    "originalFile": "pexels-photo-3763582.jpeg",
+    "photographer": "Jonathan Borba",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-smiling-mother-holding-her-cute-baby-3763582/",
+    "download": "https://images.pexels.com/photos/3763582/pexels-photo-3763582.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5013 x 3342",
+      "camera": "Canon EOS 6D",
+      "takenAt": "Feb 16, 2020",
+      "uploaded": "Feb 18, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/newborn-health-cover.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/newborn-health-cover-es-social.jpg",
+      "en": "/images/editorial-photography/v1/newborn-health-cover-en-social.jpg"
+    },
+    "originalSha256": "8aa6e252109dfb78c271b8e8b845750a82fd9ec19163cee1ff7a1128c70c159c",
+    "outputSha256": "df209e508b1e6877a915125504617aa147c6d6954c83fb4b59ba94ee80f8a235"
+  },
+  {
+    "id": "blog-policy-cover-details",
+    "slugs": {
+      "es": "donde-consultar-que-incluye-mi-poliza",
+      "en": "where-to-check-your-insurance-cover"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/policy-cover-details.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/policy-cover-details.webp"
+    },
+    "originalFile": "pexels-photo-6457522.jpeg",
+    "photographer": "Alexander Suhorucov",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/black-woman-reading-information-of-important-document-6457522/",
+    "download": "https://images.pexels.com/photos/6457522/pexels-photo-6457522.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5000 x 3333",
+      "takenAt": "Dec 11, 2020",
+      "uploaded": "Jan 10, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/policy-cover-details.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/policy-cover-details-es-social.jpg",
+      "en": "/images/editorial-photography/v1/policy-cover-details-en-social.jpg"
+    },
+    "originalSha256": "defa332244e085ad745bc5eea217b1d35991d2abcb3c06514070ed482c3dfc6f",
+    "outputSha256": "5290c88b16b4c56337773f6fcd6863aee8436e3bcc030239caa1c76b66fff2f6"
+  },
+  {
+    "id": "blog-health-travel-assistance",
+    "slugs": {
+      "es": "seguro-medico-asistencia-en-viaje-que-cubre",
+      "en": "travel-medical-assistance-insurance"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/health-travel-assistance.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/health-travel-assistance.webp"
+    },
+    "originalFile": "pexels-photo-127905.jpeg",
+    "photographer": "Stefan Stefancik",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/airliner-mirror-view-127905/",
+    "download": "https://images.pexels.com/photos/127905/pexels-photo-127905.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "4639 x 6951",
+      "camera": "ILCE-7R",
+      "takenAt": "Jul 9, 2016",
+      "uploaded": "Jul 22, 2016"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/health-travel-assistance.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/health-travel-assistance-es-social.jpg",
+      "en": "/images/editorial-photography/v1/health-travel-assistance-en-social.jpg"
+    },
+    "originalSha256": "ac75ded3958e15ee1fa456b42eaff62b4816cd8d419038b4020a89a770ec9ef8",
+    "outputSha256": "07b9313254e33be2dd5314ddb8dc884441751bdf437a5b8520cee78584ad1add"
+  },
+  {
+    "id": "blog-term-life-insurance",
+    "slugs": {
+      "es": "seguro-de-vida-riesgo-que-es",
+      "en": "life-insurance-cover-guide"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/term-life-insurance.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/term-life-insurance.webp"
+    },
+    "originalFile": "pexels-photo-4871795.jpeg",
+    "photographer": "Gustavo Fring",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-family-playing-in-the-park-4871795/",
+    "download": "https://images.pexels.com/photos/4871795/pexels-photo-4871795.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5760 x 3840",
+      "camera": "Canon EOS 5D Mark III",
+      "takenAt": "May 19, 2020",
+      "uploaded": "Jul 14, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/term-life-insurance.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/term-life-insurance-es-social.jpg",
+      "en": "/images/editorial-photography/v1/term-life-insurance-en-social.jpg"
+    },
+    "originalSha256": "916760709a711267f4693bc32d934ff413046969107319a730ad21bff40279cd",
+    "outputSha256": "9c34ab4aa27d9b5dfedd7f506278473f5c044bc90dee8a0ce91054a77ecb2db8"
+  },
+  {
+    "id": "blog-life-insurance-types",
+    "slugs": {
+      "es": "tipos-de-seguros-de-vida",
+      "en": "types-of-life-insurance"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/life-insurance-types.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/life-insurance-types.webp"
+    },
+    "originalFile": "pexels-photo-20811234.jpeg",
+    "photographer": "Alexander Mass",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/parents-playing-with-their-child-in-a-park-20811234/",
+    "download": "https://images.pexels.com/photos/20811234/pexels-photo-20811234.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "4160 x 6240",
+      "camera": "Canon EOS RP",
+      "takenAt": "Feb 25, 2024",
+      "uploaded": "Mar 29, 2024"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/life-insurance-types.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/life-insurance-types-es-social.jpg",
+      "en": "/images/editorial-photography/v1/life-insurance-types-en-social.jpg"
+    },
+    "originalSha256": "d893c53892d03db8c1a54e248d4da6d79f032738bdecc6e5b75bfc8ee878ff2a",
+    "outputSha256": "d7a251803fe256b1fdac2c20f483aa7bc59999f5c7aba78743d1dd1de7915e28"
+  },
+  {
+    "id": "blog-insurance-agent-benefits",
+    "slugs": {
+      "es": "ventajas-agente-de-seguros",
+      "en": "insurance-agent-benefits"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/insurance-agent-benefits.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/insurance-agent-benefits.webp"
+    },
+    "originalFile": "pexels-photo-7596905.jpeg",
+    "photographer": "cottonbro studio",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-woman-reading-a-piece-of-document-on-the-table-7596905/",
+    "download": "https://images.pexels.com/photos/7596905/pexels-photo-7596905.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "3563 x 5344",
+      "camera": "Canon EOS R",
+      "takenAt": "Nov 1, 2020",
+      "uploaded": "Apr 21, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/insurance-agent-benefits.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/insurance-agent-benefits-es-social.jpg",
+      "en": "/images/editorial-photography/v1/insurance-agent-benefits-en-social.jpg"
+    },
+    "originalSha256": "14b3f93b07275ebf3fb4b5b47cb0f694705c88b7e77b7e100a9f57df98f0d0c5",
+    "outputSha256": "13c7803b433f1e737510b5c6bca354747b856873a53a5ff4b575410957592c55"
+  },
+  {
+    "id": "blog-private-health-madrid",
+    "slugs": {
+      "es": "seguro-medico-privado-madrid",
+      "en": "private-health-insurance-madrid"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/private-health-madrid.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/private-health-madrid.webp"
+    },
+    "originalFile": "pexels-photo-7108332.jpeg",
+    "photographer": "Pavel Danilyuk",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-couple-sitting-at-a-doctor-s-clinic-7108332/",
+    "download": "https://images.pexels.com/photos/7108332/pexels-photo-7108332.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5473 x 3654",
+      "uploaded": "Mar 11, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/private-health-madrid.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/private-health-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/private-health-madrid-en-social.jpg"
+    },
+    "originalSha256": "ac5442a7d174616e6c1d1362f046fbfdd12e7866cab345a1ecdf01e864b61ee1",
+    "outputSha256": "8a7b8b14c195c84b9f9bba00b2411c8db2961aefab379822054db1d29a7eb68a"
+  },
+  {
+    "id": "blog-best-health-madrid-2026",
+    "slugs": {
+      "es": "mejor-seguro-salud-madrid-2026",
+      "en": "best-health-insurance-madrid-2026"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/best-health-madrid-2026.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/best-health-madrid-2026.webp"
+    },
+    "originalFile": "pexels-photo-36476289.jpeg",
+    "photographer": "Ricardo M M",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/madrid-street-with-iconic-architecture-36476289/",
+    "download": "https://images.pexels.com/photos/36476289/pexels-photo-36476289.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "4000 x 6000",
+      "camera": "NIKON D3500",
+      "takenAt": "Mar 7, 2026",
+      "uploaded": "Mar 8, 2026"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/best-health-madrid-2026.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/best-health-madrid-2026-es-social.jpg",
+      "en": "/images/editorial-photography/v1/best-health-madrid-2026-en-social.jpg"
+    },
+    "originalSha256": "f8428722e953ae626644e43a4e2ad6e9d95c65bebdd6d634e44f56e8ef0b8dce",
+    "outputSha256": "400f9e365ca26b9b77d4a4b3a0862025a2945f216e95aff493bf828e1cec4a97"
+  },
+  {
+    "id": "blog-health-guide-spain-2026",
+    "slugs": {
+      "es": "guia-seguro-salud-espana-2026",
+      "en": "health-insurance-guide-spain-2026"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/health-guide-spain-2026.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/health-guide-spain-2026.webp"
+    },
+    "originalFile": "pexels-photo-6303645.jpeg",
+    "photographer": "Klaus Nielsen",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/doctor-showing-diagnosis-to-black-woman-patient-in-hallway-of-clinic-6303645/",
+    "download": "https://images.pexels.com/photos/6303645/pexels-photo-6303645.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6000 x 4000",
+      "camera": "ILCE-7M3",
+      "takenAt": "Nov 30, 2020",
+      "uploaded": "Dec 27, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (north), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/health-guide-spain-2026.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/health-guide-spain-2026-es-social.jpg",
+      "en": "/images/editorial-photography/v1/health-guide-spain-2026-en-social.jpg"
+    },
+    "originalSha256": "8a0def611fac0829c64f557fb15d6014397a5529d0085fd3bf145c9906f21df8",
+    "outputSha256": "a3f0f9559aa98d36a71c854d182dbf49c3715dbf3c634140f1cd6e5463601943"
+  },
+  {
+    "id": "blog-family-life-insurance",
+    "slugs": {
+      "es": "seguro-vida-esencial-familia",
+      "en": "life-insurance-family-protection"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/family-life-insurance.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/family-life-insurance.webp"
+    },
+    "originalFile": "pexels-photo-8236420.jpeg",
+    "photographer": "Orione Conceição",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/parents-bonding-with-their-child-8236420/",
+    "download": "https://images.pexels.com/photos/8236420/pexels-photo-8236420.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "4887 x 3314",
+      "camera": "Canon EOS 6D",
+      "takenAt": "Nov 24, 2019",
+      "uploaded": "Jun 6, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/family-life-insurance.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/family-life-insurance-es-social.jpg",
+      "en": "/images/editorial-photography/v1/family-life-insurance-en-social.jpg"
+    },
+    "originalSha256": "50039aa9e19fd5aaff850fa1d760c9f428442eefa454194b92d6ac8035d2871f",
+    "outputSha256": "134cc040fa1a3bc6e19049ebf125aee4becae745ad5e1fa6854b30d8a126b5b7"
+  },
+  {
+    "id": "blog-pet-insurance-worth-it",
+    "slugs": {
+      "es": "seguros-mascotas-2026-vale-la-pena",
+      "en": "pet-insurance-worth-it-2026"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/pet-insurance-worth-it.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/pet-insurance-worth-it.webp"
+    },
+    "originalFile": "pexels-photo-23383662.jpeg",
+    "photographer": "Elina Volkova",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/dog-walking-in-the-park-23383662/",
+    "download": "https://images.pexels.com/photos/23383662/pexels-photo-23383662.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "3648 x 5472",
+      "camera": "Canon EOS R6",
+      "takenAt": "May 3, 2024",
+      "uploaded": "May 4, 2024"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/pet-insurance-worth-it.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/pet-insurance-worth-it-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pet-insurance-worth-it-en-social.jpg"
+    },
+    "originalSha256": "269b1467df366b84baab00c319d9d0f5297770f4b4528f0c7f9fc41b60ef73f0",
+    "outputSha256": "14eafcbd8ee984bfe3879ba59d08325e6c59c06cf3fd7d8f7694a651f1678663"
+  },
+  {
+    "id": "blog-mortgage-life-insurance",
+    "slugs": {
+      "es": "seguro-vida-hipoteca-obligatorio",
+      "en": "life-insurance-required-with-mortgage"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/mortgage-life-insurance.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/mortgage-life-insurance.webp"
+    },
+    "originalFile": "pexels-photo-4246031.jpeg",
+    "photographer": "Ketut Subiyanto",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/woman-and-man-on-bed-in-new-apartment-4246031/",
+    "download": "https://images.pexels.com/photos/4246031/pexels-photo-4246031.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5968 x 3979",
+      "camera": "ILCE-7M3",
+      "takenAt": "Apr 19, 2020",
+      "uploaded": "Apr 26, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/mortgage-life-insurance.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/mortgage-life-insurance-es-social.jpg",
+      "en": "/images/editorial-photography/v1/mortgage-life-insurance-en-social.jpg"
+    },
+    "originalSha256": "e21791a462783b679baf17604439f10b161fe3fb3f9fd84432237034f3c70959",
+    "outputSha256": "280d05c02dcbff011bc1c9d2701068ae2abfeb01024c17b58d13b44c8f22bda0"
+  },
+  {
+    "id": "blog-dog-liability-madrid-law",
+    "slugs": {
+      "es": "seguro-perros-madrid-ley-bienestar-2026",
+      "en": "dog-liability-insurance-madrid-2026"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/dog-liability-madrid-law.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/dog-liability-madrid-law.webp"
+    },
+    "originalFile": "pexels-photo-35087637.jpeg",
+    "photographer": "Helena Lopes",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/walking-a-fluffy-dog-in-an-urban-park-35087637/",
+    "download": "https://images.pexels.com/photos/35087637/pexels-photo-35087637.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5356 x 3571",
+      "camera": "Canon EOS R6",
+      "takenAt": "Oct 20, 2025",
+      "uploaded": "Dec 6, 2025"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/dog-liability-madrid-law.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/dog-liability-madrid-law-es-social.jpg",
+      "en": "/images/editorial-photography/v1/dog-liability-madrid-law-en-social.jpg"
+    },
+    "originalSha256": "223100bf2ac93b1d49b0173a8c4454d4142cb0345983601b38034c388914f27b",
+    "outputSha256": "52cafd8bdc7fdc4642dfa365185035fc8358748f218d12d9f258187fb15246eb"
+  },
+  {
+    "id": "blog-advisor-vs-comparison-site",
+    "slugs": {
+      "es": "asesor-seguros-vs-portal-online",
+      "en": "insurance-advisor-vs-comparison-site"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/advisor-vs-comparison-site.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/advisor-vs-comparison-site.webp"
+    },
+    "originalFile": "pexels-photo-6927539.jpeg",
+    "photographer": "Polina Tankilevitch",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-woman-sitting-at-the-table-6927539/",
+    "download": "https://images.pexels.com/photos/6927539/pexels-photo-6927539.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "3000 x 2000",
+      "camera": "Canon EOS 5D Mark IV",
+      "takenAt": "Feb 22, 2021",
+      "uploaded": "Feb 23, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/advisor-vs-comparison-site.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/advisor-vs-comparison-site-es-social.jpg",
+      "en": "/images/editorial-photography/v1/advisor-vs-comparison-site-en-social.jpg"
+    },
+    "originalSha256": "bf89b0a4befe7ff556bef5d3e027f40e29d5078431fd93a4f09a32e122d40d62",
+    "outputSha256": "923c45b161d7132d94e6bef76bff5a0c1df76f8e79a9dc8f246fb8d0943ceb15"
+  },
+  {
+    "id": "blog-insurance-boadilla",
+    "slugs": {
+      "es": "seguros-boadilla-del-monte",
+      "en": "insurance-boadilla-del-monte"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/insurance-boadilla.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/insurance-boadilla.webp"
+    },
+    "originalFile": "pexels-photo-7552354.jpeg",
+    "photographer": "Hanna Pad",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-woman-sitting-near-a-bulletin-board-7552354/",
+    "download": "https://images.pexels.com/photos/7552354/pexels-photo-7552354.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "3660 x 5489",
+      "camera": "Canon EOS RP",
+      "takenAt": "Mar 31, 2021",
+      "uploaded": "Apr 18, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/insurance-boadilla.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/insurance-boadilla-es-social.jpg",
+      "en": "/images/editorial-photography/v1/insurance-boadilla-en-social.jpg"
+    },
+    "originalSha256": "39d70264658f207a06e33ba1cf612020e761a31f81e78ec79d3e90e7383bd74d",
+    "outputSha256": "949df40500fd418d6fa0e540de38a6f78a84024c0b284059f7e6fe9863e388fe"
+  },
+  {
+    "id": "blog-mandatory-dog-insurance-madrid",
+    "slugs": {
+      "es": "seguro-perro-obligatorio-madrid",
+      "en": "mandatory-dog-insurance-madrid"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/mandatory-dog-insurance-madrid.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/mandatory-dog-insurance-madrid.webp"
+    },
+    "originalFile": "pexels-photo-14643630.jpeg",
+    "photographer": "Radik 2707",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/man-walking-in-a-park-with-his-dog-14643630/",
+    "download": "https://images.pexels.com/photos/14643630/pexels-photo-14643630.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "4000 x 6000",
+      "camera": "NIKON D5300",
+      "takenAt": "Nov 3, 2022",
+      "uploaded": "Dec 3, 2022"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/mandatory-dog-insurance-madrid.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/mandatory-dog-insurance-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/mandatory-dog-insurance-madrid-en-social.jpg"
+    },
+    "originalSha256": "c4a227537d9719df63ee0b97f74df6e5dc032efb239e432cb88ad6b874c782df",
+    "outputSha256": "cd039ff6d13a81763f2aaa0d7fdf7b7629a9c6ac8f652090ede89bd0183cdda2"
+  },
+  {
+    "id": "blog-health-insurance-cost-madrid",
+    "slugs": {
+      "es": "cuanto-cuesta-seguro-salud-madrid",
+      "en": "health-insurance-cost-madrid"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/health-insurance-cost-madrid.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/health-insurance-cost-madrid.webp"
+    },
+    "originalFile": "pexels-photo-5214997.jpeg",
+    "photographer": "Antoni Shkraba",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-patient-having-a-consultation-with-her-doctor-5214997/",
+    "download": "https://images.pexels.com/photos/5214997/pexels-photo-5214997.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "4000 x 6000",
+      "camera": "ILCE-7M3",
+      "takenAt": "Aug 25, 2020",
+      "uploaded": "Aug 28, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/health-insurance-cost-madrid.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/health-insurance-cost-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/health-insurance-cost-madrid-en-social.jpg"
+    },
+    "originalSha256": "bbfab038069472206577459abbf14d5095c8072d83f5aeff012f2fb28c02a0ac",
+    "outputSha256": "40e79a56d6c6cd9e8df53d0b556617523ff1a6a700ece57359880f2cdecbb751"
+  },
+  {
+    "id": "blog-family-dental-madrid",
+    "slugs": {
+      "es": "seguro-dental-familias-madrid",
+      "en": "family-dental-insurance-madrid"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/family-dental-madrid.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/family-dental-madrid.webp"
+    },
+    "originalFile": "pexels-photo-5622234.jpeg",
+    "photographer": "Gustavo Fring",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/dentist-and-patient-5622234/",
+    "download": "https://images.pexels.com/photos/5622234/pexels-photo-5622234.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5760 x 3840",
+      "camera": "Canon EOS 5D Mark III",
+      "takenAt": "Sep 28, 2020",
+      "uploaded": "Oct 17, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/family-dental-madrid.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/family-dental-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/family-dental-madrid-en-social.jpg"
+    },
+    "originalSha256": "acacd9aa4fd7a280c9e01b76fc48b456d9e695ef583da870a98a28175621e2d1",
+    "outputSha256": "1ceab35359af270bbfec26871b25dff198da7b21e642b6cb18e1ae45926d3a97"
+  },
+  {
+    "id": "blog-self-employed-health-madrid",
+    "slugs": {
+      "es": "mejor-seguro-salud-autonomos-madrid",
+      "en": "best-health-insurance-self-employed-madrid"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.webp"
+    },
+    "originalFile": "pexels-photo-3891926.jpeg",
+    "photographer": "Andrea Piacquadio",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/focused-young-businesswoman-counting-daily-sales-in-floral-shop-3891926/",
+    "download": "https://images.pexels.com/photos/3891926/pexels-photo-3891926.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5120 x 7680",
+      "camera": "Canon EOS 5DS R",
+      "takenAt": "May 29, 2018",
+      "uploaded": "Mar 9, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/self-employed-health-madrid.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/self-employed-health-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/self-employed-health-madrid-en-social.jpg"
+    },
+    "originalSha256": "fee91ddccab3bd30342ae4049b474459930aae62ec92221e0f7ccc8b2bad458f",
+    "outputSha256": "6c4d48affee7452a4c466664142a393c5a5430160bb719ae7105843f7f536f47"
+  },
+  {
+    "id": "blog-mortgage-life-boadilla",
+    "slugs": {
+      "es": "seguros-vida-hipoteca-boadilla-madrid",
+      "en": "mortgage-life-insurance-boadilla"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/mortgage-life-boadilla.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/mortgage-life-boadilla.webp"
+    },
+    "originalFile": "pexels-photo-6438746.jpeg",
+    "photographer": "Max Vakhtbovych",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/interior-of-modern-apartment-with-living-room-and-dining-room-6438746/",
+    "download": "https://images.pexels.com/photos/6438746/pexels-photo-6438746.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "7296 x 4898",
+      "camera": "NIKON D810",
+      "takenAt": "Oct 8, 2019",
+      "uploaded": "Jan 8, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/mortgage-life-boadilla.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/mortgage-life-boadilla-es-social.jpg",
+      "en": "/images/editorial-photography/v1/mortgage-life-boadilla-en-social.jpg"
+    },
+    "originalSha256": "c8dc9144c64d6d20a235b8360d328cff260627ffd0665e47159d9c9efb4e3f23",
+    "outputSha256": "7874fe9bc88b37e6a066f7e5a236903bc254efdf3c1e89a64ed06461138891a4"
+  },
+  {
+    "id": "blog-employer-accident-insurance-madrid",
+    "slugs": {
+      "es": "seguro-accidentes-convenio-madrid",
+      "en": "employer-accident-insurance-madrid"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/employer-accident-insurance-madrid.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/employer-accident-insurance-madrid.webp"
+    },
+    "originalFile": "pexels-photo-27102111.jpeg",
+    "photographer": "Felipe Silva",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/welder-in-factory-27102111/",
+    "download": "https://images.pexels.com/photos/27102111/pexels-photo-27102111.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "2304 x 4096",
+      "camera": "23078PND5G",
+      "takenAt": "May 7, 2024",
+      "uploaded": "Jul 11, 2024"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/employer-accident-insurance-madrid.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/employer-accident-insurance-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/employer-accident-insurance-madrid-en-social.jpg"
+    },
+    "originalSha256": "51ef63f4065f3b35ea6b2e486023d93daae101c2a8f5014bc5f30479308a085f",
+    "outputSha256": "882ea63f4bbbbe09afcdca271104ef4e2b094e787cd40c5270cb07197ebc443b"
+  },
+  {
+    "id": "blog-retirement-savings-madrid",
+    "slugs": {
+      "es": "seguro-ahorro-jubilacion-madrid",
+      "en": "retirement-savings-insurance-madrid"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.webp"
+    },
+    "originalFile": "pexels-photo-7728987.jpeg",
+    "photographer": "Greta Hoffman",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/elderly-couple-walking-together-7728987/",
+    "download": "https://images.pexels.com/photos/7728987/pexels-photo-7728987.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6000 x 4000",
+      "camera": "ILCE-7M3",
+      "takenAt": "Apr 13, 2021",
+      "uploaded": "May 1, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/retirement-savings-madrid.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/retirement-savings-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/retirement-savings-madrid-en-social.jpg"
+    },
+    "originalSha256": "f20a4ca992bcb60412d07aab8f7e8217843e22f56ec2daa79c24a96f020c2989",
+    "outputSha256": "a26b756c5f7018d1812e37db81cb611bddade8d0f9ec13c791dc13f074856a40"
+  },
+  {
+    "id": "blog-self-employed-health-tax",
+    "slugs": {
+      "es": "seguro-medico-autonomos-madrid-deduccion-fiscal",
+      "en": "self-employed-health-insurance-tax-deduction"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.webp"
+    },
+    "originalFile": "pexels-photo-6684802.jpeg",
+    "photographer": "Kampus Production",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/woman-sitting-in-a-cafe-drinking-coffee-and-using-a-laptop-6684802/",
+    "download": "https://images.pexels.com/photos/6684802/pexels-photo-6684802.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5759 x 3844",
+      "camera": "NIKON D600",
+      "takenAt": "Jan 4, 2021",
+      "uploaded": "Feb 2, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/self-employed-health-tax.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/self-employed-health-tax-es-social.jpg",
+      "en": "/images/editorial-photography/v1/self-employed-health-tax-en-social.jpg"
+    },
+    "originalSha256": "6b3c272122595b4f0e84068f87fdcbf149d469357efb9874a92b6349879ddbd2",
+    "outputSha256": "1f55274e26136fb6febbe96fb3492ae2e5fb4f194cd16a694d5b3748ce2f445f"
+  },
+  {
+    "id": "blog-family-funeral-madrid",
+    "slugs": {
+      "es": "seguro-decesos-familiar-madrid-que-cubre",
+      "en": "funeral-insurance-madrid-guide"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/family-funeral-madrid.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/family-funeral-madrid.webp"
+    },
+    "originalFile": "pexels-photo-17352822.jpeg",
+    "photographer": "Edanur Sonkaya",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/flowers-among-tombstones-17352822/",
+    "download": "https://images.pexels.com/photos/17352822/pexels-photo-17352822.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "3024 x 4032",
+      "camera": "SM-G780G",
+      "takenAt": "May 13, 2023",
+      "uploaded": "Jun 25, 2023"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/family-funeral-madrid.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/family-funeral-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/family-funeral-madrid-en-social.jpg"
+    },
+    "originalSha256": "6f3a7ef567a2d577fa886fe1f08d5596c3bb8920f7145e118495475e69a88b5f",
+    "outputSha256": "f03208d970f1861957b520ad4114830ca740e0eb332c55257bad074f41362ca7"
+  },
+  {
+    "id": "blog-dental-vs-health-madrid",
+    "slugs": {
+      "es": "seguro-dental-vs-salud-completa-madrid",
+      "en": "dental-vs-comprehensive-health-insurance"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/dental-vs-health-madrid.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/dental-vs-health-madrid.webp"
+    },
+    "originalFile": "pexels-photo-19976601.jpeg",
+    "photographer": "Arda Kaykısız",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/dentists-examining-a-patient-at-a-dental-clinic-19976601/",
+    "download": "https://images.pexels.com/photos/19976601/pexels-photo-19976601.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6016 x 4016",
+      "camera": "NIKON D610",
+      "takenAt": "Jan 16, 2024",
+      "uploaded": "Jan 23, 2024"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/dental-vs-health-madrid.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/dental-vs-health-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/dental-vs-health-madrid-en-social.jpg"
+    },
+    "originalSha256": "eae3fc4470c6c9a15af785780301edabfc83bef727bda77e4520565df2b8a66a",
+    "outputSha256": "5470402153018449fa4d42e7c87b09e9b04f137a841531b0f8c4633c55b90155"
+  },
+  {
+    "id": "blog-sunscreen-guide",
+    "slugs": {
+      "es": "como-aplicar-protector-solar-beneficios",
+      "en": "how-to-apply-sunscreen"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/legacy-v1/sunscreen-guide.webp",
+      "en": "/images/editorial-reviewed/legacy-v1/sunscreen-guide.webp"
+    },
+    "originalFile": "pexels-photo-3618606.jpeg",
+    "photographer": "R F",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/woman-seated-on-textile-applying-suncsreen-3618606/",
+    "download": "https://images.pexels.com/photos/3618606/pexels-photo-3618606.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5109 x 3409",
+      "camera": "ILCE-7RM2",
+      "takenAt": "Dec 18, 2019",
+      "uploaded": "Jan 24, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/sunscreen-guide.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/sunscreen-guide-es-social.jpg",
+      "en": "/images/editorial-photography/v1/sunscreen-guide-en-social.jpg"
+    },
+    "originalSha256": "6dff800d26fa02e7be31bf2db4d60dc0e3cffdab622c2e0d086150552608acdd",
+    "outputSha256": "b734694b808c1a515b9daffd6b6b831bdba3d2002a953117ec5a542152ea8a7b",
+    "previousPhotographerDisplayName": "RF._.studio _"
+  },
+  {
+    "id": "blog-mortgage-disability-gap-2026",
+    "slugs": {
+      "es": "cuanto-te-indemniza-realmente-tu-seguro-hipoteca-nomina-en-invalidez-solo-50"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/document-check.svg"
+    },
+    "originalFile": "pexels-photo-8293691.jpeg",
+    "photographer": "RDNE Stock project",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/man-and-woman-sitting-on-the-floor-while-holding-keys-8293691/",
+    "download": "https://images.pexels.com/photos/8293691/pexels-photo-8293691.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "4500 x 3000",
+      "camera": "Canon EOS 5D Mark IV",
+      "takenAt": "May 28, 2021",
+      "uploaded": "Jun 11, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/mortgage-disability-gap-2026.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/mortgage-disability-gap-2026-es-social.jpg"
+    },
+    "originalSha256": "7b6fea4487d4a1b716298024af81b1133529ef7432dc54b2214434eac945a44d",
+    "outputSha256": "2149a79f1f98e52195812b80eee05665aac82ab4dfb986e805df73a59a7c2734"
+  },
+  {
+    "id": "blog-family-protection-18000-2026",
+    "slugs": {
+      "es": "por-que-necesitas-mas-de-9-000e-en-proteccion-familiar-madrid-2026-must-have"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/document-check.svg"
+    },
+    "originalFile": "pexels-photo-8944248.jpeg",
+    "photographer": "Anastasia Shuraeva",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/a-family-playing-together-8944248/",
+    "download": "https://images.pexels.com/photos/8944248/pexels-photo-8944248.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6720 x 4480",
+      "camera": "Canon EOS R",
+      "takenAt": "Jul 26, 2021",
+      "uploaded": "Jul 27, 2021"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/family-protection-18000-2026.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/family-protection-18000-2026-es-social.jpg"
+    },
+    "originalSha256": "e60dddb75026642dff07f3bc76606d3910e57b54a3dcbb4086581aa0b06ab9a1",
+    "outputSha256": "1dcda87d90b34f96ce91cf3af15d266eedc97871e7d5379a4255c271c191905e"
+  },
+  {
+    "id": "blog-european-pet-passport-2026",
+    "slugs": {
+      "es": "pasaporte-europeo-mascotas-obligatorio-2026-vacunas-precio-madrid"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "es": "/images/editorial-reviewed/document-check.svg"
+    },
+    "originalFile": "pexels-photo-6235114.jpeg",
+    "photographer": "Tima Miroshnichenko",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/man-in-blue-scrub-suit-checking-up-a-dog-6235114/",
+    "download": "https://images.pexels.com/photos/6235114/pexels-photo-6235114.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "5326 x 3551",
+      "camera": "ILCE-7M3",
+      "takenAt": "Dec 11, 2020",
+      "uploaded": "Dec 19, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/european-pet-passport-2026.webp",
+    "social": {
+      "es": "/images/editorial-photography/v1/european-pet-passport-2026-es-social.jpg"
+    },
+    "originalSha256": "d2153c190709610b6223753ff40ff905f03adab7660136479dd56f6bc5e74482",
+    "outputSha256": "966c8cb6bf65e5d088fc5cdc6c0b28813fd4659d7d31b3cefea7396197827527"
+  },
+  {
+    "id": "blog-fbi-background-check-spain",
+    "slugs": {
+      "en": "fbi-background-check-spain"
+    },
+    "decision": "replace",
+    "reason": "Portada ilustrada/vectorial; sustituida por fotografía real seleccionada para el tema.",
+    "previous": {
+      "en": "/images/editorial/fingerprint-preparation.webp"
+    },
+    "originalFile": "pexels-photo-5538345.jpeg",
+    "photographer": "Zen Chung",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/crop-faceless-students-writing-report-5538345/",
+    "download": "https://images.pexels.com/photos/5538345/pexels-photo-5538345.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "authenticity": {
+      "dimensions": "6000 x 4000",
+      "camera": "ILCE-7M3",
+      "takenAt": "Sep 14, 2020",
+      "uploaded": "Oct 6, 2020"
+    },
+    "usageReview": "Composición de stock editorial sin respaldo, testimonio ni atribución de enfermedad/situación administrativa; no se afirma disponer de cesión individual de imagen. Sin marcas utilizadas como reclamo.",
+    "transformations": "Recorte 3:2 1600×1067 (centre), WebP calidad adaptada al peso; sociales 1200×630 con fotografía, titular existente y G2 oficial. Sin síntesis generativa.",
+    "output": "/images/editorial-photography/v1/fbi-background-check-spain.webp",
+    "social": {
+      "en": "/images/editorial-photography/v1/fbi-background-check-spain-en-social.jpg"
+    },
+    "originalSha256": "e00221a0b49832f489935c41035a79133004e6384b1e499dd367b84a203acda0",
+    "outputSha256": "72f68bd325d18fb0516873a0df6cd427f8c2de2cef8cc69b786744d05b863d8a"
+  },
+  {
+    "id": "blog-moving-usa-spain-documents-insurance",
+    "slugs": {
+      "en": "moving-usa-spain-documents-insurance"
+    },
+    "decision": "keep",
+    "reason": "Fotografía real pertinente, distinta y con procedencia documentada; revisada en el conjunto del catálogo.",
+    "previous": {
+      "en": "/images/editorial/moving-to-madrid.webp"
+    },
+    "originalFile": "pexels-photo-3722818.jpeg",
+    "photographer": "Alex Azabache",
+    "platform": "Pexels",
+    "source": "https://www.pexels.com/photo/white-concrete-buildings-under-white-clouds-3722818/",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-15",
+    "previousEvidence": "docs/blueprint/ASSETS.md",
+    "transformations": "Ninguna modificación nueva. Se conserva el recorte, archivo y tarjetas sociales publicados.",
+    "output": "/images/editorial/moving-to-madrid.webp",
+    "outputSha256": "abd82ea55a459e84b825c20fe9842bba8e5c544bfd123dcedddc03dce15ffabc",
+    "usageReview": "Escena ilustrativa de archivo; no se atribuyen clientes, instalaciones ni respaldo a VPI. No se afirma acceso a cesiones individuales de imagen."
+  }
+]

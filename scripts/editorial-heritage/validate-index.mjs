@@ -1,3 +1,4 @@
+import { editorialSocialImage } from '../../lib/editorial-photography.ts';
 import { sixthPublicationDate } from '../../lib/editorial-pilot/release.ts';
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
@@ -69,7 +70,7 @@ try {
         html = await res.text(),
         head = html.split("</head>")[0];
       assert.equal(res.status, 200);
-      assert.ok(head.includes("vpi-social-v1.png"));
+      assert.ok(head.includes(editorialSocialImage(p.slug, 'es', 'vpi-social-v1.png')));
       assert.ok(head.includes("twitter:image"));
       assert.ok(!head.includes("/og-image.png"));
       assert.ok(!head.includes('hrefLang="en"'));

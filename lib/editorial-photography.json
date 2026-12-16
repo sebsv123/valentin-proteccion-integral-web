@@ -1,0 +1,948 @@
+{
+  "blog-health-value-2026": {
+    "src": "/images/editorial-photography/v1/health-value-2026.webp",
+    "alt": {
+      "es": "Conversación entre un profesional sanitario y una visitante en consulta",
+      "en": "A healthcare professional and a visitor talking in a consulting room"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Cedric Fauntleroy / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Cedric Fauntleroy / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/health-value-2026-es-social.jpg",
+      "en": "/images/editorial-photography/v1/health-value-2026-en-social.jpg"
+    },
+    "slugs": {
+      "es": "mejor-seguro-medico-calidad-precio-espana",
+      "en": "best-value-health-insurance-spain"
+    }
+  },
+  "blog-insurance-reviews": {
+    "src": "/images/editorial-photography/v1/insurance-reviews.webp",
+    "alt": {
+      "es": "Dos personas conversan mientras revisan documentos junto a una mesa",
+      "en": "Two people discussing documents at a table"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Ivan S / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Ivan S / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/insurance-reviews-es-social.jpg",
+      "en": "/images/editorial-photography/v1/insurance-reviews-en-social.jpg"
+    },
+    "slugs": {
+      "es": "fiarse-opiniones-para-elegir-seguro",
+      "en": "insurance-reviews-and-comparisons"
+    },
+    "position": "north"
+  },
+  "blog-add-people-health-policy": {
+    "src": "/images/editorial-photography/v1/add-people-health-policy.webp",
+    "alt": {
+      "es": "Una familia comparte una conversación alrededor de la mesa",
+      "en": "A family talking together around a table"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Dziana Hasanbekava / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Dziana Hasanbekava / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/add-people-health-policy-es-social.jpg",
+      "en": "/images/editorial-photography/v1/add-people-health-policy-en-social.jpg"
+    },
+    "slugs": {
+      "es": "incluir-personas-poliza-medica",
+      "en": "add-people-to-health-insurance"
+    }
+  },
+  "blog-newborn-health-cover": {
+    "src": "/images/editorial-photography/v1/newborn-health-cover.webp",
+    "alt": {
+      "es": "Una madre sostiene a su bebé junto a una ventana",
+      "en": "A mother holding her baby beside a window"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Jonathan Borba / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Jonathan Borba / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/newborn-health-cover-es-social.jpg",
+      "en": "/images/editorial-photography/v1/newborn-health-cover-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguros-salud-cubren-recien-nacidos",
+      "en": "health-insurance-newborn-cover"
+    }
+  },
+  "blog-policy-cover-details": {
+    "src": "/images/editorial-photography/v1/policy-cover-details.webp",
+    "alt": {
+      "es": "Manos de dos personas revisando información en papel",
+      "en": "Two people reviewing information on paper"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Alexander Suhorucov / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Alexander Suhorucov / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/policy-cover-details-es-social.jpg",
+      "en": "/images/editorial-photography/v1/policy-cover-details-en-social.jpg"
+    },
+    "slugs": {
+      "es": "donde-consultar-que-incluye-mi-poliza",
+      "en": "where-to-check-your-insurance-cover"
+    }
+  },
+  "blog-health-travel-assistance": {
+    "src": "/images/editorial-photography/v1/health-travel-assistance.webp",
+    "alt": {
+      "es": "Vista del ala de un avión y el atardecer desde una ventanilla",
+      "en": "An aircraft wing and sunset seen through a window"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Stefan Stefancik / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Stefan Stefancik / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/health-travel-assistance-es-social.jpg",
+      "en": "/images/editorial-photography/v1/health-travel-assistance-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-medico-asistencia-en-viaje-que-cubre",
+      "en": "travel-medical-assistance-insurance"
+    }
+  },
+  "blog-term-life-insurance": {
+    "src": "/images/editorial-photography/v1/term-life-insurance.webp",
+    "alt": {
+      "es": "Una pareja acompaña a su hija mientras patina en el parque",
+      "en": "Parents accompanying their daughter as she skates in a park"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Gustavo Fring / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Gustavo Fring / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/term-life-insurance-es-social.jpg",
+      "en": "/images/editorial-photography/v1/term-life-insurance-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-de-vida-riesgo-que-es",
+      "en": "life-insurance-cover-guide"
+    }
+  },
+  "blog-life-insurance-types": {
+    "src": "/images/editorial-photography/v1/life-insurance-types.webp",
+    "alt": {
+      "es": "Una familia juega al aire libre entre árboles",
+      "en": "A family playing outdoors among trees"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Alexander Mass / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Alexander Mass / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/life-insurance-types-es-social.jpg",
+      "en": "/images/editorial-photography/v1/life-insurance-types-en-social.jpg"
+    },
+    "slugs": {
+      "es": "tipos-de-seguros-de-vida",
+      "en": "types-of-life-insurance"
+    }
+  },
+  "blog-insurance-agent-benefits": {
+    "src": "/images/editorial-photography/v1/insurance-agent-benefits.webp",
+    "alt": {
+      "es": "Dos profesionales revisan documentación durante una conversación",
+      "en": "Two professionals discussing documents together"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: cottonbro studio / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: cottonbro studio / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/insurance-agent-benefits-es-social.jpg",
+      "en": "/images/editorial-photography/v1/insurance-agent-benefits-en-social.jpg"
+    },
+    "slugs": {
+      "es": "ventajas-agente-de-seguros",
+      "en": "insurance-agent-benefits"
+    }
+  },
+  "blog-private-health-madrid": {
+    "src": "/images/editorial-photography/v1/private-health-madrid.webp",
+    "alt": {
+      "es": "Una pareja conversa con una profesional sanitaria en consulta",
+      "en": "A couple talking with a healthcare professional in a consulting room"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Pavel Danilyuk / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Pavel Danilyuk / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/private-health-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/private-health-madrid-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-medico-privado-madrid",
+      "en": "private-health-insurance-madrid"
+    }
+  },
+  "blog-best-health-madrid-2026": {
+    "src": "/images/editorial-photography/v1/best-health-madrid-2026.webp",
+    "alt": {
+      "es": "Una calle de Madrid con edificios y peatones",
+      "en": "A Madrid street with buildings and pedestrians"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Ricardo M M / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Ricardo M M / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/best-health-madrid-2026-es-social.jpg",
+      "en": "/images/editorial-photography/v1/best-health-madrid-2026-en-social.jpg"
+    },
+    "slugs": {
+      "es": "mejor-seguro-salud-madrid-2026",
+      "en": "best-health-insurance-madrid-2026"
+    }
+  },
+  "blog-health-guide-spain-2026": {
+    "src": "/images/editorial-photography/v1/health-guide-spain-2026.webp",
+    "alt": {
+      "es": "Dos profesionales sanitarios revisan una tableta",
+      "en": "Two healthcare professionals reviewing a tablet"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Klaus Nielsen / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Klaus Nielsen / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/health-guide-spain-2026-es-social.jpg",
+      "en": "/images/editorial-photography/v1/health-guide-spain-2026-en-social.jpg"
+    },
+    "slugs": {
+      "es": "guia-seguro-salud-espana-2026",
+      "en": "health-insurance-guide-spain-2026"
+    },
+    "position": "north"
+  },
+  "blog-family-life-insurance": {
+    "src": "/images/editorial-photography/v1/family-life-insurance.webp",
+    "alt": {
+      "es": "Una familia comparte un momento en un parque",
+      "en": "A family spending time together in a park"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Orione Conceição / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Orione Conceição / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/family-life-insurance-es-social.jpg",
+      "en": "/images/editorial-photography/v1/family-life-insurance-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-vida-esencial-familia",
+      "en": "life-insurance-family-protection"
+    }
+  },
+  "blog-pet-insurance-worth-it": {
+    "src": "/images/editorial-photography/v1/pet-insurance-worth-it.webp",
+    "alt": {
+      "es": "Un perro pasea por un parque verde",
+      "en": "A dog walking through a green park"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Elina Volkova / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Elina Volkova / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pet-insurance-worth-it-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pet-insurance-worth-it-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguros-mascotas-2026-vale-la-pena",
+      "en": "pet-insurance-worth-it-2026"
+    }
+  },
+  "blog-mortgage-life-insurance": {
+    "src": "/images/editorial-photography/v1/mortgage-life-insurance.webp",
+    "alt": {
+      "es": "Una pareja descansa junto a cajas de mudanza en su vivienda",
+      "en": "A couple resting beside moving boxes at home"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Ketut Subiyanto / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Ketut Subiyanto / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/mortgage-life-insurance-es-social.jpg",
+      "en": "/images/editorial-photography/v1/mortgage-life-insurance-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-vida-hipoteca-obligatorio",
+      "en": "life-insurance-required-with-mortgage"
+    }
+  },
+  "blog-dog-liability-madrid-law": {
+    "src": "/images/editorial-photography/v1/dog-liability-madrid-law.webp",
+    "alt": {
+      "es": "Un perro con correa pasea por un parque urbano",
+      "en": "A dog on a lead walking through an urban park"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Helena Lopes / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Helena Lopes / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/dog-liability-madrid-law-es-social.jpg",
+      "en": "/images/editorial-photography/v1/dog-liability-madrid-law-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-perros-madrid-ley-bienestar-2026",
+      "en": "dog-liability-insurance-madrid-2026"
+    }
+  },
+  "blog-advisor-vs-comparison-site": {
+    "src": "/images/editorial-photography/v1/advisor-vs-comparison-site.webp",
+    "alt": {
+      "es": "Una persona revisa documentos junto a su ordenador",
+      "en": "A person reviewing documents beside a computer"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Polina Tankilevitch / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Polina Tankilevitch / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/advisor-vs-comparison-site-es-social.jpg",
+      "en": "/images/editorial-photography/v1/advisor-vs-comparison-site-en-social.jpg"
+    },
+    "slugs": {
+      "es": "asesor-seguros-vs-portal-online",
+      "en": "insurance-advisor-vs-comparison-site"
+    }
+  },
+  "blog-insurance-boadilla": {
+    "src": "/images/editorial-photography/v1/insurance-boadilla.webp",
+    "alt": {
+      "es": "Una profesional lee documentación en un espacio de trabajo luminoso",
+      "en": "A professional reading documents in a bright workspace"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Hanna Pad / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Hanna Pad / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/insurance-boadilla-es-social.jpg",
+      "en": "/images/editorial-photography/v1/insurance-boadilla-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguros-boadilla-del-monte",
+      "en": "insurance-boadilla-del-monte"
+    }
+  },
+  "blog-mandatory-dog-insurance-madrid": {
+    "src": "/images/editorial-photography/v1/mandatory-dog-insurance-madrid.webp",
+    "alt": {
+      "es": "Una persona pasea con su perro por un camino del parque",
+      "en": "A person walking a dog along a park path"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Radik 2707 / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Radik 2707 / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/mandatory-dog-insurance-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/mandatory-dog-insurance-madrid-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-perro-obligatorio-madrid",
+      "en": "mandatory-dog-insurance-madrid"
+    }
+  },
+  "blog-health-insurance-cost-madrid": {
+    "src": "/images/editorial-photography/v1/health-insurance-cost-madrid.webp",
+    "alt": {
+      "es": "Una profesional sanitaria atiende una consulta en su despacho",
+      "en": "A healthcare professional during a consultation"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Antoni Shkraba / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Antoni Shkraba / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/health-insurance-cost-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/health-insurance-cost-madrid-en-social.jpg"
+    },
+    "slugs": {
+      "es": "cuanto-cuesta-seguro-salud-madrid",
+      "en": "health-insurance-cost-madrid"
+    }
+  },
+  "blog-family-dental-madrid": {
+    "src": "/images/editorial-photography/v1/family-dental-madrid.webp",
+    "alt": {
+      "es": "Una dentista realiza una revisión en una consulta luminosa",
+      "en": "A dentist carrying out a check-up in a bright consulting room"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Gustavo Fring / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Gustavo Fring / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/family-dental-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/family-dental-madrid-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-dental-familias-madrid",
+      "en": "family-dental-insurance-madrid"
+    }
+  },
+  "blog-self-employed-health-madrid": {
+    "src": "/images/editorial-photography/v1/self-employed-health-madrid.webp",
+    "alt": {
+      "es": "Una florista revisa sus pedidos en su lugar de trabajo",
+      "en": "A florist checking orders in her workspace"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Andrea Piacquadio / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Andrea Piacquadio / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/self-employed-health-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/self-employed-health-madrid-en-social.jpg"
+    },
+    "slugs": {
+      "es": "mejor-seguro-salud-autonomos-madrid",
+      "en": "best-health-insurance-self-employed-madrid"
+    }
+  },
+  "blog-mortgage-life-boadilla": {
+    "src": "/images/editorial-photography/v1/mortgage-life-boadilla.webp",
+    "alt": {
+      "es": "Salón y comedor de una vivienda con luz natural",
+      "en": "A home's living and dining rooms in natural light"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Max Vakhtbovych / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Max Vakhtbovych / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/mortgage-life-boadilla-es-social.jpg",
+      "en": "/images/editorial-photography/v1/mortgage-life-boadilla-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguros-vida-hipoteca-boadilla-madrid",
+      "en": "mortgage-life-insurance-boadilla"
+    }
+  },
+  "blog-employer-accident-insurance-madrid": {
+    "src": "/images/editorial-photography/v1/employer-accident-insurance-madrid.webp",
+    "alt": {
+      "es": "Un profesional con equipo de protección trabaja el metal en un taller",
+      "en": "A worker wearing protective equipment working with metal in a workshop"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Felipe Silva / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Felipe Silva / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/employer-accident-insurance-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/employer-accident-insurance-madrid-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-accidentes-convenio-madrid",
+      "en": "employer-accident-insurance-madrid"
+    },
+    "position": "centre"
+  },
+  "blog-retirement-savings-madrid": {
+    "src": "/images/editorial-photography/v1/retirement-savings-madrid.webp",
+    "alt": {
+      "es": "Una pareja mayor trabaja en su jardín",
+      "en": "An older couple working in their garden"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Greta Hoffman / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Greta Hoffman / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/retirement-savings-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/retirement-savings-madrid-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-ahorro-jubilacion-madrid",
+      "en": "retirement-savings-insurance-madrid"
+    }
+  },
+  "blog-self-employed-health-tax": {
+    "src": "/images/editorial-photography/v1/self-employed-health-tax.webp",
+    "alt": {
+      "es": "Una profesional utiliza su ordenador mientras toma café",
+      "en": "A professional using a laptop over coffee"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Kampus Production / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Kampus Production / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/self-employed-health-tax-es-social.jpg",
+      "en": "/images/editorial-photography/v1/self-employed-health-tax-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-medico-autonomos-madrid-deduccion-fiscal",
+      "en": "self-employed-health-insurance-tax-deduction"
+    }
+  },
+  "blog-family-funeral-madrid": {
+    "src": "/images/editorial-photography/v1/family-funeral-madrid.webp",
+    "alt": {
+      "es": "Flores de iris iluminadas suavemente junto a una pared",
+      "en": "Iris flowers in soft light beside a wall"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Edanur Sonkaya / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Edanur Sonkaya / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/family-funeral-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/family-funeral-madrid-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-decesos-familiar-madrid-que-cubre",
+      "en": "funeral-insurance-madrid-guide"
+    }
+  },
+  "blog-dental-vs-health-madrid": {
+    "src": "/images/editorial-photography/v1/dental-vs-health-madrid.webp",
+    "alt": {
+      "es": "Vista de una consulta dental durante una revisión",
+      "en": "A dental practice during a check-up"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Arda Kaykısız / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Arda Kaykısız / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/dental-vs-health-madrid-es-social.jpg",
+      "en": "/images/editorial-photography/v1/dental-vs-health-madrid-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-dental-vs-salud-completa-madrid",
+      "en": "dental-vs-comprehensive-health-insurance"
+    }
+  },
+  "blog-sunscreen-guide": {
+    "src": "/images/editorial-photography/v1/sunscreen-guide.webp",
+    "alt": {
+      "es": "Una persona se aplica protector solar en las piernas junto al mar",
+      "en": "A person applying sunscreen to their legs beside the sea"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: R F / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: R F / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/sunscreen-guide-es-social.jpg",
+      "en": "/images/editorial-photography/v1/sunscreen-guide-en-social.jpg"
+    },
+    "slugs": {
+      "es": "como-aplicar-protector-solar-beneficios",
+      "en": "how-to-apply-sunscreen"
+    }
+  },
+  "blog-mortgage-disability-gap-2026": {
+    "src": "/images/editorial-photography/v1/mortgage-disability-gap-2026.webp",
+    "alt": {
+      "es": "Una pareja conversa sentada en su nueva vivienda",
+      "en": "A couple talking together in their new home"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: RDNE Stock project / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: RDNE Stock project / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/mortgage-disability-gap-2026-es-social.jpg"
+    },
+    "slugs": {
+      "es": "cuanto-te-indemniza-realmente-tu-seguro-hipoteca-nomina-en-invalidez-solo-50"
+    }
+  },
+  "blog-family-protection-18000-2026": {
+    "src": "/images/editorial-photography/v1/family-protection-18000-2026.webp",
+    "alt": {
+      "es": "Una familia juega en un prado rodeado de árboles",
+      "en": "A family playing in a meadow surrounded by trees"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Anastasia Shuraeva / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Anastasia Shuraeva / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/family-protection-18000-2026-es-social.jpg"
+    },
+    "slugs": {
+      "es": "por-que-necesitas-mas-de-9-000e-en-proteccion-familiar-madrid-2026-must-have"
+    }
+  },
+  "blog-european-pet-passport-2026": {
+    "src": "/images/editorial-photography/v1/european-pet-passport-2026.webp",
+    "alt": {
+      "es": "Un veterinario revisa a un perro en una consulta",
+      "en": "A veterinary professional examining a dog in a consulting room"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Tima Miroshnichenko / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Tima Miroshnichenko / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/european-pet-passport-2026-es-social.jpg"
+    },
+    "slugs": {
+      "es": "pasaporte-europeo-mascotas-obligatorio-2026-vacunas-precio-madrid"
+    }
+  },
+  "blog-fbi-background-check-spain": {
+    "src": "/images/editorial-photography/v1/fbi-background-check-spain.webp",
+    "alt": {
+      "es": "Manos tomando notas y revisando documentos sobre una mesa",
+      "en": "Hands taking notes and reviewing papers at a table"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Zen Chung / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Zen Chung / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "en": "/images/editorial-photography/v1/fbi-background-check-spain-en-social.jpg"
+    },
+    "slugs": {
+      "en": "fbi-background-check-spain"
+    }
+  },
+  "blog-pilot-passport": {
+    "src": "/images/editorial-photography/v1/pilot-passport.webp",
+    "alt": {
+      "es": "Manos de una profesional sanitaria explicando un documento",
+      "en": "A healthcare professional's hands explaining a document"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: MART PRODUCTION / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: MART PRODUCTION / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-passport-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-passport-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-medico-con-pasaporte-sin-nie",
+      "en": "health-insurance-spain-passport-without-nie"
+    }
+  },
+  "blog-pilot-sports": {
+    "src": "/images/editorial-photography/v1/pilot-sports.webp",
+    "alt": {
+      "es": "Dos deportistas practican judo sobre un tatami amarillo y rojo",
+      "en": "Two athletes practising judo on a yellow and red mat"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Artem Podrez / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Artem Podrez / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-sports-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-sports-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-accidentes-deportistas-clubes",
+      "en": "sports-accident-insurance-athletes-clubs-spain"
+    }
+  },
+  "blog-pilot-funeral": {
+    "src": "/images/editorial-photography/v1/pilot-funeral.webp",
+    "alt": {
+      "es": "Flores junto a una ventana en una escena tranquila en blanco y negro",
+      "en": "Flowers beside a window in a quiet black-and-white scene"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Kris Møklebust / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Kris Møklebust / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-funeral-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-funeral-en-social.jpg"
+    },
+    "slugs": {
+      "es": "cuanto-cuesta-funeral-espana",
+      "en": "funeral-costs-spain-planning-guide"
+    }
+  },
+  "blog-pilot-occupation": {
+    "src": "/images/editorial-photography/v1/pilot-occupation.webp",
+    "alt": {
+      "es": "Salón amueblado de una vivienda con entrada de luz natural",
+      "en": "A furnished living room with natural daylight"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Max Vakhtbovych / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Max Vakhtbovych / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-occupation-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-occupation-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-hogar-ocupacion-ilegal",
+      "en": "home-insurance-illegal-occupation-spain"
+    }
+  },
+  "blog-pilot-latam": {
+    "src": "/images/editorial-photography/v1/pilot-latam.webp",
+    "alt": {
+      "es": "Un grupo de estudiantes consulta sus apuntes junto a un edificio universitario",
+      "en": "Students reviewing notes outside a university building"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: George Pak / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: George Pak / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-latam-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-latam-en-social.jpg"
+    },
+    "slugs": {
+      "es": "estudiar-espana-desde-latinoamerica",
+      "en": "studying-spain-from-latin-america"
+    }
+  },
+  "blog-pilot-mortgage": {
+    "src": "/images/editorial-photography/v1/pilot-mortgage.webp",
+    "alt": {
+      "es": "Una pareja revisa documentos junto a un asesor",
+      "en": "A couple reviewing documents with an adviser"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Alena Darmel / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Alena Darmel / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-mortgage-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-mortgage-en-social.jpg"
+    },
+    "slugs": {
+      "es": "cambiar-seguro-vida-banco-hipoteca",
+      "en": "switch-mortgage-life-insurance-bank-spain"
+    }
+  },
+  "blog-pilot-return": {
+    "src": "/images/editorial-photography/v1/pilot-return.webp",
+    "alt": {
+      "es": "Una viajera camina con su maleta junto a una terminal de aeropuerto",
+      "en": "A traveller walking with a suitcase beside an airport terminal"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Gustavo Fring / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Gustavo Fring / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-return-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-return-en-social.jpg"
+    },
+    "slugs": {
+      "es": "volver-a-espana-cobertura-medica",
+      "en": "moving-back-to-spain-healthcare-cover"
+    }
+  },
+  "blog-pilot-international": {
+    "src": "/images/editorial-photography/v1/pilot-international.webp",
+    "alt": {
+      "es": "Una persona con equipaje avanza por un corredor de aeropuerto",
+      "en": "A traveller with luggage walking along an airport corridor"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Marcelo Renda / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Marcelo Renda / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-international-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-international-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-medico-internacional-expatriados-familias",
+      "en": "international-health-insurance-expats-families"
+    }
+  },
+  "blog-pilot-job": {
+    "src": "/images/editorial-photography/v1/pilot-job.webp",
+    "alt": {
+      "es": "Un equipo conversa alrededor de una mesa de trabajo",
+      "en": "A team talking around a work table"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Theo Decker / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Theo Decker / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-job-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-job-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-medico-cambiar-empresa",
+      "en": "health-insurance-changing-jobs-spain"
+    }
+  },
+  "blog-pilot-single": {
+    "src": "/images/editorial-photography/v1/pilot-single.webp",
+    "alt": {
+      "es": "Una pareja mayor camina de la mano al aire libre",
+      "en": "An older couple walking hand in hand outdoors"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Anastasia Shuraeva / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Anastasia Shuraeva / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-single-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-single-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-decesos-prima-unica",
+      "en": "single-premium-funeral-insurance-spain"
+    }
+  },
+  "blog-pilot-landlord": {
+    "src": "/images/editorial-photography/v1/pilot-landlord.webp",
+    "alt": {
+      "es": "Un rincón de lectura junto a una ventana con vistas verdes",
+      "en": "A reading corner beside a window overlooking greenery"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Skylar Kang / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Skylar Kang / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-landlord-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-landlord-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-vivienda-alquilada-propietarios",
+      "en": "landlord-insurance-rental-property-spain"
+    }
+  },
+  "blog-pilot-switch": {
+    "src": "/images/editorial-photography/v1/pilot-switch.webp",
+    "alt": {
+      "es": "Una persona revisa documentos en una mesa al aire libre",
+      "en": "A person reviewing documents at an outdoor table"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Keira Burton / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Keira Burton / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-switch-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-switch-en-social.jpg"
+    },
+    "slugs": {
+      "es": "cambiar-seguro-medico-sin-perder-antiguedad",
+      "en": "switch-health-insurance-spain-waiting-periods"
+    }
+  },
+  "blog-pilot-underwriting": {
+    "src": "/images/editorial-photography/v1/pilot-underwriting.webp",
+    "alt": {
+      "es": "Manos intercambiando un documento en un entorno sanitario",
+      "en": "Hands exchanging a document in a healthcare setting"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: SHVETS production / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: SHVETS production / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-underwriting-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-underwriting-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-medico-enfermedades-preexistentes",
+      "en": "health-insurance-spain-pre-existing-conditions"
+    }
+  },
+  "blog-pilot-nomad": {
+    "src": "/images/editorial-photography/v1/pilot-nomad.webp",
+    "alt": {
+      "es": "Una profesional trabaja con su portátil junto a una ventana con vistas urbanas",
+      "en": "A professional working on a laptop beside a window overlooking a city"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Julio Lopez / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Julio Lopez / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-nomad-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-nomad-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-medico-nomadas-digitales-espana",
+      "en": "digital-nomad-health-insurance-spain-guide"
+    }
+  },
+  "blog-pilot-income": {
+    "src": "/images/editorial-photography/v1/pilot-income.webp",
+    "alt": {
+      "es": "Un artesano trabaja la madera en su propio taller",
+      "en": "A craftsperson working with wood in a workshop"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Antoni Shkraba / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Antoni Shkraba / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-income-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-income-en-social.jpg"
+    },
+    "slugs": {
+      "es": "proteger-ingresos-autonomo-incapacidad-temporal",
+      "en": "income-protection-self-employed-spain"
+    }
+  },
+  "blog-pilot-parents": {
+    "src": "/images/editorial-photography/v1/pilot-parents.webp",
+    "alt": {
+      "es": "Tres generaciones comparten tiempo de juego en casa",
+      "en": "Three generations spending time playing together at home"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Sergey Makashin / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Sergey Makashin / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-parents-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-parents-en-social.jpg"
+    },
+    "slugs": {
+      "es": "seguro-medico-traer-padres-espana",
+      "en": "health-insurance-bringing-parents-spain"
+    }
+  },
+  "blog-pilot-business": {
+    "src": "/images/editorial-photography/v1/pilot-business-30911804.webp",
+    "alt": {
+      "es": "Dos profesionales preparan pan en el obrador de una panadería",
+      "en": "Two bakers preparing bread in a bakery"
+    },
+    "credit": {
+      "es": "Fotografía de archivo: Şüheda Yassıkaya / Pexels. Escena ilustrativa; no representa clientes, personal o instalaciones de VPI ni acredita circunstancias personales.",
+      "en": "Stock photograph: Şüheda Yassıkaya / Pexels. Illustrative scene; not VPI clients, staff or premises and no statement about anyone’s personal circumstances."
+    },
+    "social": {
+      "es": "/images/editorial-photography/v1/pilot-business-30911804-es-social.jpg",
+      "en": "/images/editorial-photography/v1/pilot-business-30911804-en-social.jpg"
+    },
+    "slugs": {
+      "es": "que-seguros-necesita-pequena-empresa",
+      "en": "insurance-small-business-needs-spain"
+    },
+    "socialFit": "contain"
+  }
+}

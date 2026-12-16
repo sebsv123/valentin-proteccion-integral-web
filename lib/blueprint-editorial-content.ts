@@ -1,4 +1,6 @@
 /** Approved editorial content, published through the existing blog catalogue. */
+import { photographForSlug, withEditorialPhotograph } from './editorial-photography.ts';
+
 export type EditorialArticleContent = {
  slug: string; title: string; intro: string; eyebrow: string;
  metaTitle: string; metaDescription: string; image: string; imageAlt: string;
@@ -8,7 +10,7 @@ export type EditorialArticleContent = {
  sections: {id: string; heading: string; content: string[]}[];
  callouts: Record<number, string[]>; faqs: {q: string; a: string}[]; sources: string[][];
 };
-export const blueprintEditorialArticles: EditorialArticleContent[] = [
+const originalBlueprintEditorialArticles: EditorialArticleContent[] = [
   {
     "slug": "fbi-background-check-spain",
     "intro": "If your Spanish residence procedure requires an FBI Identity History Summary, plan it as one part of a wider document file. Confirm the receiving authority’s checklist first, then coordinate fingerprints, any required apostille and translation, and the separate health-insurance evidence. This guide helps you organise those dependencies while you are in Spain.",
@@ -325,3 +327,8 @@ export const blueprintEditorialArticles: EditorialArticleContent[] = [
     "published": "2026-11-18"
   }
 ];
+
+export const blueprintEditorialArticles: EditorialArticleContent[] = originalBlueprintEditorialArticles.map(post => {
+  const photo = photographForSlug(post.slug);
+  return { ...withEditorialPhotograph(post, 'en', photo), socialImage: photo?.social.en ?? post.socialImage };
+});

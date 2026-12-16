@@ -1,3 +1,4 @@
+import { editorialPhotograph } from '../editorial-photography.ts';
 import sixthData from './sixth-articles.json' with { type: 'json' };
 import fifthData from './fifth-articles.json' with { type: 'json' };
 import 'server-only';
@@ -51,7 +52,11 @@ export type PilotArticle = {
 export const getPilotArticle = (
   id: PilotId,
   locale: PilotLocale,
-): PilotArticle => articles[id][locale];
+): PilotArticle => {
+  const post = articles[id][locale];
+  const photo = editorialPhotograph(`blog-pilot-${id}`);
+  return photo ? { ...post, imageAlt: photo.alt[locale], imageCredit: photo.credit[locale] } : post;
+};
 export const pilotSources = [
   ...data.sources,
   ...thirdData.sources,

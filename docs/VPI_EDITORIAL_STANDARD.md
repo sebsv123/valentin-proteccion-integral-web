@@ -38,7 +38,15 @@ Explicar la colaboración; no presentar rankings ni recomendaciones absolutas. L
 
 ## Imágenes y bilingüismo
 
-Priorizar fotografía propia/autorizada o con licencia adecuada. Registrar autor, fuente, condiciones, modificaciones y uso; crédito visible cuando corresponda. Imágenes generadas deben identificarse como ilustrativas, sin simular clientes o instalaciones reales. Optimizar dimensiones, peso, formatos y carga. Alt útil y traducido. No reciclar indiscriminadamente una misma foto.
+Las portadas editoriales, tarjetas y recursos sociales deben utilizar **fotografías reales**, propias autorizadas o de fuentes con licencia comercial acreditada por recurso. Esta dirección es obligatoria para toda publicación futura, incluida la séptima cohorte cuando sea autorizada. Conservar fotografías existentes pertinentes y acreditadas; no sustituirlas automáticamente.
+
+No utilizar ilustraciones planas, vectores, imágenes generadas con IA (tampoco fotografías sintéticas fotorrealistas), iconos ampliados, composiciones abstractas o marcas de agua como portadas. Los gráficos, diagramas e iconos funcionales dentro de las herramientas siguen permitidos cuando expliquen información. El logo G2 puede acompañar la fotografía en una tarjeta social; no sustituye la imagen editorial.
+
+Seleccionar cada fotografía para el tema, con iluminación natural, situaciones creíbles y diversidad de encuadres; evitar clichés posados y repeticiones entre artículos. ES/EN puede compartir la fotografía de una misma pieza. Revisar el conjunto del catálogo además de cada recurso aislado.
+
+Registrar individualmente artículo, original, fotógrafo, plataforma, URL primaria, licencia, fecha de comprobación, transformaciones y usos. Verificar restricciones comerciales, de imagen, propiedad y marcas; una licencia de plataforma no acredita por sí sola una cesión individual del modelo. No atribuir a personas reconocibles enfermedades, situación administrativa, experiencias ni respaldo a VPI. Identificar las escenas de archivo sin presentarlas como clientes, personal o instalaciones reales. Si no puede acreditarse un recurso, documentarlo y buscar una alternativa real; nunca sustituirlo silenciosamente mediante IA.
+
+Servir recursos optimizados desde infraestructura propia cuando la licencia lo permita: dimensiones explícitas, recortes responsive, formatos WebP/AVIF, carga diferida en tarjetas y prioridad limitada a la portada principal. Alt descriptivo y localizado, crédito cuando corresponda, rutas versionadas para las sustituciones. Auditar dependencias antes de eliminar archivos anteriores. La revisión visual incluirá índices ES/EN completos, todas las tarjetas, portadas, móvil/escritorio y OG/Twitter en una galería privada accesible, junto al registro de licencias.
 
 Adaptar ES y EN con revisión de terminología, ejemplos, referencias y naturalidad, no literalidad automática. Explicar NIE, estancia y FP al público EN cuando sean necesarios. Mantener coherencia factual. Traducir también interactivos, WhatsApp, PDFs, fuentes descriptivas, accesibilidad, alt, títulos/metas y navegación. Cada par tiene canonical propio y hreflang recíproco.
 
