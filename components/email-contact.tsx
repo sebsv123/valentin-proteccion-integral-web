@@ -33,9 +33,8 @@ export function EmailContact({
   const [queryPartner, setQueryPartner] = useState<string | undefined>();
   const [status, setStatus] = useState('');
   useEffect(() => {
-    setQueryPartner(
-      getBlueprintPartner(new URLSearchParams(window.location.search).get('partner')),
-    );
+    const values = new URLSearchParams(window.location.search).getAll('partner');
+    setQueryPartner(values.length === 1 ? getBlueprintPartner(values[0]) : undefined);
   }, [pathname, contextPartner]);
   const href = buildEmailHref(
     locale,

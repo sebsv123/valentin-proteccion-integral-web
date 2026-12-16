@@ -41,3 +41,5 @@ Base: `c0a1f7d48046224a17d863cd978ea375930f8300` (`origin/main` y producción an
 Además, `docs/gottalovespain/` contiene este listado, informe, resultados JSON y capturas de la integración. Sin CSS nuevo ni modificado; sin dependencias, variables de entorno ni configuración SMTP nuevas.
 
 - `.gitattributes`: reconoce CRLF únicamente en el SVG oficial para conservar el original y superar la comprobación de whitespace.
+
+- `scripts/editorial-pilot/sixth-preservation.json`: actualiza únicamente el hash de `lib/blueprint-referral.ts`, ampliado por esta integración autorizada; conserva todos los demás hashes.

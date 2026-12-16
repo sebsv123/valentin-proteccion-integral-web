@@ -61,7 +61,8 @@ export const leadEmailSchema = z
     // The existing mail formatter renders these fields in both text and HTML.
     // Only the new collaborator changes; legacy and Blueprint payloads stay intact.
     try {
-      const partner = getBlueprintPartner(new URL(payload.pageUrl).searchParams.get('partner'));
+      const values = new URL(payload.pageUrl).searchParams.getAll('partner');
+      const partner = values.length === 1 ? getBlueprintPartner(values[0]) : undefined;
       if (partner === 'gottalovespain') return {
         ...payload,
         metadata: { ...payload.metadata, Partner: partner, Colaborador: 'gottaloveSpain' },

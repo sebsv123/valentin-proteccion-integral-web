@@ -9,7 +9,7 @@ assert(/^http:\/\/127\.0\.0\.1:\d+$/.test(base),'mail capture only runs against 
 const browser=await chromium.launch({...(process.env.VPI_QA_CHROME?{executablePath:process.env.VPI_QA_CHROME}:{}),headless:true});
 const results=[];
 try{
- for(const [device,viewport] of [['desktop',{width:1440,height:1000}],['mobile',{width:390,height:844}]])for(const [locale,landing,contact] of [['es','/extranjeros','/contacto'],['en','/en/foreigners','/en/contact']])for(const partner of ['','blueprint','gottalovespain','unknown']){
+ for(const [device,viewport] of [['desktop',{width:1440,height:1000}],['mobile',{width:390,height:844}]])for(const [locale,landing,contact] of [['es','/extranjeros','/contacto'],['en','/en/foreigners','/en/contact']])for(const partner of ['','blueprint','gottalovespain','unknown','gottalovespain&partner=blueprint']){
   const context=await browser.newContext({viewport,reducedMotion:'reduce'});const harness=mailHarness();
   await context.route('**/*',route=>route.request().url().startsWith(base)&&['GET','HEAD'].includes(route.request().method())?route.continue():route.abort());
   const page=await context.newPage();
@@ -24,6 +24,10 @@ try{
    await page.locator('main a[href^="'+(locale==='en'?'/en':'')+'/start"]').first().click();
    await page.waitForURL('**'+contact+'?partner=gottalovespain');
   }else await page.goto(base+contact+(partner?'?partner='+partner:''),{waitUntil:'networkidle'});
+  if(partner==='gottalovespain&partner=blueprint'){
+   const links=await page.locator('a[href^="mailto:"]').evaluateAll(items=>items.map(a=>a.href));
+   for(const href of links)assert.doesNotMatch(new URL(href).searchParams.get('body')||'',/gottaloveSpain|Blueprint Spain/);
+  }
   const form=page.locator('form').first();
   await form.locator('input[name="fullName"]').fill('Prueba controlada VPI');
   await form.locator('input[name="phone"]').fill('+34600000000');

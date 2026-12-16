@@ -31,3 +31,10 @@ test('invalid submission never reaches the in-memory destination', async () => {
   assert.equal(response.status, 400);
   assert.equal(harness.messages.length, 0);
 });
+
+for (const query of ['partner=gottalovespain&partner=blueprint', 'partner=blueprint&partner=gottalovespain', 'partner=gottalovespain&partner=gottalovespain']) {
+  test(`ambiguous source is never attributed: ${query}`, () => {
+    const parsed = leadEmailSchema.parse({ ...base, pageUrl: 'https://valentinproteccionintegral.com/contacto?' + query });
+    assert.deepEqual(parsed.metadata, {});
+  });
+}

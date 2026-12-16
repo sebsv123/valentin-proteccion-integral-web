@@ -28,8 +28,8 @@ La identificación corresponde al contenido que genera VPI para el destino. Un u
 
 - Build de producción con Turbopack y TypeScript, lint y `git diff --check`: correctos.
 - Suites existentes de Blueprint, correo, leads, leadform, hardening, ISFAS, importes, fuentes/LCP, imágenes y contratos de extranjeros: correctas.
-- 12 pruebas nuevas de allowlist, rutas provisionales y entrega del colaborador en el mensaje real generado por el servidor; rechazan cruces y solicitudes inválidas.
-- 16 envíos de navegador: cuatro contextos (general, Blueprint, gottaloveSpain, desconocido) × ES/EN × escritorio/móvil. Se ejecutan la API, el esquema y el formateador reales y se acepta la entrega en un transporte inyectado en memoria. Los envíos de gottaloveSpain contienen su identificación en ambos formatos.
+- 15 pruebas nuevas de allowlist, rutas provisionales y entrega del colaborador en el mensaje real generado por el servidor; rechazan cruces y solicitudes inválidas.
+- 20 envíos de navegador: cinco contextos (general, Blueprint, gottaloveSpain, desconocido y parámetros ambiguos) × ES/EN × escritorio/móvil. Se ejecutan la API, el esquema y el formateador reales y se acepta la entrega en un transporte inyectado en memoria. Los envíos de gottaloveSpain contienen su identificación en ambos formatos.
 - 16 vistas de navegador; 12 comparaciones contra la base intacta para general, Blueprint y desconocido. Textos, enlaces y metadatos coinciden con la base; sin errores JavaScript ni desbordamiento. Se comprueban menú móvil, logo, idioma y flotante.
 - 12 rutas ES/EN y 32 redirecciones de presupuesto: destinos correctos, desconocidos/ambiguos ignorados, sin atribuciones cruzadas. Todos los contactos habilitados de gottaloveSpain contienen la referencia.
 - Canonical, hreflang, metadata y schema de las páginas generales y personalizadas conservados; las URLs con partner no se añaden al sitemap. Contacto conserva su canonical limpio y confirmación su noindex.
@@ -62,3 +62,5 @@ Los cambios de contacto y confirmación permiten leer el partner en servidor y c
 Una auditoría adicional de consola identificó un bucle de precarga en la ruta inglesa de accidentes (`/en/insurance/accident-insurance`). La copia base intacta también responde con 307 a sí misma en localhost; el dominio público devuelve 200. No se modifica esa ruta ni el middleware. La comprobación de consola controlada bloquea únicamente esa precarga ajena al recorrido, registra la excepción y exige cero errores en las rutas y recursos de esta integración. La consola del entorno público se verifica sin esa excepción antes del cierre de publicación. Esta diferencia de ejecución local no se presenta como un defecto nuevo resuelto por la integración.
 
 El SVG oficial conserva sus finales de línea CRLF. Una regla específica en `.gitattributes` los reconoce como válidos sin modificar el archivo oficial.
+
+La CI detectó el hash histórico de `lib/blueprint-referral.ts` en la prueba de preservación de la sexta cohorte. Se actualiza exclusivamente ese hash para la integración autorizada; todas las otras huellas, la prueba de preservación y las regresiones funcionales de Blueprint se mantienen. El servidor y el correo también rechazan valores de partner duplicados o contradictorios.
