@@ -1,3 +1,4 @@
+import { referralPartnerName } from '@/lib/blueprint-referral';
 import { editorialPhotograph } from '@/lib/editorial-photography';
 import { SixthTool } from '@/components/editorial-pilot/sixth-tools';
 import { SixthContact } from '@/components/editorial-pilot/sixth-contact';
@@ -434,7 +435,7 @@ export async function renderPilot(
                               (en
                                 ? `Hello, I am reading VPI’s study choices in Spain guide. I would like guidance on ${centre.name} programmes and help contacting the provider.`
                                 : `Hola, estoy leyendo la guía de formación en España de VPI. Me gustaría recibir orientación sobre programas de ${centre.name} y que me ayudéis a contactar con el centro.`) +
-                                (partner ? ' Blueprint Spain.' : ''),
+                                (partner ? ` ${referralPartnerName(partner)}.` : ''),
                             )}
                           >
                             {en
@@ -573,7 +574,7 @@ export async function renderPilot(
                             (en
                               ? `Hello, I am reading VPI’s guide: ${p.title}. I would like personalised guidance.`
                               : `Hola, estoy leyendo la guía de VPI: ${p.title}. Me gustaría recibir asesoramiento.`) +
-                              (partner ? ' Blueprint Spain.' : ''),
+                              (partner ? ` ${referralPartnerName(partner)}.` : ''),
                           )}
                         >
                           {en
@@ -768,7 +769,7 @@ export async function renderPilot(
           </div>
         </article>
       </main>
-      <Footer />
+      <Footer partner={partner === 'gottalovespain' ? partner : undefined} />
     </BlueprintReferralProvider>
   );
 }

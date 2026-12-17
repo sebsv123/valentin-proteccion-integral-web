@@ -78,7 +78,7 @@ export function StickyWhatsApp({ mobileVariant = 'bar', mobileAvoidSelector }: S
     }, 200);
   };
 
-  const message = partner ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es') : isEnglish ? 'Hello, I would like clear insurance guidance.' : getWhatsAppMessage(pathname);
+  const message = partner ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es', partner) : isEnglish ? 'Hello, I would like clear insurance guidance.' : getWhatsAppMessage(pathname);
   const desktopHref = buildWhatsAppHref(message);
   const mobileHref = buildWhatsAppHref(message);
   const compactMobile = inlineVisible && mobileVariant === 'bar' && !hideMobile;

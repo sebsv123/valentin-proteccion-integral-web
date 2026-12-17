@@ -1,5 +1,6 @@
 "use client";
 
+import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
 import Image from "next/image";
 import { ExternalLink, ShieldCheck } from "lucide-react";
 import { trackAdeslasAgentClick } from "@/lib/analytics";
@@ -51,13 +52,15 @@ export function AdeslasAgentExclusiveBadge({ compact = false, showLogo = true, c
 
 export function AdeslasAgentLink({ location, variant = "card", title = "También puedes solicitar contacto desde la página de Adeslas", description = "Si lo prefieres, utiliza el buscador oficial de agentes de SegurCaixa Adeslas en Boadilla del Monte para dejar tus datos y solicitar contacto con Rosa Valentín. WhatsApp y el formulario de VPI siguen disponibles para una atención directa.", linkLabel = "Solicitar contacto desde Adeslas", secondaryHref, secondaryLabel, showDisclaimer = variant !== "button", locale = 'es' }: AdeslasAgentLinkProps) {
   const isEnglish = locale === 'en';
+  const partner = useBlueprintPartner();
   const disclaimer = isEnglish ? DEFAULT_DISCLAIMER_EN : DEFAULT_DISCLAIMER_ES;
   const link = (
     <a
-      href={ADESLAS_ROSA_AGENT_URL}
+      href={partner === 'gottalovespain' ? undefined : ADESLAS_ROSA_AGENT_URL}
+      aria-disabled={partner === 'gottalovespain' ? true : undefined}
       target="_blank"
       rel="noopener noreferrer"
-      onClick={() => trackAdeslasAgentClick(location)}
+      onClick={partner === 'gottalovespain' ? undefined : () => trackAdeslasAgentClick(location)}
       className={
         variant === "button"
           ? "btn-ghost inline-flex items-center justify-center gap-2"

@@ -1,0 +1,105 @@
+{
+  "results": [
+    {
+      "path": "/extranjeros",
+      "journeyLinks": 21,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    },
+    {
+      "path": "/visados/seguro-medico",
+      "journeyLinks": 17,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    },
+    {
+      "path": "/visados/seguro-medico/estudios",
+      "journeyLinks": 15,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    },
+    {
+      "path": "/visados/seguro-medico/residencia-no-lucrativa",
+      "journeyLinks": 15,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    },
+    {
+      "path": "/visados/seguro-medico/teletrabajo-internacional",
+      "journeyLinks": 15,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    },
+    {
+      "path": "/visados/seguro-medico/requisitos-consulares",
+      "journeyLinks": 15,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    },
+    {
+      "path": "/en/foreigners",
+      "journeyLinks": 21,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    },
+    {
+      "path": "/en/visa-health-insurance",
+      "journeyLinks": 17,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    },
+    {
+      "path": "/en/visa-health-insurance/student-visa",
+      "journeyLinks": 15,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    },
+    {
+      "path": "/en/visa-health-insurance/non-lucrative-residence",
+      "journeyLinks": 15,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    },
+    {
+      "path": "/en/visa-health-insurance/digital-nomad",
+      "journeyLinks": 15,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    },
+    {
+      "path": "/en/visa-health-insurance/consulate-requirements",
+      "journeyLinks": 15,
+      "allWhatsAppAttributed": true,
+      "allEmailAttributed": true,
+      "noUnattributedTelephone": true,
+      "canonicalWithoutPartner": true
+    }
+  ],
+  "quoteRedirects": 32,
+  "unknownCodesFallBack": true,
+  "contactMetadataUnchanged": true,
+  "sitemapHasNoPartnerUrls": true,
+  "externalSubmissions": false
+}

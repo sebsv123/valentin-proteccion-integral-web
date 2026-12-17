@@ -1,2 +1,5 @@
 # Preserve the RFC 5545 CRLF samples produced by the third-cohort browser QA.
 docs/editorial-batch-three/print/*.ics -text whitespace=cr-at-eol
+
+# Preserve the collaborator-provided SVG byte-for-byte, including CRLF.
+public/partners/Gottalovespain_logo_pack-05.svg whitespace=cr-at-eol

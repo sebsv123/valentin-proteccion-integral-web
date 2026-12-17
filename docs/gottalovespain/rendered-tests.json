@@ -1,0 +1,26 @@
+[
+  {
+    "command": "typecheck",
+    "exitCode": 0
+  },
+  {
+    "command": "test:blueprint:rendered",
+    "exitCode": 0
+  },
+  {
+    "command": "test:gottalovespain:rendered",
+    "exitCode": 0
+  },
+  {
+    "command": "test:blueprint:editorial",
+    "exitCode": 0
+  },
+  {
+    "command": "test:related:rendered",
+    "exitCode": 0
+  },
+  {
+    "command": "test:en-foreigners:rendered",
+    "exitCode": 0
+  }
+]

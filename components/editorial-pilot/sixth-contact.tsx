@@ -1,4 +1,5 @@
 "use client";
+import { referralPartnerName } from '@/lib/blueprint-referral';
 import { EmailContact } from "@/components/email-contact";
 import {
   useBlueprintPartner,
@@ -29,7 +30,7 @@ export function SixthContact({
       : en
         ? "private health insurance."
         : "un seguro médico privado.") +
-    (partner ? " Blueprint Spain." : "");
+    (partner ? ` ${referralPartnerName(partner)}.` : "");
   const path =
     id === "nomad"
       ? en

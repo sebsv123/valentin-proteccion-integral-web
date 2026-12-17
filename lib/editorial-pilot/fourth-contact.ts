@@ -1,3 +1,4 @@
+import { referralPartnerName, getBlueprintPartner } from '../../lib/blueprint-referral.ts';
 import type { FourthId, FourthLocale, Words } from './fourth-models.ts';
 import { words } from './fourth-models.ts';
 /** Voluntary contact is deliberately generic: never interpolate answers, documents or amounts. */
@@ -29,4 +30,4 @@ export const fourthContactMessage = (
   partner?: string,
 ) =>
   words(messages[id], locale) +
-  (partner === 'blueprint' ? ' Blueprint Spain.' : '');
+  (getBlueprintPartner(partner) ? ` ${referralPartnerName(getBlueprintPartner(partner))}.` : '');

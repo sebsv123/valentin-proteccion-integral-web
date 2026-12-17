@@ -1,0 +1,222 @@
+[
+  {
+    "device": "desktop",
+    "locale": "es",
+    "partner": "general",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "desktop",
+    "locale": "es",
+    "partner": "blueprint",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "desktop",
+    "locale": "es",
+    "partner": "gottalovespain",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": true,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": true
+  },
+  {
+    "device": "desktop",
+    "locale": "es",
+    "partner": "unknown",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "desktop",
+    "locale": "es",
+    "partner": "gottalovespain&partner=blueprint",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "desktop",
+    "locale": "en",
+    "partner": "general",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "desktop",
+    "locale": "en",
+    "partner": "blueprint",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "desktop",
+    "locale": "en",
+    "partner": "gottalovespain",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": true,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": true
+  },
+  {
+    "device": "desktop",
+    "locale": "en",
+    "partner": "unknown",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "desktop",
+    "locale": "en",
+    "partner": "gottalovespain&partner=blueprint",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "mobile",
+    "locale": "es",
+    "partner": "general",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "mobile",
+    "locale": "es",
+    "partner": "blueprint",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "mobile",
+    "locale": "es",
+    "partner": "gottalovespain",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": true,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": true
+  },
+  {
+    "device": "mobile",
+    "locale": "es",
+    "partner": "unknown",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "mobile",
+    "locale": "es",
+    "partner": "gottalovespain&partner=blueprint",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "mobile",
+    "locale": "en",
+    "partner": "general",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "mobile",
+    "locale": "en",
+    "partner": "blueprint",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "mobile",
+    "locale": "en",
+    "partner": "gottalovespain",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": true,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": true
+  },
+  {
+    "device": "mobile",
+    "locale": "en",
+    "partner": "unknown",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  },
+  {
+    "device": "mobile",
+    "locale": "en",
+    "partner": "gottalovespain&partner=blueprint",
+    "actualApiAndSchema": true,
+    "actualMailFormatter": true,
+    "inMemoryRecipient": "sink@example.test",
+    "explicitPartnerInTextAndHtml": false,
+    "commercialDelivery": false,
+    "thankYouPreservesReferral": false
+  }
+]

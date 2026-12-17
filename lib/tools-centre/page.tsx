@@ -1,3 +1,4 @@
+import { referralPartnerName } from '@/lib/blueprint-referral';
 import "server-only";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -135,7 +136,7 @@ export async function renderTools(
                     (en
                       ? "Hello, I would like guidance after using the VPI Tools Centre."
                       : "Hola, me gustaría recibir orientación después de utilizar el Centro de Herramientas VPI.") +
-                      (partner ? " · Blueprint Spain" : ""),
+                      (partner ? ` · ${referralPartnerName(partner)}` : ""),
                   )}
                 >
                   WhatsApp

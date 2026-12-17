@@ -1,4 +1,5 @@
 "use client";
+import { referralPartnerName } from '@/lib/blueprint-referral';
 
 import styles from './blog-article.module.css';
 
@@ -17,7 +18,7 @@ import { WhatsAppIcon } from '@/components/ui/whatsapp-icon';
 export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { post: BlogPost; locale?: BlogLocale; relatedPosts?: Pick<BlogPost, 'slug'|'title'|'excerpt'>[]; resources?: ReactNode }) {
   const partner = useBlueprintPartner();
   const whatsAppHref = (message: string) => buildWhatsAppHref(
-    (partner ? (locale === 'en' ? 'Blueprint Spain referred me to VPI. ' : 'Vengo de Blueprint Spain. ') : '') + message,
+    (partner ? (locale === 'en' ? `${referralPartnerName(partner)} referred me to VPI. ` : `Vengo de ${referralPartnerName(partner)}. `) : '') + message,
   );
   const related = relatedPosts ?? [];
   const copy = locale === 'en' ? {

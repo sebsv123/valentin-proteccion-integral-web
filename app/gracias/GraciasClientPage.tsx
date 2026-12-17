@@ -7,6 +7,9 @@ declare global {
   }
 }
 
+import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
+import { blueprintWhatsAppMessage } from '@/lib/blueprint-referral';
+import { buildWhatsAppHref } from '@/lib/products';
 import { useEffect } from 'react';
 import Link from 'next/link';
 import { Header } from '@/components/header';
@@ -20,6 +23,7 @@ import { WhatsAppIcon } from '@/components/ui/whatsapp-icon';
 const SESSION_KEY = 'valentin_conversion_fired';
 
 export default function GraciasClientPage() {
+  const partner = useBlueprintPartner();
   useEffect(() => {
     // Capture UTMs on the gracias page (in case they arrived via redirect)
     captureUTMs();
@@ -65,7 +69,7 @@ export default function GraciasClientPage() {
             </p>
             <div className="mt-5 flex flex-col gap-3 sm:flex-row justify-center">
               <WhatsAppLink
-                href="https://wa.me/34603448765?text=Hola%2C+acabo+de+enviar+un+formulario+y+tengo+urgencia"
+                href={partner === 'gottalovespain' ? buildWhatsAppHref(blueprintWhatsAppMessage('es', partner)) : 'https://wa.me/34603448765?text=Hola%2C+acabo+de+enviar+un+formulario+y+tengo+urgencia'}
                 target="_blank"
                 rel="noreferrer"
                 className="btn-whatsapp inline-flex justify-center"
@@ -83,7 +87,7 @@ export default function GraciasClientPage() {
           </div>
         </div>
       </main>
-      <Footer />
+      <Footer partner={partner === 'gottalovespain' ? partner : undefined} />
       <StickyWhatsApp />
     </>
   );

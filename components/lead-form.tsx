@@ -1,5 +1,7 @@
 "use client";
 
+import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
+import { blueprintWhatsAppMessage } from '@/lib/blueprint-referral';
 import { useEffect, useId, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useForm } from 'react-hook-form';
@@ -15,6 +17,7 @@ const FORM_DELIVERY_ERROR = `No hemos podido enviar el formulario. Escríbenos p
 
 export function LeadForm({ defaultProduct = 'salud', compact = false, homeVariant = false }: { defaultProduct?: string; compact?: boolean; homeVariant?: boolean }) {
   const router = useRouter();
+  const partner = useBlueprintPartner();
   const isEnglish = useLocale() === 'en';
   const formId = useId();
   const pending = useRef(false);
@@ -74,7 +77,7 @@ export function LeadForm({ defaultProduct = 'salud', compact = false, homeVarian
       }
 
       reset({ fullName: '', phone: '', productInterest: defaultProduct, notes: '', consent: false, website: '' });
-      router.push('/gracias');
+      router.push(partner === 'gottalovespain' ? '/gracias?partner=gottalovespain' : '/gracias');
     } catch {
       setServerError(deliveryError);
     } finally {
@@ -103,7 +106,7 @@ export function LeadForm({ defaultProduct = 'salud', compact = false, homeVarian
         {isEnglish ? 'If you prefer a quicker answer, you can also write to us on ' : 'Si prefieres ir más rápido, también puedes escribirnos por '}
         <a
           className="font-semibold text-[var(--blue)] underline underline-offset-4"
-          href={buildWhatsAppHref(isEnglish ? `Hello, I would like clear guidance about ${defaultProduct === 'salud' ? 'health' : defaultProduct} insurance.` : `Hola, quiero una orientación clara sobre el seguro de ${defaultProduct}.`)}
+          href={buildWhatsAppHref(partner === 'gottalovespain' ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es', partner) : isEnglish ? `Hello, I would like clear guidance about ${defaultProduct === 'salud' ? 'health' : defaultProduct} insurance.` : `Hola, quiero una orientación clara sobre el seguro de ${defaultProduct}.`)}
           onClick={() => {
             if (typeof window !== 'undefined' && window.fbq) {
               window.fbq('track', 'Contact', { content_name: 'WhatsApp CTA' });

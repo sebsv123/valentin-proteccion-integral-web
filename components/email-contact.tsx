@@ -1,4 +1,5 @@
 'use client';
+import { getBlueprintPartner } from '@/lib/blueprint-referral';
 import { useEffect, useState } from 'react';
 import { useLocale } from 'next-intl';
 import { usePathname } from 'next/navigation';
@@ -32,12 +33,9 @@ export function EmailContact({
   const [queryPartner, setQueryPartner] = useState<string | undefined>();
   const [status, setStatus] = useState('');
   useEffect(() => {
-    setQueryPartner(
-      new URLSearchParams(window.location.search).get('partner') === 'blueprint'
-        ? 'blueprint'
-        : undefined,
-    );
-  }, [pathname]);
+    const values = new URLSearchParams(window.location.search).getAll('partner');
+    setQueryPartner(values.length === 1 ? getBlueprintPartner(values[0]) : undefined);
+  }, [pathname, contextPartner]);
   const href = buildEmailHref(
     locale,
     context ?? emailContextForPath(pathname),

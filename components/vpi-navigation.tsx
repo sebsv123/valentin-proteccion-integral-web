@@ -57,7 +57,7 @@ export function VpiDesktopNavigation({ locale }: { locale: 'es' | 'en' }) {
 export function VpiHeaderActions({ locale, trackingLocation }: { locale: 'es' | 'en'; trackingLocation: string }) {
   const isEnglish = locale === 'en';
   const partner = useBlueprintPartner();
-  const whatsappHref = buildWhatsAppHref(partner ? blueprintWhatsAppMessage(locale) : isEnglish ? 'Hello, I would like help choosing insurance.' : WHATSAPP_MESSAGE_DEFAULT);
+  const whatsappHref = buildWhatsAppHref(partner ? blueprintWhatsAppMessage(locale, partner) : isEnglish ? 'Hello, I would like help choosing insurance.' : WHATSAPP_MESSAGE_DEFAULT);
   return <div className="flex items-center justify-end gap-1 whitespace-nowrap">
     <LanguageSwitcher tone="dark" appearance="plain" />
     <EmailContact locale={locale} compact className="hidden xl:block text-[11px]" />
@@ -70,7 +70,7 @@ export function VpiMobileNavigation({ id, open, locale, onClose, trackingLocatio
   const isEnglish = locale === 'en';
   const nav = getVpiNavigation(locale);
   const partner = useBlueprintPartner();
-  const whatsappHref = buildWhatsAppHref(partner ? blueprintWhatsAppMessage(locale) : isEnglish ? 'Hello, I would like help choosing insurance.' : WHATSAPP_MESSAGE_DEFAULT);
+  const whatsappHref = buildWhatsAppHref(partner ? blueprintWhatsAppMessage(locale, partner) : isEnglish ? 'Hello, I would like help choosing insurance.' : WHATSAPP_MESSAGE_DEFAULT);
   const linkClass = 'rounded-xl py-2 text-lg font-semibold text-[#0b2e6b] hover:text-[#1268c4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1268c4]/40';
   const sectionTitle = 'mb-1 text-[11px] font-bold uppercase tracking-[0.16em] text-[#1268c4]';
   return <div id={id} role="dialog" aria-modal="true" aria-label={isEnglish ? 'Navigation menu' : 'Menú de navegación'} aria-hidden={!open} inert={!open}
@@ -91,7 +91,7 @@ export function VpiMobileNavigation({ id, open, locale, onClose, trackingLocatio
       <div className="mt-8 grid shrink-0 gap-3 border-t border-[#0b2e6b]/10 pt-6">
         <EmailContact locale={locale} />
         <a href={whatsappHref} target="_blank" rel="noreferrer" onClick={() => trackWhatsAppClick(trackingLocation)} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#128c7e]/25 text-sm font-bold text-[#0b2e6b]"><WhatsAppIcon className="h-4 w-4 text-[#128c7e]" />WhatsApp</a>
-        <a href={`tel:${site.phoneHref}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#0b2e6b]/15 font-bold text-[#0b2e6b]"><Phone className="h-4 w-4" />{site.phone}</a>
+        <a href={partner === 'gottalovespain' ? undefined : `tel:${site.phoneHref}`} aria-disabled={partner === 'gottalovespain' ? true : undefined} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#0b2e6b]/15 font-bold text-[#0b2e6b]"><Phone className="h-4 w-4" />{site.phone}</a>
         <a href={site.instagram} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#0b2e6b]/15 font-bold text-[#0b2e6b]"><Instagram className="h-4 w-4" />Instagram</a>
       </div>
     </div>

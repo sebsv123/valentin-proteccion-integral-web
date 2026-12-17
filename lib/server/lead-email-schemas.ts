@@ -1,3 +1,4 @@
+import { getBlueprintPartner } from '../blueprint-referral.ts';
 import { z } from "zod";
 import { isReasonablePhone } from "../contact-phone.ts";
 
@@ -55,6 +56,19 @@ export const leadEmailSchema = z
   .refine((data) => Boolean(isReasonablePhone(data.phone) || data.email), {
     message: "Indica un teléfono o un email de contacto.",
     path: ["phone"],
+  })
+  .transform((payload) => {
+    // The existing mail formatter renders these fields in both text and HTML.
+    // Only the new collaborator changes; legacy and Blueprint payloads stay intact.
+    try {
+      const values = new URL(payload.pageUrl).searchParams.getAll('partner');
+      const partner = values.length === 1 ? getBlueprintPartner(values[0]) : undefined;
+      if (partner === 'gottalovespain') return {
+        ...payload,
+        metadata: { ...payload.metadata, Partner: partner, Colaborador: 'gottaloveSpain' },
+      };
+    } catch { /* Missing or malformed source URLs retain the existing contract. */ }
+    return payload;
   });
 
 export const professionalReferralSchema = z

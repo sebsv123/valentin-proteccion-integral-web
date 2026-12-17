@@ -1,6 +1,7 @@
+import { buildEmailHref } from '@/lib/email-contact';
 import { corporateSocialImage } from '@/lib/social-image';
 import { BlueprintReferralProvider, ReferralLink as Link } from '@/components/extranjeros/blueprint-referral';
-import { getBlueprintPartner, withBlueprintReferral, blueprintWhatsAppMessage, type BlueprintPartner } from '@/lib/blueprint-referral';
+import { getBlueprintPartner, withBlueprintReferral, blueprintWhatsAppMessage, referralPartnerName, type BlueprintPartner } from '@/lib/blueprint-referral';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { ArrowRight, Check } from 'lucide-react';
@@ -87,10 +88,11 @@ function buildSchemas(locale: ForeignersIntakeLocale) {
 }
 export async function ExtranjerosPageView({ locale = 'es', partner }: { locale?: ForeignersIntakeLocale; partner?: BlueprintPartner } = {}) {
   const copy = foreignersFunnelContent[locale];
+  const partnerName = referralPartnerName(partner);
   const en = locale === 'en';
   const intakeHref = withBlueprintReferral(getForeignersIntakePath(locale), partner);
-  const personalWhatsApp = buildWhatsAppHref(partner ? blueprintWhatsAppMessage(locale) : en ? 'Hello, I would like guidance about health insurance for my process in Spain.' : 'Hola, quiero orientación sobre un seguro médico para mi trámite en España.');
-  const professionalWhatsApp = buildWhatsAppHref(en ? 'Hello, I work with international students or clients and would like to discuss a referral partnership.' : 'Hola, trabajo con estudiantes o clientes extranjeros y quiero consultar una posible colaboración.');
+  const personalWhatsApp = buildWhatsAppHref(partner ? blueprintWhatsAppMessage(locale, partner) : en ? 'Hello, I would like guidance about health insurance for my process in Spain.' : 'Hola, quiero orientación sobre un seguro médico para mi trámite en España.');
+  const professionalWhatsApp = buildWhatsAppHref((partner === 'gottalovespain' ? (en ? 'gottaloveSpain referred me to VPI. ' : 'Vengo de gottaloveSpain. ') : '') + (en ? 'Hello, I work with international students or clients and would like to discuss a referral partnership.' : 'Hola, trabajo con estudiantes o clientes extranjeros y quiero consultar una posible colaboración.'));
   const googleReviewsData = await getGoogleReviews();
   const hasGoogleReviews = Boolean(
     googleReviewsData?.reviews.some((review) => review.text.trim().length > 0),
@@ -109,13 +111,13 @@ export async function ExtranjerosPageView({ locale = 'es', partner }: { locale?:
               <div className="max-w-3xl">
                 <p className="kicker">{copy.heroEyebrow}</p>
                 {partner && (
-                  <div className={styles.blueprintWelcome} data-blueprint-welcome>
+                  <div className={styles.blueprintWelcome} data-blueprint-welcome={partner === 'blueprint' ? true : undefined} data-referral-partner={partner}>
                     <div className={styles.blueprintLogo}>
-                      <Image src="/partners/blueprint-spain.png" alt="Blueprint Spain" width={311} height={64} sizes="120px" className="h-auto w-[120px] object-contain" />
+                      <Image src={partner === 'gottalovespain' ? "/partners/Gottalovespain_logo_pack-05.svg" : "/partners/blueprint-spain.png"} alt={partnerName} width={partner === 'gottalovespain' ? 3145 : 311} height={partner === 'gottalovespain' ? 2005 : 64} sizes="120px" className="h-auto w-[120px] object-contain" />
                     </div>
                     <div>
-                      <p className={styles.blueprintLabel}>{en ? 'Recommended by Blueprint Spain' : 'Recomendado por Blueprint Spain'}</p>
-                      <p className={styles.blueprintMessage}>{en ? "Welcome from Blueprint Spain. Our VPI team will personally help you with your insurance enquiry in English or Spanish." : "Bienvenido desde Blueprint Spain. El equipo de VPI te atenderá personalmente para tu consulta de seguros en español o inglés."}</p>
+                      <p className={styles.blueprintLabel}>{en ? `Recommended by ${partnerName}` : `Recomendado por ${partnerName}`}</p>
+                      <p className={styles.blueprintMessage}>{en ? `Welcome from ${partnerName}. Our VPI team will personally help you with your insurance enquiry in English or Spanish.` : `Bienvenido desde ${partnerName}. El equipo de VPI te atenderá personalmente para tu consulta de seguros en español o inglés.`}</p>
                     </div>
                   </div>
                 )}
@@ -250,7 +252,7 @@ export async function ExtranjerosPageView({ locale = 'es', partner }: { locale?:
           </div>
         </section>
 
-        <ForeignersPartnerNetwork locale={locale} logos={partner ? foreignersPartnerLogos.filter((logo) => logo.name !== 'Blueprint Spain') : foreignersPartnerLogos} />
+        <ForeignersPartnerNetwork locale={locale} logos={partner ? foreignersPartnerLogos.filter((logo) => logo.name !== partnerName) : foreignersPartnerLogos} />
 
         <section
           className={`${styles.reviewsSection} ${hasGoogleReviews ? 'section-pad' : 'py-10 md:py-12'} bg-white`}
@@ -293,7 +295,7 @@ export async function ExtranjerosPageView({ locale = 'es', partner }: { locale?:
                 <p className="mt-3 max-w-2xl text-base leading-7 text-white/75">{copy.partnerDescription}</p>
               </div>
               <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
-                <ForeignersTrackedLink href="mailto:contacto@valentinproteccionintegral.com?subject=Professional%20client%20referral" action="cta_click" label="professional_referral_cta" className="btn-primary min-h-11 px-5">{copy.partnerCta}<ArrowRight className="h-4 w-4" aria-hidden="true" /></ForeignersTrackedLink>
+                <ForeignersTrackedLink href={partner === 'gottalovespain' ? buildEmailHref(locale, 'insurance', partner) : "mailto:contacto@valentinproteccionintegral.com?subject=Professional%20client%20referral"} action="cta_click" label="professional_referral_cta" className="btn-primary min-h-11 px-5">{copy.partnerCta}<ArrowRight className="h-4 w-4" aria-hidden="true" /></ForeignersTrackedLink>
                 <ForeignersTrackedLink href={professionalWhatsApp} external action="whatsapp_click" label="professional_collaboration" className="btn-whatsapp min-h-11 px-5"><WhatsAppIcon className="h-4 w-4" />{copy.partnerWhatsappCta}</ForeignersTrackedLink>
               </div>
             </div>

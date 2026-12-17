@@ -31,7 +31,7 @@ export function Footer({ healthVariant = false, partner }: { healthVariant?: boo
             </div>
             <p className="max-w-xl text-base leading-8 text-[var(--muted)]">{isEnglish ? 'Valentín Protección Integral offers clear insurance guidance and support before and after you buy.' : healthVariant ? 'Te ayudamos a entender qué contratas y seguimos a tu lado cuando necesitas utilizar tu seguro.' : 'Valentín Protección Integral ofrece orientación cercana en seguros y acompañamiento antes y después de contratar.'}</p>
             <div className="flex flex-wrap gap-3">
-              <WhatsAppButton href={buildWhatsAppHref(partner ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es') : isEnglish ? 'Hello, I would like to speak with Valentín Protección Integral on WhatsApp.' : 'Hola, quiero hablar por WhatsApp con Valentín Protección Integral.')} location="footer-cta" className="btn-whatsapp !px-5 !py-3">WhatsApp</WhatsAppButton>
+              <WhatsAppButton href={buildWhatsAppHref(partner ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es', partner) : isEnglish ? 'Hello, I would like to speak with Valentín Protección Integral on WhatsApp.' : 'Hola, quiero hablar por WhatsApp con Valentín Protección Integral.')} location="footer-cta" className="btn-whatsapp !px-5 !py-3">WhatsApp</WhatsAppButton>
               <Link href={linkHref('/contacto')} className="btn-ghost !px-5 !py-3">{isEnglish ? 'Contact form' : 'Formulario'}</Link>
             </div>
           </div>
@@ -68,11 +68,11 @@ export function Footer({ healthVariant = false, partner }: { healthVariant?: boo
           <div>
             <p className="font-heading text-lg font-semibold text-[var(--blue-deep)]">{isEnglish ? 'Contact' : 'Contacto'}</p>
             <div className="mt-4 space-y-3 text-[var(--muted)]">
-              <a href="tel:+34603448765" className="block hover:text-[var(--blue)] text-sm">+34 603 448 765</a>
+              <a href={partner === 'gottalovespain' ? undefined : 'tel:+34603448765'} aria-disabled={partner === 'gottalovespain' ? true : undefined} className="block hover:text-[var(--blue)] text-sm">+34 603 448 765</a>
               <EmailContact locale={isEnglish ? 'en' : 'es'} partner={partner} className="text-sm" />
               <p className="font-medium text-[var(--blue-deep)] text-sm">Boadilla del Monte, Madrid</p>
               <a href={site.instagram} target="_blank" rel="noopener noreferrer" className="block hover:text-[var(--blue)] text-sm">@segurosvalentin</a>
-              <WhatsAppButton href={buildWhatsAppHref(partner ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es') : isEnglish ? 'Hello, I would like clear insurance guidance.' : 'Hola, quiero una orientación sobre seguros.')} location="footer-contacto" className="block hover:text-[var(--blue)] text-sm">{isEnglish ? 'Open WhatsApp' : 'Abrir WhatsApp'}</WhatsAppButton>
+              <WhatsAppButton href={buildWhatsAppHref(partner ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es', partner) : isEnglish ? 'Hello, I would like clear insurance guidance.' : 'Hola, quiero una orientación sobre seguros.')} location="footer-contacto" className="block hover:text-[var(--blue)] text-sm">{isEnglish ? 'Open WhatsApp' : 'Abrir WhatsApp'}</WhatsAppButton>
             </div>
             <div className="mt-6 overflow-hidden rounded-2xl border border-[var(--border)] shadow-sm">
               <CookieAwareMap />

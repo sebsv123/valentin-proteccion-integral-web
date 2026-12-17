@@ -1,0 +1,167 @@
+{
+  "base": "http://127.0.0.1:3186",
+  "externalSubmissions": false,
+  "localFixture": "Block pre-existing local-only accident alias self-redirect; unchanged baseline also redirects to itself, public URL returns 200",
+  "pages": [
+    {
+      "device": "desktop",
+      "locale": "en",
+      "partner": "general",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/en/foreigners",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "desktop",
+      "locale": "en",
+      "partner": "blueprint",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/en/foreigners",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "desktop",
+      "locale": "en",
+      "partner": "gottalovespain",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/en/foreigners",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "desktop",
+      "locale": "en",
+      "partner": "unknown",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/en/foreigners",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "partner": "general",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/extranjeros",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "partner": "blueprint",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/extranjeros",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "partner": "gottalovespain",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/extranjeros",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "desktop",
+      "locale": "es",
+      "partner": "unknown",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/extranjeros",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "mobile",
+      "locale": "en",
+      "partner": "general",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/en/foreigners",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "mobile",
+      "locale": "en",
+      "partner": "blueprint",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/en/foreigners",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "mobile",
+      "locale": "en",
+      "partner": "gottalovespain",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/en/foreigners",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "mobile",
+      "locale": "en",
+      "partner": "unknown",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/en/foreigners",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "mobile",
+      "locale": "es",
+      "partner": "general",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/extranjeros",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "mobile",
+      "locale": "es",
+      "partner": "blueprint",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/extranjeros",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "mobile",
+      "locale": "es",
+      "partner": "gottalovespain",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/extranjeros",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    },
+    {
+      "device": "mobile",
+      "locale": "es",
+      "partner": "unknown",
+      "status": 200,
+      "canonical": "https://valentinproteccionintegral.com/extranjeros",
+      "errors": [],
+      "consoleErrors": [],
+      "failedLocal": []
+    }
+  ]
+}

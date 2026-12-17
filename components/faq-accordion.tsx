@@ -1,4 +1,5 @@
 "use client";
+import { referralPartnerName } from '@/lib/blueprint-referral';
 
 import Link from 'next/link';
 import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
@@ -15,7 +16,7 @@ export function FAQAccordion({ items, contextualLinks = false, locale = 'es', pr
   const partner = preserveReferral ? contextPartner : undefined;
   const referralHref = (href: string) => withBlueprintReferral(href, partner);
   const whatsAppHref = (message: string) => buildWhatsAppHref(
-    (partner ? (locale === 'en' ? 'Blueprint Spain referred me to VPI. ' : 'Vengo de Blueprint Spain. ') : '') + message,
+    (partner ? (locale === 'en' ? `${referralPartnerName(partner)} referred me to VPI. ` : `Vengo de ${referralPartnerName(partner)}. `) : '') + message,
   );
   const baseId = useId();
   const copy = getHomeContent(locale).faq;
