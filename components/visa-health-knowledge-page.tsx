@@ -5,8 +5,8 @@ import { BlueprintReferralProvider, ReferralLink as Link } from '@/components/ex
 import { blueprintWhatsAppMessage, type BlueprintPartner } from '@/lib/blueprint-referral';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
-import { visaKnowledgeLastVerified, visaKnowledgePages, type VisaKnowledgePage, type VisaKnowledgePageKey } from '@/lib/visa-health-knowledge';
-import { trackerFieldLabels, visaTrackerRecords, visaTypeLabels, type VisaType } from '@/lib/visa-health-tracker';
+import { visaKnowledgeLastVerified, visaSourcesReviewedOn, visaKnowledgePages, type VisaKnowledgePage, type VisaKnowledgePageKey } from '@/lib/visa-health-knowledge';
+import { trackerFieldLabels, visaTrackerRecords, visaTypeLabels } from '@/lib/visa-health-tracker';
 import { getForeignersIntakePath, type ForeignersIntakeSituation } from '@/lib/foreigners-intake';
 import { buildWhatsAppHref } from '@/lib/products';
 
@@ -44,40 +44,68 @@ export function getVisaKnowledgeMetadata(key: VisaKnowledgePageKey, locale: 'es'
   };
 }
 
-function trackerLabel(locale: 'es' | 'en', type: VisaType) {
-  return visaTypeLabels[locale][type];
-}
+const evidenceLabels = {
+  es: { stated: 'Confirmado', not_stated_in_source: 'Sin mención expresa', unknown: 'Pendiente', conditional: 'Según el caso' },
+  en: { stated: 'Confirmed', not_stated_in_source: 'Not specified', unknown: 'Pending', conditional: 'Depends on your situation' },
+};
 
-function evidenceStatusLabel(locale: 'es' | 'en', status: string) {
-  const es: Record<string, string> = { stated: 'indicado por la fuente', not_stated_in_source: 'no indicado en esta fuente revisada', unknown: 'no confirmado', conditional: 'condicional', local_check_required: 'confirmar localmente' };
-  const en: Record<string, string> = { stated: 'stated by source', not_stated_in_source: 'not stated in reviewed source', unknown: 'unconfirmed', conditional: 'conditional', local_check_required: 'local confirmation required' };
-  return (locale === 'es' ? es : en)[status] ?? status;
+function reviewDate(date: string, en: boolean) {
+  return new Date(`${date}T12:00:00Z`).toLocaleDateString(en ? 'en-GB' : 'es-ES', {
+    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
+  });
 }
 
 function Tracker({ locale }: { locale: 'es' | 'en' }) {
+  const en = locale === 'en';
   const labels = trackerFieldLabels[locale];
   const fields = Object.keys(labels) as (keyof typeof labels)[];
-  const countries = [...new Set(visaTrackerRecords.map((record) => record.jurisdiction))];
+  const summaryStyle = 'scroll-mt-24 min-h-11 cursor-pointer py-2 font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--blue-deep)]';
   return (
     <section aria-labelledby="tracker-records" className="mt-10">
-      <h2 id="tracker-records" className="text-2xl font-bold text-[var(--blue-deep)]">{locale === 'es' ? 'Fuentes por jurisdicción y visado' : 'Sources by jurisdiction and visa'}</h2>
+      <h2 id="tracker-records" className="text-2xl font-bold text-[var(--blue-deep)]">{en ? 'Choose your consular district and visa' : 'Elige la demarcación consular y el trámite'}</h2>
+      <p className="mt-3 text-slate-700">
+        {en
+          ? 'Each record applies to the office shown. “Pending” means a point could not be verified. “Not specified” means the checklist does not address it. Neither means you are exempt.'
+          : 'Cada ficha se refiere a la oficina indicada. «Pendiente» significa que no se pudo confirmar el dato. «Sin mención expresa» indica que la lista revisada no lo especifica. Ninguno de los dos estados implica una exención.'}
+      </p>
       <div className="mt-5 space-y-4">
-        {countries.map((country) => (
-          <details key={country} className="rounded-2xl border border-slate-200 bg-white p-5">
-            <summary className="cursor-pointer text-lg font-bold text-[var(--blue-deep)]">{country}</summary>
+        {visaTrackerRecords(locale).map(({ country, code, records }) => (
+          <details key={code} className="rounded-2xl border border-slate-200 bg-white p-3 sm:p-5">
+            <summary className={`${summaryStyle} text-lg text-[var(--blue-deep)]`}>{country}</summary>
             <div className="mt-4 space-y-4">
-              {visaTrackerRecords.filter((record) => record.jurisdiction === country).map((record) => (
-                <details key={`${record.jurisdictionCode}-${record.visaType}`} className="rounded-xl border border-slate-100 bg-slate-50 p-4">
-                  <summary className="cursor-pointer font-semibold">{trackerLabel(locale, record.visaType)}</summary>
-                  <dl className="mt-3 grid gap-x-6 gap-y-3 sm:grid-cols-2">
-                    <div><dt className="font-semibold">{locale === 'es' ? 'Seguro exigido' : 'Insurance requirement'}</dt><dd>{record.insuranceRequirement.value}<span className="mt-1 block text-xs text-slate-500">{locale === 'es' ? 'Estado: ' : 'Status: '}{evidenceStatusLabel(locale, record.insuranceRequirement.status)}</span></dd></div>
-                    {fields.slice(1).map((field) => <div key={field}><dt className="font-semibold">{labels[field]}</dt><dd>{record[field].value}<span className="mt-1 block text-xs text-slate-500">{locale === 'es' ? 'Estado: ' : 'Status: '}{evidenceStatusLabel(locale, record[field].status)}</span></dd></div>)}
-                    <div><dt className="font-semibold">{locale === 'es' ? 'Estado de evidencia' : 'Evidence status'}</dt><dd>{locale === 'es' ? 'Resumen de la fuente oficial enlazada; “no indicado” no equivale a exención.' : 'Summary of the linked official source; “not stated” does not mean exempt.'}</dd></div>
+              {records.map(({ visa, fields: findings, office, url, nationalUrl }) => (
+                <details key={visa} className="rounded-xl border border-slate-200 bg-slate-50 p-3 sm:p-4">
+                  <summary className={summaryStyle}>{visaTypeLabels[locale][visa]} · {office}</summary>
+                  <p className="mt-2 text-sm text-slate-700">
+                    {en ? 'Checklist reviewed on ' : 'Lista revisada el '}
+                    <time dateTime={visaSourcesReviewedOn}>{reviewDate(visaSourcesReviewedOn, en)}</time>
+                  </p>
+                  <p className="mt-2">
+                    <a className="scroll-mt-24 font-semibold text-[var(--blue-deep)] !underline underline-offset-4" href={url} target="_blank" rel="noreferrer">
+                      {en ? 'Official checklist in Spanish' : 'Lista oficial'} · {office} · {visaTypeLabels[locale][visa]}
+                    </a>
+                  </p>
+                  <dl className="mt-4 grid gap-4 sm:grid-cols-2">
+                    {fields.map(field => {
+                      const finding = findings[field];
+                      return (
+                        <div key={field} className="min-w-0">
+                          <dt className="font-semibold">{labels[field]}</dt>
+                          <dd>
+                            <span className="block text-sm font-medium text-slate-700">{evidenceLabels[locale][finding.status]}</span>
+                            {finding[locale]}
+                          </dd>
+                        </div>
+                      );
+                    })}
                   </dl>
-                  <p className="mt-3 text-sm text-slate-600">{record.notes}</p>
-                  <p className="mt-2 text-sm">{locale === 'es' ? 'Última verificación:' : 'Last checked:'} <time dateTime={record.lastVerified}>{record.lastVerified}</time></p>
-                  <p className="mt-2"><a className="font-semibold text-[var(--blue)] underline" href={record.officialSourceUrl} target="_blank" rel="noreferrer">{locale === 'es' ? 'Abrir fuente oficial: ' : 'Open official source: '}{record.officialSourceLabel}</a></p>
-                  <p className="mt-1 text-sm"><a className="font-semibold text-[var(--blue)] underline" href={record.nationalRuleSourceUrl} target="_blank" rel="noreferrer">{locale === 'es' ? 'Norma / guía estatal: ' : 'National rule / guidance: '}{record.nationalRuleSourceLabel}</a></p>
+                  <p className="mt-4 text-sm">
+                    <a className="scroll-mt-24 font-semibold text-[var(--blue-deep)] !underline underline-offset-4" href={nationalUrl} target="_blank" rel="noreferrer">
+                      {visa === 'digitalNomad'
+                        ? (en ? 'National guidance on documents for remote workers (UGE)' : 'Documentación estatal para teletrabajadores (UGE)')
+                        : (en ? 'Royal Decree 1155/2024 (BOE)' : 'Real Decreto 1155/2024 (BOE)')}
+                    </a>
+                  </p>
                 </details>
               ))}
             </div>
@@ -91,6 +119,7 @@ function Tracker({ locale }: { locale: 'es' | 'en' }) {
 function VisaPageBody({ page, locale, pageKey, partner }: { page: VisaKnowledgePage; locale: 'es' | 'en'; pageKey: VisaKnowledgePageKey; partner?: BlueprintPartner }) {
   const en = locale === 'en';
   const current = page.path[locale];
+  const reviewedOn = pageKey === 'tracker' || pageKey === 'nonLucrative' || pageKey === 'digitalNomad' ? visaSourcesReviewedOn : visaKnowledgeLastVerified;
   const situation: ForeignersIntakeSituation | undefined = pageKey === 'student' ? 'studies' : pageKey === 'nonLucrative' || pageKey === 'digitalNomad' ? 'residence' : undefined;
   const quoteHref = getForeignersIntakePath(locale, situation);
   const whatsAppHref = buildWhatsAppHref(
@@ -109,7 +138,7 @@ function VisaPageBody({ page, locale, pageKey, partner }: { page: VisaKnowledgeP
     name: page.title[locale],
     description: page.description[locale],
     inLanguage: locale,
-    dateModified: visaKnowledgeLastVerified,
+    dateModified: reviewedOn,
   };
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -136,8 +165,21 @@ function VisaPageBody({ page, locale, pageKey, partner }: { page: VisaKnowledgeP
             <p className="kicker">{en ? 'SPAIN VISA · HEALTH COVER' : 'VISADOS EN ESPAÑA · SEGURO MÉDICO'}</p>
             <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-[var(--blue-deep)] md:text-5xl">{page.title[locale]}</h1>
             <p className="mt-6 rounded-xl border-l-4 border-[var(--green)] bg-slate-50 p-5 text-lg leading-relaxed text-slate-800">{page.answer[locale]}</p>
-            <p className="mt-3 text-sm text-slate-600">{en ? 'Last reviewed:' : 'Última revisión:'} <time dateTime={visaKnowledgeLastVerified}>{new Date(`${visaKnowledgeLastVerified}T12:00:00Z`).toLocaleDateString(en ? 'en-GB' : 'es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time></p>
+            <p className="mt-3 text-sm text-slate-600">{en ? 'Last reviewed:' : 'Última revisión:'} <time dateTime={reviewedOn}>{reviewDate(reviewedOn, en)}</time></p>
           </header>
+
+          {pageKey === 'nonLucrative' && (
+            <section aria-labelledby="family-arrivals" className="mt-6 max-w-4xl rounded-xl bg-blue-50 p-5 text-slate-800">
+              <h2 id="family-arrivals" className="text-lg font-bold text-[var(--blue-deep)]">
+                {en ? 'Will everyone arrive on the same day?' : '¿Llegáis todos el mismo día?'}
+              </h2>
+              <p className="mt-2 leading-relaxed">
+                {en
+                  ? 'If family members are travelling separately, tell us the expected arrival dates and which are still tentative when discussing your quote. Check the appointment date, when the certificate will be issued and when cover should start for each person. These dates may differ.'
+                  : 'Si viajáis por separado, al consultar el presupuesto indícanos las fechas previstas de llegada y cuáles están pendientes de confirmar. Para cada persona, distingue la fecha de la cita, la de emisión del certificado y la de inicio de la cobertura. Pueden ser distintas.'}
+              </p>
+            </section>
+          )}
 
           <div className="mt-6 flex flex-wrap gap-3" aria-label={en ? 'Enquiry options' : 'Opciones de consulta'}>
             <Link href={quoteHref} data-vpi-placement={pageKey === 'student' ? 'student_quote' : undefined} className="inline-flex min-h-11 items-center justify-center rounded-xl bg-[var(--blue-deep)] px-6 py-3 font-semibold text-white transition-colors hover:bg-[var(--blue)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--blue)]">
@@ -203,20 +245,20 @@ function VisaPageBody({ page, locale, pageKey, partner }: { page: VisaKnowledgeP
 
           <section className="mt-8 rounded-2xl border border-slate-200 p-5" aria-labelledby="official-sources">
             <h2 id="official-sources" className="text-xl font-bold text-[var(--blue-deep)]">{en ? 'Official sources' : 'Fuentes oficiales'}</h2>
-            <ul className="mt-3 space-y-3">{page.sources.map((source) => <li key={source.url} className="leading-relaxed"><a className="font-semibold text-[var(--blue)] underline underline-offset-4" href={source.url} target="_blank" rel="noreferrer">{source.label}</a><span className="block text-sm text-slate-600">{en ? source.scope : source.scopeEs}</span></li>)}</ul>
+            <ul className="mt-3 space-y-3">{page.sources.map((source) => <li key={source.url} className="leading-relaxed"><a className="font-semibold text-[var(--blue)] underline underline-offset-4" href={source.url} target="_blank" rel="noreferrer">{en ? source.labelEn ?? source.label : source.label}</a><span className="block text-sm text-slate-600">{en ? source.scope : source.scopeEs}</span></li>)}</ul>
           </section>
 
           <section className="mt-8 rounded-2xl bg-slate-50 p-5" aria-labelledby="vpi-interpretation">
             <h2 id="vpi-interpretation" className="text-xl font-bold text-[var(--blue-deep)]">{en ? 'VPI operational interpretation' : 'Orientación operativa de VPI'}</h2>
             <p className="mt-2 leading-relaxed text-slate-700">{pageKey === 'tracker'
-              ? (en ? 'The tracker helps identify which insurance documents to confirm with the competent office. VPI can explain available insurance arrangements; the insurer issues the policy and the authority decides the immigration application. This page is not legal advice.' : 'El tracker ayuda a identificar qué documentos de seguro confirmar con la oficina competente. VPI puede explicar las modalidades disponibles; la aseguradora emite la póliza y la autoridad decide el expediente migratorio. Esta página no es asesoramiento jurídico.')
+              ? (en ? 'This guide helps identify which insurance documents to confirm with the competent office. VPI can explain available insurance arrangements; the insurer issues the policy and the authority decides the immigration application. This page is not legal advice.' : 'Esta guía ayuda a identificar qué documentos de seguro confirmar con la oficina competente. VPI puede explicar las modalidades disponibles; la aseguradora emite la póliza y la autoridad decide el expediente migratorio. Esta página no es asesoramiento jurídico.')
               : (en ? 'VPI is a commercial brand/project that provides guidance and customer support around the insurance process. We can help review available insurance arrangements; the insurer issues its own policy and certificate. Product terms and the competent authority’s assessment remain separate. This content is not legal advice.' : 'VPI es una marca/proyecto comercial que ofrece orientación y acompañamiento al cliente durante el proceso del seguro. Podemos ayudar a revisar las modalidades disponibles; cada aseguradora emite su propia póliza y certificado. Las condiciones del producto y la valoración de la autoridad competente son cuestiones distintas. Este contenido no es asesoramiento jurídico.')}</p>
           </section>
 
           <nav aria-label={en ? 'Related pages' : 'Páginas relacionadas'} className="mt-8 flex flex-wrap gap-x-6 gap-y-3 border-t border-slate-200 py-6">
             {relatedLinks[locale].map((link) => <Link key={link.href} href={link.href} className="font-semibold text-[var(--blue)] underline underline-offset-4">{link.label} →</Link>)}
-            {pageKey !== 'tracker' && <Link href={getPath('tracker', locale)} className="font-semibold text-[var(--blue)] underline underline-offset-4">{en ? 'Open consulate tracker' : 'Abrir tracker consular'} →</Link>}
-            {pageKey === 'tracker' && <Link href={getPath('hub', locale)} className="font-semibold text-[var(--blue)] underline underline-offset-4">{en ? 'Visa-health hub' : 'Hub de seguro para visados'} →</Link>}
+            {pageKey !== 'tracker' && <Link href={getPath('tracker', locale)} className="font-semibold text-[var(--blue)] underline underline-offset-4">{pageKey === 'student' ? (en ? 'Open consulate tracker' : 'Abrir tracker consular') : (en ? 'Check consular requirements' : 'Consultar requisitos consulares')} →</Link>}
+            {pageKey === 'tracker' && <Link href={getPath('hub', locale)} className="font-semibold text-[var(--blue)] underline underline-offset-4">{en ? 'Guide to health insurance for visas' : 'Guía de seguro médico para visados'} →</Link>}
           </nav>
         </div>
       </main>

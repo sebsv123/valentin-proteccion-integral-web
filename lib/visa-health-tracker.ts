@@ -1,225 +1,341 @@
 export type VisaType = 'student' | 'nonLucrative' | 'digitalNomad';
-export type EvidenceStatus = 'stated' | 'not_stated_in_source' | 'unknown' | 'conditional' | 'local_check_required';
-
-export type TrackedField = {
-  status: EvidenceStatus;
-  value: string;
-};
-
-export type VisaTrackerRecord = {
-  jurisdiction: string;
-  jurisdictionCode: string;
-  visaType: VisaType;
-  officialSourceUrl: string;
-  officialSourceLabel: string;
-  nationalRuleSourceUrl: string;
-  nationalRuleSourceLabel: string;
-  insuranceRequirement: TrackedField;
-  insurerAuthorisation: TrackedField;
-  copayment: TrackedField;
-  waitingPeriod: TrackedField;
-  reimbursementOrDeductible: TrackedField;
-  repatriation: TrackedField;
-  coverageStartEnd: TrackedField;
-  paymentProof: TrackedField;
-  certificate: TrackedField;
-  lastVerified: string;
-  notes: string;
-};
-
-const verifiedOn = '2026-09-13';
-const notStated: TrackedField = { status: 'unknown', value: 'Not confirmed from the complete linked official source; check the competent consulate.' };
-
-const sources = {
-  us: {
-    student: ['https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx?scca=Visados&scco=Estados+Unidos&scd=48&scs=Visados+Nacionales+-+Visado+de+estudios', 'MAEC — estudios en Estados Unidos (oficina/demarcación no confirmada)'],
-    nonLucrative: ['https://www.exteriores.gob.es/Consulados/houston/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Estados+Unidos&scd=155&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', 'Consulado de España en Houston — residencia no lucrativa'],
-    digitalNomad: ['https://www.exteriores.gob.es/Consulados/nuevayork/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Estados+Unidos&scd=215&scs=Visados+Nacionales+-+Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29', 'Consulado de España en Nueva York — teletrabajo internacional'],
-  },
-  mexico: {
-    student: ['https://www.exteriores.gob.es/Consulados/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+estudios', 'Consulado de España en México — estudios'],
-    nonLucrative: ['https://www.exteriores.gob.es/Consulados/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', 'Consulado de España en México — residencia no lucrativa'],
-    digitalNomad: ['https://ciudadaniaexterior.inclusion.gob.es/es/web/unidadgrandesempresas/autorizaciones-y-requisitos', 'UGE — autorizaciones y requisitos'],
-  },
-  colombia: {
-    student: ['https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visados+Nacionales+-+Visado+de+estudios', 'Consulado de España en Bogotá — estudios'],
-    nonLucrative: ['https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', 'Consulado de España en Bogotá — residencia no lucrativa'],
-    digitalNomad: ['https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29', 'Consulado de España en Bogotá — teletrabajo internacional'],
-  },
-  peru: {
-    student: ['https://www.exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visados+Nacionales+-+Visado+de+estudios', 'Consulado de España en Lima — estudios'],
-    nonLucrative: ['https://exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', 'Consulado de España en Lima — residencia no lucrativa'],
-    digitalNomad: ['https://www.exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29', 'Consulado de España en Lima — teletrabajo internacional'],
-  },
-  canada: {
-    student: ['https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+estudios', 'Embajada de España en Ottawa — estudios'],
-    nonLucrative: ['https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', 'Embajada de España en Ottawa — residencia no lucrativa'],
-    digitalNomad: ['https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29', 'Embajada de España en Ottawa — teletrabajo internacional'],
-  },
-  argentina: {
-    student: ['https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+estudios', 'Consulado de España en Buenos Aires — estudios'],
-    nonLucrative: ['https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', 'Consulado de España en Buenos Aires — residencia no lucrativa'],
-    digitalNomad: ['https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29', 'Consulado de España en Buenos Aires — teletrabajo internacional'],
-  },
-} as const;
-
-type CountryKey = keyof typeof sources;
-type SourcePair = readonly [string, string];
-
-const countryNames: Record<CountryKey, { name: string; code: string }> = {
-  us: { name: 'United States', code: 'US' },
-  mexico: { name: 'Mexico', code: 'MX' },
-  colombia: { name: 'Colombia', code: 'CO' },
-  peru: { name: 'Peru', code: 'PE' },
-  canada: { name: 'Canada', code: 'CA' },
-  argentina: { name: 'Argentina', code: 'AR' },
-};
-
-function record(country: CountryKey, visaType: VisaType): VisaTrackerRecord {
-  const [officialSourceUrl, officialSourceLabel] = sources[country][visaType] as SourcePair;
-  const isStudent = visaType === 'student';
-  const isDnv = visaType === 'digitalNomad';
-  const nationalRuleSourceUrl = isDnv ? 'https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/informacion-documentacion-titulares' : 'https://www.boe.es/eli/es/rd/2024/11/19/1155';
-  const nationalRuleSourceLabel = isDnv ? 'UGE — Documentación de titulares' : 'Real Decreto 1155/2024 — BOE';
-  const insuranceRequirement: TrackedField = isStudent
-    ? { status: 'stated', value: 'Required for long-stay study authorisation; national rule specifies an insurer authorised to operate in Spain, comparable basic SNS benefits and validity for the planned stay.' }
-    : isDnv
-      ? { status: 'conditional', value: 'The official route allows public/social-security coverage evidence in applicable cases; otherwise public or private health insurance may be required. Check the exact route and coverage basis.' }
-      : { status: 'stated', value: 'A health-insurance requirement is stated for the initial non-lucrative residence authorisation; the linked consular checklist supplies the local documentary detail.' };
-
-  const insurerAuthorisation: TrackedField = isStudent
-    ? { status: 'stated', value: 'National rule: insurer must be authorised to operate in Spain.' }
-    : isDnv
-      ? { status: 'conditional', value: 'For the private-insurance route, the official guidance specifies an insurer authorised to operate in Spain; social-security coordination evidence may apply instead.' }
-      : country === 'us' || country === 'canada'
-        ? { status: 'stated', value: 'The linked consular instructions refer to public/private health insurance with an insurer authorised to operate in Spain.' }
-        : country === 'mexico' || country === 'colombia' || country === 'peru' || country === 'argentina'
-          ? { status: 'stated', value: 'The linked consular instructions require public/private health insurance contracted with an insurer authorised to operate in Spain.' }
-        : { status: 'not_stated_in_source', value: 'Not stated in the linked jurisdiction-specific page; the national rule requires health insurance. Confirm with the competent consulate.' };
-
-  const base: VisaTrackerRecord = {
-    jurisdiction: countryNames[country].name,
-    jurisdictionCode: countryNames[country].code,
-    visaType,
-    officialSourceUrl,
-    officialSourceLabel,
-    nationalRuleSourceUrl,
-    nationalRuleSourceLabel,
-    insuranceRequirement,
-    insurerAuthorisation,
-    copayment: notStated,
-    waitingPeriod: notStated,
-    reimbursementOrDeductible: notStated,
-    repatriation: notStated,
-    coverageStartEnd: isStudent
-      ? { status: 'stated', value: 'National rule: cover the planned stay. Exact start/end treatment and any transition days depend on the current consular checklist.' }
-      : isDnv
-        ? { status: 'conditional', value: 'Cover or qualifying social-security evidence must match the applicable authorisation period; local page may set document/date details.' }
-        : { status: 'local_check_required', value: 'Confirm the policy period and effective date against the current consular checklist and requested residence period.' },
-    paymentProof: notStated,
-    certificate: isStudent && ['mexico', 'colombia', 'canada'].includes(country)
-      ? { status: 'stated', value: 'The linked official checklist asks for a certificate or proof of insurance; confirm acceptable original/copy and document format locally.' }
-      : isStudent && country === 'us'
-        ? { status: 'local_check_required', value: 'The linked MAEC entry could not be tied to a named competent consular office in this audit; confirm whether that office requires a certificate and which format it accepts.' }
-      : isDnv && ['us', 'colombia', 'peru', 'canada', 'argentina'].includes(country)
-        ? { status: 'stated', value: 'The linked official checklist asks for a certificate or proof of insurance/coverage; confirm acceptable original/copy and document format locally.' }
-      : notStated,
-    lastVerified: verifiedOn,
-    notes: 'This is the cited page for one consular jurisdiction, not a universal country-wide rule. Consular districts and checklist updates matter. Some official pages were available only through their indexed extracts during this build; unconfirmed fields remain unknown. “Not stated” is reserved for a fully reviewed source that is silent; it never means the requirement is absent.',
-  };
-
-  if (country === 'canada' && isStudent) {
-    base.copayment = { status: 'stated', value: 'Ottawa checklist says no copayment or deductible.' };
-    base.reimbursementOrDeductible = { status: 'stated', value: 'Ottawa checklist says no deductible and no coverage limit.' };
-    base.repatriation = { status: 'stated', value: 'Ottawa checklist says repatriation/evacuation cover is not required for this study-insurance checklist.' };
-    base.coverageStartEnd = { status: 'stated', value: 'Ottawa gives study-period rules, including different treatment below/above six months; see the linked current checklist and confirm entry-date details.' };
-  }
-  if (country === 'colombia' && isStudent) {
-    base.copayment = { status: 'stated', value: 'Bogotá checklist says no copayment.' };
-    base.waitingPeriod = { status: 'stated', value: 'Bogotá checklist says no waiting period.' };
-    base.reimbursementOrDeductible = { status: 'stated', value: 'Bogotá checklist says no reimbursements, limits or franchises; full medical-cost cover is requested.' };
-    base.certificate = { status: 'stated', value: 'The checklist requires an original and copy of public/private insurance evidence; a quotation or intermediary-issued document is not accepted in place of policy proof.' };
-    base.coverageStartEnd = { status: 'stated', value: 'The checklist describes the study period and additional days in its date rules; check the current official page for the exact case.' };
-  }
-  if (country === 'colombia' && visaType === 'nonLucrative') {
-    base.copayment = { status: 'stated', value: 'Bogotá checklist requires cover without copay.' };
-    base.waitingPeriod = { status: 'stated', value: 'Bogotá checklist requires cover without waiting periods.' };
-    base.reimbursementOrDeductible = { status: 'stated', value: 'Bogotá checklist requires 100% cover without limits, reimbursements or franchises.' };
-    base.coverageStartEnd = { status: 'stated', value: 'Bogotá checklist says the policy must cover the first 12 months from the expected travel date.' };
-    base.certificate = { status: 'stated', value: 'Bogotá requires insurer-issued proof of cover; proposals, pending applications and intermediary/agent certificates are not accepted instead of the insurer document.' };
-  }
-  if (country === 'peru' && visaType === 'nonLucrative') {
-    base.copayment = { status: 'stated', value: 'Lima checklist requires cover without copayment.' };
-    base.waitingPeriod = { status: 'stated', value: 'Lima checklist requires cover without waiting periods.' };
-    base.reimbursementOrDeductible = { status: 'stated', value: 'Lima checklist requires cover without reimbursement, coverage limit or franchise.' };
-  }
-  if (country === 'mexico' && visaType === 'nonLucrative') {
-    base.certificate = { status: 'stated', value: 'Mexico City requests an original and copy of the public/private health-insurance certificate.' };
-  }
-  if (country === 'peru' && visaType === 'nonLucrative') {
-    base.certificate = { status: 'stated', value: 'Lima requests an original and copy of the public/private health-insurance certificate.' };
-  }
-  if (country === 'peru' && isStudent) {
-    base.insurerAuthorisation = { status: 'stated', value: 'Lima checklist requires an insurer authorised to operate in Spain.' };
-    base.copayment = { status: 'stated', value: 'Lima checklist says the health policy must have no copayment.' };
-    base.waitingPeriod = { status: 'stated', value: 'Lima checklist says the health policy must have no waiting periods.' };
-    base.reimbursementOrDeductible = { status: 'stated', value: 'Lima checklist says no reimbursement basis or coverage limit; it requires 100% medical, hospital and outpatient expenses without franchise.' };
-    base.certificate = { status: 'stated', value: 'Lima requires an original and copy of the public/private health-insurance certificate.' };
-  }
-  if (country === 'mexico' && isStudent) {
-    base.copayment = { status: 'stated', value: 'The linked Mexico consular instructions state no copayment/deductible for the specified study-insurance checklist.' };
-    base.waitingPeriod = { status: 'stated', value: 'The linked Mexico consular instructions state no waiting periods for the specified study-insurance checklist.' };
-    base.reimbursementOrDeductible = { status: 'stated', value: 'The linked Mexico consular instructions state full cover without limits/reimbursements and request proof of payment.' };
-    base.paymentProof = { status: 'stated', value: 'The linked Mexico checklist requests proof of payment for the insurance period/first year under its stated renewal condition.' };
-    base.coverageStartEnd = { status: 'stated', value: 'Mexico checklist gives a start/end window around studies; check the current official page and any stated waiver for stays up to 180 days.' };
-  }
-  if ((country === 'us' || country === 'canada' || country === 'colombia' || country === 'peru') && isDnv) {
-    base.insuranceRequirement = { status: 'conditional', value: 'Official consular guidance requests proof of public or private health insurance, with an alternative social-security coverage certificate where an applicable coordination agreement covers the worker.' };
-    base.certificate = { status: 'stated', value: 'The consular page requests an insurance certificate or, where applicable, a certificate of entitlement to social-security coverage.' };
-  }
-  if (country === 'canada' && visaType === 'nonLucrative') {
-    base.coverageStartEnd = { status: 'stated', value: 'Ottawa states that the policy must cover at least the full visa duration.' };
-    base.certificate = { status: 'stated', value: 'Ottawa requests an original and copy of the public/private health-insurance certificate.' };
-  }
-  if (country === 'argentina' && visaType === 'nonLucrative') {
-    base.copayment = { status: 'stated', value: 'Buenos Aires checklist requires 100% medical coverage without copay.' };
-    base.waitingPeriod = { status: 'stated', value: 'Buenos Aires checklist requires cover without waiting periods.' };
-    base.coverageStartEnd = { status: 'stated', value: 'Buenos Aires requires medical coverage during the first year of residence.' };
-    base.certificate = { status: 'stated', value: 'Buenos Aires requests an original and copy of the public/private health-insurance certificate.' };
-  }
-  if (country === 'argentina' && isStudent) {
-    base.insurerAuthorisation = { status: 'stated', value: 'Buenos Aires checklist requires insurance from an insurer authorised to operate in Spain.' };
-    base.copayment = { status: 'stated', value: 'Buenos Aires checklist requires 100% medical, hospital and outpatient cover without copayments.' };
-    base.waitingPeriod = { status: 'stated', value: 'Buenos Aires checklist requires cover without waiting periods.' };
-    base.certificate = { status: 'stated', value: 'Buenos Aires requires the health-insurance certificate; the linked checklist distinguishes it from travel or credit-card insurance.' };
-  }
-  if (country === 'mexico' && isDnv) {
-    base.certificate = { status: 'local_check_required', value: 'No Mexico-specific digital-nomad checklist was verified in this pass; check the consulate responsible for residence.' };
-  }
-  if (country === 'us' && visaType === 'nonLucrative') {
-    base.insuranceRequirement = { status: 'stated', value: 'Houston checklist: health insurance must cover all risks insured by Spain’s public health system.' };
-    base.copayment = { status: 'stated', value: 'Houston checklist excludes copayments.' };
-    base.waitingPeriod = { status: 'stated', value: 'Houston checklist excludes waiting periods.' };
-    base.reimbursementOrDeductible = { status: 'stated', value: 'Houston checklist excludes coverage limits.' };
-    base.certificate = { status: 'stated', value: 'Houston requests a public/private health-insurance certificate.' };
-  }
-  return base;
-}
-
-export const visaTrackerRecords: VisaTrackerRecord[] = (Object.keys(sources) as CountryKey[]).flatMap((country) =>
-  (['student', 'nonLucrative', 'digitalNomad'] as VisaType[]).map((visaType) => record(country, visaType)),
-);
+export type EvidenceStatus = 'stated' | 'not_stated_in_source' | 'unknown' | 'conditional';
+type Locale = 'es' | 'en';
+type Copy = Record<Locale, string>;
+type Finding = Copy & { status: EvidenceStatus };
 
 export const visaTypeLabels = {
-  es: { student: 'Estudios de larga duración', nonLucrative: 'Residencia no lucrativa', digitalNomad: 'Teletrabajo internacional (nómada digital)' },
-  en: { student: 'Long-stay study', nonLucrative: 'Non-lucrative residence', digitalNomad: 'International telework (digital nomad)' },
+  es: { student: 'Estudios de larga duración', nonLucrative: 'Residencia no lucrativa', digitalNomad: 'Teletrabajo internacional' },
+  en: { student: 'Long-term study', nonLucrative: 'Non-lucrative residence', digitalNomad: 'International remote work' },
 } as const;
 
 export const trackerFieldLabels = {
   es: {
-    insuranceRequirement: 'Seguro exigido', insurerAuthorisation: 'Aseguradora autorizada en España', copayment: 'Copagos', waitingPeriod: 'Carencias', reimbursementOrDeductible: 'Reembolso / franquicia / límites', repatriation: 'Repatriación', coverageStartEnd: 'Inicio y fin de cobertura', paymentProof: 'Justificante de pago', certificate: 'Certificado / prueba documental',
+    insuranceRequirement: 'Seguro exigido',
+    insurerAuthorisation: 'Aseguradora',
+    copayment: 'Copagos',
+    waitingPeriod: 'Carencias',
+    reimbursement: 'Reembolso de gastos médicos',
+    deductible: 'Franquicia o deducible',
+    limits: 'Límites de cobertura',
+    repatriation: 'Repatriación',
+    coverageStartEnd: 'Periodo de cobertura',
+    paymentProof: 'Justificante de pago del seguro',
+    certificate: 'Certificado y documentos',
   },
   en: {
-    insuranceRequirement: 'Insurance requirement', insurerAuthorisation: 'Insurer authorised in Spain', copayment: 'Copayments', waitingPeriod: 'Waiting periods', reimbursementOrDeductible: 'Reimbursement / deductible / limits', repatriation: 'Repatriation', coverageStartEnd: 'Coverage start and end', paymentProof: 'Proof of payment', certificate: 'Certificate / documentary proof',
+    insuranceRequirement: 'Insurance requirement',
+    insurerAuthorisation: 'Insurer',
+    copayment: 'Copayments',
+    waitingPeriod: 'Waiting periods',
+    reimbursement: 'Medical expense reimbursement',
+    deductible: 'Deductible or excess',
+    limits: 'Coverage limits',
+    repatriation: 'Repatriation',
+    coverageStartEnd: 'Coverage period',
+    paymentProof: 'Proof of insurance payment',
+    certificate: 'Certificate and supporting documents',
   },
 } as const;
+
+type Field = keyof typeof trackerFieldLabels.es;
+type Findings = Record<Field, Finding>;
+type Office = { name: Copy; url: string };
+
+const sources = {
+  us: {
+    name: { es: 'Estados Unidos', en: 'United States' },
+    code: 'US',
+    student: {
+      name: { es: 'Chicago', en: 'Chicago' },
+      url: 'https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx?scca=Visados&scco=Estados+Unidos&scd=48&scs=Visados+Nacionales+-+Visado+de+estudios',
+    },
+    nonLucrative: {
+      name: { es: 'Houston', en: 'Houston' },
+      url: 'https://www.exteriores.gob.es/Consulados/houston/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Estados+Unidos&scd=155&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa',
+    },
+    digitalNomad: {
+      name: { es: 'Nueva York', en: 'New York' },
+      url: 'https://www.exteriores.gob.es/Consulados/nuevayork/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Estados+Unidos&scd=215&scs=Visados+Nacionales+-+Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29',
+    },
+  },
+  mexico: {
+    name: { es: 'México', en: 'Mexico' },
+    code: 'MX',
+    student: {
+      name: { es: 'Ciudad de México', en: 'Mexico City' },
+      url: 'https://www.exteriores.gob.es/Consulados/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+estudios',
+    },
+    nonLucrative: {
+      name: { es: 'Ciudad de México', en: 'Mexico City' },
+      url: 'https://www.exteriores.gob.es/Consulados/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa',
+    },
+    digitalNomad: {
+      name: { es: 'Ciudad de México', en: 'Mexico City' },
+      url: 'https://www.exteriores.gob.es/Consulados/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29',
+    },
+  },
+  colombia: {
+    name: { es: 'Colombia', en: 'Colombia' },
+    code: 'CO',
+    student: {
+      name: { es: 'Bogotá', en: 'Bogotá' },
+      url: 'https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visados+Nacionales+-+Visado+de+estudios',
+    },
+    nonLucrative: {
+      name: { es: 'Bogotá', en: 'Bogotá' },
+      url: 'https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa',
+    },
+    digitalNomad: {
+      name: { es: 'Bogotá', en: 'Bogotá' },
+      url: 'https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29',
+    },
+  },
+  peru: {
+    name: { es: 'Perú', en: 'Peru' },
+    code: 'PE',
+    student: {
+      name: { es: 'Lima', en: 'Lima' },
+      url: 'https://www.exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visados+Nacionales+-+Visado+de+estudios',
+    },
+    nonLucrative: {
+      name: { es: 'Lima', en: 'Lima' },
+      url: 'https://exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa',
+    },
+    digitalNomad: {
+      name: { es: 'Lima', en: 'Lima' },
+      url: 'https://www.exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29',
+    },
+  },
+  canada: {
+    name: { es: 'Canadá', en: 'Canada' },
+    code: 'CA',
+    student: {
+      name: { es: 'Ottawa', en: 'Ottawa' },
+      url: 'https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+estudios',
+    },
+    nonLucrative: {
+      name: { es: 'Ottawa', en: 'Ottawa' },
+      url: 'https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa',
+    },
+    digitalNomad: {
+      name: { es: 'Ottawa', en: 'Ottawa' },
+      url: 'https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29',
+    },
+  },
+  argentina: {
+    name: { es: 'Argentina', en: 'Argentina' },
+    code: 'AR',
+    student: {
+      name: { es: 'Buenos Aires', en: 'Buenos Aires' },
+      url: 'https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+estudios',
+    },
+    nonLucrative: {
+      name: { es: 'Buenos Aires', en: 'Buenos Aires' },
+      url: 'https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa',
+    },
+    digitalNomad: {
+      name: { es: 'Buenos Aires', en: 'Buenos Aires' },
+      url: 'https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29',
+    },
+  },
+} satisfies Record<string, { name: Copy; code: string } & Record<VisaType, Office>>;
+
+type Country = keyof typeof sources;
+
+const stated = (es: string, en: string): Finding => ({ status: 'stated', es, en });
+const conditional = (es: string, en: string): Finding => ({ status: 'conditional', es, en });
+
+// Use pending for inaccessible or inconclusive evidence. Silence is scoped to
+// the insurance section of a fully reviewed consular checklist.
+export const pending: Finding = {
+  status: 'unknown',
+  es: 'Pendiente de confirmación en la fuente oficial.',
+  en: 'Awaiting confirmation from the official source.',
+};
+const silent: Finding = {
+  status: 'not_stated_in_source',
+  es: 'La lista consular consultada no especifica este requisito para el seguro.',
+  en: 'The consular checklist reviewed does not specify this insurance requirement.',
+};
+const noCopay = stated('Sin copagos.', 'No copayments.');
+const immediate = stated('Sin periodos de carencia.', 'No waiting periods.');
+const noExcess = stated('Sin franquicia.', 'No deductible.');
+const unlimited = stated('Sin límite de cobertura.', 'No coverage limit.');
+const noReimbursement = stated(
+  'No se admiten seguros basados en el reembolso de gastos médicos.',
+  'Policies based on reimbursement of medical bills are not accepted.',
+);
+const certificate = stated(
+  'Original y copia del certificado de seguro de enfermedad.',
+  'Original health insurance certificate and a copy.',
+);
+const studyDates = conditional(
+  'Comprueba la fecha de entrada y los días adicionales antes y después del curso. La oficina distingue estancias inferiores y superiores a seis meses. Si el cómputo da exactamente seis meses, confirma las fechas con el consulado.',
+  'Check your arrival date and the extra days before and after the course. The office distinguishes stays shorter and longer than six months. For exactly six months, confirm the dates with the consulate.',
+);
+const fullCosts = stated(
+  'Cobertura íntegra de gastos médicos hospitalarios y extrahospitalarios.',
+  'Full cover for inpatient and outpatient medical expenses.',
+);
+
+function commonFindings(visa: VisaType): Findings {
+  const work = visa === 'digitalNomad';
+  return {
+    insuranceRequirement: work
+      ? conditional(
+        'Comprueba si puedes acreditar cobertura sanitaria pública española o un derecho de asistencia por convenio internacional. Si no es así, se pide seguro público o privado que cubra los riesgos del sistema público español.',
+        'Check whether you can prove entitlement to Spanish public healthcare or coverage under an international agreement. Otherwise, you need public or private insurance covering the risks covered by Spain’s public system.',
+      )
+      : visa === 'student'
+        ? stated(
+          'Seguro público o privado con prestaciones similares a las básicas del Sistema Nacional de Salud español.',
+          'Public or private health insurance with benefits comparable to the basic services of Spain’s national health system.',
+        )
+        : stated(
+          'Seguro público o privado que cubra los riesgos asegurados por el sistema público de salud español.',
+          'Public or private insurance covering the risks covered by Spain’s public health system.',
+        ),
+    insurerAuthorisation: (work ? conditional : stated)(
+      'Si contratas una póliza, la entidad debe estar autorizada para operar en España.',
+      'If you take out a policy, the insurer must be authorised to operate in Spain.',
+    ),
+    copayment: silent,
+    waitingPeriod: silent,
+    reimbursement: silent,
+    deductible: silent,
+    limits: silent,
+    repatriation: silent,
+    coverageStartEnd: visa === 'student'
+      ? stated('Durante la estancia prevista por estudios.', 'For the planned study stay.')
+      : silent,
+    paymentProof: silent,
+    certificate: work
+      ? conditional(
+        'Con póliza, presenta el certificado original y una copia. Si te ampara un convenio, acredita el derecho a asistencia sanitaria con el certificado de la institución competente.',
+        'For a policy, provide the original insurance certificate and a copy. If relying on an agreement, obtain proof of healthcare entitlement from the competent institution.',
+      )
+      : certificate,
+  };
+}
+
+const localFindings: Record<Country, Partial<Record<VisaType, Partial<Findings>>>> = {
+  us: {
+    student: { coverageStartEnd: studyDates },
+    nonLucrative: {
+      copayment: noCopay,
+      waitingPeriod: immediate,
+      limits: unlimited,
+      certificate: stated(
+        'Original y copia del certificado. Houston excluye las pólizas de viaje y no acepta la tarjeta del seguro como justificante.',
+        'Bring the original certificate and a copy. Houston excludes travel insurance and does not accept an insurance card as proof.',
+      ),
+    },
+  },
+  mexico: {
+    student: {
+      copayment: noCopay,
+      waitingPeriod: immediate,
+      deductible: noExcess,
+      limits: unlimited,
+      paymentProof: conditional(
+        'Justifica el pago de toda la estancia. Para acreditar solo el primer año desde la entrada prevista, la póliza debe prever expresamente la renovación automática.',
+        'Show proof of payment for the entire stay. To document just the first year from your expected arrival, the policy must explicitly provide for automatic renewal.',
+      ),
+      coverageStartEnd: conditional(
+        'Cuenta un mes antes y quince días después de las clases. Si el periodo total no supera 180 días, consulta la posibilidad de renunciar expresamente a los días adicionales.',
+        'Allow one month before classes and fifteen days afterwards. If the total period is no more than 180 days, check how to formally waive the extra days.',
+      ),
+    },
+  },
+  colombia: {
+    student: {
+      copayment: noCopay,
+      waitingPeriod: immediate,
+      reimbursement: noReimbursement,
+      deductible: noExcess,
+      limits: unlimited,
+      certificate: stated(
+        'Original y copia del certificado de la aseguradora con número de póliza, condiciones particulares y firma digital verificable. Una propuesta del agente no lo sustituye.',
+        'Provide the original and a copy of the insurer’s certificate with the policy number, individual terms and a verifiable digital signature. An agent’s proposal is insufficient.',
+      ),
+      coverageStartEnd: conditional(
+        'Cubre las fechas de los estudios. Para cursos de más de un año se deben acreditar al menos los primeros doce meses. Revisa la restricción sobre renovaciones durante ese periodo.',
+        'Cover the course dates. For courses lasting over a year, document at least the first twelve months. Check restrictions on renewals within that period.',
+      ),
+    },
+    nonLucrative: {
+      copayment: noCopay,
+      waitingPeriod: immediate,
+      reimbursement: noReimbursement,
+      deductible: noExcess,
+      limits: unlimited,
+      coverageStartEnd: stated(
+        'Los primeros doce meses desde la fecha prevista del viaje, sin depender de renovaciones.',
+        'The first twelve months from the expected travel date, without relying on renewal.',
+      ),
+      certificate: stated(
+        'Original y copia del certificado de la aseguradora. No basta una solicitud, propuesta o certificación de un agente.',
+        'Provide the original insurer’s certificate and a copy. An application, quote or agent’s statement is insufficient.',
+      ),
+    },
+  },
+  peru: {
+    student: { copayment: noCopay, waitingPeriod: immediate, reimbursement: noReimbursement, limits: unlimited },
+    nonLucrative: { copayment: noCopay, waitingPeriod: immediate, limits: unlimited },
+  },
+  canada: {
+    student: {
+      copayment: noCopay,
+      deductible: noExcess,
+      limits: conditional(
+        'Se pide cobertura sin límite. Ottawa contempla una posible excepción para determinadas pólizas extranjeras. Confírmala antes de contratar.',
+        'Unlimited coverage is requested. Ottawa describes a possible exception for certain foreign policies. Confirm it before buying.',
+      ),
+      repatriation: stated(
+        'Ottawa indica que para este trámite el seguro médico no necesita incluir repatriación ni evacuación.',
+        'Ottawa states that health insurance for this application need not include repatriation or evacuation.',
+      ),
+      coverageStartEnd: studyDates,
+    },
+    nonLucrative: {
+      coverageStartEnd: stated('Como mínimo, toda la duración del visado.', 'At least the full validity period of the visa.'),
+    },
+  },
+  argentina: {
+    student: {
+      copayment: noCopay,
+      waitingPeriod: immediate,
+      limits: fullCosts,
+      certificate: stated(
+        'Original y copia del certificado. No se admiten seguros de viaje ni asociados a tarjetas de crédito.',
+        'Provide the original certificate and a copy. Travel insurance and credit card insurance are not accepted.',
+      ),
+    },
+    nonLucrative: {
+      copayment: noCopay,
+      waitingPeriod: immediate,
+      limits: stated('Cobertura íntegra de los gastos médicos.', 'Full coverage of medical expenses.'),
+      coverageStartEnd: stated('El primer año de residencia.', 'The first year of residence.'),
+    },
+  },
+};
+
+export function visaTrackerRecords(locale: Locale) {
+  return (Object.keys(sources) as Country[]).map(country => {
+    const source = sources[country];
+    return {
+      country: source.name[locale],
+      code: source.code,
+      records: (Object.keys(visaTypeLabels[locale]) as VisaType[]).map(visa => ({
+        visa,
+        office: source[visa].name[locale],
+        url: source[visa].url,
+        fields: { ...commonFindings(visa), ...localFindings[country][visa] },
+        nationalUrl: visa === 'digitalNomad'
+          ? 'https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/informacion-documentacion-titulares'
+          : 'https://www.boe.es/eli/es/rd/2024/11/19/1155',
+      })),
+    };
+  });
+}
