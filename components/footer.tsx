@@ -60,7 +60,7 @@ export function Footer({ healthVariant = false, partner }: { healthVariant?: boo
             <div className="mt-4 space-y-3 text-[var(--muted)]">
               <Link className="block tracking-wide hover:text-[var(--blue)]" href={linkHref('/empresas/salud')}>{isEnglish ? 'HEALTH FOR BUSINESSES & SELF-EMPLOYED' : 'SALUD PARA EMPRESAS Y AUTÓNOMOS'}</Link>
               <Link className="block tracking-wide hover:text-[var(--blue)]" href={linkHref('/empresas/ciberseguridad')}>{isEnglish ? 'CYBERSECURITY FOR BUSINESSES' : 'CIBERSEGURIDAD PARA EMPRESAS'}</Link>
-              {mainNav.filter((item) => item.label !== 'Empresas').map((item) => <ProductContactLink className="block hover:text-[var(--blue)]" key={item.href} href={linkHref(item.href)} hrefLang={item.href === '/zonas' ? 'es' : undefined}>{footerLabel(item.label)}</ProductContactLink>)}
+              {mainNav.filter((item) => item.label !== 'Empresas').map((item) => <ProductContactLink className="block hover:text-[var(--blue)]" key={item.href} href={linkHref(item.href)}>{footerLabel(item.label)}</ProductContactLink>)}
               <Link className="block hover:text-[var(--blue)]" href={linkHref('/privacidad')}>{isEnglish ? 'Privacy' : 'Privacidad'}</Link>
               <Link className="block hover:text-[var(--blue)]" href={linkHref('/cookies')}>Cookies</Link>
               <CookiePreferencesButton english={isEnglish} />
