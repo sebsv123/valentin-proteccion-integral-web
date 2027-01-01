@@ -64,17 +64,17 @@ export const englishComparisons: Record<string, ProductCompareConfig> = {
   mascotas: comparison(
     'Start with the bills you want help with, from a visit to the vet to a third-party claim.',
     [
-      ['Veterinary care', 'Compare participating clinics, treatments, fees and reimbursement limits.'],
+      ['Veterinary care', 'Compare participating clinics, treatments and fees. Ask whether any costs are reimbursable.'],
       ['Third-party liability', 'Check the limit for injury or property damage and who is covered while looking after the animal.'],
       ['Combined plans', 'Check the terms for veterinary care and liability separately, even if they share one premium.'],
     ],
     ['Review age and breed restrictions.', 'Check whether you already have suitable liability cover.'],
-    ['Veterinary', 'Combined', 'Extended liability'],
+    ['Veterinary care', 'Combined cover', 'Liability'],
     [
-      ['Veterinary care', 'Yes', 'Yes', varies],
-      ['Third-party liability', 'Not always', varies, 'Yes'],
-      ['Optional benefits available', varies, 'Yes', varies],
-      ['Meets applicable requirements', 'Not always', varies, 'Check local rules'],
+      ['Vet bills', 'Clinic fees', 'Included services', 'Check separately'],
+      ['Damage to others', 'Check separately', 'Liability limit', 'Liability limit'],
+      ['Optional benefits', 'Check extras', 'Review each part', 'Check extras'],
+      ['When cover starts', 'Waiting periods', 'Dates per benefit', 'Effective date'],
     ],
     [
       ['Liability requirements', 'Check the current rules for your animal and location against the wording of your policy.'],
@@ -111,13 +111,13 @@ export const englishComparisons: Record<string, ProductCompareConfig> = {
       ['Individual or family cover', 'Check the services and insured amount for each person on the policy.'],
     ],
     ['Compare local funeral costs with the insured amount.', 'Find out whom the family should call first.'],
-    ['Basic', 'Standard', 'Comprehensive'],
+    ['Local service', 'Transport', 'Family cover'],
     [
-      ['Agreed funeral service', 'Yes', 'Yes', 'Yes'],
-      ['Help with paperwork', 'Partial', 'Yes', 'Yes'],
-      ['Travel assistance following a death', 'No', varies, 'Yes'],
-      ['Legal assistance for relatives', 'No', 'Not always', 'Yes'],
-      ['Extra support such as cleaning or meals', 'No', varies, 'Yes'],
+      ['Who is covered?', 'Named person', 'Eligible travellers', 'Named relatives'],
+      ['Where?', 'Town or city', 'Destinations', 'Location per person'],
+      ['Limits to check', 'Insured amount', 'Travel limits', 'Amount per person'],
+      ['Services to check', 'Funeral arrangements', 'Repatriation', 'Help with paperwork'],
+      ['Who to call', 'Insurer’s helpline', 'Travel assistance if included', 'Insurer’s helpline'],
     ],
     [
       ['Premium structure', 'Compare how premiums are reviewed over time as well as the first payment.'],

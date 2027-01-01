@@ -123,7 +123,7 @@ export default function DecesosPage() {
       <main className="min-h-screen bg-white">
         
         {/* HERO — Limpio, elegante, sobrio */}
-        <section className="relative pt-24 pb-20 bg-slate-50/50 overflow-hidden">
+        <section className="relative pt-8 sm:pt-24 pb-20 bg-slate-50/50 overflow-hidden">
           {/* Halo sutil */}
           <div className="absolute top-1/2 right-0 w-[500px] h-[500px] rounded-full bg-gradient-radial from-indigo-100/40 via-slate-100/20 to-transparent blur-3xl pointer-events-none" />
           
@@ -132,7 +132,7 @@ export default function DecesosPage() {
               {/* Left: Content */}
               <div>
                 {/* Guarantee Badge */}
-                <div className="mb-8">
+                <div className="mb-5 sm:mb-8">
                   <GuaranteeBadge type="decesos" />
                 </div>
                 
@@ -142,10 +142,19 @@ export default function DecesosPage() {
                 </h1>
                 
                 {/* Subheadline emocional */}
-                <p className="text-2xl text-slate-600 leading-relaxed mb-10 max-w-lg">
+                <p className="text-lg sm:text-2xl text-slate-600 leading-relaxed mb-6 sm:mb-10 max-w-lg">
                   ¿Qué servicio funerario quieres prever y qué capital necesitas? Te ayudamos a revisar los servicios incluidos, la forma de pago y la asistencia que podría recibir tu familia.
                 </p>
                 
+                <nav aria-label="Asistencia o contratación" className="mb-6 grid gap-3">
+                  <a href="#asistencia-fallecimiento" className="rounded-xl border border-slate-300 bg-white p-4 font-semibold text-slate-900 !underline underline-offset-4">
+                    Necesito asistencia por un fallecimiento
+                  </a>
+                  <Link href="/seguros/decesos/familias" className="rounded-xl bg-indigo-50 p-4 font-semibold text-indigo-900 !underline underline-offset-4">
+                    Quiero solicitar un presupuesto para mi familia
+                  </Link>
+                </nav>
+                <p className="mb-3 text-sm text-slate-700">Para consultas comerciales con VPI</p>
                 {/* CTAs */}
                 <div className="flex flex-wrap gap-4 mb-10">
                   <WhatsAppButton 
@@ -273,14 +282,14 @@ export default function DecesosPage() {
         </section>
 
         {/* COBERTURAS — Sección ordenada */}
-        <section className="py-24 bg-white">
+        <section id="asistencia-fallecimiento" tabIndex={-1} className="scroll-mt-24 py-24 bg-white">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
             <div className="text-center mb-16">
               <h2 className="text-[36px] sm:text-[40px] font-bold text-slate-900 leading-tight mb-4">
                 Si ya tienes seguro, ¿a quién debes llamar?
               </h2>
               <p className="text-lg text-slate-600">
-                Ante un fallecimiento, llama al teléfono de asistencia de tu aseguradora que figura en la póliza. Antes de encargar servicios, pregunta qué puede organizar y qué documentación necesita.
+                Ante un fallecimiento, llama al teléfono de asistencia de tu aseguradora que figura en la póliza. Antes de encargar servicios, pregunta qué puede organizar y qué documentación necesita. El equipo comercial de VPI no es una central de asistencia funeraria.
               </p>
             </div>
             

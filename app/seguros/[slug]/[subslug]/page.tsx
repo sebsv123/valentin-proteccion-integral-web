@@ -1,3 +1,5 @@
+import { FamilyFuneralGuidance, LiabilityGuidance } from '@/components/pet-funeral-guidance';
+import { spanishProductGuidance } from '@/lib/pet-funeral-subpages';
 import { seniorHealthEs } from '@/lib/senior-health-es';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -23,8 +25,9 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string; subslug: string }> }): Promise<Metadata> {
   const { slug, subslug } = await params;
-  const subpage = slug === 'salud' && subslug === 'senior' ? seniorHealthEs : getProductSubpage(slug, subslug);
-  if (!subpage) return {};
+  const base = slug === 'salud' && subslug === 'senior' ? seniorHealthEs : getProductSubpage(slug, subslug);
+  if (!base) return {};
+  const subpage = spanishProductGuidance(base);
   
   return {
     title: subpage.metaTitle,
@@ -49,10 +52,12 @@ export async function ProductSubpagePageView({ parent, subpage: originalSubpage,
   const product = originalProduct ? getLocalizedProduct(originalProduct, locale) : undefined;
   const subpage = locale === 'es' && parent === 'salud' && originalSubpage.slug === 'senior'
     ? seniorHealthEs
-    : getLocalizedSubpage(originalSubpage, locale);
+    : locale === 'es' ? spanishProductGuidance(originalSubpage) : getLocalizedSubpage(originalSubpage, locale);
   if (!product || !subpage) notFound();
 
   const isSeniorEs = locale === 'es' && parent === 'salud' && subpage.slug === 'senior';
+  const isFuneralFamily = parent === 'decesos' && subpage.slug === 'familias';
+  const isPetLiability = parent === 'mascotas' && subpage.slug === 'responsabilidad-civil';
   const isComprehensive = parent === 'salud' && subpage.slug === 'completa';
   const isFamilies = parent === 'salud' && subpage.slug === 'familias';
   const isReimbursement = parent === 'salud' && subpage.slug === 'reembolso';
@@ -83,7 +88,9 @@ export async function ProductSubpagePageView({ parent, subpage: originalSubpage,
         {isFamilies ? <ProductEarlyFitSummary kind="families" locale={locale} /> : null}
         {isComprehensive ? <ProductEarlyFitSummary kind="comprehensive" locale={locale} /> : null}
         {isReimbursement ? <ProductEarlyFitSummary kind="reimbursement" locale={locale} /> : null}
-        {isSeniorEs ? <HealthSeniorGuidance /> : isComprehensive ? <HealthComprehensiveGuidance locale={locale} /> : isReimbursement ? <HealthReimbursementGuidance locale={locale} /> : isFamilies ? <HealthFamiliesGuidance locale={locale} /> : <ProductDecisionGrid product={product} locale={locale} />}
+        {isFuneralFamily ? <FamilyFuneralGuidance en={locale === 'en'} /> :
+          isPetLiability ? <LiabilityGuidance en={locale === 'en'} /> :
+          isSeniorEs ? <HealthSeniorGuidance /> : isComprehensive ? <HealthComprehensiveGuidance locale={locale} /> : isReimbursement ? <HealthReimbursementGuidance locale={locale} /> : isFamilies ? <HealthFamiliesGuidance locale={locale} /> : <ProductDecisionGrid product={product} locale={locale} />}
         <ProductFaqSection product={faqProduct} locale={locale} contextualLinks={!isSeniorEs && !isComprehensive && !isFamilies && !isReimbursement} />
         <GoogleReviewsWidget locale={locale} title={locale === 'en' ? `Reviews of our ${subpage.name.toLowerCase()} advice` : `Opiniones sobre nuestro asesoramiento en ${isFamilies ? subpage.label : product.label}`} />
         {isSeniorEs ? (

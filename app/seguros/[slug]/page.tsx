@@ -1,3 +1,4 @@
+import { EnglishFuneralRoutes, EnglishPetRoutes } from '@/components/pet-funeral-guidance';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
@@ -96,7 +97,9 @@ export async function ProductPageView({ slug, locale = 'es' }: { slug: string; l
         {slug !== 'salud' && <div className="container-shell pt-6 md:pt-8">
           <Breadcrumbs items={[{ label: en ? 'Home' : 'Inicio', href: en ? '/en' : '/' }, { label: en ? 'Insurance' : 'Seguros', href: en ? '/en/insurance' : '/seguros' }, { label: en ? product.name : product.label }]} />
         </div>}
+        {en && slug === 'decesos' && <EnglishFuneralRoutes />}
         <ProductHero product={product} locale={locale} breadcrumbs={slug === 'salud' ? <Breadcrumbs items={[{ label: en ? 'Home' : 'Inicio', href: en ? '/en' : '/' }, { label: en ? 'Insurance' : 'Seguros', href: en ? '/en/insurance' : '/seguros' }, { label: en ? product.name : product.label }]} /> : undefined} />
+        {en && slug === 'mascotas' && <EnglishPetRoutes />}
         {product.slug === 'salud' ? <><HealthSectionsTransition /><HealthModalitiesSection /></> : (
           <ProductTabs
             slug={product.slug}
