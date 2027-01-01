@@ -247,6 +247,13 @@ export async function renderPilot(
                 <p>{p.quick}</p>
                 <StudyInsuranceLink article={id} placement="intro" locale={locale} />
               </div>
+            ) : id === 'passport' ? (
+              <div>
+                <p>{p.quick}</p>
+                <a href="#contratar">
+                  {en ? 'What to have ready for a quote' : 'Qué preparar antes de pedir un presupuesto'}
+                </a>
+              </div>
             ) : <p>{p.quick}</p>}
           </div>
           {isSixthArticle(id) && <SixthContact id={id} locale={locale} />}

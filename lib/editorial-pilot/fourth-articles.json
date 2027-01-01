@@ -221,7 +221,7 @@
         "metaDescription": "¿Ya vives en España y buscas asistencia privada? Conoce qué revisar para solicitar seguro con pasaporte, las coberturas y tus posibles derechos sanitarios públicos.",
         "imageAlt": "Ilustración editorial de una carpeta de identificación sin datos y una puerta abierta a la asistencia médica",
         "imageCredit": "VPI · Ilustración editorial original; no representa personas ni instalaciones reales.",
-        "quick": "Sí. ASISA contempla el pasaporte como documento identificativo en su proceso general de contratación. Si ya vives en España, VPI puede ayudarte a estudiar y solicitar un presupuesto de seguro médico privado con pasaporte, aunque todavía no tengas NIE. Partimos de la asistencia que necesitas y confirmamos las condiciones de la modalidad propuesta y la aceptación individual.",
+        "quick": "¿Vives en España y aún no tienes NIE? Puedes consultar opciones con VPI. Antes de contratar, confirma si la aseguradora admite el pasaporte para esa modalidad y qué documentos necesita de cada persona.",
         "note": "Fuentes revisadas el 9 de diciembre de 2026. Las ofertas y procedimientos concretos requieren su documentación aplicable.",
         "sections": [
           {
@@ -229,7 +229,7 @@
             "title": "Primero, asistencia médica; después, el producto",
             "paragraphs": [
               "Vivir ya en España cambia la pregunta. Puede que necesites consultas, pruebas o acceso a un hospital privado y que no estés preparando ningún visado. En ese caso conviene empezar por una propuesta de salud ordinaria, sin obligarte a elegir un trámite migratorio que no corresponde a tu situación.",
-              "La documentación general de contratación de ASISA contempla DNI, NIE o pasaporte como identificación personal y recoge el pasaporte en los datos del tomador y del asegurado. Por tanto, es una vía real para iniciar la contratación, no solo un documento para una consulta previa. Después confirmamos producto, requisitos del tomador y aceptación de cada persona; la posibilidad de identificarse no hace disponibles todas las modalidades.",
+              "Para empezar, indica si necesitas asistencia privada o un seguro para un trámite concreto. Pregunta después qué identificación admite la compañía para el titular y para cada asegurado. Recibir un presupuesto no garantiza la aceptación.",
               "Para una primera consulta basta explicar qué asistencia quieres comparar. No necesitamos que publiques tu situación administrativa, el motivo de una solicitud de protección internacional o información médica. Los contactos de esta guía preparan mensajes genéricos; decides qué compartir después por el canal adecuado."
             ],
             "sources": ["f4-identity", "f4-insurance-law"]
@@ -372,7 +372,7 @@
           },
           {
             "title": "Identificación",
-            "text": "ASISA contempla el pasaporte como identificación; confirma documentos vigentes del tomador y de cada asegurado."
+            "text": "Confirma si se admite el pasaporte del titular y de cada asegurado. Evita enviar documentos por el chat inicial."
           },
           {
             "title": "Domicilio y pago",
@@ -402,7 +402,7 @@
         "faq": [
           {
             "q": "¿Puedo consultar aunque todavía no tenga NIE?",
-            "a": "Sí. El proceso general de contratación de ASISA contempla la identificación con pasaporte. VPI puede ayudarte a solicitar presupuesto y confirmar la modalidad adecuada y la aceptación individual; no tienes que seleccionar un visado para consultar asistencia privada ordinaria."
+            "a": "Sí, puedes consultar opciones sin NIE. Te ayudamos a comprobar qué documentación pide la aseguradora para tu caso."
           },
           {
             "q": "¿Necesito Health Residents por no tener NIE?",
@@ -432,7 +432,7 @@
         "metaDescription": "Already living in Spain and looking for private care? Understand passport-based enquiries, cover options and possible public healthcare rights.",
         "imageAlt": "Editorial illustration of an unlabelled identity folder and an open doorway to medical care",
         "imageCredit": "VPI · Original editorial illustration; not real people or premises.",
-        "quick": "Yes. ASISA accepts a passport as identification in its general application process. If you already live in Spain, VPI can help you explore options and request a private health insurance quote with your passport, even before you have a NIE. We start with the care you need, then confirm the proposed product’s requirements and individual acceptance.",
+        "quick": "Living in Spain without a NIE? You can ask VPI about your options. Before applying, check whether the insurer accepts a passport for your chosen plan and what documents each person needs.",
         "note": "Sources reviewed 9 December 2026. Individual offers and official procedures require their applicable documents.",
         "sections": [
           {
@@ -440,7 +440,7 @@
             "title": "Start with the care you need, then choose the product",
             "paragraphs": [
               "If you already live in Spain, you may simply want private appointments, tests or hospital care. You may not be applying for a visa at all. In that case, the starting point is an ordinary health insurance enquiry, without making you select an immigration procedure that does not fit your situation.",
-              "ASISA’s general application documentation provides for a DNI, NIE or passport as personal identification and includes passport details for the policyholder and insured person. A passport is therefore a real starting point for an application, not simply a document for a preliminary enquiry. We then confirm the product, the policyholder’s requirements and each person’s acceptance; the identification option does not make every product available.",
+              "First, say whether you need private healthcare or insurance for a specific application. Then ask which identification the insurer accepts for the policyholder and each insured person. A quote does not guarantee acceptance.",
               "For an initial conversation, explain the type of care you want to compare. You do not need to publish your administrative status, the reasons for an international protection application or medical information. Contact links in this guide prepare generic messages; you choose what to share later through an appropriate channel."
             ],
             "sources": ["f4-identity", "f4-insurance-law"]
@@ -583,7 +583,7 @@
           },
           {
             "title": "Identification",
-            "text": "ASISA provides for passport identification; confirm valid documents for the policyholder and each insured person."
+            "text": "Check whether a passport is accepted for the policyholder and each insured person. Keep identity documents out of the initial chat."
           },
           {
             "title": "Address and payment",
@@ -613,7 +613,7 @@
         "faq": [
           {
             "q": "Can I ask for options before I have a NIE?",
-            "a": "Yes. ASISA’s general application process provides for passport identification. VPI can help request a quote and confirm the appropriate product and individual acceptance; you do not have to select a visa procedure to ask for ordinary private care."
+            "a": "Yes, you can ask about options before you have a NIE. We can help you check which documents the insurer needs for your situation."
           },
           {
             "q": "Do I need Health Residents because I have no NIE?",
