@@ -262,7 +262,7 @@ export default function AccidentesDecesosPage() {
               <p className="text-lg text-slate-600 max-w-2xl mx-auto">
                 Antes de añadir otra cobertura, comprueba qué servicios tienes contratados y si ya figura alguna
                 garantía por accidente. Si solo buscas organizar el sepelio, consulta el{' '}
-                <Link href="/seguros/decesos" className="font-semibold text-slate-900 underline">seguro de decesos en Madrid</Link>.
+                <Link href="/seguros/decesos" className="font-semibold text-slate-900 !underline underline-offset-4">seguro de decesos en Madrid</Link>.
               </p>
             </div>
             

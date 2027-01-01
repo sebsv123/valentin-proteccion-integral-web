@@ -221,7 +221,7 @@ export default function DecesosPage() {
             <p className="text-xl text-slate-600 leading-relaxed max-w-3xl mx-auto">
               Si la aseguradora presta el servicio y su coste es inferior a la suma asegurada, la diferencia corresponde
               al tomador del seguro o, en su defecto, a los herederos. Pide el detalle de los gastos para comprobarlo.{' '}
-              <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#acientoseisbis" className="text-indigo-700 underline">
+              <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#acientoseisbis" className="text-indigo-700 !underline underline-offset-4">
                 Artículo 106 bis de la Ley de Contrato de Seguro
               </a>.
             </p>
@@ -337,7 +337,7 @@ export default function DecesosPage() {
                 <p className="text-lg text-slate-600 leading-relaxed mb-6">
                   Como agente exclusivo de seguros, VPI te ayuda a entender el presupuesto y las condiciones.
                   La aseguradora coordina los servicios contratados. Si estás valorando pagar de una vez, puedes{' '}
-                  <Link href="/blog/seguro-decesos-prima-unica" className="text-indigo-700 underline">
+                  <Link href="/blog/seguro-decesos-prima-unica" className="text-indigo-700 !underline underline-offset-4">
                     comparar dos propuestas de prima única
                   </Link>.
                 </p>
@@ -453,7 +453,7 @@ export default function DecesosPage() {
               </div>
             </div>
             
-            <p className="text-sm text-slate-400 mt-8">
+            <p className="text-sm text-slate-600 mt-8">
               DGSFP: C012479234434D
             </p>
           </div>
