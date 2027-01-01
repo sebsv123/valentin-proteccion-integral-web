@@ -107,7 +107,7 @@ export function VpiSiteHeader({
           : 'border-[#0b2e6b]/[0.07] bg-[rgba(248,252,255,0.84)] text-[#0b2e6b] shadow-[0_8px_28px_rgba(11,46,107,0.04)] backdrop-blur-md';
   const position = overlayHero ? (scrolled ? 'fixed inset-x-0 top-0' : 'absolute inset-x-0 top-0') : 'sticky top-0';
   const headerZIndex = 'z-[var(--z-site-header,150)]';
-  const shellClassName = `mx-auto flex h-full w-full ${maxWidthClassName} items-center justify-between gap-3 px-4 sm:px-6 xl:px-8`;
+  const shellClassName = `mx-auto flex h-full w-full ${maxWidthClassName} items-center justify-between gap-3 px-4 max-[350px]:gap-1 max-[350px]:px-2 sm:px-6 xl:px-8`;
   const brandClassName = 'shrink-0';
   const navigationClassName = 'hidden min-w-0 flex-1 items-center justify-center min-[1440px]:flex';
   const actionsClassName = 'hidden shrink-0 items-center min-[1440px]:flex';

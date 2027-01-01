@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     siteName: "Valentín Protección Integral",
     locale: "es_ES",
     type: "website",
-    images: [{ url: "/images/rosa_y_sebastian.jpeg", width: 1200, height: 630, alt: "Rosa y Sebastián - Valentín Protección Integral" }],
+    images: [{ url: "/images/rosa_y_sebastian.jpeg", width: 896, height: 1195, alt: "Rosa y Sebastián - Valentín Protección Integral" }],
   },
 };
 
