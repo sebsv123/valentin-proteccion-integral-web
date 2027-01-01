@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Rosa Valentín" }],
   publisher: "Valentín Protección Integral",
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguros para Mayores de 70 en Madrid — Sin Letra Pequeña | VPI",
     description:
       "Seguros de salud, decesos y vida para mayores en Madrid. Sin edad límite artificial. Asesoría real y cercana. Consulta gratis por WhatsApp.",
@@ -36,13 +38,14 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: [corporateSocialImage],
     card: "summary_large_image",
     title: "Seguros para Mayores de 70 en Madrid",
     description:
       "Salud, decesos y vida para mayores en Madrid. Sin letra pequeña, sin presión. Consulta gratis con Rosa Valentín.",
   },
   alternates: {
-    canonical: "https://valentinproteccionintegral.com/para/seniors",
+    canonical: "https://valentinproteccionintegral.com/para/seniors", languages: { es: 'https://valentinproteccionintegral.com/para/seniors', en: 'https://valentinproteccionintegral.com/en/for/seniors', 'x-default': 'https://valentinproteccionintegral.com/para/seniors' },
   },
 };
 

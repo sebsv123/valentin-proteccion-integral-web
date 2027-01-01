@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -25,8 +26,9 @@ export const metadata: Metadata = {
     "alquiler Madrid familias internacionales",
     "buscar piso Madrid antes de llegar",
   ],
-  alternates: { canonical: CANONICAL },
+  alternates: { canonical: CANONICAL, languages: { es: 'https://valentinproteccionintegral.com/extranjeros/alquileres', en: 'https://valentinproteccionintegral.com/en/foreigners/rentals', 'x-default': 'https://valentinproteccionintegral.com/extranjeros/alquileres' } },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Alquiler de pisos en Madrid para estudiantes y familias internacionales",
     description:
       "Encuentra tu hogar en Madrid antes de llegar, con acompañamiento durante la búsqueda, las visitas, la documentación y la firma.",

@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
   keywords: ["pack accidentes decesos Madrid","seguro accidentes decesos combinado","proteccion completa familia Madrid"],
   alternates: { canonical: "https://valentinproteccionintegral.com/seguros/accidentes-decesos" },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguro de Accidentes y Decesos en Madrid | Valentín",
     description: "Seguro de accidentes y decesos en Madrid, con capitales, garantías y condiciones según la modalidad.",
     url: "https://valentinproteccionintegral.com/seguros/accidentes-decesos",

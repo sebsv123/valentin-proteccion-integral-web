@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
   keywords: ["seguros Boadilla del Monte", "seguros Majadahonda", "seguros Pozuelo de Alarcón", "seguros Madrid Oeste", "agente seguros DGSFP"],
   alternates: { canonical: "https://valentinproteccionintegral.com/zonas" },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguros en Boadilla del Monte y Madrid Oeste | Valentín Protección Integral",
     description: "Atención personalizada en seguros en Boadilla del Monte, Majadahonda, Pozuelo de Alarcón y Madrid. Orientación clara para familias, autónomos y extranjeros.",
     url: "https://valentinproteccionintegral.com/zonas",
@@ -163,7 +165,7 @@ export default function ZonasPage() {
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
               {[
                 { icon: Stethoscope, label: "Salud", href: "/seguros/salud" },
-                { icon: Shield, label: "Accidentes", href: "/seguros/accidentes" },
+                { icon: Shield, label: "Accidentes", href: "/seguros/accidentes-decesos" },
                 { icon: Heart, label: "Decesos", href: "/seguros/decesos" },
                 { icon: Wallet, label: "Dental", href: "/seguros/dental" },
                 { icon: PawPrint, label: "Mascotas", href: "/seguros/mascotas" },

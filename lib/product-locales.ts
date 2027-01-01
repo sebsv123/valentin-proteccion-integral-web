@@ -56,7 +56,7 @@ export function getLocalizedSubpage(subpage: ProductSubpage, locale: ProductLoca
   return { ...subpage, ...copy };
 }
 
-export function localizedProductPath(slug: string, locale: ProductLocale) { return locale === 'en' ? mainPaths[slug] ?? `/en/insurance/${slug}` : `/seguros/${slug}`; }
+export function localizedProductPath(slug: string, locale: ProductLocale) { return locale === 'en' ? mainPaths[slug] ?? `/en/insurance/${slug}` : slug === "accidentes" ? "/seguros/accidentes-decesos" : `/seguros/${slug}`; }
 export function localizedSubpagePath(parent: string, subslug: string, locale: ProductLocale) { const es = `/seguros/${parent}/${subslug}`; if (parent === 'salud' && subslug === 'extranjeros') return locale === 'en' ? '/en/insurance/health/foreigners' : '/seguros/salud-extranjeros'; return locale === 'en' ? productPathnames[es as ProductPathname] ?? `/en/insurance/${parent}/${subslug}` : es; }
 export function resolveProductSlug(value: string) { if (value === 'health' || value === 'health-insurance') return 'salud'; const found = Object.entries(mainPaths).find(([, path]) => path.endsWith(`/${value}`)); return found?.[0] ?? value; }
 export function resolveSubpage(parentValue: string, subValue: string) { const parent = resolveProductSlug(parentValue); const found = Object.entries(productPathnames).find(([, path]) => path.endsWith(`/${subValue}`) && path.includes(`/insurance/${valueSegment(parent)}/`)); return found ? found[0].split('/').slice(-1)[0] : subValue; }

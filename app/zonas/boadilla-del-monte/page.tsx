@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Rosa Valentín" }],
   publisher: "Valentín Protección Integral",
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguros en Boadilla del Monte — Asesoría Personal | VPI",
     description:
       "Agentes de seguros en Boadilla del Monte. Salud, vida, dental y mascotas. Asesoramiento cercano y con registro en la DGSFP. Consulta gratis.",
@@ -32,6 +34,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: [corporateSocialImage],
     card: "summary_large_image",
     title: "Seguros en Boadilla del Monte — Asesoría Personal",
     description:

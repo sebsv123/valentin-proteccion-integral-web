@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
   keywords: ["seguro viaje temporal España","cobertura salida aeropuerto Madrid","seguro viaje 90 días","seguro viaje corto Madrid"],
   alternates: { canonical: "https://valentinproteccionintegral.com/seguros/viaje", languages: { es: "https://valentinproteccionintegral.com/seguros/viaje", en: "https://valentinproteccionintegral.com/en/insurance/travel-insurance", 'x-default': "https://valentinproteccionintegral.com/seguros/viaje" } },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguro Viaje Temporal Madrid | Desde Salida Aeropuerto",
     description: "Cobertura única desde casa. Temporal <90 días. Protegido desde salida aeropuerto Madrid. Repatriación incluida.",
     url: "https://valentinproteccionintegral.com/seguros/viaje",

@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 ﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -26,6 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ zona: str
     keywords: [`seguros ${zonaName}`, `agente seguros ${zonaName}`, `seguro salud ${zonaName}`, `asesor seguros ${zonaName}`],
     alternates: { canonical: `https://valentinproteccionintegral.com/zonas/${zona}` },
     openGraph: {
+      images: [corporateSocialImage],
       title: `Seguros en ${zonaName} — Agente Registrado DGSFP | Valentín Protección Integral`,
       description: `Asesor de seguros en ${zonaName}. Salud privada, vida, dental y mascotas. Asesoramiento con registro en la DGSFP. Consulta gratis.`,
       url: `https://valentinproteccionintegral.com/zonas/${zona}`,

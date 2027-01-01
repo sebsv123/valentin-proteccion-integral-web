@@ -18,7 +18,7 @@ import { getLocalizedProduct, localizedProductPath } from '@/lib/product-locales
 import FaqSchema from '@/components/FaqSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import GoogleReviewsWidget from '@/components/GoogleReviewsWidget';
-import { getPexelsImage } from '@/lib/pexels';
+import { corporateSocialImage } from '@/lib/social-image';
 import { WhatsAppIcon } from '@/components/ui/whatsapp-icon';
 import { cn } from '@/lib/utils';
 import { buttonVariants } from '@/components/ui/button';
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const product = getProduct(slug);
   if (!product) return {};
 
-  const ogImage = await getPexelsImage(slug);
+
 
   const title = slug === 'salud' ? 'Cómo elegir seguro de salud según cobertura y copagos | VPI' : product.metaTitle;
   return {
@@ -45,15 +45,16 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       ...(slug === 'salud' ? { languages: { es: `${site.domain}/seguros/salud`, en: `${site.domain}/en/insurance/health`, 'x-default': `${site.domain}/seguros/salud` } } : {}),
     },
     openGraph: {
+      url: `${site.domain}/seguros/${product.slug}`,
       title,
       description: product.metaDescription,
-      images: [{ url: ogImage, alt: product.heroAlt }],
+      images: [corporateSocialImage],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description: product.metaDescription,
-      images: [{ url: ogImage, alt: product.heroAlt }],
+      images: [corporateSocialImage],
     },
   };
 }

@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
   keywords: ["seguro accidentes deportes Madrid","seguro deportes extremos Madrid","seguro accidentes esqui moto"],
   alternates: { canonical: "https://valentinproteccionintegral.com/seguros/accidentes-decesos" },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguro Accidentes Deportes Madrid | Esquí, Moto, BTT",
     description: "Opciones para esquí, moto, BTT y gimnasio; revisamos capitales, exclusiones y entrada en vigor antes de contratar.",
     url: "https://valentinproteccionintegral.com/seguros/accidentes-decesos",

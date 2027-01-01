@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
   keywords: ["seguro salud senior Madrid","seguro medico mayores 65 Madrid","salud privada jubilados Madrid"],
   alternates: { canonical: "https://valentinproteccionintegral.com/seguros/salud-senior" },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguro Salud Senior Madrid | Para Mayores 65+",
     description: "Atención médica especializada para mayores. Sin carencias, sin copagos. Llámanos o WhatsApp.",
     url: "https://valentinproteccionintegral.com/seguros/salud-senior",

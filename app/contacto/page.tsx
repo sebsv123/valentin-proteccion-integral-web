@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import { ContactSelection } from '@/components/contact-selection';
 import { contactProduct, productEnquiry, type ContactProduct } from '@/lib/contact-product';
 import { BlueprintReferralProvider } from '@/components/extranjeros/blueprint-referral';
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
   description: "Estamos en Boadilla del Monte, Madrid. Llámanos al 603 44 87 65 o escríbenos por WhatsApp. Rosa y Sebastián Valentín responden en horario de atención. Consulta gratuita sin compromiso.",
   keywords: "contacto asesora seguros madrid, consulta gratuita seguros boadilla del monte, telefono seguros madrid, agentes seguros madrid",
   openGraph: {
+    images: [corporateSocialImage],
     title: "Contacto · Asesor de Seguros Boadilla | VPI",
     description: "Rosa y Sebastián Valentín, agentes de seguros en Boadilla del Monte. Responden en nuestro horario de atención. Consulta gratuita.",
     url: "https://valentinproteccionintegral.com/contacto",

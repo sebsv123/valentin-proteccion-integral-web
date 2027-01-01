@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   keywords: ["seguros Majadahonda", "asesor seguros Majadahonda", "seguro salud Majadahonda", "agente seguros Majadahonda"],
   alternates: { canonical: "https://valentinproteccionintegral.com/zonas/majadahonda" },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguros en Majadahonda — Asesoría Personal | Valentín Protección Integral",
     description: "Asesores de seguros en Majadahonda. Salud, vida, dental, mascotas y más. Asesoramiento cercano y con registro oficial en la DGSFP.",
     url: "https://valentinproteccionintegral.com/zonas/majadahonda",

@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -31,6 +32,7 @@ export const metadata: Metadata = {
   description: "Te asesoramos gratis, te asesoramos sobre la cobertura más adecuada para ti y te acompañamos después de contratar. Así trabajamos en Valentín Protección Integral · Boadilla del Monte, Madrid.",
   keywords: "cómo funciona seguros madrid, proceso seguros valentín, asesoría seguros madrid",
   openGraph: {
+    images: [corporateSocialImage],
     title: "Cómo Trabajamos Contigo · Sin Compromiso | Valentín",
     description: "No somos un portal automático. Somos personas que escuchan tu situación y buscan el seguro que de verdad te conviene.",
     url: "https://valentinproteccionintegral.com/como-te-ayudamos",

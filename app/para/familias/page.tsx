@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -17,8 +18,9 @@ export const metadata: Metadata = {
   title: "Seguros para Familias en Madrid | Valentín",
   description: "Seguros pensados para proteger a toda tu familia en Madrid. Salud, vida, dental y decesos con asesoría clara y personalizada. Sin letra pequeña.",
   keywords: ["seguros familias Madrid","seguro familia completa Madrid","seguro salud vida hogar familia"],
-  alternates: { canonical: "https://valentinproteccionintegral.com/para/familias" },
+  alternates: { canonical: "https://valentinproteccionintegral.com/para/familias", languages: { es: 'https://valentinproteccionintegral.com/para/familias', en: 'https://valentinproteccionintegral.com/en/for/families', 'x-default': 'https://valentinproteccionintegral.com/para/familias' } },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguros para Familias en Madrid | Valentín",
     description: "Seguros pensados para proteger a toda tu familia en Madrid. Salud, vida, dental y decesos con asesoría clara y personalizada. Sin letra pequeña.",
     url: "https://valentinproteccionintegral.com/para/familias",

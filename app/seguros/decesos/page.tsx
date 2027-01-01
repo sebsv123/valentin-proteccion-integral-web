@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -33,6 +34,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Rosa Valentín" }],
   publisher: "Valentín Protección Integral",
   openGraph: {
+    images: [corporateSocialImage],
     ...searchCopy,
     url: "https://valentinproteccionintegral.com/seguros/decesos",
     siteName: "Valentín Protección Integral",
@@ -40,6 +42,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: [corporateSocialImage],
     card: "summary_large_image",
     ...searchCopy,
   },

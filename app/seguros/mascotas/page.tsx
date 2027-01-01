@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import { ProductContactLink } from '@/components/product-contact-link';
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -29,6 +30,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Rosa Valentín" }],
   publisher: "Valentín Protección Integral",
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguro para Mascotas en Madrid — Perros y Gatos | VPI",
     description:
       "Seguro veterinario para tu perro o gato en Madrid, con coberturas y servicios según modalidad. Consulta gratis por WhatsApp.",
@@ -38,6 +40,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
+    images: [corporateSocialImage],
     card: "summary_large_image",
     title: "Seguro para Mascotas en Madrid — Perros y Gatos",
     description:

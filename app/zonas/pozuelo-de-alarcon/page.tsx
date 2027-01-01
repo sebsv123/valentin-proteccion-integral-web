@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   keywords: ["seguros Pozuelo de Alarcón", "asesor seguros Pozuelo", "seguro salud Pozuelo", "agente seguros Pozuelo de Alarcón"],
   alternates: { canonical: "https://valentinproteccionintegral.com/zonas/pozuelo-de-alarcon" },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguros en Pozuelo de Alarcón — Asesoría Personal | Valentín Protección Integral",
     description: "Asesores de seguros en Pozuelo de Alarcón. Salud, vida, dental, mascotas y más. Asesoramiento cercano y con registro oficial en la DGSFP.",
     url: "https://valentinproteccionintegral.com/zonas/pozuelo-de-alarcon",
