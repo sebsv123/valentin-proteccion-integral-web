@@ -470,11 +470,18 @@
             "paragraphs": [
               "Si quieres liquidar una hipoteca con el capital, incluye su saldo pendiente en deudas y retira su cuota del déficit mensual futuro. Dejar ambos importes completos contaría dos veces la misma necesidad. Las cuotas de otros préstamos que cancelarías requieren el mismo ajuste.",
               "Una póliza vinculada al préstamo puede pagar al banco conforme a su designación o cesión. Ese importe no es automáticamente dinero para la manutención familiar. La calculadora lo aplica como máximo a la deuda que quieres cancelar; un exceso no se descuenta de los gastos del hogar sin verificar que estará disponible.",
-              "No introduzcas la misma póliza en capital libre y vinculado. Si el contrato reconoce un remanente libre, documenta qué parte corresponde a deuda y qué parte a beneficiarios. Revisa saldo y capital vigentes, no solo el importe original del préstamo."
+              "No introduzcas la misma póliza en capital libre y vinculado. Si el contrato reconoce un remanente libre, documenta qué parte corresponde a deuda y qué parte a beneficiarios. Revisa saldo y capital vigentes, no solo el importe original del préstamo.",
+              "Compara el saldo pendiente de la hipoteca con el capital asegurado a esa misma fecha. Lee la cláusula de beneficiarios para saber quién recibiría el pago y cuánto quedaría para los gastos de tu familia."
             ],
             "sources": [
               "third-lcs",
               "third-mortgage"
+            ],
+            "links": [
+              {
+                "href": "/blog/cambiar-seguro-vida-banco-hipoteca",
+                "label": "Revisar el capital y la bonificación de mi seguro de vida vinculado a la hipoteca"
+              }
             ]
           },
           {
@@ -623,7 +630,13 @@
           }
         ],
         "closingTitle": "Convierte el cálculo en una revisión de protección",
-        "closing": "Podemos ayudarte a ordenar capitales, beneficiarios y garantías antes de solicitar una oferta de vida. No necesitamos que envíes estos resultados económicos automáticamente: tú decides qué compartir."
+        "closing": "Podemos ayudarte a ordenar capitales, beneficiarios y garantías antes de solicitar una oferta de vida. No necesitamos que envíes estos resultados económicos automáticamente: tú decides qué compartir.",
+        "quickLinks": [
+          {
+            "href": "#decision-tool",
+            "label": "Calcular cuánto dinero le faltaría a mi familia"
+          }
+        ]
       },
       "en": {
         "category": "FAMILY PROTECTION",
@@ -644,7 +657,13 @@
               "Include unpaid work that might need replacing, such as childcare or care for a dependant. Do not assume a survivor’s pension or other benefit without checking entitlement, amount and timing. The calculator assumes no public benefits.",
               "Choose a time horizon for a reason: completing an educational stage, replacing income or reorganising the household. Five, ten and fifteen years produce different needs. This model uses constant euros, with no assumed inflation or investment returns."
             ],
-            "sources": []
+            "sources": [],
+            "links": [
+              {
+                "href": "/en/blog/life-insurance-cover-guide",
+                "label": "How term life insurance works and how long you may need it"
+              }
+            ]
           },
           {
             "id": "comparar",
@@ -676,6 +695,7 @@
             "id": "calculadora",
             "title": "Calculate the gap across different time horizons",
             "paragraphs": [
+              "Renting or paying a mortgage? Choose which costs your family would still need to cover. If the policy would repay the mortgage in full, leave the same repayments out of the ongoing household budget.",
               "Enter your own amounts. If you intend to clear debt, confirm that you have removed its repayments from the shortfall. Blank optional fields count as zero; the shortfall and horizon must be entered explicitly, even when zero.",
               "The breakdown distinguishes income replacement from one-off needs. Try another horizon without automatically changing debts or savings: time changes the accumulated shortfall, but does not turn the same resource into several contributions.",
               "A zero gap means the resources entered meet the needs entered under those assumptions. It does not establish that the money is accessible, that an insurance claim will be paid or that existing cover is adequate. The estimate is not a binding recommendation of an insured amount."
