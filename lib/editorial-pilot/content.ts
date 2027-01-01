@@ -32,6 +32,7 @@ export type PilotArticle = {
   imageAlt: string;
   imageCredit: string;
   quick: string;
+  quickLinks?: { href: string; label: string }[];
   note: string;
   sections: {
     id: string;

@@ -221,10 +221,17 @@ export const blogEnglishBatch4: Record<string, EnglishContent> = {
   "imageAlt": "Illustration: reviewing insurance documents and policy terms.",
   "sections": [
     {
-      "heading": "Find the policy that is currently in force",
+      "heading": "Where can I see what my insurance policy covers?",
       "content": [
+        "Start with your current policy schedule. Check each selected benefit against the wording, exclusions and later amendments.",
         "Locate the policy number, insurer, policyholder, insured people or property, and start and expiry dates. A bank statement can identify a payment, but it does not replace the contract or establish every benefit in force. Look for later endorsements and amendments too.",
         "Ask your insurer or the intermediary handling your policy for a copy, or use the customer portal where available. Check the recipient before sharing documents and disclose only what is needed; do not publish health details, bank information or identity documents."
+      ],
+      "openingLinks": [
+        {
+          "href": "#water-damage-example",
+          "label": "See how to check cover for water damage"
+        }
       ]
     },
     {
@@ -239,7 +246,8 @@ export const blogEnglishBatch4: Record<string, EnglishContent> = {
       "content": [
         "Record the insured event, sum or service, beneficiaries, territory, excess or copayment, sublimits, exclusions, waiting periods and authorisation requirements. A benefit described somewhere in the policy wording is not necessarily included in your chosen plan.",
         "Hypothetical example: the general wording describes water damage, while another provision excludes a particular cause. Reading only the heading “water” cannot establish that a claim will be paid. The cause, selected benefits and assessment of the claim matter."
-      ]
+      ],
+      "anchor": "water-damage-example"
     },
     {
       "heading": "What official registers can establish",
