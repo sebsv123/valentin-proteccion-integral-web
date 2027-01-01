@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { analyticsAllowed, marketingAllowed, choice, readChoice } from '../lib/consent.ts';
 import { setPublishedEntries, intakeDestination, acquisition, clearAcquisition, connectGoogle, leadContext, measurementId, sendHit } from '../lib/measurement.ts';
 import { submitLead } from '../lib/submit-lead.ts';
-import { trackEvent } from '../lib/analytics.ts';
+import { trackEvent, trackHealthProposal } from '../lib/analytics.ts';
 import { trackForeignersPartner } from '../lib/extranjeros/foreigners-partner-analytics.ts';
 
 import read from './editorial-heritage/load-catalogue.cjs';
@@ -292,5 +292,55 @@ test('localized route payloads preserve all bilingual pairs and exclude foreign-
     assert.equal(local.get(path), id);
     const translated = published.some(([other, key]) => other !== path && key === id);
     assert.equal(foreign.has(path), translated);
+  }
+});
+
+for (const [language, path] of [['es','/empresas/salud'], ['en','/en/business/health-insurance']]) {
+  for (const [analytics, marketing] of [[false,false], [true,false], [false,true], [true,true]]) {
+    test(`business health ${language}: funnel, one delivery and consent ${analytics}/${marketing}`, async () => {
+      consent(choice(analytics, marketing));
+      connectGoogle(frame);
+      const [guide, article] = published.find(([url]) => url.startsWith(language === 'es' ? '/blog/' : '/en/blog/'));
+      window.location = new URL(site + guide);
+      acquisition();
+      const partner = language === 'es' ? 'blueprint' : 'gottalovespain';
+      window.location = new URL(site + path + '?partner=' + partner + '&email=PRIVATE');
+      assert.equal(trackHealthProposal('started'), analytics);
+      trackHealthProposal('validation');
+      response(200, { ok: true });
+      await assert.rejects(submitLead('salud-empresas', { message: 'PRIVATE' }));
+      trackHealthProposal('delivery');
+      assert.equal(pixels.length, 0);
+      assert.equal(names().includes('generate_lead'), false);
+      response();
+      await submitLead('salud-empresas', { phone: '+12025550142', message: 'PRIVATE' });
+      trackHealthProposal('submitted');
+      assert.deepEqual(names(), analytics ? ['b2b_proposal_started', 'b2b_proposal_error',
+        'b2b_proposal_error', 'generate_lead', 'b2b_proposal_submitted'] : []);
+      assert.equal(pixels.length, Number(marketing));
+      if (analytics) {
+        assert.deepEqual(hits().filter(hit => hit[1] === 'b2b_proposal_error').map(hit => hit[2].action),
+          ['validation', 'delivery']);
+      }
+      for (const [, , data] of hits()) {
+        assert.equal(data.language, language);
+        assert.equal(data.partner, partner);
+        assert.equal(data.product_slug, 'salud-empresas');
+        assert.equal(data.origin_article, article);
+      }
+      assert.doesNotMatch(JSON.stringify([hits(), pixels, window.dataLayer]), /PRIVATE|12025550142/);
+      assert.equal(posts.at(-1).pageUrl, site + path + '?partner=' + partner);
+    });
+  }
+}
+
+test('business health context rejects ambiguous partners and unrelated routes', () => {
+  consent('analytics');
+  connectGoogle(frame);
+  assert.equal(trackHealthProposal('started'), false);
+  for (const query of ['partner=PRIVATE', 'partner=blueprint&partner=gottalovespain', '']) {
+    window.location = new URL(site + '/empresas/salud?' + query);
+    assert.equal(trackHealthProposal('started'), true);
+    assert.equal(hits().at(-1)[2].partner, undefined);
   }
 });

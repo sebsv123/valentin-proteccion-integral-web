@@ -10,7 +10,7 @@ import {
   type BusinessHealthLocale, type BusinessHealthValues,
 } from '@/lib/business-health-lead';
 import { submitLead } from '@/lib/submit-lead';
-import { trackB2BEvent } from '@/lib/analytics';
+import { trackHealthProposal } from '@/lib/analytics';
 import { ReferralLink } from '@/components/extranjeros/blueprint-referral';
 import form from './business-health-form.module.css';
 import s from './business-health-rebuild/styles-delivery.module.css';
@@ -117,6 +117,7 @@ export function BusinessHealthForm({ locale, coverage, onCoverage }: {
     requestAnimationFrame(() => setFocus(name));
   }
   function invalid(fields: FieldErrors<BusinessHealthValues>) {
+    trackHealthProposal('validation');
     const first = firstStep.find(name => fields[name]);
     if (first) return showField(1, first);
     const second = secondStep.find(name => fields[name]);
@@ -125,6 +126,15 @@ export function BusinessHealthForm({ locale, coverage, onCoverage }: {
   }
   async function next() {
     if (await trigger([...firstStep], { shouldFocus: true })) showField(2, 'fullName');
+    else trackHealthProposal('validation');
+  }
+  function start() {
+    if (!started.current) started.current = trackHealthProposal('started');
+  }
+  function deliveryError(status?: number) {
+    pending.current = false;
+    setServerError(businessDeliveryError(locale, status));
+    trackHealthProposal('delivery');
   }
   async function send(values: BusinessHealthValues) {
     if (values.website || pending.current) return;
@@ -134,17 +144,13 @@ export function BusinessHealthForm({ locale, coverage, onCoverage }: {
       const payload = buildBusinessHealthLeadPayload(values, locale, { url: window.location.href, referrer: document.referrer });
       const response = await submitLead('salud-empresas', payload);
       if (!response.ok || !isBusinessHealthLeadSuccess(response.ok, await response.json())) {
-        setServerError(businessDeliveryError(locale, response.status));
-        pending.current = false;
-        return;
+        return deliveryError(response.status);
       }
     } catch {
-      setServerError(businessDeliveryError(locale));
-      pending.current = false;
-      return;
+      return deliveryError();
     }
     setSent(true);
-    if (!en) trackB2BEvent('b2b_proposal_submitted', { page: 'business-health' });
+    trackHealthProposal('submitted');
   }
 
   return <div className={s.formCard + " " + form.formCard} data-health-form={locale}>
@@ -159,12 +165,8 @@ export function BusinessHealthForm({ locale, coverage, onCoverage }: {
         <span data-active={step === 2}>{en ? '02 · Contact details' : '02 · Hablemos'}</span>
       </div>
       <form noValidate aria-label={en ? 'Business health insurance review' : 'Solicitud de estudio de salud'}
-        onFocusCapture={() => {
-          if (!en && !started.current) {
-            started.current = true;
-            trackB2BEvent('b2b_proposal_started', { page: 'business-health' });
-          }
-        }}
+        onFocusCapture={start}
+        onChange={start}
         onSubmit={event => {
           event.preventDefault();
           if (step === 1) void next();
