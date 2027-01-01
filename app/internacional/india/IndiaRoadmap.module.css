@@ -18,7 +18,7 @@
   align-items: center;
   gap: 8px;
   margin: 0 0 20px;
-  color: #2c817b;
+  color: #1d6964;
   font: 700 12px/1.4 var(--font-body), sans-serif;
   letter-spacing: 0.2em;
 }
@@ -38,14 +38,14 @@
 }
 
 .title em {
-  color: #c1571f;
+  color: #a14512;
   font-style: normal;
 }
 
 .intro {
   max-width: 620px;
   margin: 20px 0 0;
-  color: #5c7481;
+  color: #486170;
   font-size: 16px;
   line-height: 1.65;
 }
@@ -72,7 +72,7 @@
   font-size: clamp(48px, 4vw, 64px);
   font-weight: 700;
   line-height: 1;
-  color: #b8935a;
+  color: #86602b;
 }
 
 .stepRow {
@@ -135,13 +135,13 @@
 .chip.roleBoth { background: linear-gradient(90deg, #fbe2ce, #d9f0e2); color: #07365d; }
 
 /* ── Role colors (icon circles) ── */
-.stepIcon.roleAara { background: #fbe2ce; color: #c1571f; }
-.stepIcon.roleVpi { background: #d9f0e2; color: #187d6f; }
+.stepIcon.roleAara { background: #fbe2ce; color: #a14512; }
+.stepIcon.roleVpi { background: #d9f0e2; color: #126557; }
 .stepIcon.roleBoth { background: linear-gradient(90deg, #fbe2ce, #d9f0e2); color: #07365d; }
 
 /* ── Role colors (support labels) ── */
-.labelAara { color: #c1571f; }
-.labelVpi { color: #187d6f; }
+.labelAara { color: #a14512; }
+.labelVpi { color: #126557; }
 
 /* ── Transition ── */
 .transition {
@@ -180,7 +180,7 @@
 }
 
 .transitionBadge b {
-  color: #c1571f;
+  color: #a14512;
   font-weight: 800;
 }
 
@@ -191,7 +191,7 @@
 }
 
 .transitionBadge em {
-  color: #187d6f;
+  color: #126557;
   font-style: normal;
   font-weight: 800;
 }

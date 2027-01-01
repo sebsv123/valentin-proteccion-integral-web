@@ -31,7 +31,7 @@
 }
 
 .title em {
-  color: #f28c28;
+  color: #9f5009;
   font-style: normal;
 }
 
@@ -209,7 +209,7 @@
   transform: translateX(-50%);
 }
 
-.handoffDotTop { top: 0; background: #f28c28; }
+.handoffDotTop { top: 0; background: #b74b09; }
 .handoffDotBottom { bottom: 0; background: #2d9187; }
 
 .handoffCapsule {

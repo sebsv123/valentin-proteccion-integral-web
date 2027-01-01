@@ -81,7 +81,7 @@
 
 .number {
   flex: 0 0 2rem;
-  color: color-mix(in srgb, var(--blue-deep) 48%, transparent);
+  color: color-mix(in srgb, var(--blue-deep) 72%, transparent);
   font-size: 0.72rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;

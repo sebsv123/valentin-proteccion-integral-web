@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useId, useState } from 'react';
 import { MessageCircle, User, ChevronDown } from 'lucide-react';
 
 interface FAQItem {
@@ -27,33 +27,34 @@ export function FAQChat({
   ctaLabel = 'Habla con nosotros por WhatsApp',
   ctaResponse = 'Respuesta en horario',
 }: FAQChatProps) {
+  const id = useId();
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   const colorVariants: Record<string, { question: string; answer: string; accent: string }> = {
     emerald: {
       question: "bg-emerald-50 border-emerald-200 text-emerald-900",
       answer: "bg-slate-50 border-slate-200 text-slate-700",
-      accent: "text-emerald-500"
+      accent: "text-emerald-800"
     },
     blue: {
       question: "bg-blue-50 border-blue-200 text-blue-900",
       answer: "bg-slate-50 border-slate-200 text-slate-700",
-      accent: "text-blue-500"
+      accent: "text-blue-800"
     },
     indigo: {
       question: "bg-indigo-50 border-indigo-200 text-indigo-900",
       answer: "bg-slate-50 border-slate-200 text-slate-700",
-      accent: "text-indigo-500"
+      accent: "text-indigo-800"
     },
     amber: {
       question: "bg-amber-50 border-amber-200 text-amber-900",
       answer: "bg-slate-50 border-slate-200 text-slate-700",
-      accent: "text-amber-500"
+      accent: "text-amber-800"
     },
     coral: {
       question: "bg-rose-50 border-rose-200 text-rose-900",
       answer: "bg-slate-50 border-slate-200 text-slate-700",
-      accent: "text-rose-500"
+      accent: "text-rose-800"
     }
   };
 
@@ -86,6 +87,9 @@ export function FAQChat({
               >
                 {/* Question bubble */}
                 <button
+                  type="button"
+                  aria-expanded={isOpen}
+                  aria-controls={`${id}-answer-${index}`}
                   onClick={() => setOpenIndex(isOpen ? null : index)}
                   className={`group flex items-start gap-3 max-w-[90%] md:max-w-[80%] text-left transition-all duration-300 ${
                     isOpen ? 'scale-[1.02]' : 'hover:scale-[1.01]'
@@ -105,7 +109,9 @@ export function FAQChat({
                 </button>
 
                 {/* Answer bubble - appears when open */}
-                <div 
+                <div
+                  id={`${id}-answer-${index}`}
+                  aria-hidden={!isOpen}
                   className={`flex items-start gap-3 max-w-[90%] md:max-w-[80%] transition-all duration-300 ${
                     isEven ? 'ml-11' : 'mr-11'
                   } ${isOpen ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2 h-0 overflow-hidden'}`}

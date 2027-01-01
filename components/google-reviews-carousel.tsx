@@ -61,7 +61,7 @@ function ReviewCard({ review }: { review: GoogleReview }) {
         <ReviewerAvatar review={review} />
         <div>
           <p className="text-sm font-semibold text-gray-900">{review.author_name}</p>
-          <p className="text-xs text-gray-400">{review.relative_time_description}</p>
+          <p className="text-xs text-gray-600">{review.relative_time_description}</p>
         </div>
       </div>
     </article>
@@ -170,8 +170,8 @@ export function GoogleReviewsCarousel({
               type="button"
               onClick={() => setActiveIndex(index)}
               aria-label={locale === 'en' ? `View review ${index + 1}` : `Ver reseña ${index + 1}`}
-              className={`h-2 w-2 origin-center rounded-full transition-all duration-300 ${
-                index === activeIndex ? 'scale-x-[2.5] bg-blue-600' : 'bg-gray-300 opacity-60 hover:opacity-80'
+              className={`h-6 w-6 border-8 border-transparent bg-clip-padding origin-center rounded-full transition-all duration-300 ${
+                index === activeIndex ? 'ring-1 ring-blue-600 bg-blue-600' : 'bg-gray-300 opacity-60 hover:opacity-80'
               }`}
             />
           ))}

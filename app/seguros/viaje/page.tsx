@@ -261,7 +261,7 @@ export default function ViajePage() {
                 cobertura salida aeropuerto Madrid
               </span>
             </div>
-            <p className="text-[#4B5563]/60 text-sm mt-6">
+            <p className="text-[#4B5563] text-sm mt-6">
               DGSFP: C012479234434D
             </p>
           </div>

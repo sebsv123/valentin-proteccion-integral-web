@@ -351,7 +351,7 @@ export default function FamiliasPage() {
               <span className="text-blue-200">Te lo dejamos todo claro.</span>
             </h2>
             
-            <p className="text-xl text-blue-100 mb-10 max-w-2xl mx-auto">
+            <p className="text-xl text-white mb-10 max-w-2xl mx-auto">
               Un WhatsApp y te orientamos, sin compromiso.
               <br />
               Organizamos la protección completa de tu familia.
@@ -367,21 +367,21 @@ export default function FamiliasPage() {
             
             {/* Badges finales */}
             <div className="flex flex-wrap justify-center gap-4 mt-12">
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 text-white text-sm">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-800 text-white text-sm">
                 <Package className="w-4 h-4" />
                 Todo en uno
               </div>
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 text-white text-sm">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-800 text-white text-sm">
                 <Clock className="w-4 h-4" />
                 Respuesta en horario
               </div>
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 text-white text-sm">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-800 text-white text-sm">
                 <Shield className="w-4 h-4" />
                 DGSFP verificado
               </div>
             </div>
             
-            <p className="text-lg text-blue-200/70 mt-8">
+            <p className="text-lg text-white mt-8">
               DGSFP: C012479234434D
             </p>
           </div>

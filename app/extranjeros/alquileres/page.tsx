@@ -206,7 +206,7 @@ export default function AlquileresPage() {
                 <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4">
                   <a
                     href="#solicitar"
-                    className="inline-flex items-center justify-center gap-2 rounded-[8px] bg-[var(--green)] px-6 py-3.5 font-semibold text-[var(--blue-deep)] transition-all hover:brightness-105"
+                    className="inline-flex items-center justify-center gap-2 rounded-[8px] bg-[#256638] px-6 py-3.5 font-semibold text-white transition-all hover:brightness-105"
                   >
                     Iniciar mi búsqueda
                     <ArrowRight className="h-4 w-4" />
@@ -227,7 +227,7 @@ export default function AlquileresPage() {
                 className="group mb-10 block rounded-[8px] border border-[#C9B28D] p-6 text-[var(--blue-deep)] shadow-[0_18px_48px_-38px_rgba(0,0,0,0.7)] transition hover:border-[var(--green)]/60 sm:p-7 lg:mb-28"
                 style={{ backgroundColor: "#f7f1e6" }}
               >
-                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--green)]">
+                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#256638]">
                   Nota de búsqueda privada
                 </p>
                 <p className="mt-4 font-heading text-2xl font-bold leading-tight">
@@ -238,7 +238,7 @@ export default function AlquileresPage() {
                   <p><span className="block font-semibold text-[var(--blue-deep)]">Llegada</span> Fechas, presupuesto y zona preferida</p>
                   <p><span className="block font-semibold text-[var(--blue-deep)]">Acompañamiento</span> Visitas, documentación y firma</p>
                 </div>
-                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--blue-deep)] transition group-hover:text-[var(--green)]">
+                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--blue-deep)] transition group-hover:text-[#256638]">
                   Iniciar mi búsqueda <ArrowRight className="h-4 w-4" />
                 </span>
               </a>
@@ -264,7 +264,7 @@ export default function AlquileresPage() {
             <div className="mt-14 grid gap-8 border-y border-[var(--blue-deep)]/10 py-8 lg:grid-cols-3 lg:gap-12">
               {VALUE_PROPS.map((item) => (
                 <div key={item.n} className="grid grid-cols-[3rem_1fr] gap-4 lg:block">
-                  <span className="font-heading text-2xl font-bold tabular-nums text-[var(--green)]">{item.n}</span>
+                  <span className="font-heading text-2xl font-bold tabular-nums text-[#256638]">{item.n}</span>
                   <div>
                     <h3 className="font-heading text-xl font-bold text-[var(--blue-deep)]">{item.title}</h3>
                     <p className="mt-2 leading-7 text-slate-600">{item.desc}</p>
@@ -313,7 +313,7 @@ export default function AlquileresPage() {
                       </div>
                     ))}
                   </div>
-                  <p className="mt-8 border-t border-[var(--blue-deep)]/14 pt-4 text-sm leading-6 text-slate-500">
+                  <p className="mt-8 border-t border-[var(--blue-deep)]/14 pt-4 text-sm leading-6 text-slate-600">
                     La disponibilidad depende de las fechas, el presupuesto, el perfil y las
                     condiciones de cada propiedad.
                   </p>
@@ -366,7 +366,7 @@ export default function AlquileresPage() {
                           }
                         >
                           <div>
-                            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--green)]">{step.n}</p>
+                            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#256638]">{step.n}</p>
                             <h3 className="mt-2 font-heading text-xl font-bold">{step.title}</h3>
                             <p className="mt-3 max-w-md leading-7 text-slate-600">{step.desc}</p>
                           </div>
@@ -386,7 +386,7 @@ export default function AlquileresPage() {
                       </article>
                     );
                   })}
-                  <p className="sm:col-span-2 border border-[#D7C3AA] bg-[#FFF8EC] p-5 text-sm leading-6 text-slate-500 shadow-[0_24px_70px_-60px_rgba(0,0,0,0.45)] sm:p-6">
+                  <p className="sm:col-span-2 border border-[#D7C3AA] bg-[#FFF8EC] p-5 text-sm leading-6 text-slate-600 shadow-[0_24px_70px_-60px_rgba(0,0,0,0.45)] sm:p-6">
                     No prestamos asesoramiento jurídico sobre el contrato. Para la revisión legal del
                     contrato de arrendamiento, recomendamos asesoramiento jurídico independiente.
                   </p>
@@ -436,7 +436,7 @@ export default function AlquileresPage() {
                     <WhatsAppButton
                       href={wStudents}
                       location="alquileres-perfil-estudiantes"
-                      className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#FFF8EC] underline decoration-[var(--green)]/70 underline-offset-4 hover:text-[var(--green)]"
+                      className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#FFF8EC] underline decoration-[var(--green)]/70 underline-offset-4 hover:text-[#256638]"
                     >
                       Soy estudiante <ArrowRight className="h-4 w-4" />
                     </WhatsAppButton>
@@ -470,7 +470,7 @@ export default function AlquileresPage() {
                   <WhatsAppButton
                     href={wFamilies}
                     location="alquileres-perfil-familias"
-                    className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#FFF8EC] underline decoration-[var(--green)]/70 underline-offset-4 hover:text-[var(--green)]"
+                    className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#FFF8EC] underline decoration-[var(--green)]/70 underline-offset-4 hover:text-[#256638]"
                   >
                     Somos familia o profesional <ArrowRight className="h-4 w-4" />
                   </WhatsAppButton>
@@ -481,14 +481,14 @@ export default function AlquileresPage() {
             <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-[var(--blue-deep)]/10 pt-8 sm:flex-row sm:items-center">
               <div>
                 <h3 className="font-semibold text-[var(--blue-deep)]">Academias, relocation y asesorías</h3>
-                <p className="mt-1 text-sm text-slate-500">
+                <p className="mt-1 text-sm text-slate-600">
                   Si trabajas con perfiles internacionales y quieres derivar casos de vivienda + seguro.
                 </p>
               </div>
               <WhatsAppButton
                 href={wPartner}
                 location="alquileres-perfil-colaboradores"
-                className="inline-flex flex-none items-center gap-2 text-sm font-semibold text-[var(--blue-deep)] underline decoration-[var(--blue-deep)]/25 underline-offset-4 hover:text-[var(--green)]"
+                className="inline-flex flex-none items-center gap-2 text-sm font-semibold text-[var(--blue-deep)] underline decoration-[var(--blue-deep)]/25 underline-offset-4 hover:text-[#256638]"
               >
                 Hablar sobre colaboración
               </WhatsAppButton>
@@ -533,7 +533,7 @@ export default function AlquileresPage() {
                   <WhatsAppButton
                     href={wPeru}
                     location="alquileres-vip-global-peru"
-                    className="mt-5 inline-flex text-sm font-semibold text-[#FFF8EC] underline decoration-[var(--green)]/60 underline-offset-4 hover:text-[var(--green)]"
+                    className="mt-5 inline-flex text-sm font-semibold text-[#FFF8EC] underline decoration-[var(--green)]/60 underline-offset-4 hover:text-[#256638]"
                   >
                     Empezar mi proceso desde Perú
                   </WhatsAppButton>
@@ -561,21 +561,21 @@ export default function AlquileresPage() {
                 <details key={f.q} className="group rounded-[8px] border border-[var(--blue-deep)]/10 bg-[#F7F3EA] p-5">
                   <summary className="flex cursor-pointer items-center justify-between gap-4 font-semibold text-[var(--blue-deep)]">
                     {f.q}
-                    <span className="text-[var(--green)] transition-transform group-open:rotate-45">+</span>
+                    <span className="text-[#256638] transition-transform group-open:rotate-45">+</span>
                   </summary>
                   <p className="mt-3 leading-relaxed text-slate-600">{f.a}</p>
                 </details>
               ))}
             </div>
 
-            <div className="mt-8 rounded-[8px] border border-[var(--blue-deep)]/10 bg-[#F7F3EA] p-5 text-sm leading-6 text-slate-500">
+            <div className="mt-8 rounded-[8px] border border-[var(--blue-deep)]/10 bg-[#F7F3EA] p-5 text-sm leading-6 text-slate-600">
               <p>
                 Las viviendas están sujetas a disponibilidad, condiciones del propietario,
                 estudio del perfil y aceptación de la documentación aportada. Las características
                 de cada alquiler y los servicios prestados se informarán antes de iniciar el
                 proceso.
               </p>
-              <p className="mt-3 text-slate-400">{coordinatorLine}</p>
+              <p className="mt-3 text-slate-600">{coordinatorLine}</p>
             </div>
           </div>
         </section>
@@ -588,7 +588,7 @@ export default function AlquileresPage() {
             <div className="mt-8 flex flex-col items-start gap-4">
               <a
                 href="#solicitar"
-                className="inline-flex items-center justify-center gap-2 rounded-[8px] bg-[var(--green)] px-6 py-3.5 font-semibold text-[var(--blue-deep)] transition-all hover:brightness-105"
+                className="inline-flex items-center justify-center gap-2 rounded-[8px] bg-[#256638] px-6 py-3.5 font-semibold text-white transition-all hover:brightness-105"
               >
                 Iniciar mi búsqueda
                 <ArrowRight className="h-4 w-4" />

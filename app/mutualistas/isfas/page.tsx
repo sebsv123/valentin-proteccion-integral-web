@@ -88,7 +88,7 @@ export default function IsfasPage() {
           <nav className={styles.heroChoices} aria-label="Elige tu modalidad">
             <a href="#asisa" data-isfas-track="entidad_asisa" data-isfas-entity="asisa">Soy ASISA <ArrowRight aria-hidden="true" size={17} /></a>
             <a href="#adeslas" data-isfas-track="entidad_adeslas" data-isfas-entity="adeslas">Soy Adeslas <ArrowRight aria-hidden="true" size={17} /></a>
-            <a href="#modalidad" data-isfas-track="modalidad_desconocida" data-isfas-entity="unknown" aria-label="No sé qué modalidad tengo"><span className={styles.unknownLong}>No sé mi modalidad</span><span className={styles.unknownShort}>No lo sé</span><ArrowRight aria-hidden="true" size={17} /></a>
+            <a href="#modalidad" data-isfas-track="modalidad_desconocida" data-isfas-entity="unknown"><span className={styles.unknownLong}>No sé mi modalidad</span><span className={styles.unknownShort}>No lo sé</span><ArrowRight aria-hidden="true" size={17} /></a>
           </nav>
           <nav className={styles.heroUtility} aria-label="Accesos directos">
             <a href="#buscar-medico"><Search aria-hidden="true" size={19} /> Cuadro médico ASISA / Adeslas</a>

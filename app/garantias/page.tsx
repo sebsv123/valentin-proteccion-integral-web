@@ -59,14 +59,14 @@ export default function GarantiasPage() {
           <div className="container-shell text-center max-w-4xl mx-auto">
             <motion.p
               variants={fadeUp} initial="hidden" animate="show" custom={0}
-              className="kicker text-indigo-400"
+              className="kicker !text-indigo-300"
             >
               NUESTRAS GARANTÍAS
             </motion.p>
 
             <motion.h1
               variants={fadeUp} initial="hidden" animate="show" custom={1}
-              className="section-title text-white mt-4"
+              className="section-title !text-white mt-4"
             >
               Lo que prometemos,{" "}
               <span className="text-gradient from-indigo-400 to-[#5ba4f5]">
@@ -77,7 +77,7 @@ export default function GarantiasPage() {
 
             <motion.p
               variants={fadeUp} initial="hidden" animate="show" custom={2}
-              className="section-copy text-white/60 mt-6 max-w-2xl mx-auto"
+              className="section-copy !text-white/85 mt-6 max-w-2xl mx-auto"
             >
               Estas son las garantías que puedes exigirnos desde el primer día. Sin excusas. Sin condiciones ocultas.
             </motion.p>

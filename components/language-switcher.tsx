@@ -53,7 +53,7 @@ export function LanguageSwitcher({ tone = 'dark', appearance = 'pill' }: { tone?
   const locale = useLocale() as BlogLocale;
   const pathname = usePathname();
   const t = useTranslations('common');
-  const mutedText = tone === 'light' ? 'text-white/50' : 'text-[#0b2e6b]/50';
+  const mutedText = tone === 'light' ? 'text-white/85' : 'text-[#0b2e6b]/80';
   const activeText = tone === 'light' ? 'text-white' : 'text-[#0b2e6b]';
   const controlStyle = tone === 'light'
     ? 'border-white/20 text-white/90 hover:bg-white/10'
@@ -81,25 +81,25 @@ export function LanguageSwitcher({ tone = 'dark', appearance = 'pill' }: { tone?
   const supported = (visaPath && Boolean(visaPair)) || supportedPathnames.has(effectivePathname) || blogEquivalent;
 
   const pilotTarget = pilotLanguageTarget(pathname, locale);
-  if (pilotTarget) return <a href={withBlueprintReferral(pilotTarget, partner)} hrefLang={locale === 'es' ? 'en' : 'es'} className={controlClassName} aria-label={locale === 'es' ? 'Leer en inglés' : 'Read in Spanish'}>ES / EN</a>;
+  if (pilotTarget) return <a href={withBlueprintReferral(pilotTarget, partner)} hrefLang={locale === 'es' ? 'en' : 'es'} className={controlClassName} aria-label={locale === 'es' ? 'ES / EN · Leer en inglés' : 'ES / EN · Read in Spanish'}>ES / EN</a>;
 
   if (!supported || localeUnavailable) {
     return <span className={`inline-flex min-w-[62px] shrink-0 justify-center whitespace-nowrap text-xs font-semibold ${tone === 'light' ? 'text-white/45' : 'text-[#0b2e6b]/45'}`} title="English version not available for this page" aria-disabled="true">ES / EN</span>;
   }
 
   const targetLocale = locale === 'es' ? 'en' : 'es';
-  if (visaPair) return <a href={withBlueprintReferral(visaPair[targetLocale === 'en' ? 1 : 0], partner)} className={controlClassName} aria-label={`${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`}>ES / EN</a>;
+  if (visaPair) return <a href={withBlueprintReferral(visaPair[targetLocale === 'en' ? 1 : 0], partner)} className={controlClassName} aria-label={`ES / EN · ${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`}>ES / EN</a>;
   if (effectivePathname === '/blog') {
-    return <a href={targetLocale === 'en' ? '/en/blog' : '/blog'} aria-label={`${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`} className={controlClassName}><span className={languageText(locale === 'es')}>ES</span><span className={appearance === 'plain' ? activeText : mutedText}>/</span><span className={languageText(locale === 'en')}>EN</span></a>;
+    return <a href={targetLocale === 'en' ? '/en/blog' : '/blog'} aria-label={`ES / EN · ${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`} className={controlClassName}><span className={languageText(locale === 'es')}>ES</span><span className={appearance === 'plain' ? activeText : mutedText}>/</span><span className={languageText(locale === 'en')}>EN</span></a>;
   }
   if (alternate) {
-    return <a href={withBlueprintReferral(alternate, partner)} aria-label={`${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`} className={controlClassName}><span className={languageText(locale === 'es')}>ES</span><span className={appearance === 'plain' ? activeText : mutedText}>/</span><span className={languageText(locale === 'en')}>EN</span></a>;
+    return <a href={withBlueprintReferral(alternate, partner)} aria-label={`ES / EN · ${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`} className={controlClassName}><span className={languageText(locale === 'es')}>ES</span><span className={appearance === 'plain' ? activeText : mutedText}>/</span><span className={languageText(locale === 'en')}>EN</span></a>;
   }
   if (effectivePathname === '/') {
     return (
       <a
         href={targetLocale === 'en' ? '/en' : '/'}
-        aria-label={`${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`}
+        aria-label={`ES / EN · ${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`}
         className={controlClassName}
       >
         <span className={languageText(locale === 'es')}>ES</span>
@@ -116,7 +116,7 @@ export function LanguageSwitcher({ tone = 'dark', appearance = 'pill' }: { tone?
       href={selection && effectivePathname === '/contacto'
         ? withBlueprintReferral(contactHref(targetLocale, selection.product), selection.partner)
         : withBlueprintReferral(targetHref, partner)}
-      aria-label={`${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`}
+      aria-label={`ES / EN · ${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`}
       className={controlClassName}
     >
       <span className={languageText(locale === 'es')}>ES</span>

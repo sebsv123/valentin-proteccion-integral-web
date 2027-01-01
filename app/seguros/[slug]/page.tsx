@@ -146,7 +146,7 @@ export async function ProductPageView({ slug, locale = 'es' }: { slug: string; l
                     href={en ? `https://wa.me/34603448765?text=${encodeURIComponent(product.whatsappMessage)}` : 'https://wa.me/34603448765?text=Hola%2C%20quiero%20orientaci%C3%B3n%20sobre%20un%20seguro%20de%20viaje.'}
                     className={cn(
                       buttonVariants({ size: 'lg' }),
-                      'h-14 px-8 text-lg font-bold bg-emerald-500 hover:bg-emerald-600 text-white gap-2 inline-flex items-center'
+                      'h-14 px-8 text-lg font-bold bg-emerald-800 hover:bg-emerald-900 text-white gap-2 inline-flex items-center'
                     )}
                   >
                       <WhatsAppIcon className="h-5 w-5" />

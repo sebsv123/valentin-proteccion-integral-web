@@ -1,18 +1,18 @@
 .route { overflow-x: clip; }
 .page { overflow: hidden; background: #f8f6f1; color: #17334a; }
-.eyebrow { display: flex; align-items: center; gap: .6rem; margin: 0 0 1.25rem; color: #2c817b; font: 700 .72rem/1.4 var(--font-body), sans-serif; letter-spacing: .2em; }
+.eyebrow { display: flex; align-items: center; gap: .6rem; margin: 0 0 1.25rem; color: #1d6964; font: 700 .72rem/1.4 var(--font-body), sans-serif; letter-spacing: .2em; }
 .flagMark { position: relative; display: inline-block; flex: 0 0 auto; width: 26px; height: 17px; border-radius: 2px; background: linear-gradient(180deg, #ff9933 0%, #ff9933 33%, #fffaf0 33%, #fffaf0 66%, #128807 66%, #128807 100%); box-shadow: 0 2px 6px rgba(7,54,93,.18); }
 .flagMark::after { position: absolute; top: 50%; left: 50%; width: 4px; height: 4px; border-radius: 50%; background: #07365d; content: ''; transform: translate(-50%, -50%); }
 
 /* ── Shared type + CTA system ── */
 .hero h1, .indiaCopy h2, .aaraIntro h2, .spainCopy h2, .ctaOverlay h2 { margin: 0; color: #07365d; font-family: var(--font-heading), serif; font-weight: 700; letter-spacing: -.055em; line-height: .95; }
-.hero h1 em, .indiaCopy h2 em, .aaraIntro h2 em, .spainCopy h2 em, .ctaOverlay h2 em, .culturalOverlay h2 em { color: #c1571f; font-style: normal; }
+.hero h1 em, .indiaCopy h2 em, .aaraIntro h2 em, .spainCopy h2 em, .ctaOverlay h2 em, .culturalOverlay h2 em { color: #a14512; font-style: normal; }
 .primaryCta, .secondaryCta, .ctaGhost { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 52px; padding: .85rem 1.3rem; font-size: .87rem; font-weight: 800; text-decoration: none; }
-.primaryCta { background: #f28c28; color: white; transition: transform .18s ease, background .18s ease; }
+.primaryCta { background: #b74b09; color: white; transition: transform .18s ease, background .18s ease; }
 .primaryCta:hover { background: #ff9d3c; transform: translateY(-2px); }
 .primaryCta svg { width: 17px; }
 .secondaryCta, .ctaGhost { color: #07365d; padding-inline: .4rem; }
-.secondaryCta svg, .ctaGhost svg { width: 17px; color: #2c817b; }
+.secondaryCta svg, .ctaGhost svg { width: 17px; color: #1d6964; }
 .ctaGhost { color: white; }
 .ctaGhost svg { color: #9edbd1; }
 
@@ -27,11 +27,11 @@
 .hero h1 { max-width: 620px; font-size: clamp(3.4rem, 4.7vw, 5.1rem); }
 .heroCopy { max-width: 500px; margin: 1.9rem 0 2rem; color: #4c6472; font-size: 1.03rem; line-height: 1.75; }
 .heroActions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.3rem; }
-.trustCues { grid-area: trust; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1.6rem 0 0; color: #5c7481; font-size: .74rem; font-weight: 700; letter-spacing: .05em; }
-.trustCues i { margin-right: .5rem; color: #f28c28; font-size: .9rem; font-style: normal; }
+.trustCues { grid-area: trust; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1.6rem 0 0; color: #486170; font-size: .74rem; font-weight: 700; letter-spacing: .05em; }
+.trustCues i { margin-right: .5rem; color: #9f5009; font-size: .9rem; font-style: normal; }
 .partnerSignature { grid-area: partner; display: flex; align-items: center; gap: .9rem; margin-top: 2.1rem; padding-top: 1.3rem; border-top: 1px solid rgba(7,54,93,.16); }
 .partnerSignatureLogo { height: 30px; width: auto; object-fit: contain; }
-.partnerSignature i { color: #c1571f; font-size: 1.05rem; font-style: normal; }
+.partnerSignature i { color: #a14512; font-size: 1.05rem; font-style: normal; }
 .partnerSignature span { color: #07365d; font-size: .7rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
 .heroMedia { grid-area: media; align-self: center; position: relative; z-index: 1; }
 .heroMediaFrame { position: absolute; top: 20px; right: -20px; bottom: -20px; left: 20px; z-index: 0; border: 1.5px solid rgba(193,87,31,.32); border-radius: 22px; }
@@ -39,11 +39,11 @@
 .heroPhoto img { object-fit: cover; object-position: 50% 32%; }
 .heroFloatCard { position: absolute; right: 1.6rem; bottom: -1.9rem; left: 1.6rem; z-index: 2; padding: 1.15rem 1.35rem; background: white; box-shadow: 0 26px 50px -22px rgba(7,54,93,.4); }
 .heroFloatCard strong { display: block; color: #07365d; font-family: var(--font-heading), serif; font-size: 1.15rem; font-weight: 700; letter-spacing: -.02em; }
-.heroFloatCard strong i { color: #c1571f; font-style: normal; }
-.heroFloatCard > span { display: block; margin-top: .35rem; color: #5c7481; font-size: .72rem; font-weight: 700; letter-spacing: .04em; }
+.heroFloatCard strong i { color: #a14512; font-style: normal; }
+.heroFloatCard > span { display: block; margin-top: .35rem; color: #486170; font-size: .72rem; font-weight: 700; letter-spacing: .04em; }
 .heroRoute { display: flex; align-items: center; gap: .5rem; margin-top: .8rem; }
-.heroRoute em { color: #c1571f; font-size: .62rem; font-style: normal; font-weight: 800; letter-spacing: .12em; }
-.heroRoute em:last-child { color: #187d6f; }
+.heroRoute em { color: #a14512; font-size: .62rem; font-style: normal; font-weight: 800; letter-spacing: .12em; }
+.heroRoute em:last-child { color: #126557; }
 .heroRoute i { width: 26px; height: 1px; background: linear-gradient(90deg, #c1571f, #187d6f); font-style: normal; }
 
 /* ── 02 India editorial ── */
@@ -61,13 +61,13 @@
 .aaraIntro h2 { max-width: 640px; font-size: clamp(2.7rem, 4vw, 4.2rem); }
 .aaraLogoCard { display: flex; align-items: center; justify-content: center; width: 340px; height: 168px; padding: 1.4rem; border: 1px solid rgba(7,54,93,.14); background: white; box-shadow: 0 24px 48px -24px rgba(7,54,93,.28); }
 .aaraLogoCard img { width: 100%; height: 100%; object-fit: contain; }
-.aaraCopy { max-width: 660px; margin: 2.4rem 0 0; color: #60717c; font-size: 1.02rem; line-height: 1.85; }
+.aaraCopy { max-width: 660px; margin: 2.4rem 0 0; color: #4b606c; font-size: 1.02rem; line-height: 1.85; }
 .aaraSteps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; margin-top: 5rem; padding-top: 1.4rem; border-top: 1px solid rgba(7,54,93,.26); }
 .aaraStep { position: relative; padding-top: 1.2rem; }
-.aaraStep::before { position: absolute; top: -1.4rem; left: 0; width: 8px; height: 8px; border-radius: 50%; background: #f28c28; content: ''; }
-.aaraStep span { color: #c1571f; font-family: var(--font-heading), serif; font-size: 2.1rem; letter-spacing: -.04em; }
+.aaraStep::before { position: absolute; top: -1.4rem; left: 0; width: 8px; height: 8px; border-radius: 50%; background: #b74b09; content: ''; }
+.aaraStep span { color: #a14512; font-family: var(--font-heading), serif; font-size: 2.1rem; letter-spacing: -.04em; }
 .aaraStep h3 { margin: .6rem 0 .5rem; color: #07365d; font-size: .78rem; letter-spacing: .16em; }
-.aaraStep p { margin: 0; color: #60717c; font-size: .87rem; line-height: 1.6; }
+.aaraStep p { margin: 0; color: #4b606c; font-size: .87rem; line-height: 1.6; }
 
 
 /* ── 05 Spain next ── */
@@ -76,7 +76,7 @@
 .spainCopy { min-width: 0; }
 .spainCopy h2 { max-width: 440px; font-size: clamp(2.4rem, 3.2vw, 3.3rem); }
 .spainCopy p { max-width: 440px; margin: 1.7rem 0 0; color: #4c6472; font-size: 1.02rem; line-height: 1.8; }
-.spainSecondary { color: #6b7d88 !important; font-size: .92rem !important; }
+.spainSecondary { color: #536571 !important; font-size: .92rem !important; }
 .spainPhoto { position: relative; height: clamp(440px, 40vw, 600px); overflow: hidden; border-radius: 24px; box-shadow: 0 34px 70px -30px rgba(7,54,93,.3); }
 .spainPhoto img { object-fit: cover; object-position: 50% 40%; }
 

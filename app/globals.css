@@ -22,6 +22,7 @@
 }
 
 html { scroll-behavior: smooth; }
+html:has(:focus-visible) { scroll-behavior: auto; }
 body {
   min-height: 100vh;
   background: var(--bg);
@@ -106,20 +107,20 @@ img { max-width: 100%; height: auto; }
   transition: transform .16s ease, box-shadow .16s ease, background .16s ease, border-color .16s ease; padding: 1.02rem 1.5rem;
 }
 .btn-primary:hover,.btn-secondary:hover,.btn-ghost:hover,.btn-whatsapp:hover { transform: translateY(-1px); }
-.btn-primary { background: var(--orange); color: white; box-shadow: 0 16px 34px rgba(242,140,40,.24); }
+.btn-primary { background: var(--orange); color: var(--blue-deep); box-shadow: 0 16px 34px rgba(242,140,40,.24); }
 .btn-secondary { background: var(--blue-deep); color: white; box-shadow: 0 16px 34px rgba(18,59,104,.22); }
-.btn-whatsapp { background: #128C7E; color: white; box-shadow: 0 16px 34px rgba(18,140,126,.22); }
+.btn-whatsapp { background: #087967; color: white; box-shadow: 0 16px 34px rgba(18,140,126,.22); }
 .btn-ghost { background: white; color: var(--blue-deep); border: 1px solid var(--border); }
 
 .input-ui,.select-ui,.textarea-ui {
   width: 100%; border-radius: 18px; border: 1px solid var(--border); background: #fff; color: var(--text);
-  padding: 1rem 1rem; font-size: 1rem; outline: none; transition: border-color .16s ease, box-shadow .16s ease;
+  padding: 1rem 1rem; font-size: 1rem; transition: border-color .16s ease, box-shadow .16s ease;
 }
 .input-ui:focus,.select-ui:focus,.textarea-ui:focus { border-color: rgba(15,94,156,.45); box-shadow: 0 0 0 4px rgba(15,94,156,.12); }
 
 .floating-whatsapp {
   position: fixed; right: 20px; bottom: 20px; z-index: 70; align-items: center; gap: .5rem;
-  border-radius: 999px; background: #128C7E; color: #fff; padding: .95rem 1.15rem; font-weight: 700;
+  border-radius: 999px; background: #087967; color: #fff; padding: .95rem 1.15rem; font-weight: 700;
   box-shadow: 0 18px 40px rgba(18,140,126,.28);
 }
 .mobile-cta-bar {
@@ -246,7 +247,8 @@ img { max-width: 100%; height: auto; }
 
 /* Focus visible */
 :focus-visible {
-  outline: 2px solid var(--blue);
+  outline: 3px solid var(--blue);
+  box-shadow: 0 0 0 3px white;
   outline-offset: 2px;
   border-radius: 8px;
 }
@@ -454,6 +456,7 @@ img { max-width: 100%; height: auto; }
 .fade-up:nth-child(4) { transition-delay: 0.24s; }
 
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   *,
   *::before,
   *::after {

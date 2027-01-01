@@ -174,9 +174,9 @@ export default function ReviewsCarousel({ reviews, rating, user_ratings_total, l
               key={i}
               onClick={() => setCurrent(i)}
               aria-label={`${locale === 'en' ? 'View review' : 'Ver reseña'} ${i + 1}`}
-              className={`h-2 w-2 rounded-full transition-all duration-300 origin-center ${
+              className={`h-6 w-6 border-8 border-transparent bg-clip-padding rounded-full transition-all duration-300 origin-center ${
                 i === current
-                  ? 'bg-blue-600 scale-x-[2.5]'
+                  ? 'bg-blue-600 ring-1 ring-blue-600'
                   : 'bg-gray-300 opacity-60 hover:opacity-80'
               }`}
             />
