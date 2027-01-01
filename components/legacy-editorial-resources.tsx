@@ -46,7 +46,9 @@ export function LegacyEditorialResources({
                   className="text-[var(--blue)] underline"
                   href={t.href}
                 >
-                  {t.name} →
+                  {!en && id === "blog-health-insurance-cost-madrid" && t.article === pilotPath("copays", "es")
+                    ? "Repetir el cálculo con mis dos ofertas"
+                    : t.name} →
                 </ReferralLink>
                 <p className="mt-1 text-sm leading-6">{t.description}</p>
               </li>

@@ -330,6 +330,13 @@ export async function renderPilot(
                   {id === 'switch' && !en && section.id === 'fechas' && (
                     <p><a href="#herramienta">Preparar mi calendario de cambio de seguro</a></p>
                   )}
+                  {en && id === 'funeral' && section.id === 'modalidades' && isPilotPublished('single') && (
+                    <p>
+                      <Link href={pilotPath('single', locale)}>
+                        Compare single-premium funeral insurance with regular payments
+                      </Link>
+                    </p>
+                  )}
                   {section.sources.length > 0 && (
                     <p className={styles.sourceRefs}>
                       {en ? 'Evidence' : 'Fuentes'}:{' '}
