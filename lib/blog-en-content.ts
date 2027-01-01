@@ -636,6 +636,16 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
       "content": [
         "A domestic health policy provides the services specified in its network and territory. It may include limited travel assistance. Travel insurance arranges benefits for a trip, while long-term international health insurance addresses a different need. Mentioning medical care does not make these products interchangeable.",
         "Identify the destination, duration, purpose and planned activities before comparing. Check where you may buy the policy and whether an already-started trip, long stay or work abroad requires a different plan. This guide does not establish a universal daily price or a universally adequate medical limit."
+      ],
+      "openingLinks": [
+        {
+          "href": "#travel-assistance",
+          "label": "I need help while travelling"
+        },
+        {
+          "href": "/en/insurance/travel-insurance",
+          "label": "I’m comparing cover before a trip"
+        }
       ]
     },
     {
@@ -655,9 +665,10 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
     {
       "heading": "If you need help during a trip",
       "content": [
-        "Keep the policy number and assistance contact available offline. In a genuine emergency, use local emergency services. Where possible, contact the assistance team before arranging services yourself so you understand the process.",
+        "In an emergency, call local emergency services first. For help under your policy, look for the assistance number in your policy documents, insurance card or insurer’s app. Call the assistance team and follow its instructions on providers and prior approval where possible. Keep the policy number and assistance contact available offline.",
         "Retain medical reports, invoices, payment evidence and communications. Establish whether the insurer pays the provider directly or requires you to pay and seek reimbursement. Provider or authorisation conditions may apply to particular benefits, but must not be used as a reason to delay emergency help."
-      ]
+      ],
+      "anchor": "travel-assistance"
     },
     {
       "heading": "Before paying",

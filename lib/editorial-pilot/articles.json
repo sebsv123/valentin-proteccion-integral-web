@@ -1469,11 +1469,11 @@
         "category": "Property and protection",
         "title": "Buying Property in Spain as a Foreigner: How to Protect Your New Home",
         "subtitle": "Signing the purchase is not the end of preparation. Decide which assets to insure, how the property is used and who can help when you are outside Spain.",
-        "metaTitle": "Protect Your Property in Spain | International Owners | VPI",
+        "metaTitle": "Home insurance in Spain for international owners | VPI",
         "metaDescription": "Protect your Spanish property according to its use: rebuilding value, contents, liability, absences and mortgage. Planning tool and checklist.",
         "imageAlt": "Hand holding keys beside a model house.",
         "imageCredit": "Atlantic Ambience / Pexels. Illustrative stock photograph; not a VPI property transaction.",
-        "quick": "Plan home insurance around actual use, rebuilding cost, belongings and liability. The purchase price and the building community’s policy are not substitutes for that review.",
+        "quick": "Buying a home in Spain? Whether you live here year-round or visit for a few months, tell the insurer how you use the property. Check rebuilding costs, belongings and liability separately from the cover arranged by the owners’ association.",
         "note": "Sources checked on 5 December 2026. Confirm the individual offer and applicable terms before purchasing.",
         "sections": [
           {
@@ -1531,7 +1531,7 @@
             "id": "distancia",
             "title": "Absences, assistance and legal protection",
             "paragraphs": [
-              "If you live abroad, record the longest interval without visits and compare it with the definition of unoccupancy. Ask about required precautions, such as shutting off water, supervision or reporting an absence. There is no single number of days that should be applied to every benefit and product.",
+              "Whether you live in Spain or abroad, check how the policy defines an unoccupied home. Tell the insurer how long the property may be empty and ask whether you need to turn off the water, arrange visits or report an absence. Check which conditions apply to each benefit.",
               "An assistance phone number is different from having every repair paid for. Review call-out, labour, materials, emergency work and optional services. An authorised local contact may help with access; agree what that person can manage and how an intervention is approved.",
               "Some offers advertise protection relating to unlawful occupation, including the ASISA Home page reviewed. Check the actual defence, expenses, exclusions and scope in the offer and terms. It does not imply automatic eviction, a guaranteed timescale or cover for every tenant dispute. Distinguish unlawful occupation, unpaid rent and legal recovery of possession."
             ],
@@ -1649,7 +1649,13 @@
           }
         ],
         "closingTitle": "Prepare your home insurance enquiry",
-        "closing": "VPI can help organise use, insured values and terms for the options it arranges. Bring property documents and the questions in this guide; cover depends on the insurer’s offer and acceptance."
+        "closing": "VPI can help organise use, insured values and terms for the options it arranges. Bring property documents and the questions in this guide; cover depends on the insurer’s offer and acceptance.",
+        "quickLinks": [
+          {
+            "href": "#distancia",
+            "label": "What if my home is empty for months?"
+          }
+        ]
       }
     },
     "corporate": {

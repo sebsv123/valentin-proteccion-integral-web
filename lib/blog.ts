@@ -1341,8 +1341,10 @@ const originalBlogPosts: BlogPost[] = [
       ]
     },
     {
-      "heading": "Compara coste y continuidad",
+      "heading": "¿Cuánto pagaría en cada visita?",
       "content": [
+        "Anota la prima del seguro una sola vez para el periodo que comparas. Después, prepara una fila por visita con la fase del tratamiento, el acto dental previsto, qué incluye la póliza y el importe que pagarías en clínica.",
+        "Por ejemplo, si el presupuesto de ortodoncia incluye el estudio, la colocación y los ajustes, pide el calendario de pagos. Marca qué actos ya están incluidos en cada cuota para no volver a sumarlos. Comprueba por separado los retenedores y el mantenimiento.",
         "Suma prima y tratamientos previstos sin contar dos veces una partida ya incluida. Compara el mismo plan clínico. No se publican descuentos universales ni tarifas históricas como actuales.",
         "Comprueba clínica, profesional, citas, carencias si existen y qué ocurre si cambias de clínica o cancelas durante un tratamiento. La financiación dental puede ser otro contrato: separa coste del seguro, tratamiento y financiación."
       ]
@@ -1529,14 +1531,22 @@ const originalBlogPosts: BlogPost[] = [
       "content": [
         "No existe un capital único ni una póliza obligatoria idéntica para todas las empresas de Madrid. Identifica actividad, ámbito funcional y territorial, personas afectadas y convenio aplicable. Consulta su publicación oficial, modificaciones y vigencia; un código de actividad por sí solo no resuelve todas las dudas de encuadramiento.",
         "El Estatuto de los Trabajadores regula la fuerza vinculante de los convenios y su registro y publicación. REGCON, BOE y, cuando corresponda, BOCM permiten localizar textos. Si el ámbito plantea dudas, coordina la identificación con tu asesoría laboral antes de solicitar una póliza."
+      ],
+      "openingLinks": [
+        {
+          "href": "#ficha-convenio",
+          "label": "Revisar el seguro de convenio de mi empresa"
+        }
       ]
     },
     {
       "heading": "Convierte la cláusula en una ficha de contratación",
       "content": [
         "Transcribe el artículo y registra cada contingencia: fallecimiento, grado de incapacidad definido, accidente laboral, no laboral o enfermedad cuando proceda. Anota capital por supuesto, personas incluidas, periodo, exclusiones o exigencias y cómo se actualizan las obligaciones. No sustituyas esos datos por una cifra supuestamente habitual.",
+        "Completa una fila por contingencia. Convenio y artículo ___ · Vigencia ___ · Supuesto cubierto ___ · Grupo profesional y número de personas ___ · Capital exigido ___ · Capital asegurado ___ · Diferencia por revisar ___.",
         "Ejemplo hipotético, no capital de un convenio real: si una obligación identificada exigiese 50.000 € para un supuesto y una póliza solo ofreciese 30.000 €, quedarían 20.000 € de diferencia para revisar. Tener un certificado no elimina esa diferencia ni acredita por sí solo cumplimiento."
-      ]
+      ],
+      "anchor": "ficha-convenio"
     },
     {
       "heading": "Tres coberturas que no se sustituyen",
@@ -1555,7 +1565,7 @@ const originalBlogPosts: BlogPost[] = [
     {
       "heading": "Qué pedir y qué conservar",
       "content": [
-        "Prepara texto del convenio y modificaciones, actividad, centros, número de personas y garantías existentes. Entrega datos personales solo cuando sean necesarios y por un canal adecuado; no publiques documentación de trabajadores.",
+        "Para una primera consulta, indica solo la actividad, el convenio, la provincia, el número de personas por grupo y los capitales que quieres revisar. Evita enviar nombres, documentos de identidad, nóminas o datos médicos.",
         "Pide una correspondencia escrita entre obligación y garantía, capitales, colectivo y fechas. No se publican rangos universales de sanciones, indemnizaciones o primas: las consecuencias dependen del incumplimiento y marco aplicable. VPI puede estudiar una propuesta dentro de sus canales, sin emitir una certificación jurídica automática."
       ]
     }
@@ -1651,13 +1661,24 @@ const originalBlogPosts: BlogPost[] = [
   "slug": "seguro-ahorro-jubilacion-madrid"
 },
   {
-  "title": "Seguro médico para autónomos en Madrid: cobertura y alcance fiscal",
-  "excerpt": "Si eres autónomo en Madrid, tu seguro médico privado puede ser deducible en el IRPF. Te explicamos cuánto, cómo y qué tipo de cobertura te conviene según tu situación.",
+  "title": "Seguro médico de autónomos en Madrid. Qué gasto puedes deducir en el IRPF",
+  "excerpt": "En estimación directa, comprueba qué parte de la prima de enfermedad puedes deducir como gasto. Dos ejemplos con 420 € y 700 € al año.",
   "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.webp",
   "imageAlt": "Ilustración: separación de gasto sanitario y condiciones de deducción fiscal.",
-  "metaTitle": "Seguro médico para autónomos en Madrid: cobertura y fiscalidad",
-  "metaDescription": "Revisa la cobertura de salud para autónomos y el alcance fiscal de las primas según la estimación directa, la normativa y tus circunstancias.",
+  "metaTitle": "Seguro médico de autónomos e IRPF en Madrid | VPI",
+  "metaDescription": "En estimación directa, comprueba qué parte de la prima de enfermedad puedes deducir como gasto. Dos ejemplos con 420 € y 700 € al año.",
   "sections": [
+    {
+      "heading": "Cómo calcular el gasto deducible de una prima de enfermedad",
+      "content": [
+        "Supón que tributas en estimación directa y cumples los requisitos para deducir tu propia prima. Con el límite ordinario de 500 € por persona, si pagaste 420 € en el año, el gasto deducible sería de 420 €. Si pagaste 700 €, serían 500 € y quedarían 200 € fuera de este límite.",
+        "Este gasto reduce el rendimiento de la actividad. No significa que Hacienda te devuelva 420 € o 500 €. Para una persona con discapacidad, el límite de esta regla asciende a 1.500 €. Comprueba con la AEAT o tu asesoría qué supuesto corresponde al ejercicio que declaras."
+      ],
+      "source": {
+        "href": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a30",
+        "label": "Ley del IRPF, artículo 30.2.5.ª a)"
+      }
+    },
     {
       "heading": "Cobertura y tratamiento fiscal son decisiones distintas",
       "content": [
@@ -1688,13 +1709,12 @@ const originalBlogPosts: BlogPost[] = [
       "content": [
         "Elige según servicios, red, aceptación y coste anual. Compara prima y copagos con coberturas equivalentes; una edad o frecuencia de uso no demuestra por sí sola cuál es más barato.",
         "Comprueba hospitalización, autorizaciones, exclusiones y carencias. Las necesidades preventivas y los chequeos deben valorarse con profesionales sanitarios; no se prescribe un programa por una edad genérica ni se garantiza evitar una baja."
-      ]
-    },
-    {
-      "heading": "Cómo entender el límite sin convertirlo en una promesa",
-      "content": [
-        "Si una prima elegible anual es de 420 €, el gasto deducible no puede superar lo efectivamente pagado. Si es de 700 €, el límite legal puede restringir la cantidad considerada bajo esta regla. El resultado fiscal depende de la situación del contribuyente y no puede calcularse como un ahorro universal.",
-        "La disponibilidad de especialistas, telemedicina, autorizaciones y tiempos depende de la modalidad y de la póliza. Compruébalo antes de elegir por precio o por una promesa general."
+      ],
+      "links": [
+        {
+          "href": "/blog/mejor-seguro-salud-autonomos-madrid",
+          "label": "Cómo elegir cobertura médica si trabajas por cuenta propia en Madrid"
+        }
       ]
     },
     {

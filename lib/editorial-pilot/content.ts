@@ -38,6 +38,7 @@ export type PilotArticle = {
     id: string;
     title: string;
     paragraphs: string[];
+    links?: { href: string; label: string }[];
     sources: string[];
   }[];
   tableTitle?: string;

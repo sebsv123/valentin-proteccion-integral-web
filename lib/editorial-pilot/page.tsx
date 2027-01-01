@@ -59,6 +59,7 @@ import { getPilotArticle, pilotSources } from './content';
 import {
   pilotPath,
   pilotAsset,
+  pilotRegistry,
   pilotReviewedFor,
   type PilotId,
   type PilotLocale,
@@ -337,6 +338,20 @@ export async function renderPilot(
                       </Link>
                     </p>
                   )}
+                  {section.links?.filter(({ href }) => {
+                    const target = (Object.keys(pilotRegistry) as PilotId[]).find(
+                      (key) => pilotPath(key, locale) === href,
+                    );
+                    return !target || isPilotPublished(target);
+                  }).map(({ href, label }) => (
+                    <p key={href}>
+                      {href.startsWith('#') ? (
+                        <a className="font-bold underline" href={href}>{label}</a>
+                      ) : (
+                        <Link className="font-bold underline" href={href}>{label}</Link>
+                      )}
+                    </p>
+                  ))}
                   {section.sources.length > 0 && (
                     <p className={styles.sourceRefs}>
                       {en ? 'Evidence' : 'Fuentes'}:{' '}
@@ -732,18 +747,11 @@ export async function renderPilot(
                         : 'Tipos de seguros de vida: riesgo, ahorro y finalidad'}{' '}
                       →
                     </Link>
-                    <Link
-                      href={
-                        en
-                          ? '/en/blog/life-insurance-cover-guide'
-                          : '/blog/seguro-de-vida-riesgo-que-es'
-                      }
-                    >
-                      {en
-                        ? 'Understanding term life insurance'
-                        : 'Qué es un seguro de vida riesgo'}{' '}
-                      →
-                    </Link>
+                    {!en && (
+                      <Link href="/blog/seguro-de-vida-riesgo-que-es">
+                        Qué es un seguro de vida riesgo →
+                      </Link>
+                    )}
                   </>
                 ) : (
                   <>
