@@ -15,12 +15,12 @@ const pages = new Map();
 for (const path of paths.filter(p => !p.includes('/blog/'))) {
   const html = await get(path);
   const links = [...html.matchAll(/<link [^>]+>/g)].map(m => m[0]);
-  assert(links.some(l => l.includes('rel="canonical"') && l.includes('href="' + origin + path + '"')), path);
+  assert(links.some(l => l.includes('rel="canonical"') && l.includes('href="' + origin + (path === '/' ? '' : path) + '"')), path);
   assert(!html.includes('href="/seguros/accidentes"'), path);
   for (const tag of ['og:title','og:description','og:image','og:image:height','og:image:width','og:image:alt','og:url','twitter:card','twitter:image']) {
     assert(html.includes('"' + tag + '" content="'), path + ' ' + tag);
   }
-  assert(html.includes('property="og:url" content="' + origin + path + '"'), path);
+  assert(html.includes('property="og:url" content="' + origin + (path === '/' ? '' : path) + '"'), path);
   pages.set(path, links.filter(l => /hreflang=/i.test(l)).sort());
 }
 for (const [path, links] of pages) {
