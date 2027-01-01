@@ -22,6 +22,16 @@ for (const path of paths.filter(p => !p.includes('/blog/'))) {
   }
   assert(html.includes('property="og:url" content="' + origin + (path === '/' ? '' : path) + '"'), path);
   pages.set(path, links.filter(l => /hreflang=/i.test(l)).sort());
+  const record = xml.split('<url>').find(row => row.includes('<loc>' + origin + (path === '/' ? '' : path) + '</loc>'));
+  const alternates = tags => tags.map(tag => [
+    tag.match(/hreflang="([^"]+)"/i)[1],
+    tag.match(/href="([^"]+)"/)[1],
+  ]).sort();
+  assert.deepEqual(alternates(record.match(/<xhtml:link[^>]+>/g) ?? []), alternates(pages.get(path)), path);
+  if (path.endsWith('/india')) {
+    assert(html.includes('property="og:image:width" content="5641"'));
+    assert(html.includes('property="og:image:height" content="3761"'));
+  }
 }
 for (const [path, links] of pages) {
   for (const link of links) {
