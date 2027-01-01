@@ -1,4 +1,5 @@
 "use client";
+import { englishProductLabels } from '@/lib/product-labels';
 import { submitLead } from '@/lib/submit-lead';
 
 import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
@@ -19,6 +20,11 @@ export function LeadForm({ defaultProduct = 'salud', compact = false, homeVarian
   const router = useRouter();
   const partner = useBlueprintPartner();
   const isEnglish = useLocale() === 'en';
+  const productName = defaultProduct === 'salud'
+    ? 'health insurance'
+    : Object.hasOwn(englishProductLabels, defaultProduct)
+      ? englishProductLabels[defaultProduct].toLowerCase()
+      : 'insurance';
   const formId = useId();
   const pending = useRef(false);
   const errorRef = useRef<HTMLDivElement>(null);
@@ -85,7 +91,7 @@ export function LeadForm({ defaultProduct = 'salud', compact = false, homeVarian
         {isEnglish ? 'If you prefer a quicker answer, you can also write to us on ' : 'Si prefieres ir más rápido, también puedes escribirnos por '}
         <a
           className="font-semibold text-[var(--blue)] underline underline-offset-4"
-          href={buildWhatsAppHref(partner === 'gottalovespain' ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es', partner) : isEnglish ? `Hello, I would like clear guidance about ${defaultProduct === 'salud' ? 'health' : defaultProduct} insurance.` : `Hola, quiero una orientación clara sobre el seguro de ${defaultProduct}.`)}
+          href={buildWhatsAppHref(partner === 'gottalovespain' ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es', partner) : isEnglish ? `Hello, I would like clear guidance about ${productName}.` : `Hola, quiero una orientación clara sobre el seguro de ${defaultProduct}.`)}
           data-wa-location="lead-form"
         >
           WhatsApp
