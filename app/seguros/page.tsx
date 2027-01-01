@@ -1,3 +1,4 @@
+import { IsfasAssistanceLink } from '@/components/isfas-assistance-link';
 import { corporateSocialImage } from '@/lib/social-image';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -136,6 +137,8 @@ export function InsuranceHubPageView({ locale = 'es' }: { locale?: 'es' | 'en' }
               );
             })}
           </div>
+
+          {!en && <IsfasAssistanceLink />}
 
           <GoogleReviewsWidget title={copy.reviews} locale={locale} />
 

@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { siteConfig } from '@/lib/site-config';
 import { Clock, ClipboardCheck, UserCircle } from 'lucide-react';
 
 interface GarantiasSectionProps {
@@ -15,7 +16,7 @@ export default function GarantiasSection({ brandColor = '#e23b4a' }: GarantiasSe
         {/* Titular */}
         <div className="text-center mb-16">
           <h2 className="text-[40px] sm:text-[48px] lg:text-[56px] font-semibold text-gray-900 leading-tight tracking-tight">
-            La garantía que <span style={{ color: brandColor }}>nadie más da</span>
+            Cómo te ayudamos <span className="text-[var(--blue-deep)]">con tu seguro</span>
           </h2>
         </div>
 
@@ -31,10 +32,10 @@ export default function GarantiasSection({ brandColor = '#e23b4a' }: GarantiasSe
               <Clock className="w-7 h-7" style={{ color: brandColor }} />
             </div>
             <h3 className="text-xl font-semibold text-gray-900 mb-3 leading-tight">
-              Te contactamos en horario
+              Respuesta a tu consulta
             </h3>
             <p className="text-gray-600 leading-relaxed">
-              Te contactamos dentro de nuestro horario de atención. Las solicitudes recibidas fuera de horario se atienden el siguiente día laborable.
+              {siteConfig.contact.schedule}
             </p>
           </div>
 
@@ -47,10 +48,10 @@ export default function GarantiasSection({ brandColor = '#e23b4a' }: GarantiasSe
               <ClipboardCheck className="w-7 h-7" style={{ color: brandColor }} />
             </div>
             <h3 className="text-xl font-semibold text-gray-900 mb-3 leading-tight">
-              Revisión anual gratuita
+              Revisión de la renovación
             </h3>
             <p className="text-gray-600 leading-relaxed">
-              Cada año revisamos tu póliza sin que tengas que pedirlo. Si encontramos algo mejor, te lo decimos.
+              Si tienes dudas antes de renovar, podemos revisar contigo la prima, las condiciones y los cambios de cobertura.
             </p>
           </div>
 
@@ -63,10 +64,10 @@ export default function GarantiasSection({ brandColor = '#e23b4a' }: GarantiasSe
               <UserCircle className="w-7 h-7" style={{ color: brandColor }} />
             </div>
             <h3 className="text-xl font-semibold text-gray-900 mb-3 leading-tight">
-              Gestor personal de por vida
+              Atención personal
             </h3>
             <p className="text-gray-600 leading-relaxed">
-              Desde el primer día tienes a Rosa o Sebastián asignados. No robots. No centralitas. Personas reales.
+              Rosa y Sebastián te ayudan a consultar tu póliza y a identificar el canal de la aseguradora para cada gestión.
             </p>
           </div>
         </div>
@@ -78,16 +79,15 @@ export default function GarantiasSection({ brandColor = '#e23b4a' }: GarantiasSe
         >
           <div className="max-w-3xl">
             <h3 
-              className="text-2xl md:text-3xl font-semibold mb-4"
-              style={{ color: brandColor }}
+              className="text-2xl md:text-3xl font-semibold mb-4 text-[var(--blue-deep)]"
             >
-              ¿Y si no cumplimos lo que prometemos?
+              ¿Qué conviene comprobar antes de contratar?
             </h3>
             <p className="text-lg md:text-xl text-gray-700 leading-relaxed mb-6">
-              Además de atenderte por WhatsApp, puedes solicitar una <strong>cita presencial</strong> en nuestra oficina de Boadilla del Monte.
+              Comprueba que la propuesta recoge las garantías que necesitas y revisa sus <strong>límites, exclusiones y fecha de efecto</strong>.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed">
-              Así de seguros estamos de lo que prometemos. Nadie en el sector ofrece esta garantía. Nosotros sí.
+              Si algo no queda claro, consúltanos por teléfono o WhatsApp. Te explicaremos qué contempla la modalidad elegida.
             </p>
           </div>
         </div>
@@ -97,14 +97,14 @@ export default function GarantiasSection({ brandColor = '#e23b4a' }: GarantiasSe
           <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-gray-100">
             <Image
               src="/images/rosa_y_sebastian.jpeg"
-              alt="Rosa y Sebastián Valentín"
+              alt="Rosa y Sebastián Valentín, cofundadores de VPI"
               fill
               className="object-cover object-[center_20%]"
             />
           </div>
           <div className="text-center sm:text-left">
             <p className="font-semibold text-gray-900">Rosa Valentín</p>
-            <p className="text-sm text-gray-500">Agente de Seguros · DGSFP: C012479234434D</p>
+            <p className="text-sm text-gray-600">{siteConfig.coFounders[0].insurerRelationship} · DGSFP {siteConfig.coFounders[0].dgsfpCode}</p>
           </div>
         </div>
 
