@@ -1,4 +1,4 @@
-import { ProductContactLink } from '@/components/product-contact-link';
+import Link from 'next/link';
 
 type ForeignersProductComparisonProps = { locale: 'es' | 'en' };
 
@@ -16,6 +16,8 @@ const products = {
     { name: 'For applicants over 70', forWho: 'Senior applicants who need an individual insurance review.', copay: 'Cover depends on the eligible product and the procedure.', waiting: 'Underwriting, health assessment and policy conditions may apply.', term: 'Confirm the actual maximum entry age and an offer suitable for your application; availability is not guaranteed.' },
   ],
 } as const;
+
+import { ProductContactLink } from '@/components/product-contact-link';
 
 export function ForeignersProductComparison({ locale }: ForeignersProductComparisonProps) {
   const en = locale === 'en';
@@ -73,6 +75,11 @@ export function ForeignersProductComparison({ locale }: ForeignersProductCompari
             {copy.steps.map((step) => <li key={step} className="rounded-xl border border-white/10 px-4 py-3">{step}</li>)}
           </ul>
           <ProductContactLink href={copy.contact} className="mt-6 inline-flex rounded-xl bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-emerald-400">{copy.cta} →</ProductContactLink>
+          <p className="mt-4 text-sm">
+            <Link href={copy.contact} className="text-white underline underline-offset-4">
+              {en ? 'Contact VPI about a different product' : 'Consultar a VPI sobre otro producto'}
+            </Link>
+          </p>
         </div>
       </div>
     </section>
