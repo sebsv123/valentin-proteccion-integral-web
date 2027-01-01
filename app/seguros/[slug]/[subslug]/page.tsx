@@ -1,3 +1,4 @@
+import { seniorHealthEs } from '@/lib/senior-health-es';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Header } from '@/components/header';
@@ -22,7 +23,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string; subslug: string }> }): Promise<Metadata> {
   const { slug, subslug } = await params;
-  const subpage = getProductSubpage(slug, subslug);
+  const subpage = slug === 'salud' && subslug === 'senior' ? seniorHealthEs : getProductSubpage(slug, subslug);
   if (!subpage) return {};
   
   return {
@@ -46,7 +47,9 @@ export const dynamic = 'force-static';
 export async function ProductSubpagePageView({ parent, subpage: originalSubpage, locale = 'es' }: { parent: string; subpage: NonNullable<ReturnType<typeof getProductSubpage>>; locale?: 'es'|'en' }) {
   const originalProduct = getProduct(parent);
   const product = originalProduct ? getLocalizedProduct(originalProduct, locale) : undefined;
-  const subpage = getLocalizedSubpage(originalSubpage, locale);
+  const subpage = locale === 'es' && parent === 'salud' && originalSubpage.slug === 'senior'
+    ? seniorHealthEs
+    : getLocalizedSubpage(originalSubpage, locale);
   if (!product || !subpage) notFound();
 
   const isSeniorEs = locale === 'es' && parent === 'salud' && subpage.slug === 'senior';
