@@ -280,7 +280,9 @@ const originalBlogPosts: BlogPost[] = [
     {
       "heading": "Cómo preparar el alta",
       "content": [
-        "Antes del parto: anota contacto y documentos exigidos. Tras el nacimiento: comunica la solicitud por el canal indicado, guarda justificante y pide fecha de efecto, prima y condiciones finales por escrito. Revisa pediatría, hospitalización, cuadro médico y cualquier autorización necesaria."
+        "Antes del parto: anota contacto y documentos exigidos. Tras el nacimiento: comunica la solicitud por el canal indicado, guarda justificante y pide fecha de efecto, prima y condiciones finales por escrito. Revisa pediatría, hospitalización, cuadro médico y cualquier autorización necesaria.",
+        "¿Qué pregunto si mi bebé sigue ingresado?",
+        "«¿Qué trámite inicio antes de salir del hospital? ¿El plazo cuenta desde el nacimiento o desde el alta hospitalaria? ¿Hay una fecha límite adicional desde el nacimiento?»"
       ]
     }
   ],

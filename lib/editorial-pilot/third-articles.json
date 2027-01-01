@@ -837,7 +837,7 @@
         "metaDescription": "Planifica la renovación o prórroga: seguro, documentación y calendario civil. Plazos diferenciados, recordatorios ICS locales y checklist gratuita.",
         "imageAlt": "Dos personas revisando documentación sobre una mesa",
         "imageCredit": "Olena Kholina / Unsplash. Escena ilustrativa; no muestra un expediente o clientes de VPI.",
-        "quick": "Revisa tres fechas por separado: autorización, periodo contractual del seguro y documentación exigida. Renovar un permiso no renueva automáticamente tu póliza, y recibir una nueva tarjeta TIE no sustituye la resolución que autoriza tu estancia o residencia.",
+        "quick": "¿Te vence antes el seguro o la residencia? Compara el final de tu autorización, las fechas de la póliza y el periodo que debes acreditar. Si renuevas una residencia no lucrativa, comprueba también que puedes demostrar la continuidad del seguro.",
         "note": "Fuentes consultadas el 8 de diciembre de 2026. Condiciones de cada producto y procedimiento sujetas a comprobación.",
         "sections": [
           {
@@ -901,7 +901,9 @@
             "paragraphs": [
               "Solicita un certificado identificando a cada asegurado, entidad, modalidad, ámbito territorial y fechas de efecto y finalización. Si el procedimiento lo exige, debe explicar las prestaciones y condiciones relevantes de forma compatible con la póliza. Un certificado no amplía una exclusión del contrato.",
               "Guarda póliza, condiciones particulares, certificado y justificantes de pago del periodo que se pide acreditar. Comprueba nombres y datos documentales en privado; no los necesitas en esta herramienta. En familia, revisa fechas y cobertura de cada miembro, no solo del titular.",
-              "No todos los certificados caducan de la misma manera ni todas las oficinas solicitan el mismo texto o idioma. Pide la documentación con la antelación indicada por la entidad y comprueba la instrucción administrativa vigente. No existe aquí una promesa de emisión inmediata o aceptación universal."
+              "No todos los certificados caducan de la misma manera ni todas las oficinas solicitan el mismo texto o idioma. Pide la documentación con la antelación indicada por la entidad y comprueba la instrucción administrativa vigente. No existe aquí una promesa de emisión inmediata o aceptación universal.",
+              "¿Qué hago si mi certificado termina antes que la póliza?",
+              "Pregunta a tu aseguradora si la cobertura sigue vigente después de esa fecha y qué documento puede emitir para el periodo restante. Contrasta las fechas con los requisitos de tu trámite."
             ],
             "sources": [
               "third-nlu",
@@ -1011,11 +1013,11 @@
         "category": "CONTINUITY AND RESIDENCE",
         "title": "Renewing Your Spanish Residency: How to Review Your Health Insurance.",
         "subtitle": "Separate the dates on your authorisation, insurance contract and certificate so you can prepare documents and maintain care.",
-        "metaTitle": "Spanish Residency Renewal and Health Insurance | VPI",
-        "metaDescription": "Plan your renewal or study extension with a civil-date calendar. Separate deadlines, local ICS reminders and a free documentation checklist.",
+        "metaTitle": "Renewing Spanish residency? Health insurance checklist | VPI",
+        "metaDescription": "Compare the dates on your policy, insurance certificate and residence permit. Use the planner to spot gaps and prepare your questions before renewal.",
         "imageAlt": "Two people reviewing documents together at a table",
         "imageCredit": "Olena Kholina / Unsplash. Illustrative scene; not VPI clients or an actual application file.",
-        "quick": "Keep three dates separate: your authorisation, the insurance contract period and the documentation required. Renewing a permit does not automatically renew a policy, and a new TIE card is not the decision authorising your stay or residence.",
+        "quick": "Does your insurance expire before your residence permit? Compare the dates on your permit and policy with the period you need to document. For a non-lucrative residence renewal, check that you can also show continuous health cover.",
         "note": "Sources checked on 8 December 2026. Check the terms of your actual product and procedure.",
         "sections": [
           {
@@ -1079,7 +1081,9 @@
             "paragraphs": [
               "Ask for a certificate identifying each insured person, the insurer, plan, territorial scope and start/end dates. Where the procedure requires it, the document should explain relevant benefits and conditions consistently with the policy. A certificate cannot expand excluded cover.",
               "Keep the policy, individual terms, certificate and payment evidence for the period you need to establish. Check names and identity-document details privately; the tool does not need them. For families, verify each member’s dates and cover rather than only the policyholder’s.",
-              "Certificates do not all have the same validity, and authorities do not all request identical wording or languages. Allow the issuing time the insurer specifies and check current administrative instructions. No immediate issue or universal acceptance is promised here."
+              "Certificates do not all have the same validity, and authorities do not all request identical wording or languages. Allow the issuing time the insurer specifies and check current administrative instructions. No immediate issue or universal acceptance is promised here.",
+              "What if my insurance certificate ends before my policy does?",
+              "Ask your insurer whether your cover continues after that date and what document it can issue for the remaining period. Check those dates against the requirements for your particular application."
             ],
             "sources": [
               "third-nlu",

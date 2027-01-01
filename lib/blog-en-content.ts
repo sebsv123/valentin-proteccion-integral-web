@@ -401,7 +401,9 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
     {
       "heading": "Prepare the enrolment request",
       "content": [
-        "Before the birth, note the contact channel and required documents. Afterwards, submit the application as instructed, keep evidence and request the start date, premium and final terms in writing. Check paediatrics, hospital care, the medical network and any authorisations."
+        "Before the birth, note the contact channel and required documents. Afterwards, submit the application as instructed, keep evidence and request the start date, premium and final terms in writing. Check paediatrics, hospital care, the medical network and any authorisations.",
+        "What should I ask if my baby is still in hospital?",
+        "“What should I do before discharge? Does the deadline run from birth or discharge? Is there also a final cut-off date based on the date of birth?”"
       ]
     }
   ],

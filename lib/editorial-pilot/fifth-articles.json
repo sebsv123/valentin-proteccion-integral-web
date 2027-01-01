@@ -9,7 +9,7 @@
         "metaDescription": "Compara primas, intereses y protección con y sin bonificación. La cuota mensual por sí sola no explica el coste de cambiar.",
         "imageAlt": "Ilustración editorial de ¿compensa sacar el seguro de vida de tu banco? calcula el ahorro real de tu hipoteca.",
         "imageCredit": "Ilustración original VPI. No representa clientes ni instalaciones reales.",
-        "quick": "Puede compensar, pero necesitas comparar coberturas equivalentes y el coste conjunto de préstamo y seguro. Primero aclara si la bonificación puede cambiar legalmente; después calcula ambos escenarios.",
+        "quick": "Para saber si te compensa cambiar, pide al banco por escrito cómo quedaría el préstamo con la nueva póliza. Compara el coste del seguro y las cuotas de la hipoteca durante el mismo periodo y revisa cuánto cobraría tu familia en cada caso.",
         "note": "Fuentes comprobadas el 10 de diciembre de 2026. La propuesta individual requiere verificar producto, documentación y aceptación.",
         "sections": [
           {
@@ -28,7 +28,9 @@
             "title": "Compara protección antes de comparar primas",
             "paragraphs": [
               "Dos pólizas con el mismo capital inicial pueden divergir pronto: una mantiene el capital y otra lo reduce con la deuda. Distingue fallecimiento de incapacidad; las definiciones, profesiones, exclusiones y condiciones de aceptación pueden ser distintas. Una oferta barata que todavía no está aceptada no sustituye a una póliza en vigor.",
-              "Identifica cuánto cobraría el banco y qué quedaría para la familia. Si hay dos prestatarios, comprueba los porcentajes asegurados y si la deuda se cancela totalmente o solo en parte. El capital para el banco no debe contarse otra vez como dinero libre para los beneficiarios."
+              "Identifica cuánto cobraría el banco y qué quedaría para la familia. Si hay dos prestatarios, comprueba los porcentajes asegurados y si la deuda se cancela totalmente o solo en parte. El capital para el banco no debe contarse otra vez como dinero libre para los beneficiarios.",
+              "¿Dos seguros de 150.000 € protegen igual a mi familia?",
+              "Imagina que en el quinto año debes 120.000 €. Si un seguro mantiene 150.000 € y el otro baja al saldo pendiente, hay 30.000 € de diferencia en el capital asegurado. Comprueba quién cobraría esa diferencia según la cláusula de beneficiarios."
             ],
             "sources": [
               "fifth-bde"
@@ -164,10 +166,10 @@
         "title": "Is It Worth Switching Your Mortgage Life Insurance Away From Your Bank?",
         "subtitle": "Compare premiums, interest and protection with and without a mortgage discount. A monthly payment alone does not explain the cost of switching.",
         "metaTitle": "Mortgage life insurance in Spain | Switching calculator",
-        "metaDescription": "Compare premiums, interest and protection with and without a mortgage discount. A monthly payment alone does not explain the cost of switching.",
+        "metaDescription": "Compare mortgage payments, premiums and cover before switching life insurance in Spain. Check your bank’s terms and test both options in the calculator.",
         "imageAlt": "Original editorial illustration for is it worth switching your mortgage life insurance away from your bank?",
         "imageCredit": "Original VPI illustration; not a depiction of actual clients or premises.",
-        "quick": "It can be worthwhile, but compare equivalent cover and the combined loan and insurance cost. First establish whether a discount can lawfully change; then calculate both scenarios.",
+        "quick": "Ask your bank to confirm in writing how a new policy would affect your loan. Compare premiums and mortgage payments over the same period, then check what your family could receive under each policy.",
         "note": "Sources checked on 10 December 2026. Any individual proposal requires product, documentation and acceptance checks.",
         "sections": [
           {
@@ -186,7 +188,9 @@
             "title": "Compare protection before premiums",
             "paragraphs": [
               "Policies with the same initial sum insured can soon diverge: one may keep it constant while another reduces it with the loan balance. Separate death from disability benefits; definitions, occupations, exclusions and acceptance terms may differ. An unaccepted cheaper quote does not replace active cover.",
-              "Establish how much the bank would receive and what remains for the family. For joint borrowers, check the insured proportions and whether a claim clears all or part of the debt. Money allocated to the bank must not also be counted as freely available family protection."
+              "Establish how much the bank would receive and what remains for the family. For joint borrowers, check the insured proportions and whether a claim clears all or part of the debt. Money allocated to the bank must not also be counted as freely available family protection.",
+              "Would two €150,000 policies protect my family equally?",
+              "Suppose you owe €120,000 in year five. One policy still covers €150,000 and the other tracks the outstanding balance. That leaves a €30,000 difference in cover. Check the beneficiary clause to see who would receive the difference."
             ],
             "sources": [
               "fifth-bde"
@@ -640,10 +644,10 @@
         "title": "¿Qué pasa con tu seguro médico cuando cambias de empresa?",
         "subtitle": "Prepara el final del colectivo, una posible opción individual y la nueva cobertura sin confundir antigüedad, carencias y preexistencias.",
         "metaTitle": "Seguro médico al dejar la empresa | Fechas y carencias",
-        "metaDescription": "Prepara el final del colectivo, una posible opción individual y la nueva cobertura sin confundir antigüedad, carencias y preexistencias.",
+        "metaDescription": "¿Cuándo termina tu seguro de empresa? Revisa la fecha de baja, las carencias del nuevo seguro y qué ocurre con tu familia y tus citas pendientes.",
         "imageAlt": "Ilustración editorial de ¿qué pasa con tu seguro médico cuando cambias de empresa?",
         "imageCredit": "Ilustración original VPI. No representa clientes ni instalaciones reales.",
-        "quick": "El seguro de empresa puede terminar en una fecha distinta a tu último día de trabajo. Pide a RRHH confirmación escrita y estudia la transición antes de asumir que una nueva póliza conservará las condiciones.",
+        "quick": "Tu último día de trabajo y el fin del seguro pueden caer en fechas distintas. Pide a Recursos Humanos el día y la hora en que termina la cobertura de cada persona. Contrástalos con la fecha de inicio que confirme la nueva aseguradora.",
         "note": "Fuentes comprobadas el 10 de diciembre de 2026. La propuesta individual requiere verificar producto, documentación y aceptación.",
         "sections": [
           {
@@ -671,7 +675,9 @@
             "title": "Antigüedad, carencias y preexistencias no son sinónimos",
             "paragraphs": [
               "Una carencia retrasa el acceso a una garantía desde el efecto de la póliza. Una exclusión por preexistencia puede dejar fuera un riesgo identificado aunque ya haya transcurrido tiempo. Un certificado de antigüedad acredita fechas y, si las especifica, coberturas: no transforma por sí solo la aceptación de una nueva póliza.",
-              "Si te ofrecen eliminar carencias, pide el alcance por escrito: garantías concretas, personas y condiciones de continuidad. Pregunta además por exclusiones y autorizaciones ya emitidas. No introduzcas datos médicos en el planificador ni los envíes a RRHH; usa el canal seguro que indique la aseguradora para cualquier cuestionario necesario."
+              "Si te ofrecen eliminar carencias, pide el alcance por escrito: garantías concretas, personas y condiciones de continuidad. Pregunta además por exclusiones y autorizaciones ya emitidas. No introduzcas datos médicos en el planificador ni los envíes a RRHH; usa el canal seguro que indique la aseguradora para cualquier cuestionario necesario.",
+              "¿Qué ocurre con una prueba que ya me habían autorizado?",
+              "Imagina que tu seguro termina el 31 de marzo y tienes una prueba el 4 de abril. Aunque la nueva póliza empiece el día 1, pregunta si incluye el centro, si hay carencia para esa prueba y si necesitas otra autorización."
             ],
             "sources": [
               "fifth-lcs"
@@ -795,11 +801,11 @@
         "category": "Decisions and protection",
         "title": "What Happens to Your Health Insurance When You Change Jobs in Spain?",
         "subtitle": "Plan the end of group membership, a possible individual option and new cover without confusing insurance history, waiting periods and pre-existing conditions.",
-        "metaTitle": "What Happens to Your Health Insurance When You Change Jobs in Spain? | VPI",
-        "metaDescription": "Plan the end of group membership, a possible individual option and new cover without confusing insurance history, waiting periods and pre-existing conditions.",
+        "metaTitle": "Health insurance after leaving a job in Spain | VPI",
+        "metaDescription": "When does your employer’s health cover end? Check start dates, waiting periods, family cover and outstanding appointments before you change jobs in Spain.",
         "imageAlt": "Original editorial illustration for what happens to your health insurance when you change jobs in spain?",
         "imageCredit": "Original VPI illustration; not a depiction of actual clients or premises.",
-        "quick": "Employer cover may end on a different date from your last working day. Get written confirmation from HR and plan the transition before assuming a new policy preserves the same terms.",
+        "quick": "Your cover may end on a different day from your last day at work. Ask HR for the exact date and time each person’s cover ends. Compare that with the start date your next insurer confirms.",
         "note": "Sources checked on 10 December 2026. Any individual proposal requires product, documentation and acceptance checks.",
         "sections": [
           {
@@ -827,7 +833,9 @@
             "title": "Insurance history, waiting periods and pre-existing conditions differ",
             "paragraphs": [
               "A waiting period delays access to a benefit after the policy starts. A pre-existing-condition exclusion can remove a specified risk even after time has passed. An insurance-history certificate establishes dates and any benefits it specifies; it does not by itself determine acceptance of a new policy.",
-              "If a waiting-period waiver is offered, obtain its scope in writing: benefits, people and continuity conditions. Ask separately about exclusions and existing approvals. Do not enter medical information in the planner or send it to HR; use the insurer’s secure channel for any required questionnaire."
+              "If a waiting-period waiver is offered, obtain its scope in writing: benefits, people and continuity conditions. Ask separately about exclusions and existing approvals. Do not enter medical information in the planner or send it to HR; use the insurer’s secure channel for any required questionnaire.",
+              "What if my old insurer has already approved a test?",
+              "Suppose your cover ends on 31 March and you have a test booked for 4 April. Even if your next policy starts on 1 April, check whether the clinic is in the new network, whether a waiting period applies and whether you need fresh approval."
             ],
             "sources": [
               "fifth-lcs"
@@ -953,8 +961,8 @@
         "category": "Decisiones y protección",
         "title": "Seguro médico internacional para expatriados y sus familias: qué debes comparar.",
         "subtitle": "Compara territorio, asistencia ordinaria, hospitalización, límites y continuidad. Un porcentaje de reembolso no cuenta toda la historia.",
-        "metaTitle": "Seguro médico internacional para expatriados y sus familias: qué debes comparar. | VPI",
-        "metaDescription": "Compara territorio, asistencia ordinaria, hospitalización, límites y continuidad. Un porcentaje de reembolso no cuenta toda la historia.",
+        "metaTitle": "Seguro médico internacional para familias expatriadas | VPI",
+        "metaDescription": "¿Vives en un país y necesitas consultas en otro? Compara atención habitual, urgencias en viaje, autorización y reembolso antes de elegir un seguro.",
         "imageAlt": "Ilustración editorial de seguro médico internacional para expatriados y sus familias",
         "imageCredit": "Ilustración original VPI. No representa clientes ni instalaciones reales.",
         "quick": "Anota dónde vive cada persona de tu familia, dónde necesita consultas habituales y adónde viaja de forma puntual. Pregunta qué atención cubre la póliza en cada país y si tienes que adelantar el dinero.",
@@ -965,7 +973,9 @@
             "title": "Dibuja tu mapa de residencia y atención",
             "paragraphs": [
               "La primera comparación es geográfica: dónde resides, dónde trabajas y adónde viajas. Una zona mundial puede excluir Estados Unidos, limitar ciertos países o aplicar otra prima al residir allí. Pide la zona exacta, el tratamiento de visitas temporales y qué ocurre si la familia cambia de país durante la anualidad.",
-              "Después separa atención rutinaria y hechos imprevistos. Necesitar una consulta programada mientras vives fuera no es igual que sufrir una urgencia durante un desplazamiento. Un límite alto para urgencias no convierte esa póliza en una solución para todas las necesidades sanitarias de la familia."
+              "Después separa atención rutinaria y hechos imprevistos. Necesitar una consulta programada mientras vives fuera no es igual que sufrir una urgencia durante un desplazamiento. Un límite alto para urgencias no convierte esa póliza en una solución para todas las necesidades sanitarias de la familia.",
+              "¿Puedo ir a una revisión médica cuando vuelvo a España?",
+              "Imagina que vives en Portugal y tienes una revisión programada en Madrid. Pregunta si la póliza cubre esa consulta, si exige autorización y cuánto te reembolsaría. Si también viajas a Francia, comprueba por separado qué hacer ante una urgencia allí."
             ],
             "sources": []
           },
@@ -1107,11 +1117,11 @@
         "category": "Decisions and protection",
         "title": "International Health Insurance for Expats and Their Families.",
         "subtitle": "Compare territory, routine care, hospital treatment, limits and continuity. A reimbursement percentage does not tell the whole story.",
-        "metaTitle": "International Health Insurance for Expats and Their Families. | VPI",
-        "metaDescription": "Compare territory, routine care, hospital treatment, limits and continuity. A reimbursement percentage does not tell the whole story.",
+        "metaTitle": "International health insurance for expat families | VPI",
+        "metaDescription": "Living in one country and seeing a doctor in another? Compare routine care, travel emergencies, prior approval and reimbursement for each family member.",
         "imageAlt": "Original editorial illustration for international health insurance for expats and their families.",
         "imageCredit": "Original VPI illustration; not a depiction of actual clients or premises.",
-        "quick": "When living abroad, check that the policy covers residence and routine care in the countries you need. Emergency assistance on a trip is not equivalent to long-term international health insurance.",
+        "quick": "List where each family member lives, where they need routine care and where they travel occasionally. Ask what the plan covers in each country and whether you’ll need to pay up front.",
         "note": "Sources checked on 10 December 2026. Any individual proposal requires product, documentation and acceptance checks.",
         "sections": [
           {
@@ -1119,7 +1129,9 @@
             "title": "Map where you live and receive care",
             "paragraphs": [
               "Start with geography: where you live, work and travel. A worldwide zone may exclude the US, limit certain countries or charge differently for residence there. Request the exact zone, treatment of temporary visits and what happens if the household moves country during the policy year.",
-              "Then distinguish routine care from unexpected events. A planned appointment while living abroad differs from an emergency during a trip. A high emergency limit does not turn that policy into a solution for every family healthcare need."
+              "Then distinguish routine care from unexpected events. A planned appointment while living abroad differs from an emergency during a trip. A high emergency limit does not turn that policy into a solution for every family healthcare need.",
+              "Can I have a routine check-up when I return to Spain?",
+              "Imagine you live in Portugal and have a check-up booked in Madrid. Ask whether it’s covered, whether you need prior approval and how much you could claim back. If you also travel to France, check separately what to do in an emergency there."
             ],
             "sources": []
           },
@@ -1579,10 +1591,10 @@
         "title": "Cómo asegurar una vivienda que tienes alquilada: guía para propietarios.",
         "subtitle": "Separa daños, responsabilidad, rentas e impago según el uso real de la vivienda y la modalidad contratada.",
         "metaTitle": "Seguro de hogar para propietarios que alquilan su vivienda",
-        "metaDescription": "Separa daños, responsabilidad, rentas e impago según el uso real de la vivienda y la modalidad contratada.",
+        "metaDescription": "¿Alquilas tu piso a terceros? Revisa el uso declarado, los daños, la responsabilidad civil y qué ocurre si la vivienda queda vacía entre contratos.",
         "imageAlt": "Ilustración editorial de cómo asegurar una vivienda que tienes alquilada",
         "imageCredit": "Ilustración original VPI. No representa clientes ni instalaciones reales.",
-        "quick": "El seguro debe conocer que alquilas la vivienda. Comunidad, propietario e inquilino protegen intereses distintos; una póliza de hogar genérica no acredita por sí sola impago, daños del arrendatario o uso turístico.",
+        "quick": "Si eres propietario y alquilas tu vivienda, comprueba que la póliza recoge el tipo de alquiler que haces. Si vives de alquiler y quieres proteger tus pertenencias, pregunta por una opción para inquilinos.",
         "note": "Fuentes comprobadas el 10 de diciembre de 2026. La propuesta individual requiere verificar producto, documentación y aceptación.",
         "sections": [
           {
@@ -1623,7 +1635,9 @@
             "title": "Declara el alquiler y los periodos sin ocupación",
             "paragraphs": [
               "Alquiler de vivienda habitual, temporal y turístico pueden tener admisión y exclusiones diferentes. Explica el uso real antes de contratar y comunica cambios durante la póliza. Un contrato residencial no acredita que una actividad turística esté aceptada, ni la disponibilidad de una plataforma demuestra que el seguro la cubra.",
-              "Pregunta por límites de desocupación y medidas exigidas: revisión de instalaciones, cierre de agua, vigilancia o condiciones de robo cuando proceda. El desgaste, falta de mantenimiento y daño intencionado no se presumen cubiertos por compartir la palabra daños. Documenta el estado al entregar y recuperar llaves, sin subir fotografías o datos de terceros al orientador."
+              "Pregunta por límites de desocupación y medidas exigidas: revisión de instalaciones, cierre de agua, vigilancia o condiciones de robo cuando proceda. El desgaste, falta de mantenimiento y daño intencionado no se presumen cubiertos por compartir la palabra daños. Documenta el estado al entregar y recuperar llaves, sin subir fotografías o datos de terceros al orientador.",
+              "¿Qué debo revisar entre la salida de un inquilino y la entrada del siguiente?",
+              "Recuperas las llaves el 3 de agosto y las entregas el 18. Pregunta qué precauciones exige tu póliza para evitar daños por agua esos días. Acuerda quién revisará el piso y anota cuándo lo hará."
             ],
             "sources": []
           },
@@ -1742,11 +1756,11 @@
         "category": "Decisions and protection",
         "title": "Landlord Insurance in Spain: How to Protect Your Rental Property.",
         "subtitle": "Separate damage, liability, rental loss and unpaid rent according to the property’s actual use and selected cover.",
-        "metaTitle": "Landlord Insurance in Spain: How to Protect Your Rental Property. | VPI",
-        "metaDescription": "Separate damage, liability, rental loss and unpaid rent according to the property’s actual use and selected cover.",
+        "metaTitle": "Landlord insurance in Spain for rental properties | VPI",
+        "metaDescription": "Letting a property in Spain? Check property damage, liability and the difference between unpaid rent and lost rent. Plan for gaps between tenants.",
         "imageAlt": "Original editorial illustration for landlord insurance in spain",
         "imageCredit": "Original VPI illustration; not a depiction of actual clients or premises.",
-        "quick": "The insurer needs to know that the property is let. The building association, landlord and tenant protect different interests; a generic home policy does not itself establish cover for unpaid rent, tenant damage or holiday letting.",
+        "quick": "If you own a property in Spain and rent it out, check that your policy covers the way you let it. If you’re the tenant and want to protect your belongings, ask about renters’ insurance.",
         "note": "Sources checked on 10 December 2026. Any individual proposal requires product, documentation and acceptance checks.",
         "sections": [
           {
@@ -1787,7 +1801,9 @@
             "title": "Declare the letting type and vacancy periods",
             "paragraphs": [
               "Main-home, temporary and holiday lets may have different acceptance terms and exclusions. Explain the actual use before buying and notify changes during the policy. A residential contract does not establish acceptance of tourist activity, and availability on a booking platform says nothing about insurance cover.",
-              "Ask about vacancy limits and required precautions, such as installation checks, water shut-off, supervision or theft conditions where relevant. Wear, poor maintenance and intentional damage are not presumed covered simply because they are all damage. Document condition at handover and return without uploading tenant information or photographs to the tool."
+              "Ask about vacancy limits and required precautions, such as installation checks, water shut-off, supervision or theft conditions where relevant. Wear, poor maintenance and intentional damage are not presumed covered simply because they are all damage. Document condition at handover and return without uploading tenant information or photographs to the tool.",
+              "What should I check between tenants?",
+              "Suppose you get the keys back on 3 August and the next tenant moves in on 18 August. Ask what precautions your policy requires to prevent water damage while the flat is empty. Agree who will check the property and when."
             ],
             "sources": []
           },

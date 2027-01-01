@@ -187,7 +187,11 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
                         className="inline-flex items-center justify-center gap-3 rounded-2xl border-2 border-white/25 bg-white/5 px-8 py-4 text-base font-bold text-white backdrop-blur-sm transition-all hover:border-white/40 hover:bg-white/10 active:scale-[0.98]"
                       >
                         <FileText className="h-5 w-5" />
-                        {copy.consultation}
+                        {
+                          post.slug === 'seguros-salud-cubren-recien-nacidos' || post.slug === 'health-insurance-newborn-cover'
+                            ? locale === 'en' ? 'Ask how to add my baby to my policy' : 'Consultar cómo incluir a mi bebé en el seguro'
+                            : copy.consultation
+                        }
                       </Link>
                         <Link
                           href={locale === 'en' ? '/en/blog' : '/blog'}
