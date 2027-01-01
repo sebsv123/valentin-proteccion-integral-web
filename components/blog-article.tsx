@@ -57,6 +57,11 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
         </div>
       </header>
 
+      {post.sections[0]?.showExcerpt && (
+        <div className="container-shell">
+          <p className="my-6 max-w-3xl text-lg leading-relaxed text-[var(--blue-deep)]">{post.excerpt}</p>
+        </div>
+      )}
       <EditorialDiscoveryLinks slug={post.slug} locale={locale} />
       {/* Content */}
       <section aria-label={locale === 'en' ? 'Article content' : 'Contenido del artículo'} className="section-pad pt-0">
@@ -72,6 +77,11 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
                       {section.content.map((paragraph, pIdx) => (
                         <p key={pIdx} className="text-lg leading-relaxed text-[var(--muted)] md:text-xl font-medium opacity-90">{paragraph}</p>
                       ))}
+                      {section.source && (
+                        <a className="inline-block underline" href={section.source.href}>
+                          {section.source.label}
+                        </a>
+                      )}
                     </div>
                   </div>
                 </RevealLight>
