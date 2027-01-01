@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { ArrowRight, Check, CircleHelp, ClipboardList, HeartHandshake, Phone, ShieldAlert, ShieldCheck, Users } from 'lucide-react';
 import RevealLight from './ui/reveal-light';
 import { buildWhatsAppHref, getRelatedProducts, getSubpagesForProduct, site } from '@/lib/products';
-import { getLocalizedProduct, localizedProductPath, localizedSubpagePath } from '@/lib/product-locales';
+import { getLocalizedProduct, getLocalizedSubpage, localizedProductPath, localizedSubpagePath } from '@/lib/product-locales';
 import type { Product, ProductSubpage } from '@/lib/products';
 import { LeadForm } from './lead-form';
 import { FAQAccordion } from './faq-accordion';
@@ -15,7 +15,7 @@ import type { ReactNode } from 'react';
 export function ProductHero({ product, locale, breadcrumbs }: { product: Product; locale?: 'es'|'en'; breadcrumbs?: ReactNode }) {
   const en = locale ? locale === 'en' : useLocale() === 'en';
   if (product.slug === 'salud') return <EditorialProductHero product={product} breadcrumbs={breadcrumbs} />;
-  const subpages = getSubpagesForProduct(product.slug);
+  const subpages = getSubpagesForProduct(product.slug).map((subpage) => getLocalizedSubpage(subpage, en ? 'en' : 'es'));
   const advisor = product.customAdvisor || {
     name: site.advisorName[en ? 'en' : 'es'],
     whatsappNumber: site.whatsappNumber,
@@ -75,7 +75,7 @@ export function CoverageHighlights({ product, locale }: { product: Product; loca
         <RevealLight direction="right">
           <div>
             <p className="kicker">{en ? 'Featured cover' : 'Coberturas destacadas'}</p>
-            <h2 id="coverage-title" className="mt-3 section-title">{en ? `What matters about ${product.label}, explained clearly` : `Lo importante de ${product.label}, explicado con más orden`}</h2>
+            <h2 id="coverage-title" className="mt-3 section-title">{en ? `Key features of ${product.name.toLowerCase()}` : `Lo importante de ${product.label}, explicado con más orden`}</h2>
             <p className="section-copy mt-4">{en ? 'A short summary of what usually shapes the decision, what varies and what is worth checking before arranging cover.' : 'Aquí resumimos los puntos que más suelen condicionar la decisión: qué se valora, qué cambia entre modalidades y qué preguntas merece la pena hacerse antes de contratar.'}</p>
           </div>
          </RevealLight>
@@ -110,7 +110,7 @@ export function ProductDecisionGrid({ product, locale }: { product: Product; loc
       accent: 'border-l-[var(--blue)]',
     },
     {
-      title: en ? 'What does not always come the same way' : 'Qué no siempre viene igual',
+      title: en ? 'What varies by plan' : 'Qué no siempre viene igual',
       items: product.whatVaries,
       icon: ShieldAlert,
       tint: 'bg-[rgba(242,140,40,0.08)]',
@@ -131,7 +131,7 @@ export function ProductDecisionGrid({ product, locale }: { product: Product; loc
         <RevealLight>
           <div className="mb-8 max-w-3xl">
             <p className="kicker">{en ? 'What is worth knowing' : 'Lo que conviene tener claro'}</p>
-            <h2 className="mt-3 section-title">{en ? `A short guide to understand ${product.label}` : `Una lectura breve para entender mejor ${product.label}`}</h2>
+            <h2 className="mt-3 section-title">{en ? `How ${product.name.toLowerCase()} works` : `Una lectura breve para entender mejor ${product.label}`}</h2>
             <p className="section-copy mt-4">{en ? 'This section summarises what is usually included, what may vary by plan and what is worth checking before deciding.' : 'Este bloque resume qué suele incluir, qué puede cambiar según modalidad y qué merece la pena revisar antes de decidir. Sirve para orientar sin saturarte.'}</p>
           </div>
          </RevealLight>
@@ -175,8 +175,8 @@ export function CasesAndForm({ product, defaultProduct, locale }: { product: Pro
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] items-start">
           <RevealLight direction="left">
             <div>
-              <p className="kicker">{en ? 'Let us make it practical' : 'Aterrizamos tu caso'}</p>
-              <h2 id="contact-product-title" className="mt-3 section-title">{en ? `We can answer your questions about ${product.label} now` : `Podemos resolver tus dudas sobre ${product.label} ahora mismo`}</h2>
+              <p className="kicker">{en ? 'Personal advice' : 'Aterrizamos tu caso'}</p>
+              <h2 id="contact-product-title" className="mt-3 section-title">{en ? `Ask us about ${product.name.toLowerCase()}` : `Podemos resolver tus dudas sobre ${product.label} ahora mismo`}</h2>
               <p className="mt-4 text-base leading-8 text-[var(--muted)] md:text-lg">{en ? 'These profiles help you quickly see whether this option fits or whether another plan is worth considering.' : 'No todo el mundo necesita leer el producto igual. Estos perfiles te ayudan a ver más rápido si esta opción va contigo o si conviene mirar otra modalidad.'}</p>
                <div className="mt-6 grid gap-3 md:grid-cols-2">
                 {product.cases.map((item, idx) => (
@@ -190,7 +190,7 @@ export function CasesAndForm({ product, defaultProduct, locale }: { product: Pro
                   </RevealLight>
                 ))}
               </div>
-              <div className="mt-6 rounded-[24px] border border-[var(--border)] bg-white p-5 text-base leading-8 text-[var(--muted)]">Si tu situación no encaja exactamente en estos perfiles, no pasa nada. La orientación sirve precisamente para aterrizar lo que cambia según edad, uso, modalidad y necesidades concretas.</div>
+              <div className="mt-6 rounded-[24px] border border-[var(--border)] bg-white p-5 text-base leading-8 text-[var(--muted)]">{en ? 'If your circumstances are different, we can look at how your needs affect the choice of plan.' : 'Si tu situación no encaja exactamente en estos perfiles, no pasa nada. La orientación sirve precisamente para aterrizar lo que cambia según edad, uso, modalidad y necesidades concretas.'}</div>
             </div>
            </RevealLight>
           <RevealLight direction="right">
@@ -211,12 +211,12 @@ export function ProductFaqSection({ product, locale: explicitLocale, contextualL
         <RevealLight direction="right">
           <div>
             <p className="kicker">{en ? 'Frequently asked questions' : 'Preguntas frecuentes'}</p>
-            <h2 id="faq-product-title" className="mt-3 section-title">{en ? `What people ask most about ${product.label}` : `Lo que más se suele preguntar sobre ${product.label}`}</h2>
+            <h2 id="faq-product-title" className="mt-3 section-title">{en ? `Questions about ${product.name.toLowerCase()}` : `Lo que más se suele preguntar sobre ${product.label}`}</h2>
             <p className="section-copy mt-4">{en ? 'We have collected questions that often come up before arranging this type of insurance, so you can decide with context.' : 'Hemos recogido preguntas que suelen aparecer antes de contratar este tipo de seguro. La idea es ayudarte a decidir mejor, no llenarte de texto sin contexto.'}</p>
           </div>
          </RevealLight>
         <RevealLight direction="left">
-          <FAQAccordion items={product.faqs} contextualLinks={contextualLinks} locale={locale as 'es' | 'en'} />
+          <FAQAccordion items={product.faqs} contextualLinks={contextualLinks} locale={en ? 'en' : 'es'} />
          </RevealLight>
       </div>
     </section>
@@ -256,7 +256,7 @@ export function SubpageHero({ subpage, showActions = true, earlyAction }: { subp
               <div className="relative min-h-[340px] min-w-0">
                 <Image
                   src={subpage.heroImage}
-                  alt={`Imagen representativa de ${subpage.h1}`}
+                  alt={en ? subpage.heroAlt : `Imagen representativa de ${subpage.h1}`}
                   fill
                   className="object-cover"
                   priority
@@ -279,8 +279,8 @@ export function RelatedProducts({ product, healthVariant = false, locale }: { pr
       <div className="container-shell">
         <RevealLight>
           <div className="mb-12 max-w-3xl">
-            <p className="kicker">{healthVariant ? (en ? 'Other ways we can help' : 'Otras formas de protegerte') : 'Decide con criterio'}</p>
-            <h2 id="decision-title" className="mt-3 section-title">{healthVariant ? (en ? 'We can also help with other protection needs' : 'También podemos ayudarte con otras necesidades de protección') : `Cuestiones clave para comparar ${product.label} sin perderte en la letra pequeña`}</h2>
+            <p className="kicker">{healthVariant ? (en ? 'Other ways we can help' : 'Otras formas de protegerte') : (en ? 'Related cover' : 'Decide con criterio')}</p>
+            <h2 id="decision-title" className="mt-3 section-title">{healthVariant ? (en ? 'We can also help with other protection needs' : 'También podemos ayudarte con otras necesidades de protección') : en ? 'Other insurance you may want to consider' : `Cuestiones clave para comparar ${product.label} sin perderte en la letra pequeña`}</h2>
           </div>
          </RevealLight>
         <div className="grid gap-8 lg:grid-cols-3">
@@ -305,7 +305,7 @@ export function RelatedProducts({ product, healthVariant = false, locale }: { pr
                     <p className="text-base leading-relaxed text-[var(--muted)] flex-grow">{en && healthVariant ? ({ dental: 'A clearer way to review check-ups, emergencies, specialist care and included services without reducing everything to one cleaning or one occasional visit.', decesos: 'Complete funeral service, family support, administrative arrangements and additional cover adapted to each family.', vida: 'Life protection explained clearly so your family can have financial support when it matters.' } as Record<string, string>)[item.slug] ?? item.summary : item.summary}</p>
                   <div className="mt-8 flex flex-col gap-3">
                     <Link href={localizedProductPath(item.slug, en ? 'en' : 'es')} className="btn-secondary w-full justify-center shadow-lg">{en ? `View ${item.name.toLowerCase()}` : `Ver ${item.name}`} <ArrowRight className="h-4 w-4" /></Link>
-                    <a href={buildWhatsAppHref(item.whatsappMessage)} className="btn-ghost w-full justify-center border-white/40 bg-white/40 backdrop-blur"><WhatsAppIcon className="h-4 w-4" /> {en && healthVariant ? 'Quick enquiry' : 'Consulta rápida'}</a>
+                    <a href={buildWhatsAppHref(item.whatsappMessage)} className="btn-ghost w-full justify-center border-white/40 bg-white/40 backdrop-blur"><WhatsAppIcon className="h-4 w-4" /> {en ? 'Quick enquiry' : 'Consulta rápida'}</a>
                   </div>
                 </div>
               </article>
@@ -388,14 +388,14 @@ export function ProductCTASection({ product, title, text, message, locale, suppr
                 <div className="flex items-center gap-4 rounded-[22px] border border-[var(--border)] bg-white p-5 shadow-sm">
                   <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[var(--blue-deep)] text-white"><Users className="h-5 w-5" /></div>
                   <div>
-                    <p className="font-heading text-2xl font-bold text-[var(--blue-deep)]">{product.slug === 'vida' ? '900+' : '1.200+'}</p>
+                    <p className="font-heading text-2xl font-bold text-[var(--blue-deep)]">{product.slug === 'vida' ? '900+' : en ? '1,200+' : '1.200+'}</p>
                     <p className="text-sm text-[var(--muted)]">{product.slug === 'vida' ? (en ? 'Clients protected by Sebastián' : 'Clientes protegidos por Sebastián') : (en ? 'Families supported by Rosa' : 'Familias atendidas por Rosa')}</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-4 rounded-[22px] border border-[var(--border)] bg-white p-5 shadow-sm">
                   <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#4CAF50] text-white"><ShieldCheck className="h-5 w-5" /></div>
                   <div>
-                    <p className="font-heading text-2xl font-bold text-[var(--blue-deep)]">+10 años</p>
+                    <p className="font-heading text-2xl font-bold text-[var(--blue-deep)]">{en ? '10+ years' : '+10 años'}</p>
                     <p className="text-sm text-[var(--muted)]">{en ? 'Experience and continuous training' : 'Experiencia y formación continua'}</p>
                   </div>
                 </div>
