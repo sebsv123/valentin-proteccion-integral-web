@@ -1,3 +1,4 @@
+import { ProductContactLink } from '@/components/product-contact-link';
 import { toolsPublicationDate, toolsPath } from '@/lib/tools-centre/release';
 import { EmailContact } from '@/components/email-contact';
 import { withBlueprintReferral, blueprintWhatsAppMessage, type BlueprintPartner } from '@/lib/blueprint-referral';
@@ -33,7 +34,7 @@ export function Footer({ healthVariant = false, partner }: { healthVariant?: boo
             <p className="max-w-xl text-base leading-8 text-[var(--muted)]">{isEnglish ? 'Valentín Protección Integral offers clear insurance guidance and support before and after you buy.' : healthVariant ? 'Te ayudamos a entender qué contratas y seguimos a tu lado cuando necesitas utilizar tu seguro.' : 'Valentín Protección Integral ofrece orientación cercana en seguros y acompañamiento antes y después de contratar.'}</p>
             <div className="flex flex-wrap gap-3">
               <WhatsAppButton href={buildWhatsAppHref(partner ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es', partner) : isEnglish ? 'Hello, I would like to speak with Valentín Protección Integral on WhatsApp.' : 'Hola, quiero hablar por WhatsApp con Valentín Protección Integral.')} location="footer-cta" className="btn-whatsapp !px-5 !py-3">WhatsApp</WhatsAppButton>
-              <Link href={linkHref('/contacto')} className="btn-ghost !px-5 !py-3">{isEnglish ? 'Contact form' : 'Formulario'}</Link>
+              <ProductContactLink href={linkHref('/contacto')} className="btn-ghost !px-5 !py-3">{isEnglish ? 'Contact form' : 'Formulario'}</ProductContactLink>
             </div>
           </div>
           <div>
@@ -60,7 +61,7 @@ export function Footer({ healthVariant = false, partner }: { healthVariant?: boo
               <Link className="block tracking-wide hover:text-[var(--blue)]" href={linkHref('/empresas/salud')}>{isEnglish ? 'HEALTH FOR BUSINESSES & SELF-EMPLOYED' : 'SALUD PARA EMPRESAS Y AUTÓNOMOS'}</Link>
               <Link className="block tracking-wide hover:text-[var(--blue)]" href={linkHref('/empresas/ciberseguridad')}>{isEnglish ? 'CYBERSECURITY FOR BUSINESSES' : 'CIBERSEGURIDAD PARA EMPRESAS'}</Link>
               <Link className="block hover:text-[var(--blue)]" href="/zonas">{isEnglish ? 'Areas we cover' : 'Zonas que atendemos'}</Link>
-              {mainNav.filter((item) => item.label !== 'Empresas').map((item) => <Link className="block hover:text-[var(--blue)]" key={item.href} href={linkHref(item.href)}>{footerLabel(item.label)}</Link>)}
+              {mainNav.filter((item) => item.label !== 'Empresas').map((item) => <ProductContactLink className="block hover:text-[var(--blue)]" key={item.href} href={linkHref(item.href)}>{footerLabel(item.label)}</ProductContactLink>)}
               <Link className="block hover:text-[var(--blue)]" href={linkHref('/privacidad')}>{isEnglish ? 'Privacy' : 'Privacidad'}</Link>
               <Link className="block hover:text-[var(--blue)]" href={linkHref('/cookies')}>Cookies</Link>
               <CookiePreferencesButton english={isEnglish} />

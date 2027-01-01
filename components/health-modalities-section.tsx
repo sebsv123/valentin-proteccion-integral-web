@@ -1,3 +1,4 @@
+import { ProductContactLink } from '@/components/product-contact-link';
 import Link from 'next/link';
 import { ArrowRight, Check } from 'lucide-react';
 import styles from './health-modalities-section.module.css';
@@ -30,9 +31,9 @@ const modalities = [
 export function HealthModalitiesSection() {
   const en = useLocale() === 'en';
   const visibleModalities = en ? modalities.map((item, index) => ({ ...item, ...([
-    { eyebrow: 'OUTPATIENT', title: 'Medical access without hospitalisation', copy: 'Consultations, specialists and diagnostic tests without hospitalisation.', action: 'View outpatient option' },
-    { eyebrow: 'SENIOR', title: 'Cover adapted from age 55', copy: 'Cover and conditions depend on age and personal profile.', action: 'Ask about senior options' },
-    { eyebrow: 'REIMBURSEMENT', title: 'More freedom to choose your doctor', copy: 'Combine the provider network with eligible external professionals and recover part of the bill, depending on the policy.', action: 'Understand reimbursement' },
+    { eyebrow: 'OUTPATIENT', href: '/en/contact', title: 'Medical access without hospitalisation', copy: 'Consultations, specialists and diagnostic tests without hospitalisation.', action: 'View outpatient option' },
+    { eyebrow: 'SENIOR', href: '/en/insurance/health-insurance/senior', title: 'Cover adapted from age 55', copy: 'Cover and conditions depend on age and personal profile.', action: 'Ask about senior options' },
+    { eyebrow: 'REIMBURSEMENT', href: '/en/insurance/health-insurance/reimbursement', title: 'More freedom to choose your doctor', copy: 'Combine the provider network with eligible external professionals and recover part of the bill, depending on the policy.', action: 'Understand reimbursement' },
   ][index]) })) : modalities;
   return (
     <section className={styles.section} aria-labelledby="health-modalities-title">
@@ -60,7 +61,7 @@ export function HealthModalitiesSection() {
               <ul>
                 {(en ? ['Hospitalisation included', 'With or without co-payments', 'For individuals and families'] : ['Hospitalización incluida', 'Con o sin copagos', 'Para particulares y familias']).map((item) => <li key={item}><span aria-hidden="true"><Check /></span>{item}</li>)}
               </ul>
-              <Link href="/seguros/salud/completa" className={styles.primaryAction}>{en ? 'Explore comprehensive health cover' : 'Explorar salud completa'} <ArrowRight aria-hidden="true" /></Link>
+              <Link href={en ? '/en/insurance/health-insurance/comprehensive' : '/seguros/salud/completa'} className={styles.primaryAction}>{en ? 'Explore comprehensive health cover' : 'Explorar salud completa'} <ArrowRight aria-hidden="true" /></Link>
             </div>
           </article>
         </div>
@@ -71,7 +72,7 @@ export function HealthModalitiesSection() {
               <p className={styles.modalityEyebrow}>{eyebrow}</p>
               <h3>{title}</h3>
               <p className={styles.modalityCopy}>{copy}</p>
-              <Link href={href} className={styles.textAction}>{action}<ArrowRight aria-hidden="true" /></Link>
+              <ProductContactLink href={href} className={styles.textAction}>{action}<ArrowRight aria-hidden="true" /></ProductContactLink>
             </article>
           ))}
         </div>
