@@ -68,7 +68,7 @@ export function HealthContactProfilesSection({ product }: { product: Product }) 
   }, [en, selectedMode, selectedProfile, visibleModes, visibleProfiles]);
 
   const whatsappHref = buildWhatsAppHref(
-    en ? `Hello, I would like clear guidance about health insurance.${selectionDetail ? ` ${selectionDetail}.` : ''}` : `Hola, quiero una orientación clara sobre el seguro de salud.${selectionDetail ? ` ${selectionDetail}.` : ''}`,
+    en ? 'Hello, I would like guidance on health insurance.' : 'Hola, me gustaría recibir orientación sobre seguros de salud.',
   );
 
   const onSubmit = async (values: FormValues) => {
