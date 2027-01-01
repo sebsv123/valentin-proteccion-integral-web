@@ -18,7 +18,7 @@ export type BlogPost = {
   category: string;             // ← NUEVO: categoría para filtrado
   metaTitle: string;
   metaDescription: string;
-  sections: { heading: string; content: string[] }[];
+  sections: { heading: string; content: string[]; source?: { href: string; label: string } }[];
   tips: string[];
   faqs?: FaqItem[];             // ← NUEVO: FAQ del artículo
   reviewCount?: number;         // ← NUEVO: total de reseñas en Google (para schema)
@@ -219,12 +219,12 @@ const originalBlogPosts: BlogPost[] = [
   "slug": "incluir-personas-poliza-medica"
 },
   {
-  "title": "¿Los seguros de salud cubren a los recién nacidos? Guía completa 2026",
-  "excerpt": "Revisa la cobertura inicial, el plazo de solicitud y la aceptación del alta antes del nacimiento. Los requisitos dependen del producto.",
+  "title": "¿Mi seguro médico cubre al recién nacido y cómo solicito su alta?",
+  "excerpt": "Tu póliza puede cubrir parte de la atención del bebé desde el nacimiento. Comprueba por separado las consultas de pediatría y la hospitalización. Pide por escrito el plazo de alta y la fecha desde la que el bebé figurará como asegurado.",
   "image": "/images/editorial-reviewed/legacy-v1/newborn-health-cover.webp",
   "imageAlt": "Ilustración: preparación de la cobertura sanitaria de un recién nacido.",
-  "metaTitle": "¿Los seguros de salud cubren a recién nacidos? Guía completa 2026",
-  "metaDescription": "Revisa la cobertura inicial, el plazo de solicitud y la aceptación del alta antes del nacimiento. Los requisitos dependen del producto.",
+  "metaTitle": "Seguro médico del recién nacido en España | VPI",
+  "metaDescription": "¿Qué cubre tu seguro al nacer el bebé? Comprueba la asistencia inicial, cómo solicitar el alta y desde cuándo tendrá cobertura propia.",
   "sections": [
     {
       "heading": "Antes del nacimiento, pide las condiciones por escrito",
@@ -233,7 +233,7 @@ const originalBlogPosts: BlogPost[] = [
       ]
     },
     {
-      "heading": "Cobertura inicial y alta permanente",
+      "heading": "Atención inicial e incorporación a la póliza",
       "content": [
         "La cobertura inicial puede depender de que el parto esté cubierto, de la modalidad y del servicio concreto. Comprueba quién queda cubierto, durante cuánto tiempo, para qué asistencia y si hace falta autorización. No presupongas que dura hasta el alta de la madre ni que sustituye la incorporación definitiva."
       ]
@@ -241,8 +241,12 @@ const originalBlogPosts: BlogPost[] = [
     {
       "heading": "Un ejemplo público con alcance delimitado",
       "content": [
-        "La FAQ pública de ASISA sobre embarazo describe asistencia al recién nacido durante los primeros treinta días en el supuesto allí indicado y recomienda tramitar el alta en sus primeros días para beneficiarse del régimen de carencias y cuestionario descrito. Es un ejemplo de esa fuente, no una regla de todas las aseguradoras o productos. Confirma la cláusula aplicable a tu póliza."
-      ]
+        "ASISA describe hasta 30 días de pediatría en consulta o a domicilio con cargo a la póliza de la madre. Para cubrir el ingreso del bebé por motivos médicos, también hasta 30 días, exige haber cubierto el parto o la cesárea. Tras un parto en un hospital público, indica que el bebé debe estar ya asegurado para que ASISA cubra el ingreso. Confirma la cláusula de tu póliza."
+      ],
+      "source": {
+        "href": "https://www.asisa.es/preguntas-frecuentes/seguros-asisa/asisa-salud/coberturas/tengo-una-poliza-privada-de-salud-y-estoy-embarazada",
+        "label": "ASISA · Embarazo y atención al recién nacido"
+      }
     },
     {
       "heading": "Hospitalización y parto en la sanidad pública",

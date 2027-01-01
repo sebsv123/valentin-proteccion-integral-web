@@ -356,10 +356,10 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   ]
 },
   "seguros-salud-cubren-recien-nacidos": {
-  "title": "Does health insurance cover newborns? Complete guide 2026",
-  "excerpt": "Check initial newborn cover, the application deadline and enrolment terms before the birth. Requirements depend on the policy.",
-  "metaTitle": "Does health insurance cover newborns? Complete guide 2026",
-  "metaDescription": "Check initial newborn cover, the application deadline and enrolment terms before the birth. Requirements depend on the policy.",
+  "title": "Does my health insurance cover my newborn in Spain, and how do I add my baby?",
+  "excerpt": "Your policy may cover some of your baby’s care from birth. Check outpatient paediatric visits and hospital admission separately. Ask your insurer to confirm when to apply and when your baby will be covered in their own right.",
+  "metaTitle": "Newborn health insurance in Spain | VPI",
+  "metaDescription": "Does your policy cover your baby from birth? Check what initial care is included, when to apply and when your baby’s own cover starts.",
   "imageAlt": "Illustration: preparing health cover for a newborn.",
   "sections": [
     {
@@ -369,7 +369,7 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
       ]
     },
     {
-      "heading": "Initial care and permanent enrolment",
+      "heading": "Initial care and adding your baby to the policy",
       "content": [
         "Initial cover may depend on the birth being covered, the policy and the particular service. Check who is covered, for how long, for which care and whether authorisation is needed. Do not assume it ends when the mother is discharged or replaces permanent enrolment."
       ]
@@ -377,8 +377,12 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
     {
       "heading": "A public example with a defined scope",
       "content": [
-        "ASISA’s public pregnancy FAQ describes care during a newborn’s first thirty days in the circumstances stated there and recommends applying in the first few days to benefit from the waiting-period and questionnaire arrangements it describes. This is an example from that source, not a rule for every insurer or product. Confirm your own policy clause."
-      ]
+        "ASISA describes up to 30 days of paediatric care at a clinic or at home under the mother’s policy. Hospital care for medical reasons is also limited to 30 days and requires ASISA to have covered the delivery or caesarean. After a public hospital birth, ASISA says the baby must already be insured for it to cover admission. Check your own terms."
+      ],
+      "source": {
+        "href": "https://www.asisa.es/preguntas-frecuentes/seguros-asisa/asisa-salud/coberturas/tengo-una-poliza-privada-de-salud-y-estoy-embarazada",
+        "label": "ASISA · Pregnancy and newborn care (in Spanish)"
+      }
     },
     {
       "heading": "Hospital care and a birth in the public system",

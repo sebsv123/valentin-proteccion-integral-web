@@ -72,6 +72,11 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
                       {section.content.map((paragraph, pIdx) => (
                         <p key={pIdx} className="text-lg leading-relaxed text-[var(--muted)] md:text-xl font-medium opacity-90">{paragraph}</p>
                       ))}
+                      {section.source && (
+                        <a className="inline-block underline" href={section.source.href}>
+                          {section.source.label}
+                        </a>
+                      )}
                     </div>
                   </div>
                 </RevealLight>
