@@ -34,22 +34,22 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   const ogImage = await getPexelsImage(slug);
 
-  const twitterTitle = product.metaTitle;
+  const title = slug === 'salud' ? 'Cómo elegir seguro de salud según cobertura y copagos | VPI' : product.metaTitle;
   return {
-    title: product.metaTitle,
+    title,
     description: product.metaDescription,
     alternates: {
       canonical: `${site.domain}/seguros/${product.slug}`,
       ...(slug === 'salud' ? { languages: { es: `${site.domain}/seguros/salud`, en: `${site.domain}/en/insurance/health`, 'x-default': `${site.domain}/seguros/salud` } } : {}),
     },
     openGraph: {
-      title: product.metaTitle,
+      title,
       description: product.metaDescription,
       images: [{ url: ogImage, alt: product.heroAlt }],
     },
     twitter: {
       card: 'summary_large_image',
-      title: twitterTitle,
+      title,
       description: product.metaDescription,
       images: [{ url: ogImage, alt: product.heroAlt }],
     },

@@ -241,7 +241,7 @@ export default function ViajePage() {
               ].map((c, i) => (
                 <div key={i} className="bg-[#F0FAE5] rounded-2xl p-5 hover:bg-[#E5F5D0] transition-all">
                   <span className="text-2xl mb-3 block">{c.icon}</span>
-                  <h4 className="font-semibold text-[#163300] text-sm">{c.title}</h4>
+                  <h3 className="font-semibold text-[#163300] text-sm">{c.title}</h3>
                   <p className="text-[#4B5563] text-xs mt-1">{c.desc}</p>
                 </div>
               ))}

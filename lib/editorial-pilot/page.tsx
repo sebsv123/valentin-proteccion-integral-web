@@ -1,3 +1,4 @@
+import { StudyInsuranceLink } from '@/components/editorial-pilot/study-insurance-link';
 import { referralPartnerName } from '@/lib/blueprint-referral';
 import { editorialPhotograph } from '@/lib/editorial-photography';
 import { SixthTool } from '@/components/editorial-pilot/sixth-tools';
@@ -236,7 +237,12 @@ export async function renderPilot(
             <span className={styles.eyebrow}>
               {en ? 'The useful starting point' : 'Por dónde empezar'}
             </span>
-            <p>{p.quick}</p>
+            {id === 'study' || id === 'latam' ? (
+              <div>
+                <p>{p.quick}</p>
+                <StudyInsuranceLink article={id} placement="intro" locale={locale} />
+              </div>
+            ) : <p>{p.quick}</p>}
           </div>
           {isSixthArticle(id) && <SixthContact id={id} locale={locale} />}
           {id === 'passport' && <FourthContact id={id} locale={locale} />}

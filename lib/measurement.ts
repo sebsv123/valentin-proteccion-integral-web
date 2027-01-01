@@ -1,6 +1,9 @@
+import editorialEntries from './editorial-entry.json' with { type: 'json' };
 import { analyticsAllowed, marketingAllowed } from './consent.ts';
 
 export const measurementId = 'G-81183J2G17';
+// Map public, published article paths only. Never copy a URL slug from user input.
+const articles = new Map(Object.entries(editorialEntries));
 const storageKey = 'vpi.acquisition.v1';
 const campaign = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'] as const;
 const token = /^(?!.*\d{7})[a-z][a-z0-9_-]{0,63}$/i;
@@ -86,8 +89,14 @@ export function sendHit(name: string, extra: Record<string, unknown> = {}) {
     const path = publicPath(window.location.pathname);
     const location = window.location.origin + path;
     const source = acquisition();
+    // First consented entry in this tab, not the last guide read or a sale.
+    const entryId = articles.get(source.entry);
+    const currentId = articles.get(path);
     const fields: Record<string, unknown> = {
-      ...publicFields(extra), page_location: location, page_title: path,
+      ...publicFields(extra),
+      ...(currentId ? { article_id: currentId } : {}),
+      ...(entryId ? { origin_article: entryId } : {}),
+      page_location: location, page_title: path,
       page_referrer: lastPage && lastPage !== location ? lastPage : source.referral || '',
     };
     if (name === 'page_view') {

@@ -144,3 +144,77 @@ test('Ads destinations only for consented WhatsApp clicks, without link data', a
   marketingClick();
   assert.equal(hits().length, 2);
 });
+
+test('only published guides supply editorial identifiers in both languages', async () => {
+  const {default: read} = await import('./editorial-heritage/load-catalogue.cjs');
+  const catalogue = read('lib/blog-catalog.ts').blogCatalog;
+  const entries = JSON.parse(readFileSync('lib/editorial-entry.json', 'utf8'));
+  const published = {};
+  for (const item of catalogue) {
+    for (const locale of ['es','en']) {
+      if (!item.slug[locale]) continue;
+      const path = (locale === 'en' ? '/en' : '') + '/blog/' + item.slug[locale];
+      published[path] = item.id.replace(/^blog-(pilot-)?/, '');
+    }
+  }
+  assert.deepEqual(entries, published);
+  assert.equal(new Set(Object.values(entries)).size, catalogue.length);
+  consent('analytics');
+  for (const [path,id] of Object.entries(entries)) {
+    clearAcquisition();
+    frame = {...frame, contentWindow:{}};
+    scripts = [];
+    window.location = new URL(site+path+'?customer=PRIVATE');
+    connectGoogle(frame);
+    sendHit('page_view');
+    assert.equal(hits()[0][2].article_id,id);
+    assert.equal(hits()[0][2].origin_article,id);
+    assert.doesNotMatch(JSON.stringify(hits()), /PRIVATE/);
+  }
+});
+test('study click, external intake and confirmed delivery remain separate', async () => {
+  consent('analytics');
+  window.location = new URL(site+'/blog/que-estudiar-en-espana-extranjeros?name=PRIVATE');
+  connectGoogle(frame);
+  sendHit('page_view');
+  trackEvent('editorial_study_insurance_click',{article_id:'study',placement:'budget',answer:'PRIVATE'});
+  window.location = new URL(site+'/visados/seguro-medico/estudios');
+  sendHit('page_view');
+  sendHit('intake_click',{placement:'student_quote'});
+  sendHit('whatsapp_click',{placement:'student_whatsapp'});
+  assert.deepEqual(names(),['page_view','editorial_study_insurance_click','page_view','intake_click','whatsapp_click']);
+  assert.equal(hits()[1][2].placement,'budget');
+  assert.equal(hits()[3][2].article_id,undefined);
+  assert.equal(hits()[3][2].placement,'student_quote');
+  response(502,{success:false});await submitLead('salud',{});
+  response();await submitLead('salud',{});
+  assert.equal(names().filter(n=>n==='generate_lead').length,1);
+  assert.ok(hits().every(h=>h[2].origin_article==='study'));
+  assert.doesNotMatch(JSON.stringify(hits()),/PRIVATE/);
+});
+test('later article views do not become the entry article and callers cannot forge it',()=>{
+  consent('analytics');connectGoogle(frame);
+  window.location=new URL(site+'/blog/unknown');
+  sendHit('page_view',{origin_article:'forged'});
+  window.location=new URL(site+'/en/blog/studying-spain-from-latin-america');
+  sendHit('page_view');
+  assert.equal(hits()[1][2].article_id,'latam');
+  assert.ok(hits().every(h=>!('origin_article' in h[2])));
+  consent('rejected'); clearAcquisition();
+  trackEvent('editorial_study_insurance_click',{placement:'intro'});
+  assert.equal(hits().length,2);
+  assert.equal(store.has('vpi.acquisition.v1'),false);
+});
+test('study metadata matches the catalogue and its original page title is protected',()=>{
+  for (const [name,id] of [['','study'],['fourth-','latam']]) {
+    const readJSON = file => JSON.parse(readFileSync('lib/editorial-pilot/'+name+file+'.json','utf8'));
+    const articles = readJSON('articles').articles[id];
+    const cards = readJSON('catalog-content')[id];
+    for(const locale of ['es','en']) {
+      assert.equal(articles[locale].metaTitle,cards[locale].metaTitle);
+      assert.equal(articles[locale].metaDescription,cards[locale].metaDescription);
+    }
+    if(id==='study') assert.equal(articles.es.metaTitle,'Qué estudiar en España siendo extranjero en 2027 | VPI');
+    else assert.match(articles.es.metaDescription,/planificador mensual/);
+  }
+});

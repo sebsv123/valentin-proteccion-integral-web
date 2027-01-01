@@ -15,9 +15,9 @@ import { Sparkles, CheckCircle2, Clock, Shield, Heart, Users, Umbrella, FileChec
 import { AnswerFirstSection } from "@/components/answer-first-section";
 
 export const metadata: Metadata = {
-  title: "Seguro de Decesos en Madrid — Gestión Completa Incluida | VPI",
+  title: "Seguro de decesos en Madrid y gestión del sepelio | VPI",
   description:
-    "Cuando ocurre lo peor, tu familia solo tiene que llamarnos. Seguro de decesos en Madrid con gestión del sepelio según las coberturas de la póliza. Consulta carencias y condiciones. Consulta gratuita.",
+    "Consulta qué gestiones del sepelio puede cubrir un seguro de decesos en Madrid y revisa con VPI las carencias y condiciones de cada póliza.",
   keywords: [
     "seguro decesos Madrid",
     "seguro gastos sepelio Madrid",

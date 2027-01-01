@@ -1,4 +1,5 @@
 'use client';
+import { StudyInsuranceLink } from '@/components/editorial-pilot/study-insurance-link';
 import { useRef, useState } from 'react';
 import {
   budgetFields,
@@ -137,6 +138,7 @@ export function BudgetCalculator({ locale }: { locale: PilotLocale }) {
               {en ? 'One month · recurring' : 'Un mes · recurrente'}
             </option>
           </select>
+          <StudyInsuranceLink article="study" placement="budget" locale={locale} />
         </div>
       </div>
       <p id="budget-error" className={styles.small}>

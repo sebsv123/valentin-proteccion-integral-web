@@ -37,7 +37,7 @@ try {
   assert.equal(response.status, 200);
   const html = await response.text(), metadata = readForeignersMetadata(html);
   assert.deepEqual(metadata.titles, ['Health insurance for visas and residence in Spain | VPI']);
-  assert.deepEqual(metadata.descriptions, ['Health insurance for study visas, residence and long-stay procedures in Spain where cover is required. We review the applicable requirements; final decisions rest with the competent authority or consulate.']);
+  assert.deepEqual(metadata.descriptions, ['Review health cover for study visas, residence and long stays in Spain when required. The consulate or relevant authority decides on your application.']);
   assert.deepEqual(metadata.canonicals, ['https://valentinproteccionintegral.com' + enPath]);
   assert.equal(metadata.language, 'en');
   for (const href of [enPath, esPath]) assert(html.includes('https://valentinproteccionintegral.com' + href));

@@ -12,16 +12,19 @@ type TrackingScriptsProps = { metaPixelId?: string };
 function handleLink(event: MouseEvent) {
   const anchor = event.target instanceof Element ? event.target.closest('a') : null;
   if (!anchor) return;
+  const placement = anchor.dataset.vpiPlacement;
+  const student = placement === 'student_whatsapp' || placement === 'student_quote'
+    ? { placement } : {};
   if (['wa.me','api.whatsapp.com','web.whatsapp.com'].includes(anchor.hostname) ||
       anchor.protocol === 'whatsapp:') {
     if (anchor.hostname === 'wa.me') marketingClick();
-    sendHit('whatsapp_click', {location: anchor.dataset.waLocation || 'link'});
+    sendHit('whatsapp_click', {location: anchor.dataset.waLocation || 'link', ...student});
   } else if (anchor.protocol === 'mailto:') {
     sendHit('email_click');
   } else if (anchor.protocol === 'tel:') {
     sendHit('phone_click');
   } else if (anchor.origin === window.location.origin && /^\/(en\/)?start(\/|$)/.test(anchor.pathname)) {
-    sendHit('intake_click');
+    sendHit('intake_click', student);
   }
 }
 

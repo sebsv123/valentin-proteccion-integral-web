@@ -59,7 +59,7 @@ export type ForeignersFunnelCopy = {
 };
 
 const es: ForeignersFunnelCopy = {
-  metaTitle: 'Seguro médico para extranjeros en España | Valentín Protección Integral',
+  metaTitle: 'Seguro médico para extranjeros en España | VPI',
   metaDescription: 'Orientación sobre seguro médico en España para estudios, residencia, renovación y familia. Empieza por tu situación y cuéntanos tu caso.',
   heroEyebrow: 'SEGURO MÉDICO · EXTRANJERÍA',
   heroTitle: 'Tu seguro médico para venir a España, con una ruta clara',
