@@ -2,6 +2,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Calculator, ArrowUpRight, Copy, Download, Search } from "lucide-react";
 import { ReferralLink as Link } from "@/components/extranjeros/blueprint-referral";
+import { analyticsAllowed } from '@/lib/consent';
 import { trackEvent } from "@/lib/analytics";
 import type { PublishedTool } from "@/lib/tools-centre/registry";
 import styles from "./centre.module.css";
@@ -12,7 +13,7 @@ const normalise = (s: string) =>
     .toLowerCase();
 function event(action: string, locale: string, id?: string) {
   try {
-    if (localStorage.getItem("cookie-consent") === "accepted")
+    if (analyticsAllowed())
       trackEvent(`tools_${action}`, {
         language: locale,
         ...(id ? { tool_id: id } : {}),

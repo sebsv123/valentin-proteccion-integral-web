@@ -40,7 +40,7 @@ try {
       waitUntil: 'networkidle',
     });
     await page.evaluate(() => {
-      localStorage.setItem('cookie-consent', 'accepted');
+      localStorage.setItem('cookie-consent', 'analytics');
       window.dataLayer = [];
       window.__copy = '';
       window.__print = '';

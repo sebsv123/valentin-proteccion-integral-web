@@ -1,4 +1,5 @@
 'use client';
+import { submitLead } from '@/lib/submit-lead';
 
 import { useState } from 'react';
 import type { ReactNode } from 'react';
@@ -27,7 +28,7 @@ export function BusinessHealthLeadFormSection({ locale = 'es' }: { locale?: Loca
     setMessage(null);
     setServerError(null);
     try {
-      const response = await fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(buildBusinessHealthLeadPayload(values, locale, { url: window.location.href, referrer: document.referrer || '' })) });
+      const response = await submitLead('salud-empresas', buildBusinessHealthLeadPayload(values, locale, { url: window.location.href, referrer: document.referrer || '' }));
       const data = await response.json() as { success?: boolean; error?: string };
       if (!isBusinessHealthLeadSuccess(response.ok, data)) throw new Error(data.error || (en ? 'We could not send your request. You can contact us on WhatsApp.' : 'No hemos podido enviar tu solicitud. Puedes escribirnos por WhatsApp.'));
       setMessage(en ? 'Thank you. We have received your details and can prepare an initial review.' : 'Gracias. Hemos recibido tus datos y podremos preparar una primera orientación.');

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useRef, useCallback } from 'react';
+import { analyticsAllowed, marketingAllowed, type Choice, choice, preferences, readChoice, saveChoice } from '@/lib/consent';
 import { Cookie, X, Settings } from 'lucide-react';
 import { useLocale } from 'next-intl';
 
@@ -14,11 +15,20 @@ export function CookieBanner() {
   const settingsDialogRef = useRef<HTMLDivElement>(null);
   const isEnglish = useLocale() === 'en';
 
+  const previousFocus = useRef<HTMLElement | null>(null);
+  const [storageError, setStorageError] = useState(false);
   useEffect(() => {
-    const consent = localStorage.getItem('cookie-consent');
-    if (!consent) {
+    const open = () => {
+      const current = readChoice();
+      previousFocus.current = document.activeElement as HTMLElement | null;
+      setAnalyticsEnabled(analyticsAllowed(current));
+      setMarketingEnabled(marketingAllowed(current));
       setIsVisible(true);
-    }
+      setShowSettings(true);
+    };
+    setIsVisible(!readChoice());
+    window.addEventListener(preferences, open);
+    return () => window.removeEventListener(preferences, open);
   }, []);
 
   useEffect(() => {
@@ -53,7 +63,13 @@ export function CookieBanner() {
 
   const closeSettings = useCallback(() => {
     setShowSettings(false);
-    window.requestAnimationFrame(() => settingsTriggerRef.current?.focus());
+    if (previousFocus.current) {
+      setIsVisible(false);
+      previousFocus.current.focus();
+      previousFocus.current = null;
+    } else {
+      window.requestAnimationFrame(() => settingsTriggerRef.current?.focus());
+    }
   }, []);
 
   useEffect(() => {
@@ -91,20 +107,20 @@ export function CookieBanner() {
     return () => document.removeEventListener('keydown', handleEscape);
   }, [showSettings, closeSettings]);
 
-  const updateConsent = (value: 'accepted' | 'rejected') => {
-    localStorage.setItem('cookie-consent', value);
-    window.dispatchEvent(new Event('cookie-consent-updated'));
+  const updateConsent = (value: Choice) => {
+    if (!saveChoice(value) && (value !== 'rejected' || readChoice())) {
+      setStorageError(true);
+      return;
+    }
+    setStorageError(false);
     setIsVisible(false);
     setShowSettings(false);
+    previousFocus.current?.focus();
+    previousFocus.current = null;
   };
 
-  const handleAccept = () => {
-    updateConsent('accepted');
-  };
-
-  const handleReject = () => {
-    updateConsent('rejected');
-  };
+  const handleAccept = () => updateConsent('both');
+  const handleReject = () => updateConsent('rejected');
 
   const handleClose = () => {
     handleReject();
@@ -114,6 +130,9 @@ export function CookieBanner() {
 
   return (
     <>
+      {storageError && <p role="alert" className="fixed top-4 inset-x-4 z-[250] bg-white p-3 text-center">
+        {isEnglish ? 'Could not save your preferences. Check your browser storage settings.' : 'No se pudieron guardar las preferencias. Revisa el almacenamiento del navegador.'}
+      </p>}
       {/* Main Cookie Banner */}
       <div
         className={`
@@ -171,7 +190,7 @@ export function CookieBanner() {
                 {isEnglish ? 'Your privacy matters' : 'Tu privacidad importa'}
               </h3>
               <p className="text-sm text-[var(--muted)] leading-relaxed mb-3">
-                {isEnglish ? 'We use necessary cookies to make the website work. Analytics and marketing cookies are only installed if you accept or configure them.' : 'Utilizamos cookies necesarias para que la web funcione. Las cookies analíticas o de marketing solo se instalarán si las aceptas o las configuras.'}
+                {isEnglish ? 'We use necessary cookies to make the website work. Analytics and marketing cookies are only installed for the categories you accept.' : 'Utilizamos cookies necesarias para que la web funcione. Las cookies analíticas o de marketing solo se instalarán para las categorías que aceptes.'}
               </p>
 
               {/* Buttons */}
@@ -277,10 +296,10 @@ export function CookieBanner() {
                 </div>
                 <div>
                   <h3 id="cookie-preferences-title" className="font-heading font-bold text-[var(--blue-deep)] text-lg">
-                    Preferencias
+                    {isEnglish ? 'Preferences' : 'Preferencias'}
                   </h3>
                   <p className="text-sm text-[var(--muted)]">
-                    Gestiona tus cookies
+                    {isEnglish ? 'Manage cookies' : 'Gestiona tus cookies'}
                   </p>
                 </div>
               </div>
@@ -311,15 +330,16 @@ export function CookieBanner() {
               >
                 <div>
                   <h4 className="font-semibold text-[var(--text)] text-sm">
-                    Cookies necesarias
+                    {isEnglish ? 'Necessary cookies' : 'Cookies necesarias'}
                   </h4>
                   <p className="text-xs text-[var(--muted)] mt-0.5">
-                    Siempre activas. Necesarias para el funcionamiento del sitio.
+                    {isEnglish ? 'Always enabled for the site to work.' : 'Siempre activas. Necesarias para el funcionamiento del sitio.'}
                   </p>
                 </div>
                 <div className="relative">
                   <input
                     type="checkbox"
+                    aria-label={isEnglish ? 'Necessary cookies' : 'Cookies necesarias'}
                     checked
                     disabled
                     className="
@@ -345,15 +365,16 @@ export function CookieBanner() {
               >
                 <div>
                   <h4 className="font-semibold text-[var(--text)] text-sm">
-                    Cookies analíticas
+                    {isEnglish ? 'Analytics cookies' : 'Cookies analíticas'}
                   </h4>
                   <p className="text-xs text-[var(--muted)] mt-0.5">
-                    Nos ayudan a mejorar el sitio web.
+                    {isEnglish ? 'Help us improve the website.' : 'Nos ayudan a mejorar el sitio web.'}
                   </p>
                 </div>
                 <div className="relative">
                   <input
                     type="checkbox"
+                    aria-label={isEnglish ? 'Analytics cookies' : 'Cookies analíticas'}
                     checked={analyticsEnabled}
                     onChange={(event) => setAnalyticsEnabled(event.target.checked)}
                     className="
@@ -381,15 +402,16 @@ export function CookieBanner() {
               >
                 <div>
                   <h4 className="font-semibold text-[var(--text)] text-sm">
-                    Cookies de marketing
+                    {isEnglish ? 'Marketing cookies' : 'Cookies de marketing'}
                   </h4>
                   <p className="text-xs text-[var(--muted)] mt-0.5">
-                    Personalizan anuncios y contenido.
+                    {isEnglish ? 'Measure campaigns and conversions.' : 'Miden campañas y conversiones.'}
                   </p>
                 </div>
                 <div className="relative">
                   <input
                     type="checkbox"
+                    aria-label={isEnglish ? 'Marketing cookies' : 'Cookies de marketing'}
                     checked={marketingEnabled}
                     onChange={(event) => setMarketingEnabled(event.target.checked)}
                     className="
@@ -411,7 +433,7 @@ export function CookieBanner() {
             <div className="flex gap-2">
               <button
                 onClick={() => {
-                  updateConsent(analyticsEnabled || marketingEnabled ? 'accepted' : 'rejected');
+                  updateConsent(choice(analyticsEnabled, marketingEnabled));
                 }}
                 className="
                   flex-1 inline-flex items-center justify-center gap-2
@@ -425,7 +447,7 @@ export function CookieBanner() {
                   transition-all duration-200
                 "
               >
-                Guardar preferencias
+                {isEnglish ? 'Save preferences' : 'Guardar preferencias'}
               </button>
               <button
                 onClick={closeSettings}
@@ -437,7 +459,7 @@ export function CookieBanner() {
                   transition-all duration-200
                 "
               >
-                Cancelar
+                {isEnglish ? 'Cancel' : 'Cancelar'}
               </button>
             </div>
           </div>

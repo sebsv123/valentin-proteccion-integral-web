@@ -1,4 +1,5 @@
 "use client";
+import { submitLead } from '@/lib/submit-lead';
 
 import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
 import { blueprintWhatsAppMessage } from '@/lib/blueprint-referral';
@@ -9,7 +10,6 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { formSchema, type FormValues } from '@/lib/lead-form-schema';
 import { Loader2, ShieldCheck } from 'lucide-react';
 import { buildWhatsAppHref } from '@/lib/products';
-import { captureUTMs, getStoredUTMs, trackLeadFormSubmit } from '@/lib/analytics';
 import { useLocale } from 'next-intl';
 
 const CONTACT_EMAIL = 'contacto@valentinproteccionintegral.com';
@@ -40,9 +40,6 @@ export function LeadForm({ defaultProduct = 'salud', compact = false, homeVarian
     setServerMessage(null);
     setServerError(null);
 
-    const capturedUTMs = captureUTMs();
-    const storedUTMs = getStoredUTMs();
-
     const payload = {
       source: 'lead-form',
       name: values.fullName,
@@ -51,30 +48,12 @@ export function LeadForm({ defaultProduct = 'salud', compact = false, homeVarian
       message: values.notes || '',
       consent: values.consent,
       website: values.website || '',
-      pageUrl: typeof window !== 'undefined' ? window.location.href : '',
-      referrer: typeof document !== 'undefined' ? document.referrer || '' : '',
-      utm: { ...storedUTMs, ...capturedUTMs },
     };
 
     try {
-      const response = await fetch('/api/leads', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-      });
+      const response = await submitLead(values.productInterest, payload);
 
       if (!response.ok) throw new Error(deliveryError);
-
-      trackLeadFormSubmit({
-        product_slug: values.productInterest,
-        lead_type: 'form',
-        page_location: typeof window !== 'undefined' ? window.location.href : '',
-      });
-      if (typeof window !== 'undefined') {
-        try {
-          sessionStorage.setItem('valentin_conversion_fired', '1');
-        } catch { /* ignore */ }
-      }
 
       reset({ fullName: '', phone: '', productInterest: defaultProduct, notes: '', consent: false, website: '' });
       router.push(partner === 'gottalovespain' ? '/gracias?partner=gottalovespain' : '/gracias');
@@ -107,11 +86,7 @@ export function LeadForm({ defaultProduct = 'salud', compact = false, homeVarian
         <a
           className="font-semibold text-[var(--blue)] underline underline-offset-4"
           href={buildWhatsAppHref(partner === 'gottalovespain' ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es', partner) : isEnglish ? `Hello, I would like clear guidance about ${defaultProduct === 'salud' ? 'health' : defaultProduct} insurance.` : `Hola, quiero una orientación clara sobre el seguro de ${defaultProduct}.`)}
-          onClick={() => {
-            if (typeof window !== 'undefined' && window.fbq) {
-              window.fbq('track', 'Contact', { content_name: 'WhatsApp CTA' });
-            }
-          }}
+          data-wa-location="lead-form"
         >
           WhatsApp
         </a>.

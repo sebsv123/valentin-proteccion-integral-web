@@ -1,4 +1,5 @@
 "use client";
+import { trackWhatsAppClick } from '@/lib/analytics';
 
 import React, { useState, useEffect } from "react";
 import dynamic from "next/dynamic";
@@ -79,12 +80,7 @@ export function AccidentesDecesosLanding() {
     const msg = encodeURIComponent(
       `Hola Rosa y Sebastián 👋\n\nMe llamo *${form.nombre}* y quiero información sobre el seguro de accidentes y decesos.\n\n📞 Teléfono: ${form.telefono}\n🏠 Para: ${form.personas}\n\nGracias.`
     );
-    if (typeof window !== 'undefined' && window.gtag) {
-      window.gtag('event', 'Contactar', {
-        event_category: 'engagement',
-        event_label: 'whatsapp_click',
-      });
-    }
+    trackWhatsAppClick('accidentes-decesos-landing');
     window.open(`https://wa.me/34603448765?text=${msg}`, "_blank");
     setSent(true);
   };

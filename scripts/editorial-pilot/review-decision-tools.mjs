@@ -176,7 +176,7 @@ try {
       );
       assert.equal(await page.locator('[data-decision-result]').count(), 0);
       await page.evaluate(() => {
-        localStorage.setItem('cookie-consent', 'accepted');
+        localStorage.setItem('cookie-consent', 'analytics');
         window.dataLayer = [];
       });
       const submit = () => tool.locator('button[type=submit]').click();

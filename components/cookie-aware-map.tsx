@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { readChoice } from '@/lib/consent';
 import { useLocale } from 'next-intl';
 
 const MAP_SRC =
@@ -8,7 +9,7 @@ const MAP_SRC =
 
 function hasCookieConsent() {
   if (typeof window === "undefined") return false;
-  return window.localStorage.getItem("cookie-consent") === "accepted";
+  return readChoice() === 'both';
 }
 
 export function CookieAwareMap() {
@@ -31,7 +32,7 @@ export function CookieAwareMap() {
   if (!canLoadMap) {
     return (
       <div className="flex h-[200px] flex-col items-center justify-center gap-3 bg-[var(--bg-soft)] p-4 text-center text-sm text-[var(--muted)]">
-        <p>{isEnglish ? 'The interactive Google Maps map loads only if you accept non-essential cookies.' : 'El mapa interactivo de Google Maps se carga solo si aceptas cookies no necesarias.'}</p>
+        <p>{isEnglish ? 'The interactive Google Maps map loads only if you accept all categories.' : 'El mapa interactivo de Google Maps se carga solo si aceptas todas las categorías.'}</p>
         <a
           href="https://www.google.com/maps/search/?api=1&query=Boadilla%20del%20Monte%2C%20Madrid"
           target="_blank"

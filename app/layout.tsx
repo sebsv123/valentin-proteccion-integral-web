@@ -7,7 +7,6 @@ import { site } from '@/lib/products';
 import './globals.css';
 
 
-const clarityId = process.env.NEXT_PUBLIC_CLARITY_ID;
 // Meta Pixel ID desde variable de entorno — evita hardcode en producción
 const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID;
 
@@ -75,7 +74,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           {children}
           <CookieBanner />
           <ChatWidget />
-          <TrackingScripts clarityId={clarityId} metaPixelId={META_PIXEL_ID} />
+          <TrackingScripts metaPixelId={META_PIXEL_ID} />
         </NextIntlClientProvider>
       </body>
     </html>

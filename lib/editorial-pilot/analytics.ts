@@ -1,3 +1,4 @@
+import { analyticsAllowed } from '../consent.ts';
 import { trackEvent } from '../analytics';
 import type { PilotId, PilotLocale } from './registry';
 export type PilotEvent =
@@ -16,7 +17,7 @@ export function trackPilotEvent(
 ) {
   if (typeof window === 'undefined') return;
   try {
-    if (window.localStorage.getItem('cookie-consent') !== 'accepted') return;
+    if (!analyticsAllowed()) return;
   } catch {
     return;
   }

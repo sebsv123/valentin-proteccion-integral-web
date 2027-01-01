@@ -1,3 +1,4 @@
+import { isReasonablePhone } from './contact-phone.ts';
 import { z } from 'zod';
 
 export const businessHealthSchema = z.object({
@@ -5,7 +6,7 @@ export const businessHealthSchema = z.object({
   fullName: z.string().min(2, 'Indica tu nombre y apellidos'),
   company: z.string().optional(),
   email: z.string().email('Añade un email válido'),
-  phone: z.string().min(6, 'Añade un teléfono válido'),
+  phone: z.string().refine(isReasonablePhone, 'Añade un teléfono válido'),
   province: z.string().min(2, 'Indica la provincia'),
   teamSize: z.string().min(1, 'Selecciona una opción'),
   coverage: z.string().min(1, 'Selecciona una opción'),

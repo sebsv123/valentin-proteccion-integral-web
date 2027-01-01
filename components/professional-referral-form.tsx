@@ -2,6 +2,7 @@
 
 import { useState, useRef, useCallback } from "react";
 import { Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
+import { leadContext, sendHit } from '@/lib/measurement';
 import { trackFormStart, trackFormSubmit } from "@/lib/analytics";
 
 const FORM_ID = "professional-referral";
@@ -114,8 +115,8 @@ export default function ProfessionalReferralForm() {
           tipoTramite: formData.tipoTramite.trim(),
           autorizacion: formData.autorizacion,
           website: honeypotRef.current?.value || "",
-          pageUrl: typeof window !== "undefined" ? window.location.href : "",
-          referrer: typeof document !== "undefined" ? document.referrer || "" : "",
+          pageUrl: leadContext().pageUrl,
+          referrer: leadContext().referrer,
         };
 
         // Attempt to send via API
@@ -125,7 +126,8 @@ export default function ProfessionalReferralForm() {
           body: JSON.stringify(payload),
         });
 
-        if (!res.ok) throw new Error(DELIVERY_ERROR);
+        if (!res.ok || (await res.json())?.success !== true) throw new Error(DELIVERY_ERROR);
+        sendHit('foreigners_partner_form_submit_success', { form_type: 'professional_referral' });
 
         trackFormSubmit(FORM_ID, true);
         setStatus({ type: "success" });

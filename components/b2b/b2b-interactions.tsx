@@ -1,4 +1,5 @@
 'use client';
+import { submitLead } from '@/lib/submit-lead';
 
 import { useEffect, useId, useMemo, useState } from 'react';
 import { ArrowRight, BriefcaseBusiness, Building2, Check, Euro, HeartPulse, Loader2, Plane, UsersRound } from 'lucide-react';
@@ -93,7 +94,7 @@ export function B2BProposalForm({ locale = 'es', preselectedNeed = '' }: { local
         `Personas: ${values.teamSize}`,
         `Necesidad: ${values.need || 'Por definir'}`,
       ].join('\n');
-      const response = await fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ source: 'b2b-proposal-form', name: values.name, phone: values.phone, email: values.email, interest: 'salud-empresas-autonomos', message, consent: true, website: '', pageUrl: window.location.href, referrer: document.referrer || '', metadata: { profile: values.profile, teamSize: values.teamSize, need: values.need } }) });
+      const response = await submitLead('b2b', { source: 'b2b-proposal-form', name: values.name, phone: values.phone, email: values.email, interest: 'salud-empresas-autonomos', message, consent: true, website: '', metadata: { profile: values.profile, teamSize: values.teamSize, need: values.need } });
       if (!response.ok) throw new Error(en ? 'We could not send your request. Please try WhatsApp.' : 'No hemos podido enviar la solicitud. Puedes escribirnos por WhatsApp.');
       setStatus('success'); trackB2BEvent('b2b_proposal_submitted', { profile: values.profile, team_size: values.teamSize });
     } catch (submissionError) { setStatus('error'); setError(submissionError instanceof Error ? submissionError.message : (en ? 'Unexpected error.' : 'Ha ocurrido un error inesperado.')); }

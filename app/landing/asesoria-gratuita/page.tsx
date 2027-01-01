@@ -1,4 +1,5 @@
 'use client';
+import { submitLead } from '@/lib/submit-lead';
 
 import { EmailContact } from '@/components/email-contact';
 import { useState } from 'react';
@@ -6,7 +7,6 @@ import { useRouter } from 'next/navigation';
 import Image from 'next/image';
 import { testimonials, buildWhatsAppHref } from '@/lib/products';
 import { CheckCircle2, Shield, Clock, HeartHandshake, Star, MessageCircle, Phone } from 'lucide-react';
-import { captureUTMs, trackLeadFormSubmit } from '@/lib/analytics';
 
 const PRODUCT_OPTIONS = [
   { value: '', label: '¿Qué tipo de seguro buscas?' },
@@ -33,54 +33,19 @@ export default function AsesoriaGratuitaLanding() {
     setSubmitting(true);
     setSubmitError(null);
 
-    captureUTMs();
-
-    // Get stored UTMs to include in payload
-    const utms = typeof window !== 'undefined' ? (() => {
-      try {
-        const raw = sessionStorage.getItem('valentin_utm');
-        return raw ? JSON.parse(raw) : {};
-      } catch { return {}; }
-    })() : {};
-
     try {
-      const response = await fetch('/api/leads', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          source: 'landing-asesoria-gratuita',
-          name: name.trim(),
-          phone: phone.trim(),
-          interest: product,
-          message: 'Solicitud de asesoría gratuita',
-          consent: true,
-          website: '',
-          pageUrl: typeof window !== 'undefined' ? window.location.href : '',
-          referrer: typeof document !== 'undefined' ? document.referrer || '' : '',
-          utm: utms,
-        }),
+      const response = await submitLead('asesoria-gratuita', {
+        source: 'landing-asesoria-gratuita',
+        name: name.trim(),
+        phone: phone.trim(),
+        interest: product,
+        message: 'Solicitud de asesoría gratuita',
+        consent: true,
+        website: '',
       });
 
       if (!response.ok) {
         throw new Error('No hemos podido enviar el formulario.');
-      }
-
-      trackLeadFormSubmit({
-        product_slug: 'asesoria-gratuita',
-        lead_type: 'form',
-        page_location: typeof window !== 'undefined' ? window.location.href : '',
-      });
-      if (typeof window !== 'undefined' && window.gtag) {
-        window.gtag('event', 'Contactar', {
-          event_category: 'conversion',
-          event_label: 'asesoria_gratuita_landing',
-          value: product,
-        });
-      }
-      if (typeof window !== 'undefined') {
-        try {
-          sessionStorage.setItem('valentin_conversion_fired', '1');
-        } catch { /* ignore */ }
       }
 
       router.push('/gracias');

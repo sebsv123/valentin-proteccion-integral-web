@@ -1,8 +1,7 @@
 'use client';
 
-import { trackWhatsAppClick } from '@/lib/analytics';
 import { WhatsAppIcon } from '@/components/ui/whatsapp-icon';
-import { ReactNode, MouseEvent } from 'react';
+import { ReactNode } from 'react';
 
 interface WhatsAppButtonProps {
   href: string;
@@ -19,23 +18,10 @@ export function WhatsAppButton({
   className = '',
   showIcon = false 
 }: WhatsAppButtonProps) {
-  const handleClick = (e: MouseEvent<HTMLAnchorElement>) => {
-    // Prevent immediate navigation
-    e.preventDefault();
-    
-    // Track the click
-    trackWhatsAppClick(location);
-    
-    // Small delay to ensure event fires before navigation
-    setTimeout(() => {
-      window.open(href, '_blank', 'noopener,noreferrer');
-    }, 200);
-  };
-
   return (
     <a 
       href={href}
-      onClick={handleClick}
+      data-wa-location={location} target="_blank" rel="noopener noreferrer"
       className={className}
     >
       {showIcon && <WhatsAppIcon className="w-5 h-5" />}

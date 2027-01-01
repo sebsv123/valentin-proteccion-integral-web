@@ -1,0 +1,139 @@
+import { test, beforeEach } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { analyticsAllowed, marketingAllowed, choice, readChoice } from '../lib/consent.ts';
+import { acquisition, clearAcquisition, connectGoogle, leadContext, measurementId, sendHit } from '../lib/measurement.ts';
+import { submitLead } from '../lib/submit-lead.ts';
+import { trackEvent } from '../lib/analytics.ts';
+import { trackForeignersPartner } from '../lib/extranjeros/foreigners-partner-analytics.ts';
+
+const site = 'https://valentinproteccionintegral.com';
+let store, frame, scripts, pixels, posts;
+function consent(s) { store.set('cookie-consent', s); }
+const hits = () => (frame.contentWindow.dataLayer || []).filter(args => args[0] === 'event');
+const names = () => hits().map(args => args[1]);
+function response(code = 200, body = {success:true}) {
+  globalThis.fetch = async (url, init) => {
+    assert.equal(url,'/api/leads');
+    posts.push(JSON.parse(init.body));
+    return Response.json(body,{status:code});
+  };
+}
+beforeEach(() => {
+  store = new Map(); scripts = []; pixels = []; posts = [];
+  const storage = { getItem:k=>store.get(k), setItem:(k,v)=>store.set(k,v), removeItem:k=>store.delete(k) };
+  globalThis.window = {
+    localStorage: storage, sessionStorage: storage, dataLayer: [],
+    location: new URL(site + '/en/blog/sample?utm_source=source&utm_medium=email&utm_campaign=winter&extra=PRIVATE#secret'),
+    fbq:(...args)=>pixels.push(args),
+  };
+  globalThis.document = {referrer:'https://example.org/referrer?token=PRIVATE'};
+  frame = {contentWindow:{},contentDocument:{
+    location:{pathname:'/vpi-measurement.html'}, getElementById:id=>scripts.find(s=>s.id===id),
+    createElement:()=>({}), head:{appendChild:s=>scripts.push(s)},
+  }};
+  clearAcquisition();
+  response();
+});
+
+for (const [a,m] of [[false,false],[false,true],[true,false],[true,true]]) {
+  test('independent permissions '+a+'/'+m,async()=>{
+    consent(choice(a,m));
+    assert.equal(analyticsAllowed(),a);assert.equal(marketingAllowed(),m);
+    connectGoogle(frame); sendHit('page_view');
+    await submitLead('salud',{name:'PRIVATE'});
+    assert.equal(scripts.length,Number(a));assert.equal(pixels.length,Number(m));
+    assert.deepEqual(names(),a?['page_view','generate_lead']:[]);
+    assert.equal(!!posts[0].metadata.entrada_web,a);
+    assert.doesNotMatch(JSON.stringify(hits()),/PRIVATE|secret/);
+  });
+}
+for (const v of [undefined,'accepted','unknown']) test('no implicit acceptance '+v,()=>{
+  consent(v); assert.equal(readChoice(),null);
+  connectGoogle(frame);trackEvent('editorial_tool_start');assert.deepEqual(window.dataLayer,[]);
+  assert.equal(scripts.length,0);
+});
+test('failed and malformed responses never count',async()=>{
+  consent('both');connectGoogle(frame);
+  response(502,{success:false});assert.equal((await submitLead('demo',{})).ok,false);
+  response(200,{success:'true'});await assert.rejects(submitLead('demo',{}));
+  assert.equal(posts.length,2);assert.deepEqual(names(),[]);assert.deepEqual(pixels,[]);
+});
+test('one event per confirmed request, never from thanks or storage',async()=>{
+  consent('both');connectGoogle(frame);
+  for(const name of ['alquileres-extranjeros','dental','salud','asesoria-gratuita']){
+    const result=await submitLead(name,{});
+    assert.equal((await result.json()).success,true);
+  }
+  assert.deepEqual(names(),Array(4).fill('generate_lead'));
+  assert.equal(pixels.length,4);
+  const thanks=readFileSync('app/gracias/GraciasClientPage.tsx','utf8');
+  assert.doesNotMatch(thanks,/generate_lead|confirmedLead|trackLeadFormSubmit|sessionStorage|submitLead/);
+});
+test('single load, no auto page view, SPA paths and queue',()=>{
+  consent('analytics');sendHit('page_view');connectGoogle(frame);connectGoogle(frame);
+  sendHit('page_view');window.location=new URL(site+'/contacto');sendHit('page_view');
+  assert.equal(scripts.length,1);assert.ok(scripts[0].src.endsWith(measurementId));
+  assert.equal(frame.contentWindow.dataLayer.find(c=>c[0]==='config')[2].send_page_view,false);
+  assert.deepEqual(names(),['page_view','page_view']);
+  assert.equal(hits()[0][2].campaign_source,'source');
+  assert.equal(hits()[1][2].page_referrer,site+'/en/blog/sample');
+  assert.equal(hits()[0][2].page_referrer,'https://example.org');
+});
+test('origin is retained, partner routing survives without arbitrary URL parameters',async()=>{
+  consent('analytics');acquisition();
+  window.location=new URL(site+'/contacto?partner=gottalovespain&utm_source=second&email=PRIVATE');
+  await submitLead('salud',{metadata:{company:'Example'},pageUrl:window.location.href});
+  const p=posts[0];assert.equal(p.pageUrl,site+'/contacto?partner=gottalovespain');
+  assert.equal(p.metadata.idioma_entrada,'en');assert.equal(p.metadata.company,'Example');
+  assert.equal(p.utm.utm_source,'source');assert.doesNotMatch(JSON.stringify(p),/PRIVATE/);
+  consent('rejected');clearAcquisition();
+  assert.equal(leadContext().pageUrl,p.pageUrl);assert.deepEqual(acquisition(),{});
+  assert.equal(store.has('vpi.acquisition.v1'),false);
+});
+test('no URL payloads, free text, medical answers or telephone numbers',()=>{
+  consent('analytics');connectGoogle(frame);
+  trackEvent('editorial_tool_complete',{article_id:'example',language:'es',message:'PRIVATE',answer:'PRIVATE',location:'123456789',page_location:'PRIVATE',contact:'PRIVATE'});
+  assert.deepEqual(window.dataLayer,[{event:'editorial_tool_complete',article_id:'example',language:'es'}]);
+  assert.doesNotMatch(JSON.stringify(hits()),/PRIVATE|123456789/);
+});
+test('revocation blocks pending and future hits',()=>{
+  consent('analytics');sendHit('page_view');consent('rejected');clearAcquisition();
+  connectGoogle(frame);sendHit('page_view');assert.equal(scripts.length,0);
+  consent('analytics');connectGoogle(frame);assert.deepEqual(names(),[]);
+});
+test('blocked storage does not prevent delivery',async()=>{
+  Object.defineProperty(window,'localStorage',{get(){throw Error('disabled')}});
+  Object.defineProperty(window,'sessionStorage',{get(){throw Error('disabled')}});
+  connectGoogle(frame);await submitLead('salud',{});assert.equal(posts.length,1);
+  assert.deepEqual(names(),[]);assert.deepEqual(pixels,[]);
+});
+test('no gtag global required for the foreigners funnel',()=>{
+  consent('analytics');connectGoogle(frame);
+  trackForeignersPartner({action:'cta_click',label:'hero_quote'});
+  trackForeignersPartner({action:'section_view',section:'start'});
+  assert.deepEqual(names(),['foreigners_particular_cta_click','foreigners_section_view']);
+});
+test('intermediate breadcrumb links to Empresas',()=>{
+  assert.match(readFileSync('app/empresas/ciberseguridad/page.tsx','utf8'),/position: 2, name: 'Empresas y Autónomos', item: .*\/empresas/);
+});
+
+test('Ads destinations only for consented WhatsApp clicks, without link data', async () => {
+  const { connectMarketing, marketingClick } = await import('../lib/marketing.ts');
+  consent('analytics');
+  connectMarketing(frame);
+  marketingClick();
+  assert.equal(scripts.length, 0);
+  consent('marketing');
+  connectMarketing(frame, '123456');
+  assert.equal(scripts.length, 2);
+  assert.deepEqual(names(), []);
+  marketingClick();
+  assert.deepEqual(hits().map(hit=>hit[2]), [
+    {send_to:'AW-8075017174/7527054876'},
+    {send_to:'AW-18002759587/aNErCPamu6gcEKOfsYhD'},
+  ]);
+  consent('rejected');
+  marketingClick();
+  assert.equal(hits().length, 2);
+});

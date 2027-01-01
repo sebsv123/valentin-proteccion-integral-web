@@ -1,87 +1,96 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import Script from "next/script";
-import { Analytics } from "@vercel/analytics/react";
+import { useEffect, useState } from 'react';
+import { usePathname } from 'next/navigation';
+import { connectMarketing, marketingClick } from '@/lib/marketing';
+import { Analytics } from '@vercel/analytics/react';
+import { analyticsAllowed, changed, type Choice, marketingAllowed, readChoice } from '@/lib/consent';
+import { acquisition, clearAcquisition, connectGoogle, publicPath, sendHit } from '@/lib/measurement';
 
-type ConsentState = "accepted" | "rejected" | null;
+type TrackingScriptsProps = { metaPixelId?: string };
 
-type TrackingScriptsProps = {
-  clarityId?: string;
-  metaPixelId?: string;
-};
-
-function readConsent(): ConsentState {
-  if (typeof window === "undefined") return null;
-  const value = window.localStorage.getItem("cookie-consent");
-  return value === "accepted" || value === "rejected" ? value : null;
+function handleLink(event: MouseEvent) {
+  const anchor = event.target instanceof Element ? event.target.closest('a') : null;
+  if (!anchor) return;
+  if (['wa.me','api.whatsapp.com','web.whatsapp.com'].includes(anchor.hostname) ||
+      anchor.protocol === 'whatsapp:') {
+    if (anchor.hostname === 'wa.me') marketingClick();
+    sendHit('whatsapp_click', {location: anchor.dataset.waLocation || 'link'});
+  } else if (anchor.protocol === 'mailto:') {
+    sendHit('email_click');
+  } else if (anchor.protocol === 'tel:') {
+    sendHit('phone_click');
+  } else if (anchor.origin === window.location.origin && /^\/(en\/)?start(\/|$)/.test(anchor.pathname)) {
+    sendHit('intake_click');
+  }
 }
 
-export function TrackingScripts({ clarityId, metaPixelId }: TrackingScriptsProps) {
-  const [consent, setConsent] = useState<ConsentState>(null);
+export function TrackingScripts({ metaPixelId }: TrackingScriptsProps) {
+  const [consent, setConsent] = useState<Choice | null>(null);
+  const pathname = usePathname();
+  const analytics = analyticsAllowed(consent);
+  const marketing = marketingAllowed(consent);
+  const live = typeof window !== 'undefined' &&
+    ['valentinproteccionintegral.com','www.valentinproteccionintegral.com'].includes(window.location.hostname);
 
   useEffect(() => {
-    setConsent(readConsent());
-
-    const handleStorage = () => setConsent(readConsent());
-    const handleConsentUpdate = () => setConsent(readConsent());
-
-    window.addEventListener("storage", handleStorage);
-    window.addEventListener("cookie-consent-updated", handleConsentUpdate);
-
+    let previous: Choice | null = null;
+    const sync = () => {
+      const current = readChoice();
+      const revoked = (analyticsAllowed(previous) && !analyticsAllowed(current)) ||
+        (marketingAllowed(previous) && !marketingAllowed(current));
+      previous = current;
+      if (!analyticsAllowed(current)) clearAcquisition();
+      if (revoked) {
+        // Unmounting a script alone does not stop its vendor's listeners.
+        try {
+          if (!marketingAllowed(current)) window.fbq?.('consent','revoke');
+        } catch { /* Always unload previously authorised scripts. */ }
+        window.location.reload();
+        return;
+      }
+      setConsent(current);
+    };
+    sync();
+    window.addEventListener('storage', sync);
+    window.addEventListener(changed, sync);
+    window.addEventListener('pageshow', sync);
+    document.addEventListener('click', handleLink, true);
     return () => {
-      window.removeEventListener("storage", handleStorage);
-      window.removeEventListener("cookie-consent-updated", handleConsentUpdate);
+      window.removeEventListener('storage', sync);
+      window.removeEventListener(changed, sync);
+      window.removeEventListener('pageshow', sync);
+      document.removeEventListener('click', handleLink, true);
     };
   }, []);
 
-  if (consent !== "accepted") return null;
+  useEffect(() => {
+    if (!analytics || !pathname) return;
+    acquisition();
+    sendHit('page_view');
+  }, [analytics, pathname]);
 
+  if (!analytics && !marketing) return null;
   return (
     <>
-      <Analytics />
-      <Script id="gtm-consented" strategy="afterInteractive">
-        {`
-          (function(w,d,s,l,i){
-            w[l]=w[l]||[];
-            w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'});
-            var f=d.getElementsByTagName(s)[0],
-            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
-            j.async=true;
-            j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
-            f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer','GTM-TNB5FR4W');
-        `}
-      </Script>
+      {live && analytics && (
+        <>
+          <iframe title="VPI Analytics" hidden aria-hidden="true" tabIndex={-1}
+            src="/vpi-measurement.html" referrerPolicy="no-referrer"
+            onLoad={event => connectGoogle(event.currentTarget)} />
+          <Analytics beforeSend={event => {
+            if (!analyticsAllowed()) return null;
+            const url = new URL(event.url, window.location.origin);
+            return { ...event, url: url.origin + publicPath(url.pathname) };
+          }} />
+        </>
+      )}
 
-      {metaPixelId ? (
-        <Script id="meta-pixel-consented" strategy="afterInteractive">
-          {`
-            !function(f,b,e,v,n,t,s)
-            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-            n.queue=[];t=b.createElement(e);t.async=!0;
-            t.src=v;s=b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t,s)}(window, document,'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
-            fbq('init', '${metaPixelId}');
-            fbq('track', 'PageView');
-          `}
-        </Script>
-      ) : null}
-
-      {clarityId ? (
-        <Script id="clarity-consented" strategy="afterInteractive">
-          {`
-            (function(c,l,a,r,i,t,y){
-              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-              t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-              y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-            })(window, document, "clarity", "script", "${clarityId}");
-          `}
-        </Script>
-      ) : null}
+      {live && marketing && (
+        <iframe title="VPI Marketing" hidden aria-hidden="true" tabIndex={-1}
+          src="/vpi-measurement.html" referrerPolicy="no-referrer"
+          onLoad={event => connectMarketing(event.currentTarget, metaPixelId)} />
+      )}
     </>
   );
 }

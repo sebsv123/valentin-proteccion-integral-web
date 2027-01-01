@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import { analyticsAllowed } from '@/lib/consent';
 import { trackEvent } from '@/lib/analytics';
 
 const storageKey = 'vpi_isfas_partner';
@@ -82,7 +83,7 @@ export function IsfasInteractions({ partners, whatsappNumber }: Props) {
     refreshWhatsAppLinks();
 
     const hasConsent = () => {
-      try { return window.localStorage.getItem('cookie-consent') === 'accepted'; }
+      try { return analyticsAllowed(); }
       catch { return false; }
     };
     let pageViewSent = false;

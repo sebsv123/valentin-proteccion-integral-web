@@ -13,7 +13,7 @@ const browser = await chromium.launch(),
 try {
   const ctx = await browser.newContext();
   await ctx.addInitScript(() =>
-    localStorage.setItem('cookie-consent', 'accepted'),
+    localStorage.setItem('cookie-consent', 'analytics'),
   );
   await ctx.route('**/*', (r) => {
     if (!['GET', 'HEAD'].includes(r.request().method())) {
