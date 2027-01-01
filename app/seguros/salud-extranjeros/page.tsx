@@ -244,11 +244,11 @@ export function SaludExtranjerosPageView({ locale = 'es' }: { locale?: 'es' | 'e
 
                   <div className="flex items-center gap-4">
                     <div className="relative w-16 h-16 rounded-full border-4 border-emerald-500/20 overflow-hidden shadow-xl ring-4 ring-white/10">
-                      <Image src="/images/rosa_y_sebastian.jpeg" alt="Rosa y Sebastián" fill sizes="64px" className="object-cover object-[center_20%]" />
+                      <Image src="/images/rosa_y_sebastian.jpeg" alt={en ? 'Rosa and Sebastián' : 'Rosa y Sebastián'} fill sizes="64px" className="object-cover object-[center_20%]" />
                     </div>
                     <div className="pl-2">
                       <p className="text-xs text-white/50 font-bold uppercase tracking-widest">{c.advisorLabel}</p>
-                      <p className="text-lg font-bold text-white leading-none">Rosa y Sebastián</p>
+                      <p className="text-lg font-bold text-white leading-none">{en ? 'Rosa and Sebastián' : 'Rosa y Sebastián'}</p>
                       <p className="text-xs text-emerald-400 mt-1 font-medium italic">{c.advisorRole}</p>
                     </div>
                   </div>
@@ -634,7 +634,7 @@ export function SaludExtranjerosPageView({ locale = 'es' }: { locale?: 'es' | 'e
         </section>
 
         {/* RESEÑAS GOOGLE */}
-        <GoogleReviewsWidget title={en ? 'Client reviews about insurance for foreigners' : 'Opiniones de clientes sobre seguros para extranjeros'} />
+        <GoogleReviewsWidget locale={locale} title={en ? 'Client reviews about insurance for foreigners' : 'Opiniones de clientes sobre seguros para extranjeros'} />
 
         {/* 8. FAQ */}
         <FAQChat
