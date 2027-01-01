@@ -1,3 +1,4 @@
+import { publicPath } from './measurement.ts';
 import { marketingAllowed } from './consent.ts';
 
 // Published WhatsApp destinations from GTM-TNB5FR4W. Never pass the link or message.
@@ -6,6 +7,11 @@ const destinations = [
   'AW-18002759587/aNErCPamu6gcEKOfsYhD',
 ];
 let convert: (() => void) | undefined;
+
+// Ads otherwise falls back to the full top-level URL, even inside an iframe.
+function pageContext() {
+  return { page_location: window.location.origin + publicPath(window.location.pathname), page_referrer: '' };
+}
 
 export function marketingClick() {
   if (marketingAllowed()) convert?.();
@@ -32,12 +38,12 @@ export function connectMarketing(frame: HTMLIFrameElement, pixel?: string) {
   gtag('js', new Date());
   for (const destination of destinations) {
     gtag('config', destination.split('/')[0], {
-      send_page_view: false, allow_enhanced_conversions: false,
+      ...pageContext(), send_page_view: false, allow_enhanced_conversions: false,
       allow_ad_personalization_signals: false, url_passthrough: false,
     });
   }
   convert = () => {
-    for (const send_to of destinations) gtag('event', 'conversion', { send_to });
+    for (const send_to of destinations) gtag('event', 'conversion', { ...pageContext(), send_to });
   };
   load('vpi-ads', 'https://www.googletagmanager.com/gtag/js?id=AW-8075017174');
 

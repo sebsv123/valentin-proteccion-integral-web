@@ -131,7 +131,12 @@ test('Ads destinations only for consented WhatsApp clicks, without link data', a
   assert.equal(scripts.length, 2);
   assert.deepEqual(names(), []);
   marketingClick();
-  assert.deepEqual(hits().map(hit=>hit[2]), [
+  for (const command of frame.contentWindow.dataLayer.filter(args=>args[0]==='config'||args[0]==='event')) {
+    assert.equal(command[2].page_location,site+'/en/blog/sample');
+    assert.equal(command[2].page_referrer,'');
+    assert.doesNotMatch(JSON.stringify(command),/PRIVATE|secret|utm_/);
+  }
+  assert.deepEqual(hits().map(hit=>({send_to:hit[2].send_to})), [
     {send_to:'AW-8075017174/7527054876'},
     {send_to:'AW-18002759587/aNErCPamu6gcEKOfsYhD'},
   ]);
