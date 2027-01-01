@@ -156,9 +156,9 @@ export async function renderPilot(
     dateModified: isPilotPublished(id) ? articlePublicationDate(id)! : reviewed,
     mainEntityOfPage: domain + pilotPath(id, locale),
     image: domain + (editorialPhotograph(`blog-pilot-${id}`)?.social[locale] ?? pilotAsset(`${id}-${locale}-social.jpg`)),
-    author: { '@type': 'Organization', ...editorialAuthor },
+    author: { '@type': 'Organization', '@id': 'https://valentinproteccionintegral.com/#organization', ...editorialAuthor },
     publisher: {
-      '@type': 'Organization',
+      '@type': 'Organization', '@id': 'https://valentinproteccionintegral.com/#organization',
       name: 'Valentín Protección Integral',
       logo: {
         '@type': 'ImageObject',

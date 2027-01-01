@@ -33,7 +33,7 @@ export default function SchemaArticle({
       "url": site.domain,
     },
     "publisher": {
-      "@type": "Organization",
+      "@type": "Organization", '@id': 'https://valentinproteccionintegral.com/#organization',
       "name": "Valentín Protección Integral",
       "logo": {
         "@type": "ImageObject",

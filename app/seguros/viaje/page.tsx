@@ -28,21 +28,6 @@ export const metadata: Metadata = {
   },
 };
 
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Valentín Protección Integral",
-  "url": "https://valentinproteccionintegral.com",
-  "telephone": "+34603448765",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "C. de los Reyes Católicos, 1",
-    "addressLocality": "Boadilla del Monte",
-    "addressRegion": "Madrid",
-    "addressCountry": "ES"
-  },
-  "areaServed": ["Boadilla del Monte", "Madrid", "Majadahonda", "Pozuelo de Alarcón"],
-};
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -83,7 +68,6 @@ export default function ViajePage() {
   return (
     <>
       <BreadcrumbSchema items={[{name:"Inicio",url:"/"},{name:"Seguros",url:"/seguros"},{name:"Viaje Temporal",url:"/seguros/viaje"}]} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(localBusinessSchema)}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(serviceSchema)}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqSchema)}} />
       <Header />

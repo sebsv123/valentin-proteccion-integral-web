@@ -1,3 +1,4 @@
+import { localInsuranceService } from '@/lib/agency-schema';
 import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -46,31 +47,12 @@ export const metadata: Metadata = {
   },
 };
 
-const serviceSchema = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Valentín Protección Integral - Seguros Boadilla del Monte",
-  "telephone": "+34603448765",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "C. de los Reyes Católicos, 1",
-    "addressLocality": "Boadilla del Monte",
-    "addressRegion": "Madrid",
-    "addressCountry": "ES"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 40.4057,
-    "longitude": -3.8783
-  },
-  "areaServed": ["Boadilla del Monte", "Majadahonda", "Pozuelo de Alarcón", "Las Rozas", "Madrid"],
-  "description": "Orientación de seguros con registro oficial en Boadilla del Monte. Salud, vida, dental, mascotas, decesos y seguros para autónomos.",
-};
+const serviceSchema = localInsuranceService('Boadilla del Monte');
 
 export const dynamic = "force-static";
 
 export default function BoadillaPage() {
-  const wCotiza = buildWhatsAppHref("Hola, soy de Boadilla del Monte y necesito información sobre seguros.");
+  const wCotiza = buildWhatsAppHref("Hola, me gustaría consultar las opciones de seguros en Boadilla del Monte.");
 
   const seguros = [
     { nombre: "Salud", desc: "Médicos y hospitales según modalidad, cuadro médico y condiciones." },

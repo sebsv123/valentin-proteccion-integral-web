@@ -30,7 +30,7 @@ export function editorialSchema(post: EditorialArticleContent) {
     image: `${domain}${post.socialImage}`,
     mainEntityOfPage: `${domain}/en/blog/${post.slug}`,
     author: { '@type': 'Organization', name: 'VPI editorial team' },
-    publisher: { '@type': 'Organization', name: 'Valentín Protección Integral', url: domain, logo: {'@type': 'ImageObject', url: `${domain}/brand/vpi/logo-horizontal.png`} },
+    publisher: { '@type': 'Organization', '@id': 'https://valentinproteccionintegral.com/#organization', name: 'Valentín Protección Integral', url: domain, logo: {'@type': 'ImageObject', url: `${domain}/brand/vpi/logo-horizontal.png`} },
     citation: post.sources.map(([, url]) => url),
   };
 }
