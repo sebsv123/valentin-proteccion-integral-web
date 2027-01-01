@@ -8,6 +8,12 @@ import {
 } from "@/components/extranjeros/blueprint-referral";
 import { buildWhatsAppHref } from "@/lib/products";
 import type { FifthId, FifthLocale } from "@/lib/editorial-pilot/fifth-models";
+const guideContact: Partial<Record<FifthId, [string, string]>> = {
+  job: ["Ver opciones de seguro médico individual", "Explore individual health insurance options"],
+  landlord: ["Consultar mi seguro como propietario", "Ask about cover for my rental property"],
+  mortgage: ["Consultar cómo comparar mis dos pólizas", "Ask how to compare my two policies"],
+  international: ["Ver opciones de seguro de salud", "Explore health insurance options"],
+};
 const purpose = {
   mortgage: ["protección de vida e hipoteca", "life and mortgage protection"],
   return: ["salud individual y familiar", "individual and family health cover"],
@@ -74,7 +80,7 @@ export function FifthContact({
                   : "/seguros/salud"
           }
         >
-          {en ? "Explore insurance with VPI" : "Consultar opciones con VPI"} →
+          {guideContact[id]?.[en ? 1 : 0] ?? (en ? "Explore insurance with VPI" : "Consultar opciones con VPI")} →
         </Link>
       </p>
     </div>

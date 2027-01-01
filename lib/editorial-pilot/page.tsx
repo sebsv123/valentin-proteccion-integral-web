@@ -318,6 +318,27 @@ export async function renderPilot(
                   {section.paragraphs.map((text) => (
                     <p key={text}>{text}</p>
                   ))}
+                  {id === 'job' && section.id === 'familia' && (
+                    <p>
+                      <Link href={en ? '/en/blog/health-insurance-newborn-cover' : '/blog/seguros-salud-cubren-recien-nacidos'}>
+                        {en ? "If you’ve just had a baby, check how to add your newborn to the policy." : "Si acabáis de tener un bebé, comprobad también cómo incluir al recién nacido en la póliza."}
+                      </Link>
+                    </p>
+                  )}
+                  {id === 'renewal' && section.id === 'cobertura' && (
+                    <p>
+                      <Link href={pilotPath('senior', locale)}>
+                        {en ? "If you’re over 70 and considering a switch, check the joining age before cancelling your policy." : "Si tienes más de 70 años y estás pensando en cambiar, revisa la edad de entrada antes de cancelar tu seguro."}
+                      </Link>
+                    </p>
+                  )}
+                  {id === 'international' && section.id === 'mapa' && (
+                    <p>
+                      <Link href={pilotPath('passport', locale)}>
+                        {en ? "If you already live in Spain without a NIE, find out what you can prepare with your passport." : "Si ya vives en España y aún no tienes NIE, consulta qué puedes preparar con tu pasaporte."}
+                      </Link>
+                    </p>
+                  )}
                   {section.sources.length > 0 && (
                     <p className={styles.sourceRefs}>
                       {en ? 'Evidence' : 'Fuentes'}:{' '}
