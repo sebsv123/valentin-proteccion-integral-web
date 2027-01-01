@@ -1,3 +1,4 @@
+import { ProductContactLink } from '@/components/product-contact-link';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, BadgeCheck, BriefcaseBusiness, Check, ChartNoAxesColumnIncreasing, HeartPulse, ListChecks, MessageCircle, Scale, ShieldCheck, Users, UsersRound } from 'lucide-react';
@@ -23,12 +24,12 @@ export function EditorialProductHero({ product, breadcrumbs }: { product: Produc
             <h1 id="salud-hero-title">{en ? 'Choose your health insurance ' : 'Elige tu seguro de salud '}<em>{en ? 'with confidence' : 'sin decidir a ciegas'}</em></h1>
             <p className={styles.intro}>{en ? 'We compare co-payments, hospitalisation, provider networks, reimbursement and plan types with you, so you know what you are choosing.' : 'Comparamos contigo copagos, hospitalización, cuadro médico, reembolso y modalidades para que elijas con criterio y sepas qué estás contratando.'}</p>
             <div className={styles.actions}>
-              <Link href={en ? '/en/contact' : '/contacto'} className="btn-primary"><MessageCircle aria-hidden="true" className="h-5 w-5" /> {en ? 'Ask for guidance' : 'Solicitar orientación'}</Link>
+              <ProductContactLink href={en ? '/en/contact' : '/contacto'} className="btn-primary"><MessageCircle aria-hidden="true" className="h-5 w-5" /> {en ? 'Ask for guidance' : 'Solicitar orientación'}</ProductContactLink>
               <a href={buildWhatsAppHref(en ? 'Hello, I would like guidance choosing health insurance.' : product.whatsappMessage)} className={styles.whatsapp}><MessageCircle aria-hidden="true" className="h-5 w-5" /> {en ? 'Talk on WhatsApp' : 'Hablar por WhatsApp'}</a>
             </div>
             <div className={styles.entryCards}>
               <EntryCard eyebrow={en ? 'INDIVIDUALS' : 'PARTICULARES'} title={en ? 'I need cover for myself or my family' : 'Busco cobertura para mí o mi familia'} copy={en ? 'We guide you according to your profile and the type of cover you need.' : 'Te orientamos según tu perfil y el tipo de cobertura que necesitas.'} tags={en ? ['Comprehensive', 'Families', 'Senior', 'Reimbursement'] : ['Completa', 'Familias', 'Senior', 'Reembolso']} href={en ? '/en/contact' : '/contacto'} action={en ? 'Review my situation' : 'Revisar mi situación'} icon={HeartPulse} />
-              <EntryCard eyebrow={en ? 'BUSINESSES / SELF-EMPLOYED' : 'EMPRESAS / AUTÓNOMOS'} title={en ? 'I need cover for my business or activity' : 'Busco cobertura para mi empresa o actividad'} copy={en ? 'We review options for self-employed professionals, small teams and business health needs.' : 'Estudiamos opciones para autónomos, pequeños equipos y necesidades de salud para empresa.'} tags={en ? ['Self-employed', 'SMEs', 'Groups', 'Partnerships'] : ['Autónomos', 'Pymes', 'Colectivos', 'Colaboración']} href="/empresas/salud" action={en ? 'See options' : 'Ver opciones'} icon={BriefcaseBusiness} />
+              <EntryCard eyebrow={en ? 'BUSINESSES / SELF-EMPLOYED' : 'EMPRESAS / AUTÓNOMOS'} title={en ? 'I need cover for my business or activity' : 'Busco cobertura para mi empresa o actividad'} copy={en ? 'We review options for self-employed professionals, small teams and business health needs.' : 'Estudiamos opciones para autónomos, pequeños equipos y necesidades de salud para empresa.'} tags={en ? ['Self-employed', 'SMEs', 'Groups', 'Partnerships'] : ['Autónomos', 'Pymes', 'Colectivos', 'Colaboración']} href={en ? '/en/business/health-insurance' : '/empresas/salud'} action={en ? 'See options' : 'Ver opciones'} icon={BriefcaseBusiness} />
             </div>
           </div>
           <div className={styles.visual}>
@@ -56,7 +57,7 @@ function HealthEditorialHero({ breadcrumbs }: { breadcrumbs?: ReactNode }) {
           <p className={styles.healthEyebrow}>SEGUROS DE SALUD</p>
           <h1 id="salud-hero-title">Elige tu seguro de<br />salud sin decidir<br />a ciegas.</h1>
           <p className={styles.healthIntro}>Comparamos contigo copagos, hospitalización, cuadro médico y reembolso para que entiendas las diferencias antes de elegir.</p>
-          <Link href="/contacto" className={`btn-primary ${styles.healthCta}`}>Solicitar orientación</Link>
+          <ProductContactLink href="/contacto" className={`btn-primary ${styles.healthCta}`}>Solicitar orientación</ProductContactLink>
           <Link href="/empresas/salud" className={styles.businessLink}>¿Eres empresa o autónomo? Ver opciones <ArrowRight aria-hidden="true" /></Link>
           <p className={styles.healthCriteria}>Copagos <span>·</span> Hospitalización <span>·</span> Cuadro médico <span>·</span> Reembolso</p>
         </div>
@@ -66,7 +67,7 @@ function HealthEditorialHero({ breadcrumbs }: { breadcrumbs?: ReactNode }) {
 }
 
 function EntryCard({ eyebrow, title, copy, tags, href, action, icon: Icon }: { eyebrow: string; title: string; copy: string; tags: string[]; href: string; action: string; icon: typeof HeartPulse }) {
-  return <article className={styles.entryCard}><div className={styles.cardTop}><span className={styles.cardIcon} aria-hidden="true"><Icon /></span><p>{eyebrow}</p></div><h2>{title}</h2><p className={styles.cardCopy}>{copy}</p><div className={styles.tags}>{tags.map((tag) => <span key={tag}>{tag}</span>)}</div><Link href={href} className={styles.cardLink}>{action}<ArrowRight aria-hidden="true" /></Link></article>;
+  return <article className={styles.entryCard}><div className={styles.cardTop}><span className={styles.cardIcon} aria-hidden="true"><Icon /></span><p>{eyebrow}</p></div><h2>{title}</h2><p className={styles.cardCopy}>{copy}</p><div className={styles.tags}>{tags.map((tag) => <span key={tag}>{tag}</span>)}</div><ProductContactLink href={href} className={styles.cardLink}>{action}<ArrowRight aria-hidden="true" /></ProductContactLink></article>;
 }
 
 function FloatingCard({ icon: Icon, text }: { icon: typeof Scale; text: string }) {

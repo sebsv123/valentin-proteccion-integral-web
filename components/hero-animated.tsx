@@ -179,7 +179,7 @@ export function HeroLeadSection() {
             opacity: 0,
           }}
         >
-          <LeadForm defaultProduct="salud" compact />
+          <LeadForm compact />
         </div>
       </div>
     </section>

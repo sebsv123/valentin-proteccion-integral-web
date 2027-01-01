@@ -20,7 +20,7 @@ export function HeroLeadForm() {
         opacity: 0,
       }}
     >
-      <LeadForm defaultProduct="salud" compact homeVariant />
+      <LeadForm compact homeVariant />
     </div>
   );
 }

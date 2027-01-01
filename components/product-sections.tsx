@@ -1,3 +1,4 @@
+import { ProductContactLink } from '@/components/product-contact-link';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, Check, CircleHelp, ClipboardList, HeartHandshake, Phone, ShieldAlert, ShieldCheck, Users } from 'lucide-react';
@@ -33,7 +34,7 @@ export function ProductHero({ product, locale, breadcrumbs }: { product: Product
                 <h1 id="product-h1" className="mt-4 font-heading text-5xl font-extrabold tracking-tight text-gradient md:text-6xl lg:text-7xl leading-[1.1]">{product.h1}</h1>
                 <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[var(--muted)] md:text-xl">{product.heroCopy}</p>
                 <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-                  <Link href={en ? '/en/contact' : '/contacto'} className="btn-primary hover-lift px-10">{en ? 'Ask for guidance' : 'Solicitar orientación'}</Link>
+                  <ProductContactLink href={en ? '/en/contact' : '/contacto'} className="btn-primary hover-lift px-10">{en ? 'Ask for guidance' : 'Solicitar orientación'}</ProductContactLink>
                   <a href={`https://wa.me/${advisor.whatsappNumber}?text=${encodeURIComponent(product.whatsappMessage)}`} className="btn-whatsapp animate-pulse-soft px-10"><WhatsAppIcon className="h-5 w-5" /> {en ? 'Talk to' : 'Hablar con'} {advisor.name}</a>
                 </div>
                 {subpages.length ? (
@@ -236,10 +237,10 @@ export function SubpageHero({ subpage, showActions = true, earlyAction }: { subp
                 <h1 className="mt-3 break-words font-heading text-3xl font-bold tracking-tight text-[var(--blue-deep)] sm:text-4xl md:text-6xl">{subpage.h1}</h1>
                 <p className="mt-5 max-w-2xl text-lg leading-9 text-[var(--muted)] md:text-xl">{subpage.summary}</p>
                 {showActions && <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-                  <Link href={en ? '/en/contact' : '/contacto'} className="btn-primary">{en ? 'Ask for guidance' : 'Solicitar orientación'}</Link>
+                  <ProductContactLink href={en ? '/en/contact' : '/contacto'} className="btn-primary">{en ? 'Ask for guidance' : 'Solicitar orientación'}</ProductContactLink>
                   <a href={buildWhatsAppHref(subpage.whatsappMessage)} className="btn-whatsapp"><WhatsAppIcon className="h-4 w-4" /> {en ? 'No-obligation enquiry' : 'Consulta sin compromiso'}</a>
                 </div>}
-                {earlyAction ? <Link href={en ? '/en/contact' : '/contacto'} className="btn-primary mt-6 inline-flex min-h-11 items-center gap-2 px-5" data-mobile-primary-cta>{earlyAction}<ArrowRight aria-hidden="true" className="h-4 w-4" /></Link> : null}
+                {earlyAction ? <ProductContactLink href={en ? '/en/contact' : '/contacto'} className="btn-primary mt-6 inline-flex min-h-11 items-center gap-2 px-5" data-mobile-primary-cta>{earlyAction}<ArrowRight aria-hidden="true" className="h-4 w-4" /></ProductContactLink> : null}
                 <div className="mt-7 grid gap-3">
                   {subpage.bullets.map((item, idx) => (
                     <RevealLight 
@@ -373,7 +374,7 @@ export function ProductCTASection({ product, title, text, message, locale, suppr
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <a href={`https://wa.me/${advisor.whatsappNumber}?text=${encodeURIComponent(message)}`} className="btn-whatsapp !bg-white !text-[var(--blue-deep)]"><WhatsAppIcon className="h-5 w-5" /> {en ? 'Talk to' : 'Hablar con'} {advisor.name}</a>
-                <Link href={en ? '/en/contact' : '/contacto'} className="btn-secondary !border-white/30 !text-white hover:!bg-white hover:!text-[var(--blue-deep)]">{en ? 'Ask for guidance' : 'Solicitar orientación'}</Link>
+                <ProductContactLink href={en ? '/en/contact' : '/contacto'} className="btn-secondary !border-white/30 !text-white hover:!bg-white hover:!text-[var(--blue-deep)]">{en ? 'Ask for guidance' : 'Solicitar orientación'}</ProductContactLink>
               </div>
             </div>
 
