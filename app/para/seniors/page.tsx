@@ -58,7 +58,7 @@ const serviceSchema = {
 export const dynamic = "force-static";
 
 export default function SeniorsPage() {
-  const wCotiza = buildWhatsAppHref("Hola, tengo más de 50 años y busco un seguro en Madrid.");
+  const wCotiza = buildWhatsAppHref("Hola, me gustaría consultar las opciones de seguro para personas mayores.");
 
   return (
     <>
