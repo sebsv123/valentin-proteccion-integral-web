@@ -693,6 +693,7 @@ const originalBlogPosts: BlogPost[] = [
   "sections": [
     {
       "heading": "Qué aporta una póliza privada y qué no demuestra",
+      "links": [{"href": "#cuadro-medico", "label": "Quiero comprobar si mi centro de Madrid entra en esta modalidad"}],
       "content": [
         "Puede dar acceso a los servicios privados contratados, dentro de una red o un sistema de reembolso. No sustituye automáticamente derechos sanitarios públicos ni acredita por sí sola requisitos migratorios. Tampoco se promete evitar toda espera: la disponibilidad depende del centro, especialidad y servicio.",
         "Empieza por tres decisiones: si buscas consultas o también hospitalización, qué médicos o centros necesitas y qué gasto fijo y variable puedes asumir. Una modalidad ambulatoria no se convierte en hospitalaria por anunciar acceso a especialistas."
@@ -700,6 +701,7 @@ const originalBlogPosts: BlogPost[] = [
     },
     {
       "heading": "Comprueba la red en tu zona de Madrid",
+      "anchor": "cuadro-medico",
       "content": [
         "Consulta el cuadro de la modalidad concreta, no una lista genérica de la aseguradora. Anota sede, dirección, médico, especialidad y servicios que necesitas. Confirma urgencias y hospitalización por separado y qué prestaciones requieren autorización.",
         "Si tu médico no pertenece a la red, una modalidad de reembolso solo ayuda cuando el servicio es elegible y se cumplen porcentajes, franquicias, sublímites y documentación. No significa devolución de cualquier factura ni libre elección sin condiciones."
@@ -707,6 +709,7 @@ const originalBlogPosts: BlogPost[] = [
     },
     {
       "heading": "Prima, copagos y presupuesto sostenible",
+      "links": [{"href": "/blog/cuanto-cuesta-seguro-salud-madrid#ejemplo-anual", "label": "Ver un ejemplo de coste anual con y sin copagos"}],
       "content": [
         "Pide una oferta vigente y compara coste anual con los mismos servicios. Separa prima, copagos de actos cubiertos y gastos fuera de cobertura. Revisa si un tope es individual y qué conceptos computan; no atribuyas el límite de un producto a todos los seguros.",
         "No hay tarifas universales acreditadas para Madrid, familias o seniors en esta guía. La edad de entrada y permanencia, las prestaciones y el precio dependen del producto; consulta la guía específica para mayores sin dar por garantizada admisión a una edad."
@@ -1248,6 +1251,7 @@ const originalBlogPosts: BlogPost[] = [
   "sections": [
     {
       "heading": "Un rango genérico no es tu presupuesto",
+      "links": [{"href": "/blog/seguro-medico-privado-madrid#cuadro-medico", "label": "Comprobar centros y especialidades antes de comparar precios"}],
       "content": [
         "Solicita una oferta vigente para las personas, modalidad, territorio y fechas concretos. Edad de entrada, personas aseguradas, hospitalización, copagos y condiciones de aceptación pueden afectar a la oferta. Lee una campaña junto con su duración y condiciones posteriores. No se publican horquillas como precios reales de Madrid ni una aseguradora universalmente más barata."
       ]
@@ -1261,8 +1265,10 @@ const originalBlogPosts: BlogPost[] = [
     },
     {
       "heading": "Ejemplo hipotético reproducible",
+      "anchor": "ejemplo-anual",
       "content": [
         "Dos ofertas inventadas, con prestaciones supuestamente equivalentes: A cuesta 50 € al mes más 180 € de copagos estimados; B, 70 € al mes sin copagos para los actos comparados. A suma 50 × 12 + 180 = 780 €; B suma 70 × 12 = 840 €. La diferencia estimada es 60 €, no un ahorro garantizado.",
+        "Con 240 € de copagos anuales en A, las dos ofertas costarían lo mismo. Es la diferencia entre las primas de todo el año (20 € al mes × 12).",
         "Si A tuviese 300 € de copagos, sumaría 900 € y el orden cambiaría. No son tarifas de VPI ni de una aseguradora. Usa el comparador con tus ofertas, comprobando límites y coberturas antes de elegir por coste."
       ]
     },
