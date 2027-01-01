@@ -72,7 +72,8 @@ try {
           const msg = u.searchParams.get('text');
           assert(msg.startsWith(locale === 'es' ? 'Hola,' : 'Hello,'));
           assert(msg.includes('Blueprint Spain'));
-          for (const label of chosen) assert(msg.includes(label));
+          assert.match(msg, /^(Hola, me gustaría recibir asesoramiento\. Origen editorial:|Hello, I would like guidance\. Editorial source:)/);
+          assert(!chosen.some(label => msg.includes(': ' + label + '.')));
           report.combinations++;
         };
         await walk(0, []);

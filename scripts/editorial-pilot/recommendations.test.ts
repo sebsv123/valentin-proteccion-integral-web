@@ -25,7 +25,9 @@ for (const locale of ['es', 'en'] as const)
             assert.equal(result.steps.length, 3);
             assert.equal(new Set(result.steps).size, 3);
             for (const option of [a, b, c])
-              assert(result.message.includes(option[1]));
+              assert(result.copyText.includes(option[1]));
+            for (const answer of result.selected) assert(!result.message.includes(answer));
+            assert.match(result.message, /^(Hola, me gustaría recibir asesoramiento\. Origen editorial:|Hello, I would like guidance\. Editorial source:)/);
             assert(
               result.message.startsWith(locale === 'es' ? 'Hola,' : 'Hello,'),
             );

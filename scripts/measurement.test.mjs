@@ -2,11 +2,16 @@ import { test, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { analyticsAllowed, marketingAllowed, choice, readChoice } from '../lib/consent.ts';
-import { publishedEntries, intakeDestination, acquisition, clearAcquisition, connectGoogle, leadContext, measurementId, sendHit } from '../lib/measurement.ts';
+import { setPublishedEntries, intakeDestination, acquisition, clearAcquisition, connectGoogle, leadContext, measurementId, sendHit } from '../lib/measurement.ts';
 import { submitLead } from '../lib/submit-lead.ts';
 import { trackEvent } from '../lib/analytics.ts';
 import { trackForeignersPartner } from '../lib/extranjeros/foreigners-partner-analytics.ts';
 
+import read from './editorial-heritage/load-catalogue.cjs';
+import fs from 'node:fs';
+
+const inventory = () => read('lib/editorial-inventory.ts').editorialInventory();
+const published = inventory();
 const site = 'https://valentinproteccionintegral.com';
 let store, frame, scripts, pixels, posts;
 function consent(s) { store.set('cookie-consent', s); }
@@ -33,6 +38,7 @@ beforeEach(() => {
     createElement:()=>({}), head:{appendChild:s=>scripts.push(s)},
   }};
   clearAcquisition();
+  setPublishedEntries(published);
   response();
 });
 
@@ -148,7 +154,7 @@ test('Ads destinations only for consented WhatsApp clicks, without link data', a
 test('only published guides supply editorial identifiers in both languages', async () => {
   const {default: read} = await import('./editorial-heritage/load-catalogue.cjs');
   const catalogue = read('lib/blog-catalog.ts').blogCatalog;
-  const entries = Object.fromEntries(publishedEntries());
+  const entries = Object.fromEntries(inventory());
   const published = {};
   for (const item of catalogue) {
     for (const locale of ['es','en']) {
@@ -244,24 +250,22 @@ for (const mode of ['blocked', 'quota']) {
   }
 }
 
-test('published paths follow independent fourth and sixth rollbacks', async () => {
-  const {default: fourth} = await import('../lib/editorial-pilot/fourth-release.json', {with:{type:'json'}});
-  const {default: sixth} = await import('../lib/editorial-pilot/sixth-release.json', {with:{type:'json'}});
-  const original = [fourth.status, sixth.status];
-  try {
-    for (const [a,b,size] of [['published','published',113], ['draft','published',103], ['published','draft',101]]) {
-      fourth.status = a;
-      sixth.status = b;
-      const map = publishedEntries();
-      assert.equal(map.size, size);
-      for (const manifest of [fourth, sixth]) {
-        for (const id of manifest.articles) {
-          assert.equal([...map.values()].filter(value => value === id).length, manifest.status === 'published' ? 2 : 0);
-        }
-      }
-    }
-  } finally {
-    [fourth.status, sixth.status] = original;
+test('published paths follow independent fourth and sixth rollbacks', (t) => {
+  const original = fs.readFileSync;
+  let withdrawn;
+  t.mock.method(fs, 'readFileSync', (file, ...args) => {
+    const data = original(file, ...args);
+    if (!withdrawn || !String(file).endsWith('/' + withdrawn + '-release.json')) return data;
+    return JSON.stringify({...JSON.parse(data), status: 'draft'});
+  });
+  const all = new Map(inventory());
+  assert.equal(all.size, 113);
+  for (const [batch, size] of [['fourth',103], ['sixth',101]]) {
+    const {articles} = JSON.parse(original('lib/editorial-pilot/' + batch + '-release.json', 'utf8'));
+    withdrawn = batch;
+    const map = new Map(inventory());
+    assert.equal(map.size, size);
+    assert.deepEqual(map, new Map([...all].filter(([,id]) => !articles.includes(id))));
   }
 });
 

@@ -22,10 +22,12 @@ for (const locale of ['es', 'en'] as const)
         assert(r);
         assert.equal(r.steps.length, 5);
         assert.equal(new Set(r.steps).size, 5);
+        for (const answer of r.selected) assert(!r.message.includes(answer));
+        assert.match(r.message, /^(Hola, me gustaría recibir asesoramiento\. Origen editorial:|Hello, I would like guidance\. Editorial source:)/);
         assert(r.message.startsWith(locale === 'es' ? 'Hola,' : 'Hello,'));
         for (const q of config.questions)
           assert(
-            r.message.includes(
+            r.copyText.includes(
               q.options.find(([k]) => k === answers[q.key])![1],
             ),
           );

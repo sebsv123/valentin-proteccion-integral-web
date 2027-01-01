@@ -1,4 +1,5 @@
 'use client';
+import { useToolCycle } from './use-tool-cycle';
 import { useRef, useState } from 'react';
 import {
   emptyRenewal,
@@ -11,6 +12,7 @@ import { DecisionField, DecisionActions } from './decision-fields';
 import type { PilotLocale } from '@/lib/editorial-pilot/registry';
 import styles from './decision-tools.module.css';
 export function RenewalPlanner({ locale }: { locale: PilotLocale }) {
+  const cycle = useToolCycle('renewal', locale);
   const en = locale === 'en',
     c = renewalCopy[locale];
   const [input, setInput] = useState<RenewalInputs>(emptyRenewal),
@@ -60,12 +62,13 @@ export function RenewalPlanner({ locale }: { locale: PilotLocale }) {
         </p>
       </noscript>
       <form
+        onChangeCapture={cycle.edit}
         onSubmit={(e) => {
           e.preventDefault();
           const now = new Date();
-          setToday(
-            `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`,
-          );
+          const dateToday = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+          setToday(dateToday);
+          if (planRenewal(input, dateToday).result) cycle.complete();
           setSubmitted(true);
         }}
       >
@@ -108,7 +111,7 @@ export function RenewalPlanner({ locale }: { locale: PilotLocale }) {
           <button type="submit">
             {en ? 'Prepare my calendar' : 'Preparar mi calendario'}
           </button>
-          <button type="button" onClick={() => change(emptyRenewal())}>
+          <button type="button" onClick={() => { cycle.reset(); change(emptyRenewal()); }}>
             {en ? 'Reset' : 'Reiniciar'}
           </button>
         </div>

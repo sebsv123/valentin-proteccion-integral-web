@@ -5,9 +5,9 @@ import { usePathname } from 'next/navigation';
 import { connectMarketing, marketingClick } from '@/lib/marketing';
 import { Analytics } from '@vercel/analytics/react';
 import { analyticsAllowed, changed, type Choice, marketingAllowed, readChoice } from '@/lib/consent';
-import { acquisition, clearAcquisition, connectGoogle, intakeDestination, publicPath, sendHit } from '@/lib/measurement';
+import { acquisition, clearAcquisition, connectGoogle, setPublishedEntries, intakeDestination, publicPath, sendHit } from '@/lib/measurement';
 
-type TrackingScriptsProps = { metaPixelId?: string };
+type TrackingScriptsProps = { entries: [string, string][]; metaPixelId?: string };
 
 function handleLink(event: MouseEvent) {
   const anchor = event.target instanceof Element ? event.target.closest('a') : null;
@@ -29,13 +29,15 @@ function handleLink(event: MouseEvent) {
   }
 }
 
-export function TrackingScripts({ metaPixelId }: TrackingScriptsProps) {
+export function TrackingScripts({ entries, metaPixelId }: TrackingScriptsProps) {
   const [consent, setConsent] = useState<Choice | null>(null);
   const pathname = usePathname();
   const analytics = analyticsAllowed(consent);
   const marketing = marketingAllowed(consent);
   const live = typeof window !== 'undefined' &&
     ['valentinproteccionintegral.com','www.valentinproteccionintegral.com'].includes(window.location.hostname);
+
+  useEffect(() => { setPublishedEntries(entries); }, [entries]);
 
   useEffect(() => {
     let previous: Choice | null = null;

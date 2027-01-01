@@ -138,10 +138,9 @@ export function recommend(
         ? 'Editorial source: VPI health insurance before moving to Spain guide'
         : 'Editorial source: VPI study choices in Spain 2027';
   const searching = id === 'study' && answers.choice === 'searching';
-  const message =
-    locale === 'es'
-      ? `Hola, he utilizado ${id === 'insurance' ? 'vuestro orientador de seguro médico' : 'vuestro explorador de formación'}. ${selected.join('. ')}. ${searching ? 'Me gustaría conocer las opciones de vuestros colaboradores educativos.' : 'Me gustaría recibir orientación sobre mi seguro médico.'} ${origin}.`
-      : `Hello, I used your ${id === 'insurance' ? 'health insurance planning tool' : 'study explorer'}. ${selected.join('. ')}. ${searching ? 'I would like to learn about options from your education collaborators.' : 'I would like guidance on my health insurance.'} ${origin}.`;
+  const message = locale === 'es'
+    ? `Hola, me gustaría recibir asesoramiento. ${origin}.`
+    : `Hello, I would like guidance. ${origin}.`;
   const matchedPartners = searching
     ? partnersForArea(answers.area as StudyArea, partners)
     : [];

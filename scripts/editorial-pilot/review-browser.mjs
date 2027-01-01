@@ -99,8 +99,9 @@ try {
             message = url.searchParams.get('text');
           assert.equal(url.pathname, '/34603448765');
           assert(message.startsWith(row.locale === 'es' ? 'Hola,' : 'Hello,'));
-          for (const option of [a, b, c]) assert(message.includes(option[1]));
+          assert(![a, b, c].some(option => message.includes(': ' + option[1] + '.')));
           assert(message.includes('Blueprint Spain'));
+          assert.match(message, /^(Hola, me gustaría recibir asesoramiento\. Origen editorial:|Hello, I would like guidance\. Editorial source:)/);
           if (row.id === 'study') {
             const names = await result
               .locator(

@@ -15,6 +15,7 @@ import { BackgroundWrapper } from '@/components/background-wrapper';
 import { WebVitals } from "@/components/web-vitals";
 import { CookieBanner } from "@/components/cookie-banner";
 import { ChatWidget } from "@/components/ChatWidget";
+import { editorialInventory } from '@/lib/editorial-inventory';
 import { TrackingScripts } from "@/components/tracking-scripts";
 
 import SchemaLocalBusiness from '@/components/seo/schema-local-business';
@@ -74,7 +75,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           {children}
           <CookieBanner />
           <ChatWidget />
-          <TrackingScripts metaPixelId={META_PIXEL_ID} />
+          <TrackingScripts entries={editorialInventory()} metaPixelId={META_PIXEL_ID} />
         </NextIntlClientProvider>
       </body>
     </html>

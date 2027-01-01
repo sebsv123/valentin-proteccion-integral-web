@@ -1,4 +1,5 @@
 'use client';
+import { useToolCycle } from './use-tool-cycle';
 import { useRef, useState } from 'react';
 import {
   lifeFields,
@@ -37,6 +38,7 @@ const labels = {
   },
 };
 export function LifeCalculator({ locale }: { locale: PilotLocale }) {
+  const cycle = useToolCycle('life', locale);
   const en = locale === 'en',
     money = (n: number) => decisionMoney(locale, n);
   const [input, setInput] = useState<LifeInputs>({}),
@@ -72,8 +74,10 @@ export function LifeCalculator({ locale }: { locale: PilotLocale }) {
         </p>
       </noscript>
       <form
+        onChangeCapture={cycle.edit}
         onSubmit={(e) => {
           e.preventDefault();
+          if (parsed.result) cycle.complete();
           setSubmitted(true);
         }}
       >
@@ -158,10 +162,10 @@ export function LifeCalculator({ locale }: { locale: PilotLocale }) {
           <button type="submit">
             {en ? 'Calculate protection gap' : 'Calcular brecha de protección'}
           </button>
-          <button type="button" onClick={() => change({})}>
+          <button type="button" onClick={() => { cycle.reset(); change({}); }}>
             {en ? 'Reset' : 'Reiniciar'}
           </button>
-          <button type="button" onClick={() => change(exampleLife())}>
+          <button type="button" onClick={() => { cycle.edit(); change(exampleLife()); }}>
             {en ? 'Load hypothetical example' : 'Cargar ejemplo hipotético'}
           </button>
         </div>

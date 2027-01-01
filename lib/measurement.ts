@@ -1,21 +1,13 @@
-import legacyEntries from './editorial-entry.json' with { type: 'json' };
-import { pilotPath, pilotRegistry, type PilotId } from './editorial-pilot/registry.ts';
-import { isPilotPublished } from './editorial-pilot/release.ts';
 import { getBlueprintPartner } from './blueprint-referral.ts';
 import { getForeignersSituationFromSlug } from './foreigners-intake.ts';
 import { analyticsAllowed, marketingAllowed } from './consent.ts';
 
 export const measurementId = 'G-81183J2G17';
 // Map public, published article paths only. Never copy a URL slug from user input.
-export function publishedEntries() {
-  const entries = new Map(Object.entries(legacyEntries));
-  for (const id of Object.keys(pilotRegistry) as PilotId[]) {
-    if (!isPilotPublished(id)) continue;
-    for (const locale of ['es', 'en'] as const) entries.set(pilotPath(id, locale), id);
-  }
-  return entries;
+let articles = new Map<string, string>();
+export function setPublishedEntries(entries: [string, string][]) {
+  articles = new Map(entries);
 }
-const articles = publishedEntries();
 
 export function intakeDestination(url: URL) {
   const match = /^\/(en\/)?start(?:\/([^/]+))?\/?$/.exec(url.pathname);

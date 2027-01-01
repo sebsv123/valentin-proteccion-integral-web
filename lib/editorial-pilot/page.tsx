@@ -66,6 +66,10 @@ import {
 import { pilotPreviewEnabled } from './preview';
 import styles from '@/components/editorial-pilot/pilot.module.css';
 const domain = 'https://valentinproteccionintegral.com';
+const fifthTableSections = {
+  mortgage: 'comparar', return: 'poliza', job: 'opciones',
+  international: 'modalidades', single: 'conceptos', landlord: 'intereses',
+} as const;
 const decisionIds = ['copays', 'life', 'renewal'];
 export type PilotRouteProps = {
   params: Promise<{ locale?: string }>;
@@ -262,7 +266,9 @@ export async function renderPilot(
                   <li>
                     <a
                       href={
-                        isSixthArticle(id) ? '#sixth-tool' : isFourthArticle(id)
+                        isSixthArticle(id) ? '#sixth-tool'
+                          : isFifthArticle(id) ? '#fifth-tool'
+                          : isFourthArticle(id)
                           ? '#fourth-tool'
                           : decisionIds.includes(id)
                             ? '#decision-tool'
@@ -353,7 +359,8 @@ export async function renderPilot(
                       <FourthContact id={id} locale={locale} />
                     </>
                   )}
-                  {(((isSixthArticle(id) || isFourthArticle(id)) && section.id === 'comparar') ||
+                  {((isFifthArticle(id) && section.id === fifthTableSections[id]) ||
+                    ((isSixthArticle(id) || isFourthArticle(id)) && section.id === 'comparar') ||
                     (id === 'study' && index === 0) ||
                     (id === 'insurance' && section.id === 'viaje-o-salud') ||
                     ([
@@ -683,7 +690,7 @@ export async function renderPilot(
                 <h3>
                   {en ? 'Keep preparing' : 'Sigue preparando tu decisión'}
                 </h3>
-                {isSixthArticle(id) ? <SixthRelated id={id} locale={locale}/> : isFifthArticle(id) ? <><Link href={pilotPath(id==='mortgage'?'life':id==='single'?'funeral':id==='landlord'?'property':'insurance',locale)}>{en?'Explore the related practical guide':'Consultar la guía práctica relacionada'} →</Link><FifthContact id={id} locale={locale}/></> : isFourthArticle(id) ? (
+                {isSixthArticle(id) ? <SixthRelated id={id} locale={locale}/> : isFifthArticle(id) ? <Link href={pilotPath(id==='mortgage'?'life':id==='single'?'funeral':id==='landlord'?'property':'insurance',locale)}>{en?'Explore the related practical guide':'Consultar la guía práctica relacionada'} →</Link> : isFourthArticle(id) ? (
                   <FourthRelated id={id} locale={locale} />
                 ) : id === 'life' ? (
                   <>

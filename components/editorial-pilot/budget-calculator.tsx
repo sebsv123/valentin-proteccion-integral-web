@@ -1,4 +1,5 @@
 'use client';
+import { useToolCycle } from './use-tool-cycle';
 import { StudyInsuranceLink } from '@/components/editorial-pilot/study-insurance-link';
 import { useRef, useState } from 'react';
 import {
@@ -34,6 +35,7 @@ const labels = {
   },
 };
 export function BudgetCalculator({ locale }: { locale: PilotLocale }) {
+  const cycle = useToolCycle('study', locale);
   const en = locale === 'en';
   const [inputs, setInputs] = useState<BudgetInputs>({});
   const [period, setPeriod] = useState('once');
@@ -109,7 +111,9 @@ export function BudgetCalculator({ locale }: { locale: PilotLocale }) {
               }
               aria-invalid={Boolean(errors.includes(key) && inputs[key])}
               onChange={(e) => {
-                setInputs({ ...inputs, [key]: e.target.value });
+                const next = { ...inputs, [key]: e.target.value };
+                cycle.live(Boolean(calculateBudget(next, period).result));
+                setInputs(next);
                 setFeedback('');
               }}
             />
@@ -125,6 +129,7 @@ export function BudgetCalculator({ locale }: { locale: PilotLocale }) {
             id="budget-period"
             value={period}
             onChange={(e) => {
+              cycle.live(Boolean(calculateBudget(inputs, e.target.value).result));
               setPeriod(e.target.value);
               setFeedback('');
             }}
@@ -213,6 +218,7 @@ export function BudgetCalculator({ locale }: { locale: PilotLocale }) {
         className={styles.textButton}
         type="button"
         onClick={() => {
+          cycle.reset();
           setInputs({});
           setPeriod('once');
           setFeedback('');

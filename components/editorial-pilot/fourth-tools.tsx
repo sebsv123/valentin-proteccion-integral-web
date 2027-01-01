@@ -1,4 +1,5 @@
 'use client';
+import { useToolCycle } from './use-tool-cycle';
 import { useRef, useState } from 'react';
 import { DecisionActions, decisionMoney } from './decision-fields';
 import { FourthContact } from './fourth-contact';
@@ -94,6 +95,7 @@ function SelectTool({
   id: 'passport' | 'sports' | 'latam';
   locale: FourthLocale;
 }) {
+  const cycle = useToolCycle(id, locale);
   const [input, setInput] = useState<SelectionInputs>(() => emptyChoices(id)),
     [submitted, setSubmitted] = useState(false),
     target = useRef<HTMLDivElement>(null),
@@ -120,8 +122,10 @@ function SelectTool({
       <h3 id="fourth-tool-title">{words(toolTitles[id], locale)}</h3>
       <LocalNote locale={locale} />
       <form
+        onChangeCapture={cycle.edit}
         onSubmit={(e) => {
           e.preventDefault();
+          if (id === 'latam' ? plan : advice) cycle.complete();
           setSubmitted(true);
         }}
         noValidate
@@ -171,6 +175,7 @@ function SelectTool({
         <Controls
           locale={locale}
           reset={() => {
+            cycle.reset();
             setInput(emptyChoices(id));
             setSubmitted(false);
           }}
@@ -311,6 +316,7 @@ const funeralLabels: Record<string, Words> = {
   ],
 };
 function FuneralEstimator({ locale }: { locale: FourthLocale }) {
+  const cycle = useToolCycle('funeral', locale);
   const [input, setInput] = useState(emptyFuneral),
     [submitted, setSubmitted] = useState(false),
     [example, setExample] = useState(false),
@@ -342,8 +348,10 @@ function FuneralEstimator({ locale }: { locale: FourthLocale }) {
           : 'Usa importes con el mismo criterio de IVA. Los costes opcionales vacíos cuentan como cero. Si una partida ya está incluida en otra presupuestada, indica cuál; no se sumará dos veces. No calcula una prima de seguro.'}
       </p>
       <form
+        onChangeCapture={cycle.edit}
         onSubmit={(e) => {
           e.preventDefault();
+          if (calc.result) cycle.complete();
           setSubmitted(true);
         }}
         noValidate
@@ -396,11 +404,13 @@ function FuneralEstimator({ locale }: { locale: FourthLocale }) {
         <Controls
           locale={locale}
           reset={() => {
+            cycle.reset();
             setInput(emptyFuneral());
             setSubmitted(false);
             setExample(false);
           }}
           example={() => {
+            cycle.edit();
             const e = emptyFuneral();
             for (const [k, v] of Object.entries({
               services: '1800',
@@ -511,6 +521,7 @@ const stateLabels: Record<BenefitState, Words> = {
   unknown: ['Pendiente de confirmar', 'To be confirmed'],
 };
 function OccupationComparator({ locale }: { locale: FourthLocale }) {
+  const cycle = useToolCycle('occupation', locale);
   const [type, setType] = useState(''),
     [use, setUse] = useState(''),
     [offers, setOffers] = useState<OccupationOffer[]>(() => [
@@ -581,8 +592,10 @@ function OccupationComparator({ locale }: { locale: FourthLocale }) {
           : 'Usa dos ofertas escritas para la misma vivienda y uso. Lo pendiente sigue pendiente. No se calcula una indemnización total ni una oferta ganadora.'}
       </p>
       <form
+        onChangeCapture={cycle.edit}
         onSubmit={(e) => {
           e.preventDefault();
+          if (calc.result) cycle.complete();
           setSubmitted(true);
         }}
         noValidate
@@ -732,6 +745,7 @@ function OccupationComparator({ locale }: { locale: FourthLocale }) {
         <Controls
           locale={locale}
           reset={() => {
+            cycle.reset();
             setType('');
             setUse('');
             setOffers([emptyOccupationOffer(), emptyOccupationOffer()]);

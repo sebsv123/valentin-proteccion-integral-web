@@ -1,5 +1,5 @@
 "use client";
-import { trackPilotEvent } from "@/lib/editorial-pilot/analytics";
+import { useToolCycle } from './use-tool-cycle';
 import { useRef, useState } from "react";
 import { DecisionActions, decisionMoney } from "./decision-fields";
 import {
@@ -51,7 +51,7 @@ export function FifthTool({
   id: FifthId;
   locale: FifthLocale;
 }) {
-  const started = useRef(false);
+  const cycle = useToolCycle(id, locale);
   const [input, setInput] = useState<FormValues>(() => emptyFifth(id)),
     [submitted, setSubmitted] = useState(false),
     target = useRef<HTMLDivElement>(null),
@@ -110,10 +110,6 @@ export function FifthTool({
     );
   }
   function change(k: string, v: string) {
-    if (!started.current) {
-      trackPilotEvent("tool_start", id, locale);
-      started.current = true;
-    }
     setInput((x) => ({ ...x, [k]: v }));
     setSubmitted(false);
   }
@@ -131,11 +127,12 @@ export function FifthTool({
           : "Tus datos permanecen en este navegador. Sin registro ni datos identificativos. El resultado apoya una consulta, no decide admisión ni derechos."}
       </p>
       <form
+        onChangeCapture={cycle.edit}
         noValidate
         onSubmit={(e) => {
           e.preventDefault();
           setSubmitted(true);
-          if (errors.length === 0) trackPilotEvent("tool_complete", id, locale);
+          if (errors.length === 0) cycle.complete();
         }}
       >
         {id === "international" ? (
@@ -189,6 +186,7 @@ export function FifthTool({
           <button
             type="button"
             onClick={() => {
+              cycle.reset();
               setInput(emptyFifth(id));
               setSubmitted(false);
             }}
@@ -199,6 +197,7 @@ export function FifthTool({
             <button
               type="button"
               onClick={() => {
+                cycle.edit();
                 setInput(
                   id === "mortgage"
                     ? {
