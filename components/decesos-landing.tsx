@@ -583,7 +583,7 @@ export function DecesosLanding() {
           {/* ENLACE CRUZADO */}
           <p className="text-center text-sm text-white/60 mt-8">
             ¿Buscas cobertura ante accidentes?{" "}
-            <a href="/seguros/accidentes" className="underline font-medium hover:text-white">
+            <a href="/seguros/accidentes-decesos" className="underline font-medium hover:text-white">
               Ver seguro de accidentes →
             </a>
           </p>

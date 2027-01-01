@@ -32,9 +32,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       languages: { es: `${site.domain}${localizedSubpagePath(subpage.parent, subpage.slug, 'es')}`, en: `${site.domain}${localizedSubpagePath(subpage.parent, subpage.slug, 'en')}`, 'x-default': `${site.domain}${localizedSubpagePath(subpage.parent, subpage.slug, 'es')}` },
     },
     openGraph: {
+      url: `${site.domain}${localizedSubpagePath(subpage.parent, subpage.slug, 'es')}`,
       title: subpage.metaTitle,
       description: subpage.metaDescription,
-      images: [{ url: `${site.domain}${subpage.heroImage}`, alt: subpage.heroAlt }],
+      images: [{ url: `${site.domain}${subpage.heroImage}`, alt: subpage.heroAlt, width: 640, height: 640 }],
     },
   };
 }

@@ -41,7 +41,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: 'Ciberseguridad para Empresas | Valentín Protección Integral',
   description: 'Soluciones de ciberprotección para autónomos y empresas frente a ransomware, phishing, fraude, brechas de datos e interrupciones de actividad.',
-  alternates: { canonical: 'https://valentinproteccionintegral.com/empresas/ciberseguridad' },
+  alternates: { canonical: 'https://valentinproteccionintegral.com/empresas/ciberseguridad', languages: { es: 'https://valentinproteccionintegral.com/empresas/ciberseguridad', en: 'https://valentinproteccionintegral.com/en/business/cybersecurity', 'x-default': 'https://valentinproteccionintegral.com/empresas/ciberseguridad' } },
   robots: { index: true, follow: true },
   openGraph: { title: 'Ciberseguridad para Empresas | Valentín Protección Integral', description: 'Soluciones de ciberprotección para autónomos y empresas frente a ransomware, phishing, fraude, brechas de datos e interrupciones de actividad.', url: 'https://valentinproteccionintegral.com/empresas/ciberseguridad', type: 'website', images: [corporateSocialImage] },
   twitter: { card: 'summary_large_image', title: 'Ciberseguridad para Empresas | Valentín Protección Integral', description: 'Soluciones de ciberprotección para autónomos y empresas frente a incidentes e interrupciones de actividad.', images: [corporateSocialImage.url] },

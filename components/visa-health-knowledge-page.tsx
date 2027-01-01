@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import { visaEnquiries } from '@/lib/visa-enquiries';
 import type { Metadata } from 'next';
 import { BlueprintReferralProvider, ReferralLink as Link } from '@/components/extranjeros/blueprint-referral';
@@ -39,7 +40,7 @@ export function getVisaKnowledgeMetadata(key: VisaKnowledgePageKey, locale: 'es'
     description,
     alternates: { canonical, languages: { es, en, 'x-default': es } },
     robots: { index: true, follow: true },
-    openGraph: { title, description, url: canonical, type: 'website', locale: locale === 'en' ? 'en_GB' : 'es_ES' },
+    openGraph: { images: [corporateSocialImage], title, description, url: canonical, type: 'website', locale: locale === 'en' ? 'en_GB' : 'es_ES' },
   };
 }
 

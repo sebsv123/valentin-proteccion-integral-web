@@ -56,7 +56,7 @@ export function toolsMetadata(locale: "es" | "en"): Metadata {
         {
           url: domain + "/brand/social/vpi-social-v1.png",
           width: 1200,
-          height: 630,
+          height: 630, alt: "Valentín Protección Integral",
         },
       ],
     },

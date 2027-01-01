@@ -13,8 +13,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const foreignersHubLastModified = '2026-09-13';
   const foreignersProductLastModified = '2026-09-13';
   const visaKnowledgeLastModified = visaKnowledgeLastVerified;
-  return [
-    ...(toolsPublicationDate() ? (['es','en'] as const).map(locale => ({url: base+toolsPath(locale), lastModified: toolsPublicationDate()!, alternates:{languages:{es:base+toolsPath('es'),en:base+toolsPath('en')}}})) : []),
+  const entries: MetadataRoute.Sitemap = [
+    { url: `${base}/empresas/recursos`, changeFrequency: 'monthly', priority: 0.5 },
+    ...(toolsPublicationDate() ? (['es','en'] as const).map(locale => ({url: base+toolsPath(locale), lastModified: toolsPublicationDate()!, alternates:{languages:{es:base+toolsPath('es'),en:base+toolsPath('en'),'x-default':base+toolsPath('es')}}})) : []),
     // PILAR — Home
     { url: base, changeFrequency: 'weekly', priority: 1.0 },
     { url: `${base}/en`, changeFrequency: 'weekly', priority: 1.0, alternates: { languages: { es: base, en: `${base}/en`, 'x-default': base } } },
@@ -138,4 +139,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // LEGALES (baja prioridad)
   ];
+  const byUrl = new Map(entries.map(entry => [entry.url, entry]));
+  for (const { alternates } of entries) {
+    const es = alternates?.languages?.es;
+    if (typeof es !== 'string') continue;
+    const counterpart = byUrl.get(es);
+    if (counterpart && !counterpart.alternates) counterpart.alternates = alternates;
+  }
+  return entries;
 }

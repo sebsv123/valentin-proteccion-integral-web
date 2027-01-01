@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowUpRight, Check, MessageCircle, ShieldCheck, Star } from 'lucide-react';
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
   description: 'Consulta experiencias compartidas por clientes de Valentín Protección Integral y accede al perfil público de Google.',
   keywords: 'opiniones google valentín protección integral, reseñas seguros madrid, opiniones boadilla del monte',
   openGraph: {
+    images: [corporateSocialImage],
     title: 'Opiniones reales en Google · Valentín Protección Integral',
     description: 'Experiencias compartidas por personas que han confiado en nuestro asesoramiento.',
     url: 'https://valentinproteccionintegral.com/opiniones',

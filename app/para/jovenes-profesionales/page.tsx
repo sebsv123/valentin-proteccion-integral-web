@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
   keywords: ["seguros jovenes profesionales Madrid","seguro hipoteca joven Madrid","seguro salud millennials Madrid"],
   alternates: { canonical: "https://valentinproteccionintegral.com/para/jovenes-profesionales", languages: { es: "https://valentinproteccionintegral.com/para/jovenes-profesionales", en: "https://valentinproteccionintegral.com/en/for/young-professionals", "x-default": "https://valentinproteccionintegral.com/para/jovenes-profesionales" } },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguros para Jóvenes Profesionales Madrid | Valentín",
     description: "Seguros para jóvenes profesionales en Madrid. Salud privada, dental y accidentes desde precios accesibles. Consulta gratuita sin compromiso.",
     url: "https://valentinproteccionintegral.com/para/jovenes-profesionales",

@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
   keywords: ["seguro dental Madrid","coberturas seguro dental","condiciones seguro dental"],
   alternates: { canonical: "https://valentinproteccionintegral.com/seguros/dental", languages: { es: "https://valentinproteccionintegral.com/seguros/dental", en: "https://valentinproteccionintegral.com/en/insurance/dental-insurance", 'x-default': "https://valentinproteccionintegral.com/seguros/dental" } },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguro Dental en Madrid | Coberturas y condiciones",
     description: "Revisamos opciones dentales, servicios incluidos y condiciones de contratación según la modalidad.",
     url: "https://valentinproteccionintegral.com/seguros/dental",

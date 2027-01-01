@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     siteName: "Valentín Protección Integral",
     locale: "es_ES",
     type: "website",
-    images: [{ url: "https://valentinproteccionintegral.com/images/rosa_y_sebastian_mesa.png", alt: "Rosa y Sebastián Valentín, agentes de seguros en Boadilla del Monte, Madrid" }],
+    images: [{ url: "https://valentinproteccionintegral.com/images/rosa_y_sebastian_mesa.png", width: 1200, height: 896, alt: "Rosa y Sebastián Valentín, agentes de seguros en Boadilla del Monte, Madrid" }],
   },
   alternates: {
     canonical: "https://valentinproteccionintegral.com/sobre-nosotros",

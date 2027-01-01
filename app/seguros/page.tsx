@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
@@ -20,6 +21,7 @@ export const metadata: Metadata = {
   description: "Salud, vida, dental, mascotas, viaje y mucho más. Te ayudamos a valorar las modalidades y coberturas que podemos distribuir, sin presión y sin complicaciones.",
   keywords: "seguros madrid, comparar seguros madrid, asesor seguros madrid, tipos de seguros",
   openGraph: {
+    images: [corporateSocialImage],
     title: "Todos Nuestros Seguros en Madrid | Valentín Protección",
     description: "Salud, vida, dental, mascotas, viaje y mucho más. Te ayudamos a valorar las modalidades y coberturas que podemos distribuir, sin presión y sin complicaciones.",
     url: "https://valentinproteccionintegral.com/seguros",
@@ -108,8 +110,8 @@ export function InsuranceHubPageView({ locale = 'es' }: { locale?: 'es' | 'en' }
                       {children.length ? (
                         <div className="mt-5 flex flex-wrap gap-2">
                               {children.map((child) => (
-                            <Link key={child.slug} href={localizedSubpagePath(product.slug, child.slug, en ? 'en' : 'es')} className="rounded-full bg-white/50 backdrop-blur-sm border border-[var(--border)] px-3 py-1.5 text-xs font-bold text-[var(--blue-deep)] hover:bg-[var(--blue)] hover:text-white transition-all">
-                              {en ? (childLabelEnglish[child.slug] ?? child.label) : child.label}
+                            <Link key={child.slug} href={!en && child.slug === 'pyme-autonomos' ? '/blog/seguro-accidentes-convenio-madrid' : localizedSubpagePath(product.slug, child.slug, en ? 'en' : 'es')} className="rounded-full bg-white/50 backdrop-blur-sm border border-[var(--border)] px-3 py-1.5 text-xs font-bold text-[var(--blue-deep)] hover:bg-[var(--blue)] hover:text-white transition-all">
+                              {en ? (childLabelEnglish[child.slug] ?? child.label) : child.slug === 'pyme-autonomos' ? 'Accidentes de convenio' : child.label}
                             </Link>
                           ))}
                         </div>

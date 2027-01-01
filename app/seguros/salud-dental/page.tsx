@@ -1,3 +1,4 @@
+import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
   keywords: ["seguro dental Madrid","seguro dental sin carencias","seguro dental barato Madrid"],
   alternates: { canonical: "https://valentinproteccionintegral.com/seguros/salud-dental" },
   openGraph: {
+    images: [corporateSocialImage],
     title: "Seguro Dental en Madrid · Sin Carencias | Valentín",
     description: "Seguro dental en Madrid: revisiones, empastes y ortodoncia según modalidad. Precios orientativos sujetos a la aseguradora. Te respondemos en nuestro horario de atención.",
     url: "https://valentinproteccionintegral.com/seguros/salud-dental",

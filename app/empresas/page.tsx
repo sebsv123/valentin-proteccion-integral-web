@@ -14,8 +14,8 @@ import s from '@/components/empresas/final.module.css';
 export const metadata: Metadata = {
   title: 'Seguro de salud para tu equipo, con VPI | Empresas y autónomos',
   description: 'Salud para autónomos, equipos y empresas. Descubre cómo se utiliza, cómo se gestiona y cómo plantear la aportación. Empieza por una conversación con VPI.',
-  alternates: { canonical: 'https://valentinproteccionintegral.com/empresas' },
-  openGraph: { title: 'Cuida de tu equipo. El seguro, más fácil.', description: 'Salud para tu equipo. Orientación para elegir y un camino para gestionarlo.', url: 'https://valentinproteccionintegral.com/empresas', images: ['/images/business/vpi-business-hero.webp'], type: 'website' },
+  alternates: { canonical: 'https://valentinproteccionintegral.com/empresas', languages: { es: 'https://valentinproteccionintegral.com/empresas', en: 'https://valentinproteccionintegral.com/en/business', 'x-default': 'https://valentinproteccionintegral.com/empresas' } },
+  openGraph: { title: 'Cuida de tu equipo. El seguro, más fácil.', description: 'Salud para tu equipo. Orientación para elegir y un camino para gestionarlo.', url: 'https://valentinproteccionintegral.com/empresas', images: [{ url: 'https://valentinproteccionintegral.com/images/business/vpi-business-hero.webp', width: 1672, height: 941, alt: 'Equipo trabajando en una oficina' }], type: 'website' },
 };
 function validReviews(data: GoogleReviewsData | null): data is GoogleReviewsData {
   return Boolean(data && Number.isFinite(data.rating) && data.rating > 0 && data.rating <= 5 && Number.isInteger(data.user_ratings_total) && data.user_ratings_total > 0 && Array.isArray(data.reviews) && data.reviews.length > 0);
