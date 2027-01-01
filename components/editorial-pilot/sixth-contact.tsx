@@ -46,9 +46,13 @@ export function SixthContact({
   return (
     <div data-sixth-contact>
       <p>
-        {en
-          ? "VPI can help you review options and confirm the appropriate channel. Contact is voluntary; messages contain no tool answers."
-          : "VPI puede ayudarte a revisar opciones y confirmar el canal adecuado. El contacto es voluntario y los mensajes no incluyen respuestas."}
+        {id === "nomad"
+          ? en
+            ? "You can ask VPI about cover without sharing documents or your answers to the tool."
+            : "Puedes consultar a VPI sin enviar documentos ni las respuestas del orientador."
+          : en
+            ? "VPI can help you review options and confirm the appropriate channel. Contact is voluntary; messages contain no tool answers."
+            : "VPI puede ayudarte a revisar opciones y confirmar el canal adecuado. El contacto es voluntario y los mensajes no incluyen respuestas."}
       </p>
       <p>
         <PilotTrackedLink
@@ -69,8 +73,8 @@ export function SixthContact({
         <Link href={path}>
           {id === "nomad"
             ? en
-              ? "Remote-worker insurance enquiry"
-              : "Consultar seguro para teletrabajo"
+              ? "Need cover for a remote-work application? Review your insurance options in Spain."
+              : "¿Ya sabes qué documento necesitas para tu trámite? Consulta las opciones de seguro para teletrabajar desde España."
             : business
               ? en
                 ? "Discuss business protection"

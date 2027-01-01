@@ -6,15 +6,32 @@ export const blogEnglishBatch6: Record<string, EnglishContent> = {
   'seguro-perros-madrid-ley-bienestar-2026': {
   "title": "Dog liability insurance in Madrid: Animal Welfare Act guide",
   "excerpt": "Local rules, liability cover and documents to check in Madrid.",
-  "metaTitle": "Dog Insurance Madrid 2026: Animal Welfare Act | VPI",
-  "metaDescription": "Local rules, liability cover and documents to check in Madrid.",
+  "metaTitle": "Dog liability insurance in Madrid | Rules and cover",
+  "metaDescription": "Check national, regional and city rules for dog liability insurance in Madrid and find out what to ask about your existing home policy.",
   "imageAlt": "Illustration: liability and insurance documents for a dog.",
   "sections": [
     {
-      "heading": "Check the applicable rule and cover",
+      "heading": "Which dog insurance rules apply in Madrid?",
       "content": [
-        "In Madrid city, Article 6 of the municipal animal ownership and protection ordinance requires dog liability insurance on its stated terms. For another municipality, check local rules and current regional and national law. This guide does not claim that a 2026 reform introduced a universal requirement throughout Spain.",
-        "Check the animal and responsible handlers covered, limit, excess, territory, exclusions and policy dates. Home-policy liability may be relevant, but compliance cannot be assumed without reviewing it. Veterinary care is a separate benefit."
+        "Madrid city requires dog owners to arrange liability cover under Article 6 of its animal protection ordinance. If you live elsewhere in the region, check your own town hall’s rules.",
+        "The Community of Madrid’s consumer guidance says all dogs need liability cover, even if the dog is not classed as potentially dangerous. Check any separate licensing requirements for your dog.",
+        "At national level, Article 30(3) of Spain’s Animal Welfare Act provides for third-party cover throughout the dog’s life, including the people responsible for it. It leaves the insured amount to implementing regulations. Check the rules that apply where you live before choosing a limit."
+      ],
+      "source": {
+        "href": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7936#a3-2",
+        "label": "Spain’s Animal Welfare Act, Article 30 (in Spanish)"
+      }
+    },
+    {
+      "heading": "Does my home insurance already cover my dog?",
+      "content": [
+        "Ask your insurer to confirm in writing which dog and handlers are covered, where cover applies, and the limit, excess, exclusions and dates. A liability clause for damage to other people or their property does not establish that your dog’s vet bills are covered."
+      ],
+      "links": [
+        {
+          "href": "/en/blog/where-to-check-your-insurance-cover",
+          "label": "Find the liability clause in your policy"
+        }
       ]
     }
   ],

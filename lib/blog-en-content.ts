@@ -307,22 +307,29 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   ]
 },
   "incluir-personas-poliza-medica": {
-  "title": "Can I include more people in the medical policy? Complete guide 2026",
-  "excerpt": "Yes you can, but not to anyone or at any time. We explain who can enter, how to do it, what happens with the price and what happens when someone has to be removed.",
-  "metaTitle": "Add people to health insurance · Who can enter and how 2026",
-  "metaDescription": "Do you want to include your partner, children or parents in your medical policy? We explain the requirements, deadlines, price changes and how to manage cancellations.",
+  "title": "Can I add my partner, child or parent to my health insurance in Spain?",
+  "excerpt": "Ask your insurer who can join, what documents you need, when cover would start and how much the premium could change. Wait for written confirmation.",
+  "metaTitle": "Adding family to your health insurance in Spain | VPI",
+  "metaDescription": "Ask your insurer who can join, what documents you need, when cover would start and how much the premium could change. Wait for written confirmation.",
   "imageAlt": "Illustration: adding people to a policy and coordinating dates.",
   "sections": [
     {
       "heading": "Policyholder and insured people",
       "content": [
-        "The policyholder enters into the contract; insured people receive cover. The Insurance Contract Act distinguishes their positions. This does not mean the policyholder “commands” while insured people have no rights. Changes follow the applicable procedure and terms."
-      ]
+        "The policyholder holds the contract. Each insured person has cover on the terms agreed for them. Ask who can request a change, especially if you need to remove someone or change the policyholder."
+      ],
+      "showExcerpt": true
     },
     {
       "heading": "Who can be added",
       "content": [
-        "Family relationship, residence, age and accepted documents depend on the product. There is no universal age-twenty-five or twenty-six cutoff for children or a common entry age for parents. Describe the household without sending personal documents through unsolicited channels."
+        "Check the plan’s rules on age, residence and family relationships for each person. Ask which identity documents the insurer accepts and how to submit them securely."
+      ],
+      "links": [
+        {
+          "href": "/en/blog/health-insurance-newborn-cover",
+          "label": "Check initial care and enrolment for a newborn"
+        }
       ]
     },
     {
@@ -414,28 +421,33 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   ]
 },
   "mejor-seguro-salud-autonomos-madrid": {
-  "title": "Best health insurance for the self-employed in Madrid: cover and tax scope",
-  "excerpt": "Review health cover for self-employed professionals in Madrid and keep the insurance decision separate from any tax treatment, which depends on the applicable rules and your circumstances.",
-  "metaTitle": "Self-Employed Health Insurance Madrid 2026 · Cover and Tax Scope",
-  "metaDescription": "Review health cover for self-employed professionals and the possible treatment of premiums under direct estimation, current rules and individual circumstances.",
+  "title": "Health insurance for self-employed people in Madrid",
+  "excerpt": "Check the Madrid clinics, specialists and fees for the plan you are considering. If you need income while off work, review income protection separately.",
+  "metaTitle": "Health insurance for self-employed people in Madrid | VPI",
+  "metaDescription": "Check the Madrid clinics, specialists and fees for the plan you are considering. If you need income while off work, review income protection separately.",
   "imageAlt": "Illustration: organising healthcare cover for a self-employed person.",
   "sections": [
     {
-      "heading": "Health cover and income protection are separate decisions",
+      "heading": "Which Madrid clinics can you use?",
       "content": [
-        "If you are self-employed, check medical care, the network, waiting periods, authorisations and usage costs. If you want cover for income lost during time off work, ask about a specific benefit or product: medical insurance does not automatically pay a daily allowance."
-      ]
+        "Pick a clinic and a specialist you expect to see. Confirm that both are in the network for your specific plan. Check copayments, waiting periods and prior approval. Health cover does not automatically pay you while you are off work."
+      ],
+      "showExcerpt": true
     },
     {
-      "heading": "Tax advantages in Madrid: Real deductions in personal income tax",
+      "heading": "What to ask your tax adviser about health insurance premiums",
       "content": [
         "Under the direct-estimation framework, Article 30.2.5.a) of the Spanish Personal Income Tax Act may treat health-insurance premiums paid by the taxpayer for their own cover, their spouse and children under 25 who live with them as a deductible expense. The limit is €500 per eligible person and €1,500 per eligible person with a disability when applicable, subject to requirements and circumstances. This is not an automatic refund or a euro-for-euro reduction of tax payable.",
         "For example, if an eligible annual premium is €420, the deductible expense cannot exceed the amount actually paid; if it is €700, the statutory limit may cap the amount considered under this rule. The final tax effect depends on the taxpayer's situation and cannot be turned into a universal saving figure.",
         "The documents, payer and accounting treatment should be checked with the Spanish Tax Agency or a tax adviser. VPI can help explain the insurance documentation, but it does not apply the rule, file tax returns or provide individual tax advice."
-      ]
+      ],
+      "source": {
+        "href": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a30",
+        "label": "Spanish Personal Income Tax Act, Article 30 (in Spanish)"
+      }
     },
     {
-      "heading": "Temporary incapacity and continuity",
+      "heading": "Income protection and continuity when switching plans",
       "content": [
         "If you arrange temporary-incapacity benefits, check the insured event, definition, schedule or eligible days, excess, waiting period, limits and exclusions. No daily payment is promised for every absence.",
         "When changing insurer, ask in writing whether previous cover can be recognised, for which benefits and on what terms. Waiting periods and acceptance of pre-existing conditions are not automatically waived. Keep continuity until the new policy’s start and acceptance are confirmed."
@@ -449,11 +461,9 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
       ]
     },
     {
-      "heading": "Conclusion: Your business thrives if you are healthy",
+      "heading": "What to ask for before choosing a plan",
       "content": [
-        "In Madrid's competitive business ecosystem, health deserves its own decision. A policy can help organise expected access to care, but cover, availability and authorisations depend on the modality and policy.",
-        "If you want to review your current insurance or arrange a first policy as a self-employed professional, our insurance consultancy in Madrid can help you organise expected use, the medical network and the conditions to check. For tax treatment, we point you to the official source and documentation to review with your adviser.",
-        "We invite you to request a health consultation for self-employed people today. We can review the information needed to understand which conditions may fit your situation; timing and any proposal depend on the case and the product."
+        "Ask for a quote showing the annual premium, provider network and charges for visits. VPI can explain the terms of the policies it arranges. Ask a tax adviser how the rules apply to you."
       ]
     }
   ],
@@ -859,23 +869,28 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
   ]
 },
   "seguro-decesos-familiar-madrid-que-cubre": {
-  "title": "Funeral insurance in Madrid: what it covers, what it manages and why it matters before you need it",
-  "excerpt": "Funeral insurance is not just for the elderly. It covers funeral expenses, manages the procedures and supports the family. We explain everything without euphemisms.",
-  "metaTitle": "Funeral insurance in Madrid: what it covers and manages",
-  "metaDescription": "Funeral insurance is not just for the elderly. It covers funeral expenses, manages the procedures and supports the family. We explain everything without euphemisms.",
+  "title": "Which funeral services does your insurance cover in Madrid?",
+  "excerpt": "Check funeral services in Madrid, the insured amount, who to call and whether repatriation is included in your policy.",
+  "metaTitle": "Funeral insurance in Madrid | Services and insured amount",
+  "metaDescription": "Check funeral services in Madrid, the insured amount, who to call and whether repatriation is included in your policy.",
   "imageAlt": "Illustration: document preparation and family support following a death.",
   "sections": [
     {
-      "heading": "Plan ahead without pressure",
+      "heading": "Who should my family call?",
       "content": [
-        "Funeral insurance can organise the service and administration included in the contract. Reserved funds or other arrangements are also options. The choice depends on preferences, resources, family and terms; it is not a moral obligation or a decision to make out of fear."
-      ]
+        "Keep the insurer’s assistance number and policy reference where your family can find them. Ask the insurer which provider to contact in Madrid and what the family should confirm before arranging services directly."
+      ],
+      "showExcerpt": true
     },
     {
-      "heading": "Check the contracted service",
+      "heading": "Which costs and services are covered?",
       "content": [
-        "Review the funeral, locality, service sum, viewing facilities, burial or cremation, transport and administration included. Additional assistance, travel benefits and repatriation should not be assumed in every policy. Ask what is excluded and how the service sum is updated."
-      ]
+        "Check the insured amount for your locality and how it changes over time. Ask which arrangements for a viewing, burial or cremation, transport and paperwork are included. Check the territory, exclusions and limits of any repatriation benefit separately."
+      ],
+      "source": {
+        "href": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#acientoseisbis",
+        "label": "Insurance Contract Act, Article 106 bis on agreed funeral services (in Spanish)"
+      }
     },
     {
       "heading": "Premium structure and future changes",
