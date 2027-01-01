@@ -27,7 +27,7 @@ export const legacyMetadata: Metadata = {
     description: 'Aara te acompaña desde India en la elección académica, la solicitud y el visado. VPI completa el recorrido desde España con el seguro médico y la llegada.',
     url: `${baseUrl}/internacional/india`,
     type: 'article',
-    images: [{ url: `${imageRoot}/india-hero-estudiantes.jpg`, width: 1600, height: 1067, alt: 'Estudiantes consultando material académico en una biblioteca en India' }],
+    images: [{ url: `${imageRoot}/india-hero-estudiantes.jpg`, width: 5641, height: 3761, alt: 'Estudiantes consultando material académico en una biblioteca en India' }],
   },
   twitter: { card: 'summary_large_image', title: 'Estudiar en España desde India | Aara Consultancy × VPI', description: 'Aara Consultancy y VPI: un mismo proceso, dos equipos especializados.', images: [`${imageRoot}/india-hero-estudiantes.jpg`] },
 }; */
