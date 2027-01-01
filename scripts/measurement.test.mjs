@@ -280,3 +280,17 @@ test('intake destinations mirror routing with one validated public partner', () 
     assert.equal(intakeDestination(new URL(url)), undefined);
   }
 });
+
+test('localized route payloads preserve all bilingual pairs and exclude foreign-only articles', () => {
+  const {routesForLocale} = read('lib/editorial-inventory.ts');
+  const es = new Map(routesForLocale('es'));
+  const en = new Map(routesForLocale('en'));
+  assert.deepEqual(new Map([...es, ...en]), new Map(published));
+  for (const [path, id] of published) {
+    const local = path.startsWith('/en/') ? en : es;
+    const foreign = local === en ? es : en;
+    assert.equal(local.get(path), id);
+    const translated = published.some(([other, key]) => other !== path && key === id);
+    assert.equal(foreign.has(path), translated);
+  }
+});

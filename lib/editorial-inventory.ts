@@ -16,3 +16,12 @@ export function editorialInventory(): [string, string][] {
   }
   return entries;
 }
+
+// Keep translation pairs, but never embed a single-language article in the
+// opposite listing, including the serialized data used for hydration.
+export function routesForLocale(locale: string) {
+  const entries = editorialInventory();
+  const prefix = locale === 'en' ? '/en/blog/' : '/blog/';
+  const local = new Set(entries.filter(([path]) => path.startsWith(prefix)).map(([, id]) => id));
+  return entries.filter(([, id]) => local.has(id));
+}

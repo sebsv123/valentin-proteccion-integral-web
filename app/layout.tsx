@@ -16,7 +16,7 @@ import { WebVitals } from "@/components/web-vitals";
 import { CookieBanner } from "@/components/cookie-banner";
 import { ChatWidget } from "@/components/ChatWidget";
 import { EditorialRoutesProvider } from '@/components/editorial-routes';
-import { editorialInventory } from '@/lib/editorial-inventory';
+import { routesForLocale } from '@/lib/editorial-inventory';
 import { TrackingScripts } from "@/components/tracking-scripts";
 
 import SchemaLocalBusiness from '@/components/seo/schema-local-business';
@@ -70,7 +70,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <body className="antialiased font-sans pb-16 sm:pb-0">
         <BackgroundWrapper />
         <NextIntlClientProvider locale={locale} messages={messages}>
-          <EditorialRoutesProvider entries={editorialInventory()}>
+          <EditorialRoutesProvider entries={routesForLocale(locale)}>
             <SchemaLocalBusiness locale={locale} />
             <SchemaPersons locale={locale} />
             {process.env.NODE_ENV === 'development' && <WebVitals />}
