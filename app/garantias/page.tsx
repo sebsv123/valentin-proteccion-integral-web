@@ -38,7 +38,7 @@ const guarantees = [
   {
     icon: MessageCircle,
     title: "Sin presión, nunca",
-    body: "No trabajamos a comisión por venderte el producto más caro. Nuestro objetivo es que contrates lo que de verdad te conviene. Si no hay nada que encaje, te lo decimos.",
+    body: "Te explicamos las opciones que podemos ofrecerte como agentes exclusivos. Si ninguna encaja con tus necesidades, te lo diremos.",
   },
 ];
 
@@ -68,18 +68,17 @@ export default function GarantiasPage() {
               variants={fadeUp} initial="hidden" animate="show" custom={1}
               className="section-title text-white mt-4"
             >
-              Lo que prometemos,{" "}
+              Cómo te acompañamos{" "}
               <span className="text-gradient from-indigo-400 to-[#5ba4f5]">
-                lo cumplimos.
+                con tu seguro
               </span>
-              {" "}Sin letra pequeña.
             </motion.h1>
 
             <motion.p
               variants={fadeUp} initial="hidden" animate="show" custom={2}
               className="section-copy text-white/60 mt-6 max-w-2xl mx-auto"
             >
-              Estas son las garantías que puedes exigirnos desde el primer día. Sin excusas. Sin condiciones ocultas.
+              Estos compromisos describen la atención de VPI. Las garantías del seguro dependen de la modalidad y de las condiciones de tu póliza.
             </motion.p>
           </div>
         </section>
@@ -126,38 +125,37 @@ export default function GarantiasPage() {
                 </div>
                 <div className="text-left">
                   <p className="font-semibold text-[var(--blue-deep)]">Rosa Valentín</p>
-                  <p className="text-sm text-[var(--muted)]">Fundadora · Valentín Protección Integral</p>
+                  <p className="text-sm text-[var(--muted)]">Cofundadora · Valentín Protección Integral</p>
                 </div>
               </div>
             </motion.div>
           </div>
         </section>
 
-        {/* ── PRECIO GARANTIZADO ───────────────────────────────────────── */}
+        {/* ── REVISIÓN DE LA PROPUESTA ───────────────────────────────────────── */}
         <section className="section-pad bg-white">
           <div className="container-shell max-w-3xl mx-auto text-center">
             <motion.div
               variants={fadeUp} initial="hidden" whileInView="show" viewport={{ once: true }}
             >
               <h2 className="section-title text-[var(--blue-deep)]">
-                El mismo seguro. Mejor precio. Garantizado.
+                ¿Qué incluye el precio de tu seguro?
               </h2>
               <p className="section-copy text-[var(--muted)] mt-4 max-w-2xl mx-auto">
-                Tráenos el precio de tu banco o gestoría y lo revisamos contigo entre las modalidades que podemos distribuir,
-                siempre hemos encontrado un precio mejor.
+                Compara la prima, los servicios incluidos y los gastos que tendrías que asumir. Podemos revisar tu oferta actual junto con las modalidades que estamos autorizados a distribuir.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <span className="inline-flex items-center gap-2 rounded-full border border-green-200 bg-green-50 px-4 py-2 text-sm font-medium text-green-700">
                   <CheckCircle2 className="h-4 w-4" />
-                  Sin permanencia
+                  Duración y renovación
                 </span>
                 <span className="inline-flex items-center gap-2 rounded-full border border-green-200 bg-green-50 px-4 py-2 text-sm font-medium text-green-700">
                   <CheckCircle2 className="h-4 w-4" />
-                  Sin copagos ocultos
+                  Copagos y franquicias
                 </span>
                 <span className="inline-flex items-center gap-2 rounded-full border border-green-200 bg-green-50 px-4 py-2 text-sm font-medium text-green-700">
                   <CheckCircle2 className="h-4 w-4" />
-                  Cancelación gratuita
+                  Condiciones de cancelación
                 </span>
               </div>
             </motion.div>
@@ -180,7 +178,7 @@ export default function GarantiasPage() {
             <div className="grid md:grid-cols-3 gap-8">
               {[
                 { step: "01", title: "Consulta gratuita", desc: "Cuéntanos tu situación sin compromiso. Analizamos qué necesitas de verdad." },
-                { step: "02", title: "Propuesta en 24h", desc: "Recibes opciones claras, comparadas y explicadas. Sin letra pequeña." },
+                { step: "02", title: "Propuesta personalizada", desc: "Revisamos coberturas, límites y exclusiones antes de que decidas." },
                 { step: "03", title: "Acompañamiento continuo", desc: "Seguimos contigo después de contratar. Ante cualquier duda o siniestro, aquí estamos." },
               ].map((item, i) => (
                 <motion.div
@@ -220,7 +218,7 @@ export default function GarantiasPage() {
               className="flex flex-wrap items-center justify-center gap-4"
             >
               <a
-                href={buildWhatsAppHref("Hola, quiero conocer más sobre vuestras garantías de asesoramiento.")}
+                href={buildWhatsAppHref("Hola, me gustaría consultar cómo revisar una propuesta de seguro.")}
                 className="btn-whatsapp inline-flex items-center gap-3"
               >
                 <WhatsAppIcon className="h-5 w-5" />

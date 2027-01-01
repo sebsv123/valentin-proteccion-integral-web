@@ -1,3 +1,4 @@
+import { IsfasAssistanceLink } from '@/components/isfas-assistance-link';
 import { BedDouble, ReceiptText, WalletCards } from 'lucide-react';
 import styles from './health-insurance-insights.module.css';
 import { useLocale } from 'next-intl';
@@ -57,6 +58,7 @@ export function HealthDecisionGuideSection() {
           ))}
         </div>
       </div>
+      {!en && <div className="container-shell"><IsfasAssistanceLink /></div>}
     </section>
   );
 }
