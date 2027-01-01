@@ -367,7 +367,7 @@ export default function AccidentesDecesosPage() {
             
             <a 
               href={wCotiza}
-              className="group inline-flex items-center gap-3 bg-amber-500 hover:bg-amber-600 text-white px-10 py-5 rounded-xl text-xl font-semibold transition-all shadow-xl shadow-amber-500/20 hover:shadow-2xl hover:shadow-amber-500/30 hover:-translate-y-1"
+              className="group inline-flex items-center gap-3 bg-amber-500 hover:bg-amber-400 text-slate-950 px-10 py-5 rounded-xl text-xl font-semibold transition-all shadow-xl shadow-amber-500/20 hover:shadow-2xl hover:shadow-amber-500/30 hover:-translate-y-1"
             >
               Consultar ambas coberturas
             </a>
@@ -388,7 +388,7 @@ export default function AccidentesDecesosPage() {
               </div>
             </div>
             
-            <p className="text-sm text-slate-400 mt-8">
+            <p className="text-sm text-slate-600 mt-8">
               DGSFP: C012479234434D
             </p>
           </div>
@@ -398,7 +398,7 @@ export default function AccidentesDecesosPage() {
         <GoogleReviewsWidget title="Opiniones de clientes de VPI" />
 
         {/* GARANTÍAS PREMIUM */}
-        <GarantiasSection brandColor="#f59e0b" />
+        <GarantiasSection brandColor="#92400e" />
 
       </main>
       <Footer />
