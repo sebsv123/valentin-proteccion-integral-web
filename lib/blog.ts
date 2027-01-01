@@ -18,7 +18,7 @@ export type BlogPost = {
   category: string;             // ← NUEVO: categoría para filtrado
   metaTitle: string;
   metaDescription: string;
-  sections: { heading: string; content: string[]; source?: { href: string; label: string } }[];
+  sections: { heading: string; content: string[]; showExcerpt?: boolean; source?: { href: string; label: string } }[];
   tips: string[];
   faqs?: FaqItem[];             // ← NUEVO: FAQ del artículo
   reviewCount?: number;         // ← NUEVO: total de reseñas en Google (para schema)
@@ -230,7 +230,8 @@ const originalBlogPosts: BlogPost[] = [
       "heading": "Antes del nacimiento, pide las condiciones por escrito",
       "content": [
         "La asistencia al recién nacido y su alta como asegurado son cuestiones distintas. Pide la cláusula de maternidad y recién nacidos, los requisitos del progenitor asegurado, el plazo para solicitar el alta y los efectos sobre cuestionario, carencias y exclusiones. No hay un plazo universal de quince a treinta días para todas las pólizas."
-      ]
+      ],
+      "showExcerpt": true
     },
     {
       "heading": "Atención inicial e incorporación a la póliza",

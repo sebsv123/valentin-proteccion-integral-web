@@ -366,7 +366,8 @@ export const blogEnglishContent: Record<string, Omit<BlogContent, 'image'>> = {
       "heading": "Ask for the terms before the birth",
       "content": [
         "Initial newborn care and enrolment as an insured person are separate matters. Ask for the maternity/newborn clause, the insured parent’s requirements, the application deadline and the effect on health questionnaires, waiting periods and exclusions. There is no universal fifteen-to-thirty-day rule for every policy."
-      ]
+      ],
+      "showExcerpt": true
     },
     {
       "heading": "Initial care and adding your baby to the policy",
