@@ -2,7 +2,7 @@ import { test, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { analyticsAllowed, marketingAllowed, choice, readChoice } from '../lib/consent.ts';
-import { acquisition, clearAcquisition, connectGoogle, leadContext, measurementId, sendHit } from '../lib/measurement.ts';
+import { publishedEntries, intakeDestination, acquisition, clearAcquisition, connectGoogle, leadContext, measurementId, sendHit } from '../lib/measurement.ts';
 import { submitLead } from '../lib/submit-lead.ts';
 import { trackEvent } from '../lib/analytics.ts';
 import { trackForeignersPartner } from '../lib/extranjeros/foreigners-partner-analytics.ts';
@@ -148,7 +148,7 @@ test('Ads destinations only for consented WhatsApp clicks, without link data', a
 test('only published guides supply editorial identifiers in both languages', async () => {
   const {default: read} = await import('./editorial-heritage/load-catalogue.cjs');
   const catalogue = read('lib/blog-catalog.ts').blogCatalog;
-  const entries = JSON.parse(readFileSync('lib/editorial-entry.json', 'utf8'));
+  const entries = Object.fromEntries(publishedEntries());
   const published = {};
   for (const item of catalogue) {
     for (const locale of ['es','en']) {
@@ -216,5 +216,63 @@ test('study metadata matches the catalogue and its original page title is protec
     }
     if(id==='study') assert.equal(articles.es.metaTitle,'Qué estudiar en España siendo extranjero en 2027 | VPI');
     else assert.match(articles.es.metaDescription,/planificador mensual/);
+  }
+});
+
+for (const mode of ['blocked', 'quota']) {
+  for (const home of [true, false]) {
+    test(`first consented entry survives ${mode} storage from ${home ? 'home' : 'guide'} until withdrawal`, () => {
+      const fail = () => { throw new DOMException(mode, mode === 'blocked' ? 'SecurityError' : 'QuotaExceededError'); };
+      if (mode === 'blocked') Object.defineProperty(window, 'sessionStorage', { get: fail });
+      else window.sessionStorage = { ...window.sessionStorage, setItem: fail };
+      consent('analytics');
+      connectGoogle(frame);
+      const guide = '/blog/que-estudiar-en-espana-extranjeros';
+      const paths = [...(home ? ['/'] : []), guide, '/visados/seguro-medico/estudios'];
+      for (const path of paths) {
+        window.location = new URL(site + path);
+        sendHit('page_view');
+        assert.equal(acquisition().entry, paths[0]);
+        assert.equal(hits().at(-1)[2].origin_article, home ? undefined : 'study');
+      }
+      consent('rejected');
+      clearAcquisition();
+      assert.deepEqual(acquisition(), {});
+      consent('analytics');
+      assert.equal(acquisition().entry, paths.at(-1));
+    });
+  }
+}
+
+test('published paths follow independent fourth and sixth rollbacks', async () => {
+  const {default: fourth} = await import('../lib/editorial-pilot/fourth-release.json', {with:{type:'json'}});
+  const {default: sixth} = await import('../lib/editorial-pilot/sixth-release.json', {with:{type:'json'}});
+  const original = [fourth.status, sixth.status];
+  try {
+    for (const [a,b,size] of [['published','published',113], ['draft','published',103], ['published','draft',101]]) {
+      fourth.status = a;
+      sixth.status = b;
+      const map = publishedEntries();
+      assert.equal(map.size, size);
+      for (const manifest of [fourth, sixth]) {
+        for (const id of manifest.articles) {
+          assert.equal([...map.values()].filter(value => value === id).length, manifest.status === 'published' ? 2 : 0);
+        }
+      }
+    }
+  } finally {
+    [fourth.status, sixth.status] = original;
+  }
+});
+
+test('intake destinations mirror routing with one validated public partner', () => {
+  for (const [path, direct] of [['/start','forms_es'], ['/start/estudios','forms_es'], ['/en/start','forms_en'], ['/en/start/studies','forms_en']]) {
+    for (const [query, expected] of [['',direct], ['partner=blueprint','blueprint'], ['partner=gottalovespain','internal_contact'],
+      ['partner=PRIVATE',direct], ['partner=blueprint&partner=gottalovespain',direct]]) {
+      assert.equal(intakeDestination(new URL(site + path + '?' + query + '&name=PRIVATE')), expected);
+    }
+  }
+  for (const url of [site + '/start/studies', site + '/en/start/estudios', site + '/start/constructor', 'https://example.org/start']) {
+    assert.equal(intakeDestination(new URL(url)), undefined);
   }
 });

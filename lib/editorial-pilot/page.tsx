@@ -131,6 +131,7 @@ export async function renderPilot(
   const partner = getBlueprintPartner((await props.searchParams).partner),
     p = getPilotArticle(id, locale),
     en = locale === 'en';
+  const studyRequirements = en ? 'Health insurance requirements for study applications' : 'Requisitos del seguro para estudios';
   const sources = pilotSources.filter((source) =>
     p.sections.some((section) => section.sources.includes(source.id)),
   );
@@ -727,18 +728,15 @@ export async function renderPilot(
                       }{' '}
                       →
                     </Link>
-                    <Link
-                      href={
-                        en
-                          ? '/en/visa-health-insurance/student-visa'
-                          : '/visados/seguro-medico/estudios'
-                      }
-                    >
-                      {en
-                        ? 'Health insurance requirements for study applications'
-                        : 'Requisitos del seguro para estudios'}{' '}
-                      →
-                    </Link>
+                    {id === 'study' ? (
+                      <StudyInsuranceLink article="study" placement="related" locale={locale}>
+                        {studyRequirements} →
+                      </StudyInsuranceLink>
+                    ) : (
+                      <Link href={en ? '/en/visa-health-insurance/student-visa' : '/visados/seguro-medico/estudios'}>
+                        {studyRequirements} →
+                      </Link>
+                    )}
                     <Link
                       href={
                         en

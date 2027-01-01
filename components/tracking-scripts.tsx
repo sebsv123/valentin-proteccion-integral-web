@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation';
 import { connectMarketing, marketingClick } from '@/lib/marketing';
 import { Analytics } from '@vercel/analytics/react';
 import { analyticsAllowed, changed, type Choice, marketingAllowed, readChoice } from '@/lib/consent';
-import { acquisition, clearAcquisition, connectGoogle, publicPath, sendHit } from '@/lib/measurement';
+import { acquisition, clearAcquisition, connectGoogle, intakeDestination, publicPath, sendHit } from '@/lib/measurement';
 
 type TrackingScriptsProps = { metaPixelId?: string };
 
@@ -24,7 +24,8 @@ function handleLink(event: MouseEvent) {
   } else if (anchor.protocol === 'tel:') {
     sendHit('phone_click');
   } else if (anchor.origin === window.location.origin && /^\/(en\/)?start(\/|$)/.test(anchor.pathname)) {
-    sendHit('intake_click', student);
+    const destination = intakeDestination(new URL(anchor.href));
+    if (destination) sendHit('intake_click', { ...student, destination });
   }
 }
 
