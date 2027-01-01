@@ -1,7 +1,7 @@
 import { site } from '@/lib/products';
 
 export type VisaKnowledgePageKey = 'hub' | 'student' | 'nonLucrative' | 'digitalNomad' | 'tracker';
-export type OfficialSource = { label: string; url: string; scope: string; scopeEs: string };
+export type OfficialSource = { label: string; labelEn?: string; url: string; scope: string; scopeEs: string };
 
 export type VisaKnowledgePage = {
   path: { es: string; en: string };
@@ -64,8 +64,8 @@ export const visaKnowledgePages: Record<VisaKnowledgePageKey, VisaKnowledgePage>
       en: ['A consulate may ask for a policy or certificate, original/copy, proof of payment or other documents. Check its current list before the policy is issued.', 'You can ask VPI about the operational process using a passport before receiving an NIE; the authority determines which document format is acceptable for the application.'],
     },
     consulates: {
-      es: 'Los requisitos de seguro publicados por las oficinas consulares pueden añadir condiciones documentales y de fechas. El tracker resume fuentes de las demarcaciones enlazadas; no sustituye la página de la oficina que tramitará tu solicitud.',
-      en: 'Consular offices may add documentary and date conditions to the published insurance requirements. The tracker summarises linked consular-district sources; it does not replace the page of the office handling your application.',
+      es: 'Los requisitos de seguro publicados por las oficinas consulares pueden añadir condiciones documentales y de fechas. La guía consular resume fuentes de las demarcaciones enlazadas; no sustituye la página de la oficina que tramitará tu solicitud.',
+      en: 'Consular offices may add documentary and date conditions to the published insurance requirements. The consular guide summarises linked consular-district sources; it does not replace the page of the office handling your application.',
     },
     sources: [
       { label: 'Real Decreto 1155/2024 — BOE', url: law, scopeEs: 'Estudios, residencia no lucrativa y procedimientos generales. Artículos 34 a 39, 52 a 55 y 61 a 64.', scope: 'Study, non-lucrative residence and general procedures. Articles 34–39, 52–55 and 61–64.' },
@@ -140,15 +140,15 @@ export const visaKnowledgePages: Record<VisaKnowledgePageKey, VisaKnowledgePage>
       en: ['Some of the linked consular checklists request an insurance certificate or other proof; check originals/copies, translation and proof of validity for your office.', 'The national rule does not establish one universally named document; verify the current local checklist.'],
     },
     consulates: {
-      es: 'El tracker enlaza ejemplos oficiales por jurisdicción. Las demarcaciones de Estados Unidos, México y Canadá tienen varias oficinas; usa la que corresponde a tu residencia legal.',
-      en: 'The tracker links official jurisdiction examples. The United States, Mexico and Canada have multiple offices; use the one covering your legal residence.',
+      es: 'En Estados Unidos, México y Canadá hay varias oficinas consulares. Consulta la que corresponde a tu domicilio legal.',
+      en: 'The consular guide links official jurisdiction examples. The United States, Mexico and Canada have multiple offices; use the one covering your legal residence.',
     },
     sources: [
-      { label: 'Real Decreto 1155/2024 — BOE, arts. 61–64', url: law, scopeEs: 'Requisito estatal, autorización inicial de un año y renovación.', scope: 'National requirement, one-year initial authorisation and renewal.' },
-      { label: 'Consulado de España en Houston — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/houston/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Estados+Unidos&scd=155&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Documentos que solicita la oficina de Houston.', scope: 'Local United States consular checklist.' },
-      { label: 'Embajada de España en Ottawa — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Requisitos de la demarcación de Ottawa y periodo de cobertura.', scope: 'Ottawa district requirements and policy-period language.' },
-      { label: 'Consulado de España en México — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Documentación del seguro que solicita la oficina de Ciudad de México.', scope: 'Mexico City district checklist; confirms local insurance-document requirements.' },
-      { label: 'Consulado de España en Buenos Aires — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Requisitos de la oficina de Buenos Aires.', scope: 'Local Argentine consular requirements.' },
+      { labelEn: 'Royal Decree 1155/2024 (BOE), articles 61–64', label: 'Real Decreto 1155/2024 — BOE, arts. 61–64', url: law, scopeEs: 'Requisito estatal, autorización inicial de un año y renovación.', scope: 'National requirement, one-year initial authorisation and renewal.' },
+      { labelEn: 'Spanish Consulate in Houston — non-lucrative residence', label: 'Consulado de España en Houston — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/houston/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Estados+Unidos&scd=155&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Documentos que solicita la oficina de Houston.', scope: 'Local United States consular checklist.' },
+      { labelEn: 'Spanish Embassy in Ottawa — non-lucrative residence', label: 'Embajada de España en Ottawa — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Requisitos de la demarcación de Ottawa y periodo de cobertura.', scope: 'Ottawa district requirements and policy-period language.' },
+      { labelEn: 'Spanish Consulate in Mexico City — non-lucrative residence', label: 'Consulado de España en México — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Documentación del seguro que solicita la oficina de Ciudad de México.', scope: 'Mexico City district checklist; confirms local insurance-document requirements.' },
+      { labelEn: 'Spanish Consulate in Buenos Aires — non-lucrative residence', label: 'Consulado de España en Buenos Aires — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Requisitos de la oficina de Buenos Aires.', scope: 'Local Argentine consular requirements.' },
     ],
   },
   digitalNomad: {
@@ -179,8 +179,8 @@ export const visaKnowledgePages: Record<VisaKnowledgePageKey, VisaKnowledgePage>
       en: ['The official source may request an insurance certificate or a certificate of entitlement under the applicable Social Security system.', 'NIE/identity-document and filing requirements depend on the office and route; check the official page before arranging cover.'],
     },
     consulates: {
-      es: 'Las páginas oficiales de EE. UU., Colombia, Perú, Canadá y Argentina incluyen indicaciones específicas; el tracker enlaza las consultadas. Para México, el MVP enlaza UGE y deja pendiente la guía consular específica.',
-      en: 'Official pages for the United States, Colombia, Peru, Canada and Argentina include route-specific instructions; the tracker links the pages reviewed. For Mexico, this MVP links UGE and flags the country-specific consular checklist for follow-up.',
+      es: 'La guía consular reúne listas oficiales para seis países, incluida la oficina de Ciudad de México. Revisa la de tu demarcación y confirma qué justificante de cobertura admite.',
+      en: 'The consular guide links to official checklists for six countries, including the Mexico City office. Check which proof of coverage your own office accepts.',
     },
     sources: [
       { label: 'Ley 14/2013 — BOE, arts. 74 quater y quinquies', url: teleworkLaw, scopeEs: 'Marco legal del visado, la residencia, su duración y la renovación.', scope: 'Statutory visa and residence route, duration and renewal framework.' },
@@ -192,42 +192,31 @@ export const visaKnowledgePages: Record<VisaKnowledgePageKey, VisaKnowledgePage>
   },
   tracker: {
     path: { es: trackerES, en: trackerEN },
-    title: { es: 'Requisitos consulares de seguro médico: tracker', en: 'Consulate health-insurance requirements tracker' },
+    title: { es: 'Requisitos consulares de seguro médico por trámite', en: 'Health insurance requirements by consulate and visa' },
     description: {
-      es: 'Comparativa trazable de fuentes oficiales enlazadas para estudios, residencia no lucrativa y teletrabajo internacional en seis jurisdicciones.',
-      en: 'Traceable comparison of linked official sources for study, non-lucrative residence and international telework across six jurisdictions.',
+      es: 'Consulta qué pide cada oficina consular para estudios, residencia no lucrativa y teletrabajo internacional. Revisa fechas, cobertura y certificados.',
+      en: 'Check the health insurance documents, coverage and dates requested by each consular office for study, non-lucrative residence and remote work visas.',
     },
     answer: {
-      es: 'Este tracker resume lo que se ha podido confirmar en fuentes oficiales enlazadas para seis jurisdicciones y tres tipos de trámite. Cada ficha distingue los datos confirmados de los campos desconocidos o pendientes de confirmar. La falta de un dato no significa que un requisito no exista: comprueba la oficina consular competente y su versión vigente antes de contratar o presentar documentos.',
-      en: 'This tracker summarises what could be confirmed from linked official sources for six jurisdictions and three application types. Each record distinguishes confirmed details from fields that remain unknown or unconfirmed. Missing information does not mean a requirement does not exist: check the competent consular office and its current version before arranging cover or filing documents.',
+      es: 'Localiza el consulado que corresponde a tu domicilio y elige tu trámite. Los requisitos pueden variar entre oficinas de un mismo país. Abre la lista oficial vigente antes de contratar o presentar la documentación.',
+      en: 'Find the consulate responsible for your home address and select your application type. Requirements can vary between offices in the same country. Check the current official list before buying insurance or submitting documents.',
     },
-    officialRequirement: {
-      es: ['La norma estatal y las instrucciones consulares son fuentes de alcance distinto; se enlazan por separado en cada ficha.', 'Se muestran Estados Unidos, México, Colombia, Perú, Canadá y Argentina, vinculados a las páginas oficiales de la demarcación consultada.'],
-      en: ['National legislation and consular instructions have different scope; each record links the relevant source separately.', 'The MVP covers the United States, Mexico, Colombia, Peru, Canada and Argentina, using official pages for the cited consular district.'],
-    },
-    practical: {
-      es: ['Usa la fila del tipo de trámite correcto y confirma que el enlace cubre tu lugar de residencia.', 'Cuando un campo diga “no indicado”, pregunta a la oficina consular en vez de inferir una respuesta.', 'Las condiciones del producto asegurador son distintas de los requisitos legales del expediente.'],
-      en: ['Use the row for the correct application type and confirm that the linked office covers your place of residence.', 'If a field says “not stated”, ask the consulate rather than infer an answer.', 'Insurance-product terms are distinct from immigration-file requirements.'],
-    },
-    dates: {
-      es: ['Última comprobación de fuentes incluidas: 13 de septiembre de 2026. Algunas páginas oficiales solo pudieron revisarse mediante extractos indexados; los campos no confirmados aparecen como desconocidos.', 'Las páginas consulares pueden cambiar sin que cambie la norma estatal; vuelve a abrir la fuente enlazada antes de presentar la solicitud.'],
-      en: ['Sources in this version were last checked on 13 September 2026. Some official pages were reviewable only through indexed extracts; unconfirmed fields are marked unknown.', 'Consular pages can change independently of national legislation; reopen the linked source before filing.'],
-    },
-    documents: {
-      es: ['“Desconocido” significa que no se confirmó en la fuente completa; “no indicado” solo se usa cuando una fuente revisada guarda silencio. Ninguno equivale a una exención.', 'El campo de certificado resume lo observado; el formato final lo define la oficina consular.'],
-      en: ['“Unknown” means not confirmed from the complete source; “not stated” is used only when a reviewed source is silent. Neither status means exempt.', 'The certificate field summarises what was observed; the consular office sets the final format.'],
-    },
+    officialRequirement: { es: [], en: [] },
+    practical: { es: [], en: [] },
+    dates: { es: [], en: [] },
+    documents: { es: [], en: [] },
     consulates: {
-      es: 'Los ejemplos de EE. UU., México y Canadá corresponden a oficinas con demarcaciones específicas. Si resides fuera de ellas, selecciona la oficina que tenga competencia sobre tu domicilio. En México, la fila de estudios usa la página de la demarcación de Ciudad de México; la página de teletrabajo nacional de UGE no reemplaza un checklist consular.',
-      en: 'The United States, Mexico and Canada examples refer to offices with specific consular districts. If you live elsewhere, use the office responsible for your residence. The Mexico study row links the Mexico City district; national UGE guidance for telework does not replace a consular checklist.',
+      es: 'En Estados Unidos, por ejemplo, la ficha de estudios corresponde a Chicago, la de residencia no lucrativa a Houston y la de teletrabajo a Nueva York. Si tu demarcación es otra, confirma los requisitos con la oficina que te corresponde.',
+      en: 'For example, the US study checklist is for Chicago, the non-lucrative residence checklist is for Houston and the remote work checklist is for New York. If you live in a different district, contact the office responsible for your address.',
     },
     sources: [
-      { label: 'Real Decreto 1155/2024 — BOE', url: law, scopeEs: 'Normas estatales sobre estudios y residencia no lucrativa.', scope: 'National provisions for study and non-lucrative residence.' },
-      { label: 'Ley 14/2013 — BOE', url: teleworkLaw, scopeEs: 'Disposiciones sobre visado y residencia para teletrabajo internacional.', scope: 'International telework visa and residence provisions.' },
-      { label: 'UGE — Autorizaciones y requisitos', url: uge, scopeEs: 'Información oficial sobre la autorización de teletrabajo internacional.', scope: 'Official international telework authorisation information.' },
+      { labelEn: 'Royal Decree 1155/2024 (BOE)', label: 'Real Decreto 1155/2024 — BOE', url: law, scopeEs: 'Normas estatales sobre estudios y residencia no lucrativa.', scope: 'National provisions for study and non-lucrative residence.' },
+      { labelEn: 'Law 14/2013 (BOE)', label: 'Ley 14/2013 — BOE', url: teleworkLaw, scopeEs: 'Disposiciones sobre visado y residencia para teletrabajo internacional.', scope: 'International telework visa and residence provisions.' },
+      { labelEn: 'UGE — permits and requirements', label: 'UGE — Autorizaciones y requisitos', url: uge, scopeEs: 'Información oficial sobre la autorización de teletrabajo internacional.', scope: 'Official international telework authorisation information.' },
     ],
   },
 };
 
 export const visaKnowledgeLastVerified = '2026-09-13';
+export const visaSourcesReviewedOn = '2027-01-01';
 export const visaKnowledgeSite = site.domain;
