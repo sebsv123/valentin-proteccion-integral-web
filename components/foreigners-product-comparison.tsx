@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import { ProductContactLink } from '@/components/product-contact-link';
 
 type ForeignersProductComparisonProps = { locale: 'es' | 'en' };
 
@@ -72,7 +72,7 @@ export function ForeignersProductComparison({ locale }: ForeignersProductCompari
           <ul className="mt-4 grid gap-3 text-sm leading-6 text-slate-200 md:grid-cols-2">
             {copy.steps.map((step) => <li key={step} className="rounded-xl border border-white/10 px-4 py-3">{step}</li>)}
           </ul>
-          <Link href={copy.contact} className="mt-6 inline-flex rounded-xl bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-emerald-400">{copy.cta} →</Link>
+          <ProductContactLink href={copy.contact} className="mt-6 inline-flex rounded-xl bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-emerald-400">{copy.cta} →</ProductContactLink>
         </div>
       </div>
     </section>

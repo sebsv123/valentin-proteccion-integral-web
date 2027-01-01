@@ -1,4 +1,5 @@
 import { corporateSocialImage } from '@/lib/social-image';
+import { ProductContactLink } from '@/components/product-contact-link';
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -140,12 +141,12 @@ export default function MascotasPage() {
               <p className="mb-7 max-w-[540px] text-base leading-7 text-[#435467] sm:text-lg sm:leading-8">
                 Asistencia veterinaria, responsabilidad civil y coberturas pensadas para su bienestar, con un proceso claro y sencillo.
               </p>
-              <Link
+              <ProductContactLink
                 href="/contacto"
                 className="inline-flex min-h-14 w-full items-center justify-center rounded-full bg-[#e77b32] px-7 py-4 text-base font-semibold text-white shadow-[0_8px_22px_rgba(192,94,37,0.2)] transition-colors hover:bg-[#cf6828] sm:w-auto sm:min-w-[230px]"
               >
                 Solicitar orientación
-              </Link>
+              </ProductContactLink>
               <p className="mt-5 max-w-[540px] text-[13px] leading-6 text-[#586777] sm:text-sm xl:text-[15px]">
                 Perros y gatos <span aria-hidden="true" className="px-1.5 text-[#bd7441]">·</span> Asistencia veterinaria <span aria-hidden="true" className="px-1.5 text-[#bd7441]">·</span> RC para perros
               </p>

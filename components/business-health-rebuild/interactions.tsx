@@ -1,15 +1,12 @@
 'use client';
-import { submitLead } from '@/lib/submit-lead';
 
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode, type KeyboardEvent, type CSSProperties } from 'react';
-import { useForm } from 'react-hook-form';
-import { zodResolver } from '@hookform/resolvers/zod';
-import { ArrowRight, ArrowLeft, Check, Loader2, CheckCircle2 } from 'lucide-react';
-import { businessHealthSchema, buildBusinessHealthLeadPayload, isBusinessHealthLeadSuccess, type BusinessHealthValues } from '@/lib/business-health-lead';
+import { ArrowRight, Check } from 'lucide-react';
 import { trackB2BEvent } from '@/lib/analytics';
 import { parseMonthlyPremium, splitContributionCents } from '@/lib/business-health-money';
 import { plans } from './content';
 import s from './styles-delivery.module.css';
+import { BusinessHealthForm } from '../business-health-form';
 import { CoverageScene } from './coverage-scene-delivery';
 
 const HealthContext = createContext<{ coverage: string; setCoverage: (v: string) => void } | null>(null);
@@ -94,61 +91,5 @@ export function ContributionCalculator() {
 
 export function HealthProposalForm() {
   const { coverage, setCoverage } = useHealth();
-  const [step, setStep] = useState(1);
-  const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle');
-  const [serverError, setServerError] = useState('');
-  const started = useRef(false);
-  const success = useRef<HTMLDivElement>(null);
-  const { register, handleSubmit, trigger, watch, setValue, setFocus, formState: { errors, isSubmitting } } = useForm<BusinessHealthValues>({ resolver: zodResolver(businessHealthSchema), defaultValues: { consent: false, website: '', coverage: '' }, shouldFocusError: true });
-  const profile = watch('profile');
-  useEffect(() => { if (coverage) setValue('coverage', coverage, { shouldValidate: false }); }, [coverage, setValue]);
-  useEffect(() => { if (step === 2) setFocus('fullName'); }, [step, setFocus]);
-  useEffect(() => { if (status === 'success') success.current?.focus(); }, [status]);
-  async function next() { if (await trigger(['profile', 'company', 'teamSize', 'province', 'coverage'], { shouldFocus: true })) setStep(2); }
-  async function send(values: BusinessHealthValues) {
-    if (values.website) return;
-    setServerError(''); setStatus('idle');
-    try {
-      const response = await submitLead('salud-empresas', buildBusinessHealthLeadPayload(values, 'es', { url: window.location.href, referrer: document.referrer || '' }));
-      const data: unknown = await response.json();
-      if (!isBusinessHealthLeadSuccess(response.ok, data)) throw new Error('No hemos podido enviar la solicitud. Conservamos tus datos para que puedas intentarlo de nuevo.');
-      setStatus('success'); trackB2BEvent('b2b_proposal_submitted', { page: 'business-health', profile: values.profile, team_size: values.teamSize });
-    } catch (e) { setStatus('error'); setServerError(e instanceof Error ? e.message : 'No hemos podido enviar la solicitud.'); }
-  }
-  function error(name: keyof BusinessHealthValues) { const message = errors[name]?.message; return message ? <p id={`health-error-${name}`} className={s.fieldError} role="alert">{message}</p> : null; }
-  function a11y(name: keyof BusinessHealthValues) { return { 'aria-invalid': Boolean(errors[name]), 'aria-describedby': errors[name] ? `health-error-${name}` : undefined }; }
-  return <div className={s.formCard}>
-    {status === 'success' ? <div className={s.formSuccess} role="status" tabIndex={-1} ref={success}><CheckCircle2 size={38} aria-hidden="true" /><p className={s.kicker}>CONSULTA RECIBIDA</p><h3>Ya podemos empezar<br />{' '}a entender vuestro caso.</h3><p>Revisaremos la información y contactaremos contigo para completar lo necesario. Te explicaremos las opciones y sus condiciones antes de que decidas.</p><p>Este envío no contrata un seguro ni implica aceptación del riesgo.</p></div> : <>
-      <div className={s.formSteps} aria-label={`Paso ${step} de 2`}><span data-active={step === 1}>01 · Tu equipo</span><span data-active={step === 2}>02 · Hablemos</span></div>
-      <form noValidate aria-label="Solicitud de estudio de salud" onFocusCapture={() => { if (!started.current) { started.current = true; trackB2BEvent('b2b_proposal_started', { page: 'business-health' }); } }} onSubmit={e => { if (step === 1) { e.preventDefault(); void next(); } else void handleSubmit(send)(e); }}>
-        <div className={s.honeypot} aria-hidden="true"><label htmlFor="health-website">Deja este campo vacío</label><input id="health-website" tabIndex={-1} autoComplete="off" {...register('website')} /></div>
-        <div hidden={step !== 1}>
-          <h3>Primero, tu equipo.</h3><p className={s.formHint}>No hace falta tener decidida la cobertura.</p>
-          <div className={s.formGrid}>
-            <div><label htmlFor="health-profile">Tu perfil <span>*</span></label><select id="health-profile" {...register('profile')} {...a11y('profile')}><option value="">Selecciona</option><option value="empresa">Represento una empresa</option><option value="autonomo">Soy autónomo</option></select>{error('profile')}</div>
-            <div><label htmlFor="health-company">Empresa {profile === 'empresa' ? <span>*</span> : <small>(si aplica)</small>}</label><input id="health-company" autoComplete="organization" {...register('company')} {...a11y('company')} />{error('company')}</div>
-            <div><label htmlFor="health-size">Personas a incluir <span>*</span></label><select id="health-size" {...register('teamSize')} {...a11y('teamSize')}><option value="">Selecciona</option>{['Solo para mí', '2', '3–5', '6–10', '11–25', 'Más de 25', 'Aún no lo sé'].map(t => <option key={t}>{t}</option>)}</select>{error('teamSize')}</div>
-            <div><label htmlFor="health-province">Provincia <span>*</span></label><input id="health-province" autoComplete="address-level1" {...register('province')} {...a11y('province')} />{error('province')}</div>
-            <div className={s.wideField}><label htmlFor="health-coverage">Cobertura a estudiar <span>*</span></label><select id="health-coverage" {...register('coverage', { onChange: e => setCoverage(e.target.value) })} {...a11y('coverage')}><option value="">Selecciona</option>{['Ambulatoria', 'Completa con hospitalización', 'Reembolso', 'Quiero comparar opciones', 'Aún no lo sé'].map(t => <option key={t}>{t}</option>)}</select>{error('coverage')}</div>
-          </div>
-          {profile === 'autonomo' ? <p className={s.soloHelp}>Si solo es para ti, también puedes revisar <a href="/seguros/salud">salud individual</a>.</p> : null}
-          <button type="button" className={s.primary} onClick={() => void next()}>Continuar con mi contacto <ArrowRight size={18} aria-hidden="true" /></button>
-          <p className={s.formFoot}>En este paso no se envía ningún dato.</p>
-        </div>
-        <div hidden={step !== 2}>
-          <h3>¿Cómo hablamos contigo?</h3><p className={s.formHint}>Para revisar el caso y completar la información.</p>
-          <div className={s.formGrid}>
-            <div className={s.wideField}><label htmlFor="health-name">Nombre y apellidos <span>*</span></label><input id="health-name" autoComplete="name" {...register('fullName')} {...a11y('fullName')} />{error('fullName')}</div>
-            <div><label htmlFor="health-email">Email <span>*</span></label><input id="health-email" type="email" autoComplete="email" {...register('email')} {...a11y('email')} />{error('email')}</div>
-            <div><label htmlFor="health-phone">Teléfono <span>*</span></label><input id="health-phone" type="tel" autoComplete="tel" {...register('phone')} {...a11y('phone')} />{error('phone')}</div>
-          </div>
-          <details className={s.optionalFields}><summary>Añadir fecha, aportación u observaciones <span aria-hidden="true">+</span></summary><div className={s.formGrid}><div><label htmlFor="health-date">Fecha prevista <small>(opcional)</small></label><select id="health-date" {...register('startDate')}><option value="">Por decidir</option>{['Lo antes posible', 'En 1–3 meses', 'En la próxima renovación'].map(t => <option key={t}>{t}</option>)}</select></div><div><label htmlFor="health-financing">Aportación <small>(opcional)</small></label><select id="health-financing" {...register('financing')}><option value="">Por decidir</option>{['Paga la empresa', 'Aportación compartida', 'Paga el empleado', 'Estudiar retribución flexible'].map(t => <option key={t}>{t}</option>)}</select></div><div className={s.wideField}><label htmlFor="health-message">Observaciones <small>(opcional)</small></label><textarea id="health-message" rows={3} maxLength={1000} placeholder="Qué os gustaría mejorar. Sin datos médicos." {...register('message')} {...a11y('message')} />{error('message')}</div></div></details>
-          <label className={s.consent}><input type="checkbox" aria-required="true" {...register('consent')} {...a11y('consent')} /><span>Acepto que VPI utilice mis datos para responder a esta consulta. He leído la <a href="/privacidad">política de privacidad</a>.</span></label>{error('consent')}
-          {status === 'error' ? <p className={s.serverError} role="alert">{serverError} También puedes <a href="/contacto">contactar con VPI</a>.</p> : null}
-          <div className={s.formActions}><button className={s.backButton} type="button" onClick={() => setStep(1)} disabled={isSubmitting}><ArrowLeft size={16} aria-hidden="true" />Volver</button><button className={s.primary} type="submit" disabled={isSubmitting} aria-busy={isSubmitting}>{isSubmitting ? <>Enviando <Loader2 size={18} className={s.spinner} aria-hidden="true" /></> : <>Solicitar estudio <ArrowRight size={18} aria-hidden="true" /></>}</button></div>
-          <p className={s.formFoot}>La solicitud no implica contratación ni aceptación automática del riesgo. No adjuntes documentación médica.</p>
-        </div>
-      </form>
-    </>}
-  </div>;
+  return <BusinessHealthForm locale="es" coverage={coverage} onCoverage={setCoverage} />;
 }

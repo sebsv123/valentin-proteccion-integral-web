@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import { ProductContactLink } from '@/components/product-contact-link';
 import { ArrowRight, Heart, HeartHandshake, MessageCircle, Phone, ShieldCheck, UsersRound } from 'lucide-react';
 import { buildWhatsAppHref } from '@/lib/products';
 import styles from './health-final-guidance-section.module.css';
@@ -29,7 +29,7 @@ export function HealthFinalGuidanceSection({ whatsappMessage }: { whatsappMessag
         <h2 id="salud-guidance-title">{en ? 'Shall we review it with you?' : '¿Lo revisamos contigo?'}</h2>
         <p className={styles.intro}>{en ? 'Tell us what you need, we compare the options that may genuinely fit and you decide with all the information, without pressure.' : 'Nos cuentas qué necesitas, comparamos las opciones que realmente pueden encajar y tú decides con toda la información, sin presión.'}</p>
         <div className={styles.steps}>{visibleSteps.map(([number,title,copy]) => <div key={number} className={styles.step}><span>{number}</span><div><h3>{title}</h3><p>{copy}</p></div></div>)}</div>
-        <div className={styles.actions}><Link href={en ? '/en/contact' : '/contacto'}>{en ? 'Ask for guidance' : 'Solicitar orientación'} <ArrowRight aria-hidden="true" /></Link><a href={buildWhatsAppHref(en ? 'Hello Rosa, I would like guidance choosing health insurance.' : whatsappMessage)}><MessageCircle aria-hidden="true" />{en ? 'Talk to Rosa Valentín' : 'Hablar con Rosa Valentín'}</a></div>
+        <div className={styles.actions}><ProductContactLink href={en ? '/en/contact' : '/contacto'}>{en ? 'Ask for guidance' : 'Solicitar orientación'} <ArrowRight aria-hidden="true" /></ProductContactLink><a href={buildWhatsAppHref(en ? 'Hello Rosa, I would like guidance choosing health insurance.' : whatsappMessage)}><MessageCircle aria-hidden="true" />{en ? 'Talk to Rosa Valentín' : 'Hablar con Rosa Valentín'}</a></div>
       </div>
       <aside className={styles.trustPanel} aria-label={en ? 'Experience and contact' : 'Experiencia y contacto'}>
         {visibleTrustRows.map(({ Icon, label, value, detail, href }) => <div key={value} className={styles.trustRow}><span><Icon aria-hidden="true" /></span><div>{label ? <p className={styles.label}>{label}</p> : null}{href ? <a href={href}>{value}</a> : <strong>{value}</strong>}{detail ? <p>{detail}</p> : null}</div></div>)}

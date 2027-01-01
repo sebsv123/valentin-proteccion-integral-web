@@ -33,7 +33,12 @@ try{
   await form.locator('input[name="phone"]').fill('+34600000000');
   await form.locator('input[name="consent"]').check();
   await form.locator('button[type="submit"]').click();
-  await page.waitForURL('**/gracias'+(partner==='gottalovespain'?'?partner=gottalovespain':''));
+  const thanks=new URL('/gracias',base);
+  if(partner==='gottalovespain')thanks.searchParams.set('partner',partner);
+  if(locale==='en')thanks.searchParams.set('lang','en');
+  await page.waitForURL(thanks.href);
+  await page.locator('main h1').waitFor();
+  assert.match(await page.locator('main h1').innerText(),locale==='en'?/received your enquiry/i:/recibido tu consulta/i);
   assert.equal(harness.messages.length,1);
   const mail=harness.messages[0];assert.equal(mail.to,'sink@example.test');
   for(const body of [mail.text,mail.html]){

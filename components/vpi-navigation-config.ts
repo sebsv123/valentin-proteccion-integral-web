@@ -1,6 +1,7 @@
 import { toolsPublicationDate, toolsPath } from '@/lib/tools-centre/release';
 import { products } from '@/lib/products';
-import { getLocalizedProduct, localizedProductPath } from '@/lib/product-locales';
+import { englishProductLabels } from '@/lib/product-labels';
+import { localizedProductPath } from '@/lib/product-locales';
 
 export type VpiNavItem = { label: string; href: string };
 
@@ -9,7 +10,7 @@ const route = (locale: 'es' | 'en', es: string, en: string) => locale === 'en' ?
 export function getVpiNavigation(locale: 'es' | 'en') {
   const solutions: VpiNavItem[] = [
     { label: route(locale, 'Alquileres', 'Rentals'), href: route(locale, '/extranjeros/alquileres', '/en/foreigners/rentals') },
-    ...products.map((product) => ({ label: getLocalizedProduct(product, locale).label.toLocaleLowerCase(locale).replace(/^./, (letter) => letter.toLocaleUpperCase(locale)), href: localizedProductPath(product.slug, locale) })),
+    ...products.map((product) => ({ label: (locale === 'en' ? englishProductLabels[product.slug] : product.label).toLocaleLowerCase(locale).replace(/^./, (letter) => letter.toLocaleUpperCase(locale)), href: localizedProductPath(product.slug, locale) })),
   ];
   const primary: VpiNavItem[] = [
     { label: route(locale, 'Extranjeros', 'Foreigners'), href: route(locale, '/extranjeros', '/en/foreigners') },

@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import { ProductContactLink } from '@/components/product-contact-link';
 import { ArrowRight, Check, CircleHelp } from 'lucide-react';
 
 type EarlyFitKind = 'families' | 'comprehensive' | 'reimbursement';
@@ -120,9 +120,9 @@ export function ProductEarlyFitSummary({ kind, locale }: { kind: EarlyFitKind; l
           </div>
 
           {copy.note ? <p className="mt-4 text-sm leading-6 text-slate-600">{copy.note}</p> : null}
-          <Link href={locale === 'en' ? '/en/contact' : '/contacto'} className="btn-primary mt-5 inline-flex min-h-11 items-center gap-2 px-5" data-mobile-primary-cta>
+          <ProductContactLink href={locale === 'en' ? '/en/contact' : '/contacto'} className="btn-primary mt-5 inline-flex min-h-11 items-center gap-2 px-5" data-mobile-primary-cta>
             {copy.action}<ArrowRight aria-hidden="true" className="h-4 w-4" />
-          </Link>
+          </ProductContactLink>
         </div>
       </div>
     </section>

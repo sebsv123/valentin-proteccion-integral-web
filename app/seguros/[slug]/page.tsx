@@ -6,6 +6,8 @@ import { Footer } from '@/components/footer';
 import { Breadcrumbs } from '@/components/breadcrumbs';
 import { StickyWhatsApp } from '@/components/sticky-whatsapp';
 import { CasesAndForm, CoverageHighlights, ProductCTASection, ProductDecisionGrid, ProductFaqSection, ProductHero, RelatedProducts } from '@/components/product-sections';
+import { englishComparisons } from '@/lib/product-comparison-en';
+import { productCompare } from '@/lib/product-comparison';
 import { ProductTabs } from '@/components/product-tabs';
 import { HealthModalitiesSection } from '@/components/health-modalities-section';
 import { HealthSectionsTransition } from '@/components/health-sections-transition';
@@ -95,7 +97,14 @@ export async function ProductPageView({ slug, locale = 'es' }: { slug: string; l
           <Breadcrumbs items={[{ label: en ? 'Home' : 'Inicio', href: en ? '/en' : '/' }, { label: en ? 'Insurance' : 'Seguros', href: en ? '/en/insurance' : '/seguros' }, { label: en ? product.name : product.label }]} />
         </div>}
         <ProductHero product={product} locale={locale} breadcrumbs={slug === 'salud' ? <Breadcrumbs items={[{ label: en ? 'Home' : 'Inicio', href: en ? '/en' : '/' }, { label: en ? 'Insurance' : 'Seguros', href: en ? '/en/insurance' : '/seguros' }, { label: en ? product.name : product.label }]} /> : undefined} />
-        {product.slug === 'salud' ? <><HealthSectionsTransition /><HealthModalitiesSection /></> : <ProductTabs slug={product.slug} locale={locale} />}
+        {product.slug === 'salud' ? <><HealthSectionsTransition /><HealthModalitiesSection /></> : (
+          <ProductTabs
+            slug={product.slug}
+            locale={locale}
+            config={(en ? englishComparisons : productCompare)[product.slug]}
+            whatsappMessage={product.whatsappMessage}
+          />
+        )}
         {product.slug !== 'salud' && <CoverageHighlights product={product} locale={locale} />}
 
         {product.slug === 'salud' ? <HealthDecisionGuideSection /> : <ProductDecisionGrid product={product} locale={locale} />}
@@ -103,7 +112,7 @@ export async function ProductPageView({ slug, locale = 'es' }: { slug: string; l
 
         {slug === 'salud' ? <HealthFaqSection /> : <>
           <ProductFaqSection product={product} locale={locale} />
-          <GoogleReviewsWidget title={en ? `Reviews of our ${product.label}` : `Opiniones sobre nuestro seguro de ${product.label}`} />
+          <GoogleReviewsWidget locale={locale} title={en ? `Reviews of our ${product.name.toLowerCase()} advice` : `Opiniones sobre nuestro seguro de ${product.label}`} />
         </>}
 
         {/* Sección Equipo - Solo para viaje */}
@@ -114,7 +123,7 @@ export async function ProductPageView({ slug, locale = 'es' }: { slug: string; l
                 <div className="relative aspect-square rounded-3xl overflow-hidden shadow-2xl">
                   <Image
                     src="/images/rosa_y_sebastian.jpeg"
-                    alt="Rosa y Sebastián Valentín, asesores de seguros de viaje en Madrid"
+                    alt={en ? 'Rosa and Sebastián Valentín, travel insurance advisers in Madrid' : 'Rosa y Sebastián Valentín, asesores de seguros de viaje en Madrid'}
                     width={480}
                     height={480}
                     loading="lazy"
@@ -134,7 +143,7 @@ export async function ProductPageView({ slug, locale = 'es' }: { slug: string; l
                     {en ? 'Travelling soon? Tell us your destination and dates — we will prepare options during our opening hours.' : '¿Viajas pronto? Cuéntanos destino y fechas — te preparamos opciones en nuestro horario de atención.'}
                   </p>
                   <WhatsAppLink
-                    href="https://wa.me/34603448765?text=Hola%2C%20quiero%20orientaci%C3%B3n%20sobre%20un%20seguro%20de%20viaje."
+                    href={en ? `https://wa.me/34603448765?text=${encodeURIComponent(product.whatsappMessage)}` : 'https://wa.me/34603448765?text=Hola%2C%20quiero%20orientaci%C3%B3n%20sobre%20un%20seguro%20de%20viaje.'}
                     className={cn(
                       buttonVariants({ size: 'lg' }),
                       'h-14 px-8 text-lg font-bold bg-emerald-500 hover:bg-emerald-600 text-white gap-2 inline-flex items-center'
@@ -149,7 +158,7 @@ export async function ProductPageView({ slug, locale = 'es' }: { slug: string; l
           </section>
         )}
 
-        {slug !== 'salud' && <ProductCTASection product={product} locale={locale} title={en ? `Would you like help with ${product.label}?` : `¿Quieres que te ayudemos con ${product.label}?`} text={en ? 'We help you understand, compare and choose with clear, human guidance before arranging cover.' : 'Te ayudamos a entender, comparar y elegir mejor, con una orientación humana y útil antes de contratar.'} message={product.whatsappMessage} />}
+        {slug !== 'salud' && <ProductCTASection product={product} locale={locale} title={en ? `Would you like help with ${product.name.toLowerCase()}?` : `¿Quieres que te ayudemos con ${product.label}?`} text={en ? 'We help you understand, compare and choose with clear, human guidance before arranging cover.' : 'Te ayudamos a entender, comparar y elegir mejor, con una orientación humana y útil antes de contratar.'} message={product.whatsappMessage} />}
         {product.slug !== 'salud' && <RelatedProducts product={product} locale={locale} />}
       </main>
       <Footer healthVariant={product.slug === 'salud'} />

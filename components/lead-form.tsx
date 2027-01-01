@@ -1,8 +1,9 @@
 "use client";
+import { contactProduct, contactProducts, productEnquiry } from '@/lib/contact-product';
+import { useContactSelection } from './contact-selection';
 import { submitLead } from '@/lib/submit-lead';
 
 import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
-import { blueprintWhatsAppMessage } from '@/lib/blueprint-referral';
 import { useEffect, useId, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useForm } from 'react-hook-form';
@@ -15,7 +16,9 @@ import { useLocale } from 'next-intl';
 const CONTACT_EMAIL = 'contacto@valentinproteccionintegral.com';
 const FORM_DELIVERY_ERROR = `No hemos podido enviar el formulario. Escríbenos por WhatsApp o a ${CONTACT_EMAIL}.`;
 
-export function LeadForm({ defaultProduct = 'salud', compact = false, homeVariant = false }: { defaultProduct?: string; compact?: boolean; homeVariant?: boolean }) {
+export function LeadForm({ defaultProduct: requestedProduct, compact = false, homeVariant = false }: { defaultProduct?: string; compact?: boolean; homeVariant?: boolean }) {
+  const defaultProduct = contactProduct(requestedProduct);
+  const selection = useContactSelection();
   const router = useRouter();
   const partner = useBlueprintPartner();
   const isEnglish = useLocale() === 'en';
@@ -29,11 +32,12 @@ export function LeadForm({ defaultProduct = 'salud', compact = false, homeVarian
     if (serverError) errorRef.current?.focus();
   }, [serverError]);
 
-  const { register, handleSubmit, formState: { errors, isSubmitting }, reset } = useForm<FormValues>({
+  const { register, handleSubmit, formState: { errors, isSubmitting }, reset, watch } = useForm<FormValues>({
     resolver: zodResolver(formSchema(isEnglish)),
     defaultValues: { fullName: '', phone: '', productInterest: defaultProduct, notes: '', consent: false, website: '' },
   });
 
+  const current = contactProduct(watch('productInterest'));
   const onSubmit = async (values: FormValues) => {
     if (pending.current) return;
     pending.current = true;
@@ -56,7 +60,10 @@ export function LeadForm({ defaultProduct = 'salud', compact = false, homeVarian
       if (!response.ok) throw new Error(deliveryError);
 
       reset({ fullName: '', phone: '', productInterest: defaultProduct, notes: '', consent: false, website: '' });
-      router.push(partner === 'gottalovespain' ? '/gracias?partner=gottalovespain' : '/gracias');
+      const query = new URLSearchParams();
+      if (partner === 'gottalovespain') query.set('partner', partner);
+      if (isEnglish) query.set('lang', 'en');
+      router.push(query.size ? `/gracias?${query}` : '/gracias');
     } catch {
       setServerError(deliveryError);
     } finally {
@@ -85,7 +92,7 @@ export function LeadForm({ defaultProduct = 'salud', compact = false, homeVarian
         {isEnglish ? 'If you prefer a quicker answer, you can also write to us on ' : 'Si prefieres ir más rápido, también puedes escribirnos por '}
         <a
           className="font-semibold text-[var(--blue)] underline underline-offset-4"
-          href={buildWhatsAppHref(partner === 'gottalovespain' ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es', partner) : isEnglish ? `Hello, I would like clear guidance about ${defaultProduct === 'salud' ? 'health' : defaultProduct} insurance.` : `Hola, quiero una orientación clara sobre el seguro de ${defaultProduct}.`)}
+          href={buildWhatsAppHref(productEnquiry(isEnglish ? 'en' : 'es', current, selection?.partner ?? partner))}
           data-wa-location="lead-form"
         >
           WhatsApp
@@ -111,17 +118,11 @@ export function LeadForm({ defaultProduct = 'salud', compact = false, homeVarian
         <div className="grid gap-4 md:grid-cols-2">
           <div>
             <label htmlFor={`${formId}-productInterest`} className="mb-2 block text-sm font-semibold text-[var(--text)]">{isEnglish ? 'Product' : 'Producto'}</label>
-            <select id={`${formId}-productInterest`} required aria-invalid={!!errors.productInterest} aria-describedby={errors.productInterest ? `${formId}-productInterest-error` : undefined} className="select-ui scroll-mt-24" {...register('productInterest')}>
-              <option value="salud">{isEnglish ? 'HEALTH (Basic, Senior, Reimbursement...)' : 'SALUD (Básico, Senior, Reembolso...)'}</option>
-              <option value="vida">{isEnglish ? 'LIFE' : 'VIDA'}</option>
-              <option value="negocio">{isEnglish ? 'BUSINESS / SME' : 'NEGOCIO / PYME'}</option>
-              <option value="proteccion-juridica">{isEnglish ? 'LEGAL PROTECTION' : 'PROTECCIÓN JURÍDICA'}</option>
-              <option value="electrodomesticos">{isEnglish ? 'HOME APPLIANCES' : 'ELECTRODOMÉSTICOS'}</option>
-              <option value="mascotas">{isEnglish ? 'PETS' : 'MASCOTAS'}</option>
-              <option value="accidentes">{isEnglish ? 'ACCIDENTS' : 'ACCIDENTES'}</option>
-              <option value="dental">DENTAL</option>
-              <option value="decesos">{isEnglish ? 'FUNERAL' : 'DECESOS'}</option>
-              <option value="viaje">{isEnglish ? 'TRAVEL' : 'VIAJE'}</option>
+            <select id={`${formId}-productInterest`} required aria-invalid={!!errors.productInterest} aria-describedby={errors.productInterest ? `${formId}-productInterest-error` : undefined} className="select-ui scroll-mt-24" defaultValue={defaultProduct}
+              {...register('productInterest', { onChange: event => selection?.setProduct(contactProduct(event.target.value)) })}>
+              {Object.entries(contactProducts).map(([code, labels]) => (
+                <option key={code} value={code}>{isEnglish ? labels.en : labels.es}</option>
+              ))}
             </select>
             {errors.productInterest ? <p id={`${formId}-productInterest-error`} role="alert" className="mt-2 text-sm text-red-600">{errors.productInterest.message}</p> : null}
           </div>
