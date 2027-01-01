@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import vm from 'node:vm';
 import ts from 'typescript';
-import { businessHealthSchema, buildBusinessHealthLeadPayload, isBusinessHealthLeadSuccess } from '../lib/business-health-lead.ts';
+import { businessHealthSchemaFor, businessDeliveryError, businessHealthSchema, buildBusinessHealthLeadPayload, isBusinessHealthLeadSuccess } from '../lib/business-health-lead.ts';
 import { leadEmailSchema } from '../lib/server/lead-email-schemas.ts';
 import { sendLeadEmail, LeadEmailBlockedError, LeadEmailConfigError, LeadEmailDeliveryError } from '../lib/server/send-lead-email.ts';
 
@@ -108,3 +108,38 @@ test('real delivery stays blocked in test context', async () => {
 test('client rejects repeated digits before the API receives the form', () => {
   assert.equal(businessHealthSchema.safeParse({ ...base, phone: '000000000' }).success, false);
 });
+
+for (const locale of ['es', 'en'] as const) {
+  const schema = businessHealthSchemaFor(locale);
+  for (const profile of ['empresa', 'autonomo'] as const) {
+    test(`${locale} ${profile}: notes limit is enforced before submission without clipping`, () => {
+      const sample = { ...base, profile, company: profile === 'empresa' ? 'Synthetic Business' : '' };
+      for (const size of [999, 1000]) {
+        const message = 'x'.repeat(size);
+        const payload = buildBusinessHealthLeadPayload(schema.parse({ ...sample, message }), locale, page);
+        assert.equal(leadEmailSchema.parse(payload).message.endsWith(message), true);
+      }
+      const result = schema.safeParse({ ...sample, message: 'x'.repeat(1001) });
+      assert.equal(result.success, false);
+      assert.equal(result.error.issues[0].path[0], 'message');
+      assert.match(result.error.issues[0].message, locale === 'en' ? /1,000 characters/ : /1.000 caracteres/);
+    });
+  }
+
+  test(`${locale}: client and API agree on the combined 1500-character limit`, () => {
+    const sample = { ...base, company: 'co', message: 'x'.repeat(1000) };
+    const remaining = 1500 - buildBusinessHealthLeadPayload(sample, locale, page).message.length;
+    const exact = { ...sample, company: sample.company + 'y'.repeat(remaining) };
+    const payload = buildBusinessHealthLeadPayload(schema.parse(exact), locale, page);
+    assert.equal(leadEmailSchema.parse(payload).message.length, 1500);
+    const overflow = { ...exact, company: exact.company + 'z' };
+    assert.equal(leadEmailSchema.safeParse(buildBusinessHealthLeadPayload(overflow, locale, page)).success, false);
+    const result = schema.safeParse(overflow);
+    assert.equal(result.success, false);
+    assert.equal(result.error.issues[0].path[0], 'message');
+    assert.match(result.error.issues[0].message, locale === 'en' ? /1,500/ : /1\.500/);
+    for (const status of [400, 413, 502, undefined]) {
+      assert.match(businessDeliveryError(locale, status), locale === 'en' ? /^We could not/ : /^No hemos podido/);
+    }
+  });
+}
