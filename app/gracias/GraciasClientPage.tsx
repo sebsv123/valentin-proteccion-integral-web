@@ -1,51 +1,18 @@
 'use client';
 
-declare global {
-  interface Window {
-    fbq?: (...args: unknown[]) => void;
-    gtag?: (...args: unknown[]) => void;
-  }
-}
-
 import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
 import { blueprintWhatsAppMessage } from '@/lib/blueprint-referral';
 import { buildWhatsAppHref } from '@/lib/products';
-import { useEffect } from 'react';
 import Link from 'next/link';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { StickyWhatsApp } from '@/components/sticky-whatsapp';
 import { WhatsAppLink } from '@/components/whatsapp-link';
 import { CheckCircle } from 'lucide-react';
-import { captureUTMs, trackLeadFormSubmit } from '@/lib/analytics';
 import { WhatsAppIcon } from '@/components/ui/whatsapp-icon';
-
-const SESSION_KEY = 'valentin_conversion_fired';
 
 export default function GraciasClientPage() {
   const partner = useBlueprintPartner();
-  useEffect(() => {
-    // Capture UTMs on the gracias page (in case they arrived via redirect)
-    captureUTMs();
-
-    // sessionStorage guard: only fire events once per session
-    if (typeof window !== 'undefined') {
-      try {
-        if (sessionStorage.getItem(SESSION_KEY)) {
-          return; // Already fired — skip to avoid duplicates on refresh
-        }
-        sessionStorage.setItem(SESSION_KEY, '1');
-      } catch { /* ignore */ }
-    }
-
-    // Fire lead_form_submit as primary conversion event (GA4 + Meta + dataLayer ya incluidos)
-    trackLeadFormSubmit({
-      product_slug: 'gracias',
-      lead_type: 'thank_you_page',
-    });
-  }, []);
-
-
   return (
     <>
       <Header variant="solid" />

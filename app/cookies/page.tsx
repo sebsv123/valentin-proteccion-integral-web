@@ -51,11 +51,11 @@ export default function CookiesPage() {
                 </thead>
                 <tbody>
                   <tr>
-                    <td className="p-3 border border-[var(--border)]">GTM / Google tags</td>
+                    <td className="p-3 border border-[var(--border)]">Google Analytics 4</td>
                     <td className="p-3 border border-[var(--border)]">Google LLC</td>
                     <td className="p-3 border border-[var(--border)]">Analítica</td>
                     <td className="p-3 border border-[var(--border)]">
-                      Gestión de etiquetas y medición de eventos de navegación tras consentimiento.
+                      Medición de visitas y eventos tras aceptar las cookies analíticas. Puedes cambiar tus preferencias en el pie de página.
                     </td>
                     <td className="p-3 border border-[var(--border)]">Según configuración de Google</td>
                   </tr>
@@ -71,14 +71,13 @@ export default function CookiesPage() {
                     <td className="p-3 border border-[var(--border)]">Sesión</td>
                   </tr>
                   <tr>
-                    <td className="p-3 border border-[var(--border)]">_clck, _clsk</td>
-                    <td className="p-3 border border-[var(--border)]">Microsoft Clarity</td>
-                    <td className="p-3 border border-[var(--border)]">Analítica</td>
+                    <td className="p-3 border border-[var(--border)]">_gcl_* (Google Ads)</td>
+                    <td className="p-3 border border-[var(--border)]">Google LLC</td>
+                    <td className="p-3 border border-[var(--border)]">Marketing</td>
                     <td className="p-3 border border-[var(--border)]">
-                      Mapas de calor y grabaciones de sesión para mejorar la usabilidad del sitio,
-                      solo si está configurado y aceptado.
+                      Medición de clics en enlaces de WhatsApp para campañas, solo con permiso de marketing.
                     </td>
-                    <td className="p-3 border border-[var(--border)]">1 año / sesión</td>
+                    <td className="p-3 border border-[var(--border)]">Según configuración de Google</td>
                   </tr>
                   <tr>
                     <td className="p-3 border border-[var(--border)]">_fbp y similares</td>
@@ -139,12 +138,6 @@ export default function CookiesPage() {
                 </a>
               </li>
             </ul>
-            <p>
-              Para inhabilitar específicamente Microsoft Clarity, visita:{' '}
-              <a href="https://privacy.microsoft.com/es-es/privacystatement" target="_blank" rel="noreferrer">
-                Privacidad de Microsoft
-              </a>.
-            </p>
 
             <h2>5. Actualizaciones de esta política</h2>
             <p>

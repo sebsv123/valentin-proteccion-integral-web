@@ -1,4 +1,5 @@
 "use client";
+import { trackWhatsAppClick } from '@/lib/analytics';
 
 import React, { useState, useEffect } from "react";
 import dynamic from "next/dynamic";
@@ -35,7 +36,6 @@ import {
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/ui/whatsapp-icon";
 import { WhatsAppLink } from '@/components/whatsapp-link';
-import { captureUTMs, getStoredUTMs, trackLeadFormSubmit } from '@/lib/analytics';
 
 
 const getFadeInUp = (prefersReducedMotion: boolean) => ({
@@ -75,21 +75,7 @@ export function ExtranjeroLanding() {
     const msg = encodeURIComponent(
       `Hola Rosa y Sebastián 👋\n\nMe llamo *${form.nombre}* y necesito información sobre el seguro de salud para el extranjero.\n\n📞 Teléfono: ${form.telefono}\n✈️ Situación: ${form.situacion}\n\nGracias.`
     );
-    // Capture UTMs from URL
-    captureUTMs();
-    // Fire lead_form_submit event
-    trackLeadFormSubmit({
-      product_slug: 'salud-extranjeros',
-      lead_type: 'form_whatsapp',
-      page_location: typeof window !== 'undefined' ? window.location.href : '',
-    });
-    // Also fire Contactar for backward compatibility
-    if (typeof window !== 'undefined' && window.gtag) {
-      window.gtag('event', 'Contactar', {
-        event_category: 'engagement',
-        event_label: 'whatsapp_click',
-      });
-    }
+    trackWhatsAppClick('extranjeros-landing');
     window.open(`https://wa.me/34603448765?text=${msg}`, "_blank");
     setSent(true);
   };

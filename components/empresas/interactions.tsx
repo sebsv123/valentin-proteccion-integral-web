@@ -1,8 +1,9 @@
 'use client';
+import { submitLead } from '@/lib/submit-lead';
 
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode, type KeyboardEvent } from 'react';
 import { ArrowRight, Check, ChevronDown, Search, CreditCard, Video, FileCheck2, MapPin, Building2, Loader2, CheckCircle2 } from 'lucide-react';
-import { trackB2BEvent, getStoredUTMs } from '@/lib/analytics';
+import { trackB2BEvent } from '@/lib/analytics';
 import { faqGroups, faqs, needs } from './content';
 import s from './final.module.css';
 
@@ -178,7 +179,7 @@ export function ProposalForm() {
     const company = String(data.get('company') || 'No indicada');
     const alreadyInsured = String(data.get('alreadyInsured') || 'Aún no lo sé');
     try {
-      const response = await fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ source: 'b2b-proposal-form', name: data.get('name'), email, phone, interest: 'salud-empresas-autonomos', message: `Empresa: ${company}\nPersonas: ${size}\nSeguro actual: ${alreadyInsured}\nNecesidad: ${need}`, consent: data.get('consent') === 'on', website: '', pageUrl: window.location.href, referrer: document.referrer || '', utm: getStoredUTMs(), metadata: { company, teamSize: size, need, alreadyInsured, profile: 'Por confirmar' } }) });
+      const response = await submitLead('empresas', { source: 'b2b-proposal-form', name: data.get('name'), email, phone, interest: 'salud-empresas-autonomos', message: `Empresa: ${company}\nPersonas: ${size}\nSeguro actual: ${alreadyInsured}\nNecesidad: ${need}`, consent: data.get('consent') === 'on', website: '', metadata: { company, teamSize: size, need, alreadyInsured, profile: 'Por confirmar' } });
       const result = await response.json();
       if (!response.ok || result.success !== true) throw new Error('No se ha podido enviar. Tus datos siguen en el formulario; puedes intentarlo de nuevo o contactar desde /contacto.');
       setStatus('success'); trackB2BEvent('b2b_proposal_submitted', { team_size: size });

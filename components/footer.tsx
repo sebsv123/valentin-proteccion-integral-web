@@ -9,6 +9,7 @@ import { useLocale } from 'next-intl';
 import { localizedPath } from '@/i18n/navigation';
 import { localizedProductPath } from '@/lib/product-locales';
 import { WhatsAppButton } from './whatsapp-button';
+import { CookiePreferencesButton } from './cookie-preferences-button';
 import { CookieAwareMap } from './cookie-aware-map';
 import { VpiBrandLockup } from './vpi-brand-lockup';
 
@@ -62,6 +63,7 @@ export function Footer({ healthVariant = false, partner }: { healthVariant?: boo
               {mainNav.filter((item) => item.label !== 'Empresas').map((item) => <Link className="block hover:text-[var(--blue)]" key={item.href} href={linkHref(item.href)}>{footerLabel(item.label)}</Link>)}
               <Link className="block hover:text-[var(--blue)]" href={linkHref('/privacidad')}>{isEnglish ? 'Privacy' : 'Privacidad'}</Link>
               <Link className="block hover:text-[var(--blue)]" href={linkHref('/cookies')}>Cookies</Link>
+              <CookiePreferencesButton english={isEnglish} />
               <Link className="block hover:text-[var(--blue)]" href={linkHref('/aviso-legal')}>{isEnglish ? 'Legal notice' : 'Aviso legal'}</Link>
             </div>
           </div>

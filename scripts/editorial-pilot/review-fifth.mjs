@@ -43,7 +43,7 @@ try {
     });
     await context.addInitScript(() => {
       try {
-        localStorage.setItem("cookie-consent", "accepted");
+        localStorage.setItem("cookie-consent", "analytics");
         window.dataLayer = [];
         window.gtag = (...args) => {
           window.dataLayer.push({ args });

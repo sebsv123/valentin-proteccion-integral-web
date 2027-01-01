@@ -1,4 +1,5 @@
 "use client";
+import { submitLead } from '@/lib/submit-lead';
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
@@ -9,11 +10,8 @@ import { Loader2, ShieldCheck } from "lucide-react";
 import { buildWhatsAppHref } from "@/lib/products";
 import { siteConfig } from "@/lib/site-config";
 import {
-  captureUTMs,
-  getStoredUTMs,
   trackFormStart,
   trackFormSubmit,
-  trackLeadFormSubmit,
 } from "@/lib/analytics";
 
 const CONTACT_EMAIL = siteConfig.contact.email;
@@ -126,8 +124,6 @@ export default function AlquileresForm() {
 
   const onSubmit = async (values: FormValues) => {
     setServerError(null);
-    const capturedUTMs = captureUTMs();
-    const storedUTMs = getStoredUTMs();
 
     // Campos estructurados (se envían al backend además del resumen legible).
     const metadata: Record<string, string> = {
@@ -161,26 +157,13 @@ export default function AlquileresForm() {
       consent: values.consent,
       website: values.website || "",
       subject: `Solicitud de vivienda (${values.destinationCity}) — ${PROFILE_LABEL[values.housingProfile]}`,
-      pageUrl: typeof window !== "undefined" ? window.location.href : "",
-      referrer: typeof document !== "undefined" ? document.referrer || "" : "",
-      utm: { ...storedUTMs, ...capturedUTMs },
     };
 
     try {
-      const response = await fetch("/api/leads", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
+      const response = await submitLead('alquileres-extranjeros', payload);
       if (!response.ok) throw new Error(FORM_DELIVERY_ERROR); // sin éxito simulado
 
       trackFormSubmit("alquileres", true);
-      trackLeadFormSubmit({
-        product_slug: "alquileres-extranjeros",
-        lead_type: "form",
-        page_location: typeof window !== "undefined" ? window.location.href : "",
-      });
-
       reset();
       router.push("/gracias");
     } catch (error) {

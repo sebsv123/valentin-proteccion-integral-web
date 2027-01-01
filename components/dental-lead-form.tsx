@@ -1,4 +1,5 @@
 "use client";
+import { submitLead } from '@/lib/submit-lead';
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
@@ -6,7 +7,6 @@ import { cn } from "@/lib/utils";
 import { buttonVariants } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/ui/whatsapp-icon";
 import { ChevronDown } from "lucide-react";
-import { captureUTMs, getStoredUTMs, trackLeadFormSubmit } from "@/lib/analytics";
 
 export function DentalLeadForm() {
   const router = useRouter();
@@ -20,40 +20,19 @@ export function DentalLeadForm() {
     setSubmitting(true);
     setSubmitError(null);
 
-    const capturedUTMs = captureUTMs();
-    const storedUTMs = getStoredUTMs();
-
     try {
-      const response = await fetch("/api/leads", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          source: "dental-lead-form",
-          name: form.nombre.trim(),
-          phone: form.telefono.trim(),
-          interest: "dental",
-          message: `Personas: ${form.personas}`,
-          consent: true,
-          website: "",
-          pageUrl: typeof window !== "undefined" ? window.location.href : "",
-          referrer: typeof document !== "undefined" ? document.referrer || "" : "",
-          utm: { ...storedUTMs, ...capturedUTMs },
-        }),
+      const response = await submitLead('dental', {
+        source: "dental-lead-form",
+        name: form.nombre.trim(),
+        phone: form.telefono.trim(),
+        interest: "dental",
+        message: `Personas: ${form.personas}`,
+        consent: true,
+        website: "",
       });
 
       if (!response.ok) {
         throw new Error("No hemos podido enviar el formulario.");
-      }
-
-      trackLeadFormSubmit({
-        product_slug: "dental",
-        lead_type: "form",
-        page_location: typeof window !== "undefined" ? window.location.href : "",
-      });
-      if (typeof window !== "undefined") {
-        try {
-          sessionStorage.setItem("valentin_conversion_fired", "1");
-        } catch { /* ignore */ }
       }
 
       router.push("/gracias");

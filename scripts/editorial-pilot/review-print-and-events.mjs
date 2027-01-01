@@ -71,7 +71,7 @@ const { execFileSync } = require('node:child_process');
       document
         .querySelector('[data-pilot-result]')
         .removeAttribute('data-pilot-print');
-      localStorage.setItem('cookie-consent', 'accepted');
+      localStorage.setItem('cookie-consent', 'analytics');
       window.dataLayer = [];
       document.addEventListener(
         'click',

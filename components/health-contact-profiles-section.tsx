@@ -1,4 +1,5 @@
 "use client";
+import { submitLead } from '@/lib/submit-lead';
 
 import Link from 'next/link';
 import { useMemo, useState, type ReactNode } from 'react';
@@ -82,11 +83,9 @@ export function HealthContactProfilesSection({ product }: { product: Product }) 
       message: detail,
       consent: values.consent,
       website: values.website || '',
-      pageUrl: typeof window !== 'undefined' ? window.location.href : '',
-      referrer: typeof document !== 'undefined' ? document.referrer || '' : '',
     };
     try {
-      const response = await fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+      const response = await submitLead('salud', payload);
       const data = (await response.json()) as { success?: boolean; error?: string };
       if (!response.ok || data.success !== true) throw new Error(data.error || (en ? 'We could not send your request. Write to us on WhatsApp and we will help you.' : 'No hemos podido enviar tu solicitud. Escríbenos por WhatsApp y lo resolvemos contigo.'));
       setServerMessage(en ? 'Thank you. We have received your request and will reply with initial guidance as soon as possible.' : 'Gracias. Hemos recibido tu solicitud y te responderemos con una orientación inicial lo antes posible.');

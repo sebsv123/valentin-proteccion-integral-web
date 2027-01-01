@@ -1,3 +1,4 @@
+import { trackEvent } from '../analytics.ts';
 export const FOREIGNERS_PARTNER_EVENT = 'foreigners_partner' as const;
 
 export const FOREIGNERS_PARTNER_ACTIONS = [
@@ -35,6 +36,7 @@ function resolveAudience(label?: string) {
 }
 
 function resolveEventName(action: ForeignersPartnerAction, label?: string) {
+  if (action === 'section_view') return 'foreigners_section_view';
   if (action === 'form_start') return 'foreigners_partner_form_start';
   if (action === 'form_submit' || action === 'form_submit_success') return 'foreigners_partner_form_submit_success';
   if (action === 'form_submit_error') return 'foreigners_partner_form_submit_error';
@@ -52,15 +54,12 @@ function resolveEventName(action: ForeignersPartnerAction, label?: string) {
 export function trackForeignersPartner({ action, label, section }: ForeignersPartnerParams) {
   if (typeof window === 'undefined' || !isKnownAction(action)) return;
 
-  const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
-  if (!gtag) return;
-
   const eventName = resolveEventName(action, label);
   if (!eventName) return;
 
   const audienceType = resolveAudience(label);
 
-  gtag('event', eventName, {
+  trackEvent(eventName, {
     page_path: window.location.pathname,
     ...(label ? { cta_location: label } : {}),
     ...(section ? { cta_location: section } : {}),

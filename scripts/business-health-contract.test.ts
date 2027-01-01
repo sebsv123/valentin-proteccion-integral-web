@@ -1,3 +1,4 @@
+import * as bodyReader from '../lib/server/read-limited-json.ts';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readFileSync } from 'node:fs';
@@ -11,7 +12,7 @@ import { sendLeadEmail, LeadEmailBlockedError, LeadEmailConfigError, LeadEmailDe
 assert.equal(process.env.NODE_ENV, 'test', 'Run with NODE_ENV=test');
 assert.equal(process.env.LEAD_DELIVERY_CONTEXT, 'test', 'Run with LEAD_DELIVERY_CONTEXT=test');
 const require = createRequire(import.meta.url);
-const base = { profile: 'autonomo' as const, fullName: 'Synthetic Person', company: '', email: 'audit@example.invalid', phone: '000000000', province: 'Madrid', teamSize: '2', coverage: 'Ambulatoria', startDate: 'Más adelante', financing: 'Todavía no está decidido', message: 'Synthetic review', consent: true, website: '' };
+const base = { profile: 'autonomo' as const, fullName: 'Synthetic Person', company: '', email: 'audit@example.invalid', phone: '+1 202 555 0142', province: 'Madrid', teamSize: '2', coverage: 'Ambulatoria', startDate: 'Más adelante', financing: 'Todavía no está decidido', message: 'Synthetic review', consent: true, website: '' };
 const page = { url: 'http://localhost:3100/empresas/salud', referrer: 'http://localhost:3100/' };
 
 // Exercise the real API handler with its existing schema and a delivery stub.
@@ -22,6 +23,7 @@ function route(deliver: (payload: unknown) => Promise<{ messageId: string }>) {
   const exports: { POST?: (request: Request) => Promise<Response> } = {};
   vm.runInNewContext(compiled, { exports, require: (id: string) => {
     if (id === 'next/server') return require(id);
+    if (id === '@/lib/server/read-limited-json') return bodyReader;
     if (id === '@/lib/server/lead-email-schemas') return { leadEmailSchema };
     if (id === '@/lib/server/send-lead-email') return { sendLeadEmail: deliver, LeadEmailBlockedError, LeadEmailConfigError, LeadEmailDeliveryError };
     throw new Error(`Unexpected route dependency: ${id}`);
@@ -101,4 +103,8 @@ test('client requires HTTP success AND canonical boolean success', () => {
 test('real delivery stays blocked in test context', async () => {
   const payload = leadEmailSchema.parse(buildBusinessHealthLeadPayload(businessHealthSchema.parse(base), 'es', page));
   await assert.rejects(() => sendLeadEmail(payload, { env: { NODE_ENV: 'test', LEAD_DELIVERY_CONTEXT: 'test' }, requestHost: 'localhost:3100' }), LeadEmailBlockedError);
+});
+
+test('client rejects repeated digits before the API receives the form', () => {
+  assert.equal(businessHealthSchema.safeParse({ ...base, phone: '000000000' }).success, false);
 });

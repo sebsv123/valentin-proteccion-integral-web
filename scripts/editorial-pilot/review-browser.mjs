@@ -177,7 +177,7 @@ try {
     );
     report.keyboard.push(row.path);
     await page.evaluate(() => {
-      localStorage.setItem('cookie-consent', 'accepted');
+      localStorage.setItem('cookie-consent', 'analytics');
       window.dataLayer = [];
     });
     for (let i = 0; i < 3; i++)

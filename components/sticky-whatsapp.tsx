@@ -1,9 +1,8 @@
 'use client';
-import { useEffect, useState, MouseEvent } from 'react';
+import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { WhatsAppIcon } from './ui/whatsapp-icon';
 import { buildWhatsAppHref, getWhatsAppMessage } from '@/lib/products';
-import { trackWhatsAppClick } from '@/lib/analytics';
 import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
 import { blueprintWhatsAppMessage } from '@/lib/blueprint-referral';
 import { useLocale } from 'next-intl';
@@ -70,14 +69,6 @@ export function StickyWhatsApp({ mobileVariant = 'bar', mobileAvoidSelector }: S
     return () => observer.disconnect();
   }, [pathname]);
 
-  const handleClick = (e: MouseEvent<HTMLAnchorElement>, location: string, href: string) => {
-    e.preventDefault();
-    trackWhatsAppClick(location);
-    setTimeout(() => {
-      window.open(href, '_blank', 'noopener,noreferrer');
-    }, 200);
-  };
-
   const message = partner ? blueprintWhatsAppMessage(isEnglish ? 'en' : 'es', partner) : isEnglish ? 'Hello, I would like clear insurance guidance.' : getWhatsAppMessage(pathname);
   const desktopHref = buildWhatsAppHref(message);
   const mobileHref = buildWhatsAppHref(message);
@@ -96,7 +87,7 @@ export function StickyWhatsApp({ mobileVariant = 'bar', mobileAvoidSelector }: S
         )}
         <a
           href={desktopHref}
-          onClick={(e) => handleClick(e, 'sticky-desktop', desktopHref)}
+          data-wa-location="sticky-desktop" target="_blank" rel="noopener noreferrer"
           aria-label={isEnglish ? 'Contact us on WhatsApp' : 'Contactar por WhatsApp'}
           className="group flex items-center gap-3 bg-[#128C7E] hover:bg-[#0e6b60] text-white pl-4 pr-6 py-3 rounded-full shadow-2xl font-semibold transition-all duration-300 hover:scale-105"
           style={{ boxShadow: '0 4px 24px 0 rgba(18,140,126,0.45)' }}
@@ -120,7 +111,7 @@ export function StickyWhatsApp({ mobileVariant = 'bar', mobileAvoidSelector }: S
       >
         <a
           href={mobileHref}
-          onClick={(e) => handleClick(e, 'sticky-mobile', mobileHref)}
+          data-wa-location="sticky-mobile" target="_blank" rel="noopener noreferrer"
           aria-label={isEnglish ? 'Contact us on WhatsApp' : 'Contactar por WhatsApp'}
           title={isEnglish ? 'Contact us on WhatsApp' : 'Contactar por WhatsApp'}
           className={`flex items-center justify-center gap-2 text-white text-sm font-semibold ${mobileVariant === 'floating' || compactMobile ? 'min-h-12 w-12 rounded-full bg-[#128C7E] px-3 shadow-[0_12px_30px_rgba(18,140,126,0.35)]' : 'w-full bg-[#25D366] px-4 py-3'}`}

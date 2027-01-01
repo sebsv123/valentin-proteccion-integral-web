@@ -1,4 +1,5 @@
 'use client';
+import { submitLead } from '@/lib/submit-lead';
 
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode, type KeyboardEvent, type CSSProperties } from 'react';
 import { useForm } from 'react-hook-form';
@@ -108,7 +109,7 @@ export function HealthProposalForm() {
     if (values.website) return;
     setServerError(''); setStatus('idle');
     try {
-      const response = await fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(buildBusinessHealthLeadPayload(values, 'es', { url: window.location.href, referrer: document.referrer || '' })) });
+      const response = await submitLead('salud-empresas', buildBusinessHealthLeadPayload(values, 'es', { url: window.location.href, referrer: document.referrer || '' }));
       const data: unknown = await response.json();
       if (!isBusinessHealthLeadSuccess(response.ok, data)) throw new Error('No hemos podido enviar la solicitud. Conservamos tus datos para que puedas intentarlo de nuevo.');
       setStatus('success'); trackB2BEvent('b2b_proposal_submitted', { page: 'business-health', profile: values.profile, team_size: values.teamSize });

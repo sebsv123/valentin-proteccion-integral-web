@@ -8,6 +8,7 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { AlertCircle, CheckCircle2, Loader2, Send, ShieldCheck } from 'lucide-react';
+import { leadContext } from '@/lib/measurement';
 import { trackForeignersPartner } from '@/lib/foreigners-partner-analytics';
 
 const professionalReferralSchema = z.object({
@@ -66,18 +67,18 @@ export function ForeignersPartnerForm() {
     setServerMessage(null);
 
     try {
+      const { pageUrl, referrer } = leadContext();
       const response = await fetch('/api/professional-referral', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...values,
-          pageUrl: typeof window !== 'undefined' ? window.location.href : '',
-          referrer: typeof document !== 'undefined' ? document.referrer || '' : '',
+          pageUrl, referrer,
         }),
       });
 
       const data = (await response.json()) as { ok?: boolean; success?: boolean; message?: string; error?: string };
-      if (!response.ok || (!data.ok && !data.success)) {
+      if (!response.ok || data.success !== true) {
         throw new Error(data.message || (en ? 'We could not send the referral.' : 'No hemos podido enviar la derivación.'));
       }
 

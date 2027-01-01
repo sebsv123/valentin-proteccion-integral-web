@@ -76,7 +76,7 @@ try {
     });
     await context.addInitScript(() => {
       try {
-        localStorage.setItem("cookie-consent", "accepted");
+        localStorage.setItem("cookie-consent", "analytics");
       } catch {
         /* Sandboxed third-party frames do not have storage access. */
       }
