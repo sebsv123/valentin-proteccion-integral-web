@@ -11,11 +11,16 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
   "imageAlt": "Illustration: financial protection for a household through term life insurance.",
   "sections": [
     {
-      "heading": "What it covers, what it excludes and when to take it out",
+      "heading": "How long would my family need this cover?",
       "content": [
-        "Term life insurance is one of the most widely purchased products in Spain and, at the same time, one of the least understood. Most people know that it “pays if something happens to me”, but few have read their policy carefully.",
-        "This article explains what it is, how it works and—just as importantly—what it does not cover, so that your decision is informed rather than a leap into the unknown.",
-        "A term life policy pays the agreed benefit when the insured event occurs during cover, subject to its terms and exclusions. Do not assume every disability is included."
+        "Term life insurance pays the agreed benefit if the insured person dies during the period covered, subject to the policy terms and exclusions. Check separately whether disability is covered.",
+        "Suppose your family would need help paying rent for the next ten years. Estimate the shortfall for those ten years and check whether your proposed policy lasts that long or needs renewing along the way."
+      ],
+      "links": [
+        {
+          "href": "/en/blog/calculate-life-insurance-cover-spain#decision-tool",
+          "label": "Estimate the life cover your family would need"
+        }
       ]
     },
     {

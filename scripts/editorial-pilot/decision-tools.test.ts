@@ -54,6 +54,14 @@ test('money accepts cents/commas, rejects negative, exponent, precision loss and
   assert.equal(scaledCents(1, 149), 1);
   assert.equal(scaledCents(1, 150), 2);
 });
+test('simple comparison accepts two explicit zero copays and annualises premiums', () => {
+  const input = emptyCopayInputs();
+  Object.assign(input.offers[0], { premium: '50', eligible: '0' });
+  Object.assign(input.offers[1], { premium: '720', period: 'annual', eligible: '0,00' });
+  const result = parseCopayComparison(input);
+  assert.deepEqual(result.errors, []);
+  assert.deepEqual(result.result?.map((offer) => copayCost(offer).total), [60000, 72000]);
+});
 test('copay initial empty does not yield a comparison', () =>
   assert.equal(parseCopayComparison(emptyCopayInputs()).result, null));
 test('reproducible example 1: 780 vs 840 EUR; crossing at 4/3 times use', () => {

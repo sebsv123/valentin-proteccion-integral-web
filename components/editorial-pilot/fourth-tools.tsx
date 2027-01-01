@@ -491,6 +491,12 @@ function FuneralEstimator({ locale }: { locale: FourthLocale }) {
             </p>
           </div>
           <DecisionActions locale={locale} target={target} />
+          {!en && (
+            <p>
+              La funeraria presupuesta el servicio. VPI puede ayudarte a revisar el seguro de decesos.{' '}
+              <a className="font-bold underline" href="#poliza">Comprobar qué contempla mi seguro de decesos</a>
+            </p>
+          )}
           <FourthContact id="funeral" locale={locale} />
         </>
       )}

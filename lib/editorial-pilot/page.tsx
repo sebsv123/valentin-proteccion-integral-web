@@ -254,6 +254,15 @@ export async function renderPilot(
                   {en ? 'What to have ready for a quote' : 'Qué preparar antes de pedir un presupuesto'}
                 </a>
               </div>
+            ) : p.quickLinks?.length ? (
+              <div>
+                <p>{p.quick}</p>
+                <ul className="mt-4 space-y-3">
+                  {p.quickLinks.map(({ href, label }) => (
+                    <li key={href}><a className="font-bold underline" href={href}>{label}</a></li>
+                  ))}
+                </ul>
+              </div>
             ) : <p>{p.quick}</p>}
           </div>
           {isSixthArticle(id) && id !== "nomad" && <SixthContact id={id} locale={locale} />}

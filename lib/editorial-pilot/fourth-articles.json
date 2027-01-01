@@ -1223,7 +1223,13 @@
           }
         ],
         "closingTitle": "Consulta el siguiente paso con VPI",
-        "closing": "Podemos ayudarte a revisar modalidad, servicio y garantías, incluidas las posibilidades de prima única cuando procedan. Para solicitar orientación no tienes que enviar los importes de tu estimación ni datos familiares por los enlaces de esta guía."
+        "closing": "Podemos ayudarte a revisar modalidad, servicio y garantías, incluidas las posibilidades de prima única cuando procedan. Para solicitar orientación no tienes que enviar los importes de tu estimación ni datos familiares por los enlaces de esta guía.",
+        "quickLinks": [
+          {
+            "href": "#fourth-tool",
+            "label": "Revisar un presupuesto funerario sin duplicar partidas"
+          }
+        ]
       },
       "en": {
         "category": "FAMILY PLANNING",

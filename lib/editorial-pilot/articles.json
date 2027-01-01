@@ -110,7 +110,7 @@
     },
     {
       "id": "asisa-business",
-      "url": "https://colectivos.asisa.es/seguros-medicos-empresas",
+      "url": "https://www.asisa.es/seguros-para-empresas",
       "es": "ASISA · seguros médicos de empresa",
       "en": "ASISA · company health insurance"
     },
@@ -1661,7 +1661,7 @@
         "metaDescription": "Diseña y presupuesta salud colectiva para equipos internacionales en España. Calculadora local, fiscalidad y checklist para responsables de RRHH.",
         "imageAlt": "Equipo reunido alrededor de una mesa de trabajo",
         "imageCredit": "fauxels / Pexels. Fotografía ilustrativa; no muestra una empresa cliente de VPI.",
-        "quick": "Una propuesta colectiva comparable debe definir quién entra, qué cobertura recibe, cuánto aporta cada parte y cómo se gestionan altas, bajas y renovación. La calculadora organiza tu presupuesto con importes propios y no calcula ventajas fiscales.",
+        "quick": "Si representas a la empresa, calcula el presupuesto colectivo con cifras agregadas. Si ya tienes seguro de empresa, pide a Recursos Humanos la fecha de alta, la modalidad y el canal de gestión de tu póliza.",
         "note": "Fuentes consultadas el 5 de diciembre de 2026. La oferta individual y las condiciones aplicables deben confirmarse antes de contratar.",
         "sections": [
           {
@@ -1716,6 +1716,7 @@
             "id": "gestion",
             "title": "Altas, bajas y renovación: define el proceso antes de empezar",
             "paragraphs": [
+              "Si ya estás asegurado, confirma con Recursos Humanos cómo obtener tu certificado y comunicar cambios. Para localizar un centro o pedir una autorización, usa el canal de asistencia que figura en tu tarjeta o en la documentación de la póliza.",
               "Acuerda con la aseguradora o el canal de gestión quién solicita un alta, qué fecha puede tener efecto y qué documentación se necesita. Pregunta por incorporaciones posteriores a la contratación inicial y por la situación de familiares. Una fecha de entrada laboral no activa por sí sola el seguro.",
               "Para las bajas, distingue fin de relación laboral, comunicación al seguro y final de cobertura. Evita prometer continuidad automática a una persona que sale: pide si existe una alternativa individual, plazo y condiciones. Reúne también el procedimiento para corregir datos o resolver incidencias de facturación.",
               "En renovación, separa presupuesto de tarifa garantizada. Establece cuándo recibirás la nueva oferta, cómo se comunican cambios y qué datos agregados utilizarás para revisar el beneficio. No inventes un incremento anual ni una estabilidad de prima que no figure en contrato."
@@ -1837,7 +1838,17 @@
           }
         ],
         "closingTitle": "Solicita una propuesta empresarial personalizada",
-        "closing": "Utiliza el recorrido de salud para empresas o contacta con VPI por correo o WhatsApp. Un resumen agregado permite empezar sin enviar documentación personal o médica de empleados."
+        "closing": "Utiliza el recorrido de salud para empresas o contacta con VPI por correo o WhatsApp. Un resumen agregado permite empezar sin enviar documentación personal o médica de empleados.",
+        "quickLinks": [
+          {
+            "href": "#presupuesto",
+            "label": "Quiero asegurar a mi plantilla"
+          },
+          {
+            "href": "#gestion",
+            "label": "Ya estoy asegurado por mi empresa"
+          }
+        ]
       },
       "en": {
         "category": "Health and international teams",
@@ -1847,7 +1858,7 @@
         "metaDescription": "Plan and budget group health cover for international teams in Spain. Local contribution calculator, tax distinctions and an HR checklist.",
         "imageAlt": "Team meeting around an office table",
         "imageCredit": "fauxels / Pexels. Illustrative stock photograph; not a VPI client company.",
-        "quick": "A comparable group proposal defines who can join, their cover, each party’s contribution and how enrolment, departures and renewal work. The calculator uses your own figures and does not calculate tax benefits.",
+        "quick": "Planning a team benefit? Start with headcount, provinces, dependants and your budget. Use group totals only. Leave employees’ names and medical details out of the estimate.",
         "note": "Sources checked on 5 December 2026. Confirm the individual offer and applicable terms before purchasing.",
         "sections": [
           {
@@ -2023,7 +2034,13 @@
           }
         ],
         "closingTitle": "Request a tailored company proposal",
-        "closing": "Use the company health insurance enquiry route or contact VPI by email or WhatsApp. An aggregate brief lets the conversation start without sending personal or medical employee documents."
+        "closing": "Use the company health insurance enquiry route or contact VPI by email or WhatsApp. An aggregate brief lets the conversation start without sending personal or medical employee documents.",
+        "quickLinks": [
+          {
+            "href": "#presupuesto",
+            "label": "Estimate your team’s annual budget"
+          }
+        ]
       }
     }
   }

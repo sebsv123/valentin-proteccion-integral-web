@@ -15,7 +15,11 @@ export function LegacyEditorialResources({
 }) {
   const legacyReviewDate = legacyReviewDateFor(id);
   const en = locale === "en",
-    paths = (legacyResourceTargets[id] ?? []).map((p) => pilotPath(p, locale));
+    // The English term guide links to the calculator next to its example.
+    // The general policy guide needs no immigration renewal planner.
+    paths = en && (id === "blog-term-life-insurance" || id === "blog-policy-cover-details")
+      ? []
+      : (legacyResourceTargets[id] ?? []).map((p) => pilotPath(p, locale));
   const tools = publishedTools(locale)
       .filter((t) => paths.includes(t.article))
       .slice(0, 2),
