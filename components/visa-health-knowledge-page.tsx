@@ -1,3 +1,4 @@
+import { visaEnquiries } from '@/lib/visa-enquiries';
 import type { Metadata } from 'next';
 import { BlueprintReferralProvider, ReferralLink as Link } from '@/components/extranjeros/blueprint-referral';
 import { blueprintWhatsAppMessage, type BlueprintPartner } from '@/lib/blueprint-referral';
@@ -91,9 +92,9 @@ function VisaPageBody({ page, locale, pageKey, partner }: { page: VisaKnowledgeP
   const current = page.path[locale];
   const situation: ForeignersIntakeSituation | undefined = pageKey === 'student' ? 'studies' : pageKey === 'nonLucrative' || pageKey === 'digitalNomad' ? 'residence' : undefined;
   const quoteHref = getForeignersIntakePath(locale, situation);
-  const whatsAppHref = buildWhatsAppHref(partner ? blueprintWhatsAppMessage(locale, partner) : en
-    ? `Hello, I would like advice about health insurance for ${page.title.en}.`
-    : `Hola, quisiera asesoramiento sobre un seguro médico para ${page.title.es}.`);
+  const whatsAppHref = buildWhatsAppHref(
+    partner ? blueprintWhatsAppMessage(locale, partner) : visaEnquiries[pageKey][locale],
+  );
   const breadcrumb = [
     { label: en ? 'Home' : 'Inicio', href: en ? '/en' : '/' },
     { label: en ? 'Visa health insurance' : 'Seguro médico para visados', href: getPath('hub', locale) },

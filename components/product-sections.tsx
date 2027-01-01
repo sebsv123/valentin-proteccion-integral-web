@@ -304,7 +304,7 @@ export function RelatedProducts({ product, healthVariant = false, locale }: { pr
                 <div className="p-8 flex-grow flex flex-col">
                     <p className="text-base leading-relaxed text-[var(--muted)] flex-grow">{en && healthVariant ? ({ dental: 'A clearer way to review check-ups, emergencies, specialist care and included services without reducing everything to one cleaning or one occasional visit.', decesos: 'Complete funeral service, family support, administrative arrangements and additional cover adapted to each family.', vida: 'Life protection explained clearly so your family can have financial support when it matters.' } as Record<string, string>)[item.slug] ?? item.summary : item.summary}</p>
                   <div className="mt-8 flex flex-col gap-3">
-                    <Link href={localizedProductPath(item.slug, en ? 'en' : 'es')} className="btn-secondary w-full justify-center shadow-lg">{en ? `View ${item.name.toLowerCase()}` : `Ver seguro de ${item.name}`} <ArrowRight className="h-4 w-4" /></Link>
+                    <Link href={localizedProductPath(item.slug, en ? 'en' : 'es')} className="btn-secondary w-full justify-center shadow-lg">{en ? `View ${item.name.toLowerCase()}` : `Ver ${item.name}`} <ArrowRight className="h-4 w-4" /></Link>
                     <a href={buildWhatsAppHref(item.whatsappMessage)} className="btn-ghost w-full justify-center border-white/40 bg-white/40 backdrop-blur"><WhatsAppIcon className="h-4 w-4" /> {en ? 'Quick enquiry' : 'Consulta rápida'}</a>
                   </div>
                 </div>
