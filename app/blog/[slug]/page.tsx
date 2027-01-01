@@ -37,6 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: { canonical: `${site.domain}/blog/${post.slug}`, ...(getBlogPostBySlug('es', post.slug)?.slug.en ? { languages: { es: `${site.domain}/blog/${post.slug}`, en: `${site.domain}/en/blog/${getBlogPostBySlug('es', post.slug)?.slug.en}`, 'x-default': `${site.domain}/blog/${post.slug}` } } : {}) },
     twitter: { card: 'summary_large_image', title: post.metaTitle, description: post.metaDescription, images: [{ url: imageUrl.startsWith('http') ? imageUrl : `${site.domain}${imageUrl}`, alt: post.imageAlt }] },
     openGraph: {
+      url: `${site.domain}/blog/${post.slug}`,
       title: post.metaTitle,
       description: post.metaDescription,
       type: 'article',

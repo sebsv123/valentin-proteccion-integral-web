@@ -15,25 +15,25 @@ import GoogleReviewsWidget from "@/components/GoogleReviewsWidget";
 import { Sparkles, CheckCircle2, Clock, Shield, Heart, Stethoscope, Syringe, Pill, Home, PawPrint, Award, TrendingUp } from "lucide-react";
 import { WhatsAppLink } from '@/components/whatsapp-link';
 
+const title = "Seguro para perros y gatos en Madrid | VPI";
+const description = "Distingue la atención veterinaria de la responsabilidad civil por daños a terceros. Revisa la red de clínicas, los costes y las condiciones de cada modalidad.";
+
 export const metadata: Metadata = {
-  title: "Seguro para Mascotas en Madrid — Perros y Gatos | VPI",
-  description:
-    "Seguro veterinario para tu perro o gato en Madrid, con coberturas y servicios según modalidad. Consulta las condiciones por WhatsApp.",
+  title,
+  description,
   keywords: [
     "seguro mascotas Madrid",
     "seguro perro Madrid",
     "seguro gato Madrid",
     "seguro veterinario perros Madrid",
     "seguro veterinario gatos Madrid",
-    "seguro mascotas sin copago Madrid",
   ],
   authors: [{ name: "Rosa Valentín" }],
   publisher: "Valentín Protección Integral",
   openGraph: {
     images: [corporateSocialImage],
-    title: "Seguro para Mascotas en Madrid — Perros y Gatos | VPI",
-    description:
-      "Seguro veterinario para tu perro o gato en Madrid, con coberturas y servicios según modalidad. Consulta gratis por WhatsApp.",
+    title,
+    description,
     url: "https://valentinproteccionintegral.com/seguros/mascotas",
     siteName: "Valentín Protección Integral",
     locale: "es_ES",
@@ -42,9 +42,8 @@ export const metadata: Metadata = {
   twitter: {
     images: [corporateSocialImage],
     card: "summary_large_image",
-    title: "Seguro para Mascotas en Madrid — Perros y Gatos",
-    description:
-      "Cobertura veterinaria para tu perro o gato según modalidad y condiciones de la póliza. Consulta gratis en nuestro horario de atención.",
+    title,
+    description,
   },
   alternates: {
     canonical: "https://valentinproteccionintegral.com/seguros/mascotas",
@@ -59,54 +58,40 @@ const serviceSchema = {
   "name": "Seguro Mascotas Madrid - Valentín Protección Integral",
   "provider": { "@id": "https://valentinproteccionintegral.com/#organization" },
   "areaServed": ["Madrid", "Boadilla del Monte", "Majadahonda", "Pozuelo de Alarcón", "Las Rozas"],
-  "description": "Seguro veterinario perros gatos Madrid. Accidentes, cirugías, hospital. Cotiza WhatsApp 30min."
+  description,
 };
+
+const questions = [
+  {
+    q: "¿Cuándo empieza la cobertura?",
+    a: "Comprueba la fecha de efecto en la póliza. Si hay carencia, tendrás que esperar el plazo indicado para utilizar esa prestación, aunque el seguro ya esté en vigor."
+  },
+  {
+    q: "¿Puedo seguir con mi veterinario?",
+    a: "Busca tu clínica en la red de la modalidad elegida y confirma qué servicios ofrece. Si quieres acudir fuera de la red, comprueba por escrito si existe reembolso, su límite y qué facturas debes presentar."
+  },
+  {
+    q: "¿Qué ocurre si mi mascota ya tiene una enfermedad?",
+    a: "Antes de contratar, pide que te aclaren los criterios de admisión por edad y las exclusiones por enfermedades previas. Una exclusión no desaparece simplemente porque termine una carencia."
+  },
+  {
+    q: "¿Incluye las vacunas?",
+    a: "Pregunta por la vacuna concreta y por el coste de la consulta. Un servicio con tarifa reducida puede requerir un pago en la clínica."
+  },
+  {
+    q: "¿La asistencia veterinaria incluye responsabilidad civil?",
+    a: "Compruébalo por separado. La responsabilidad civil se refiere a los daños que tu mascota pueda causar a terceros. Revisa quién figura como asegurado, el límite de indemnización y las exclusiones."
+  },
+];
 
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Qué cubre el seguro?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Cubre veterinario, cirugías, hospitalización, medicación y responsabilidad civil obligatoria para perros. También incluye eutanasia y gestión de restos si es necesario."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Hay límite de edad?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Aceptamos perros y gatos de cualquier edad, incluso mayores. Las primas se ajustan a la edad, pero nunca te dejamos sin cobertura por ser senior."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Incluye la vacunación?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "El plan básico cubre consultas y urgencias. Para vacunación anual, algunos planes incluyen un chequeo gratuito al año. Te lo explicamos al cotizar."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo ir a cualquier veterinario?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tenemos red de clínicas concertadas en Madrid. Si tu veterinario habitual está en la red, perfecto. Si no, te ayudamos a encontrar el centro más cercano."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cubre la RC obligatoria?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, desde 2023 es obligatoria para perros potencialmente peligrosos, pero recomendable para todos. Cubre daños a terceros con hasta 150.000€ de indemnización."
-      }
-    }
-  ]
+  "mainEntity": questions.map(({ q, a }) => ({
+    "@type": "Question",
+    "name": q,
+    "acceptedAnswer": { "@type": "Answer", "text": a },
+  })),
 };
 
 export const dynamic = "force-static";
@@ -125,7 +110,7 @@ export default function MascotasPage() {
         {/* HERO — escena completa de Mascotas */}
         <section className="pets-hero relative isolate overflow-hidden bg-[#fffaf2] lg:min-h-[660px]">
           <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-col px-5 pb-0 pt-5 sm:px-8 lg:min-h-[660px] lg:justify-center lg:px-12 lg:py-8">
-            <nav aria-label="breadcrumb" className="mb-7 flex flex-wrap items-center gap-2 text-xs text-[#526476] sm:text-sm lg:mb-8">
+            <nav aria-label="Ruta de navegación" className="mb-7 flex flex-wrap items-center gap-2 text-xs text-[#526476] sm:text-sm lg:mb-8">
               <Link href="/" className="transition-colors hover:text-[#102b45]">Inicio</Link>
               <span aria-hidden="true" className="opacity-55">/</span>
               <Link href="/seguros" className="transition-colors hover:text-[#102b45]">Seguros</Link>
@@ -134,21 +119,21 @@ export default function MascotasPage() {
             </nav>
 
             <div className="max-w-[600px] pb-0 lg:max-w-[410px] lg:pb-8 xl:max-w-[530px]">
-              <p className="mb-4 text-xs font-bold tracking-[0.17em] text-[#b75c23] sm:text-sm">SEGURO DE MASCOTAS</p>
+              <p className="mb-4 text-xs font-bold tracking-[0.17em] text-[#90410f] sm:text-sm">SEGURO DE MASCOTAS</p>
               <h1 className="mb-5 max-w-[590px] font-serif text-[42px] font-semibold leading-[0.99] tracking-[-0.035em] text-[#102b45] sm:text-[54px] lg:text-[48px] xl:text-[64px]">
-                Tu mascota protegida desde mañana. <span className="text-[#c76c2b]">Sin burocracia.</span>
+                Seguro para perros y gatos <span className="text-[#a14d16]">en Madrid</span>
               </h1>
               <p className="mb-7 max-w-[540px] text-base leading-7 text-[#435467] sm:text-lg sm:leading-8">
-                Asistencia veterinaria, responsabilidad civil y coberturas pensadas para su bienestar, con un proceso claro y sencillo.
+                Te ayudamos a elegir entre atención veterinaria y responsabilidad civil según lo que necesites proteger.
               </p>
               <ProductContactLink
                 href="/contacto"
-                className="inline-flex min-h-14 w-full items-center justify-center rounded-full bg-[#e77b32] px-7 py-4 text-base font-semibold text-white shadow-[0_8px_22px_rgba(192,94,37,0.2)] transition-colors hover:bg-[#cf6828] sm:w-auto sm:min-w-[230px]"
+                className="inline-flex min-h-14 w-full items-center justify-center rounded-full bg-[#a14d16] px-7 py-4 text-base font-semibold text-white shadow-[0_8px_22px_rgba(192,94,37,0.2)] transition-colors hover:bg-[#843e12] sm:w-auto sm:min-w-[230px]"
               >
                 Solicitar orientación
               </ProductContactLink>
               <p className="mt-5 max-w-[540px] text-[13px] leading-6 text-[#586777] sm:text-sm xl:text-[15px]">
-                Perros y gatos <span aria-hidden="true" className="px-1.5 text-[#bd7441]">·</span> Asistencia veterinaria <span aria-hidden="true" className="px-1.5 text-[#bd7441]">·</span> RC para perros
+                Perros y gatos <span aria-hidden="true" className="px-1.5 text-[#bd7441]">·</span> Asistencia veterinaria <span aria-hidden="true" className="px-1.5 text-[#bd7441]">·</span> Daños a terceros
               </p>
             </div>
           </div>
@@ -170,29 +155,37 @@ export default function MascotasPage() {
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
             <div className="text-center mb-14">
               <h2 className="text-[36px] sm:text-[42px] font-bold text-stone-800 leading-tight mb-4">
-                Por qué asegurar a tu mascota
+                ¿Qué necesitas para tu mascota?
               </h2>
               <p className="text-xl text-stone-600">
-                Cuidarlos es quererlos
+                Cada cobertura responde a una necesidad distinta.
               </p>
             </div>
             
+            <div className="mb-8 grid gap-4 sm:grid-cols-2">
+              <a className="flex items-center rounded-2xl bg-amber-100 p-5 font-semibold text-amber-950 !underline underline-offset-4" href="#atencion-veterinaria">
+                Busco atención veterinaria para mi perro o gato
+              </a>
+              <Link className="flex items-center rounded-2xl bg-slate-900 p-5 font-semibold text-white !underline underline-offset-4" href="/seguros/mascotas/responsabilidad-civil">
+                Quiero cubrir los daños que pueda causar mi mascota a terceros
+              </Link>
+            </div>
             <div className="grid md:grid-cols-3 gap-8">
               {[
                 { 
                   icon: Heart, 
-                  title: "Tranquilidad", 
-                  desc: "Sabes que está cubierto si algo pasa. Sin preocuparte por el dinero en momentos difíciles."
+                  title: "Daños a terceros",
+                  desc: "Si tu perro causa una caída, la responsabilidad civil puede cubrir la indemnización por las lesiones, dentro de los límites pactados."
                 },
                 { 
                   icon: Stethoscope, 
-                  title: "Mejor atención", 
+                  title: "Atención veterinaria",
                   desc: "Acceso a servicios veterinarios según la modalidad, la red disponible y las condiciones de la póliza."
                 },
                 { 
                   icon: Shield, 
-                  title: "Imprevistos cubiertos", 
-                  desc: "Accidentes, enfermedades, cirugías. Todo protegido desde el primer día."
+                  title: "Garantías opcionales",
+                  desc: "Si te interesa la protección por robo o fallecimiento accidental, comprueba si puedes añadirla y qué requisitos tiene."
                 },
               ].map((item, i) => (
                 <div key={i} className="bg-orange-50/50 rounded-2xl p-8 border border-orange-100">
@@ -208,23 +201,23 @@ export default function MascotasPage() {
         </section>
 
         {/* COBERTURAS — Cards limpias */}
-        <section className="py-20 bg-stone-50/50">
+        <section id="atencion-veterinaria" tabIndex={-1} className="scroll-mt-24 py-20 bg-stone-50/50">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
             <div className="text-center mb-14">
               <h2 className="text-[36px] sm:text-[42px] font-bold text-stone-800 leading-tight mb-4">
-                Cobertura completa
+                Atención veterinaria y red de clínicas
               </h2>
               <p className="text-xl text-stone-600">
-                Todo lo que incluye
+                Confirma qué está incluido y qué pagarías en cada visita.
               </p>
             </div>
             
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {[
-                { icon: Stethoscope, title: "Veterinario", desc: "Consultas" },
-                { icon: Syringe, title: "Vacunas", desc: "Puestas al día" },
-                { icon: Pill, title: "Medicación", desc: "Tratamientos" },
-                { icon: Home, title: "Hospital", desc: "Ingresos" },
+                { icon: Stethoscope, title: "Veterinario", desc: "¿Está mi clínica en la red?" },
+                { icon: Syringe, title: "Vacunas", desc: "¿Qué vacunas se incluyen?" },
+                { icon: Pill, title: "Medicación", desc: "¿Qué medicamentos pagaría aparte?" },
+                { icon: Home, title: "Hospital", desc: "¿Se cubre el ingreso? ¿Con qué límites?" },
               ].map((item, i) => (
                 <div key={i} className="bg-white rounded-xl p-6 border border-stone-100 text-center">
                   <div className="w-12 h-12 rounded-lg bg-amber-50 flex items-center justify-center mb-4 mx-auto">
@@ -278,7 +271,7 @@ export default function MascotasPage() {
                     <div className="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center">
                       <CheckCircle2 className="w-5 h-5 text-amber-600" />
                     </div>
-                    <span className="text-stone-700">mascotas protegidas</span>
+                    <span className="text-stone-700">Orientación para perros y gatos</span>
                   </div>
                   <div className="flex items-center gap-3">
                     <div className="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center">
@@ -290,7 +283,7 @@ export default function MascotasPage() {
                     <div className="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center">
                       <TrendingUp className="w-5 h-5 text-amber-600" />
                     </div>
-                    <span className="text-stone-700">98% dueños felices</span>
+                    <span className="text-stone-700">Revisión de tu propuesta</span>
                   </div>
                 </div>
                 
@@ -324,16 +317,16 @@ export default function MascotasPage() {
                 { 
                   num: "2", 
                   title: "Te asesoramos", 
-                  desc: "Te recomendamos la mejor cobertura para tu caso."
+                  desc: "Revisamos contigo las garantías, los límites y las exclusiones."
                 },
                 { 
                   num: "3", 
-                  title: "Proteges", 
-                  desc: "Tu mascota está cubierta desde el primer día."
+                  title: "Compruebas las fechas",
+                  desc: "Antes de contratar, confirma la fecha de efecto de cada garantía y si tiene carencia."
                 },
               ].map((step, i) => (
                 <div key={i} className="text-center">
-                  <div className="w-16 h-16 rounded-2xl bg-amber-500 text-white flex items-center justify-center text-2xl font-bold mx-auto mb-6 shadow-lg shadow-amber-500/20">
+                  <div className="w-16 h-16 rounded-2xl bg-amber-500 text-stone-950 flex items-center justify-center text-2xl font-bold mx-auto mb-6 shadow-lg shadow-amber-500/20">
                     {step.num}
                   </div>
                   <h3 className="text-xl font-bold text-stone-800 mb-3">{step.title}</h3>
@@ -361,34 +354,34 @@ export default function MascotasPage() {
               <div>
                 <h3 className="text-2xl font-bold text-stone-800 mb-4">¿Qué cubre el seguro para gatos?</h3>
                 <p className="text-lg text-stone-600 leading-relaxed mb-4">
-                  El seguro para gatos en Madrid cubre consultas veterinarias, urgencias, hospitalización, cirugías y medicación. También incluye pruebas diagnósticas como analíticas, radiografías y ecografías cuando el veterinario las considera necesarias. Muchas pólizas incluyen además la esterilización, la vacunación anual y la desparasitación, servicios que ayudan a mantener la salud preventiva de tu gato sin que cada visita se convierta en un gasto imprevisto.
+                  Si llevas a tu gato a consulta y necesita una analítica, pregunta cuánto te costaría cada acto. La visita y la prueba pueden tener condiciones distintas.
                 </p>
                 <p className="text-lg text-stone-600 leading-relaxed">
-                  Al igual que con los perros, la cobertura se adapta a la edad y estilo de vida de tu gato. Si es un gato de interior, sus necesidades son distintas a las de uno que sale al exterior. Nosotros te ayudamos a entender qué coberturas tienen sentido para tu caso concreto, sin venderte extras que no vas a usar.
+                  Confirma qué clínica de la red atiende urgencias y si debes solicitar autorización para alguna prueba. Antes de acudir fuera de la red, comprueba si existe reembolso y qué límites se aplican.
                 </p>
               </div>
 
               <div>
-                <h3 className="text-2xl font-bold text-stone-800 mb-4">¿Tienen los gatos seguro obligatorio en Madrid?</h3>
+                <h3 className="text-2xl font-bold text-stone-800 mb-4">¿Y si mi gato causa daños a otra persona?</h3>
                 <p className="text-lg text-stone-600 leading-relaxed mb-4">
-                  A diferencia de los perros, la Ley de Bienestar Animal no exige un seguro de responsabilidad civil obligatorio para gatos en Madrid. Sin embargo, eso no significa que no sea recomendable. Un gato que sale al exterior puede causar daños a terceros — arañazos a personas, rotura de objetos en casas vecinas o accidentes imprevistos. En esos casos, contar con un seguro evita que tengas que asumir los gastos de tu bolsillo.
+                  Si araña a una visita o rompe un objeto de un vecino, revisa las condiciones de responsabilidad civil. Comprueba qué daños y qué personas están cubiertos.
                 </p>
                 <p className="text-lg text-stone-600 leading-relaxed">
-                  Además, el seguro veterinario para gatos te protege frente a los costes elevados de una urgencia o una enfermedad. Una intervención quirúrgica puede superar fácilmente los 1.000 euros, y tener a tu gato asegurado significa que podrás tomar la decisión pensando en su salud, no en el dinero. En Valentín Protección Integral te explicamos las opciones disponibles sin presión y te ayudamos a elegir la que mejor se adapta a tu gato y a tu tranquilidad.
+                  Si ya tienes seguro de hogar, consulta si incluye a tu gato y qué límites y exclusiones aplica antes de contratar otra póliza.
                 </p>
               </div>
 
               <div>
-                <h3 className="text-2xl font-bold text-stone-800 mb-4">Precio del seguro para gatos en Madrid</h3>
+                <h3 className="text-2xl font-bold text-stone-800 mb-4">Cómo comparar presupuestos para tu gato</h3>
                 <p className="text-lg text-stone-600 leading-relaxed mb-4">
-                  El coste de un seguro para gatos en Madrid varía en función de la edad del animal, la raza y el nivel de cobertura que elijas. En general, los seguros para gatos suelen ser más económicos que los de perros, ya que los gatos tienden a tener menos incidencias y un menor riesgo de causar daños a terceros. Las pólizas básicas que cubren consultas y urgencias tienen primas muy accesibles, mientras que los planes más completos — que incluyen vacunación, esterilización y hospitalización — ofrecen una protección más amplia por un importe mensual muy razonable.
+                  Compara la prima anual, la red veterinaria y lo que pagarías en la clínica por los servicios que más utilizas.
                 </p>
                 <p className="text-lg text-stone-600 leading-relaxed mb-4">
-                  Lo más importante es que no hay sorpresas: te explicamos exactamente qué incluye cada opción y cuánto pagarás al mes, sin costes ocultos ni permanencias abusivas. Nuestro objetivo es que puedas proteger a tu gato con la máxima tranquilidad y el mínimo quebradero de cabeza.
+                  Revisa también cuándo empieza la cobertura, las carencias y cómo se tratan las enfermedades previas.
                 </p>
                 <p className="text-lg text-stone-600 leading-relaxed">
                   Si quieres saber qué opciones hay para tu gato, escríbenos por WhatsApp al{' '}
-                  <WhatsAppLink href="https://wa.me/34603448765" target="_blank" rel="noopener noreferrer" className="text-amber-600 font-semibold hover:text-amber-700 underline">603 44 87 65</WhatsAppLink>.
+                  <WhatsAppLink href="https://wa.me/34603448765" target="_blank" rel="noopener noreferrer" className="text-amber-900 font-semibold hover:text-amber-950 !underline">603 44 87 65</WhatsAppLink>.
                   Te respondemos en nuestro horario de atención, sin compromiso.
                 </p>
               </div>
@@ -402,11 +395,11 @@ export default function MascotasPage() {
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-gradient-radial from-amber-400/50 to-transparent blur-3xl pointer-events-none" />
           
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-4xl relative z-10 text-center">
-            <h2 className="text-[40px] sm:text-[48px] font-bold text-white leading-tight mb-6">
+            <h2 className="text-[40px] sm:text-[48px] font-bold text-stone-950 leading-tight mb-6">
               Protege a tu compañero
             </h2>
             
-            <p className="text-xl text-amber-100 mb-10 max-w-2xl mx-auto">
+            <p className="text-xl text-stone-950 mb-10 max-w-2xl mx-auto">
               Un WhatsApp y te orientamos, sin compromiso.
               <br />
               Tu mascota lo merece.
@@ -415,28 +408,28 @@ export default function MascotasPage() {
             <WhatsAppButton 
               href={wCotiza}
               location="mascotas-cta-final"
-              className="group inline-flex items-center gap-3 bg-white text-amber-600 px-10 py-5 rounded-xl text-xl font-semibold transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1"
+              className="group inline-flex items-center gap-3 bg-white text-amber-900 px-10 py-5 rounded-xl text-xl font-semibold transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1"
             >
-              Cotizar Ahora
+              Pedir presupuesto
             </WhatsAppButton>
             
             {/* Badges finales */}
             <div className="flex flex-wrap justify-center gap-4 mt-12">
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 text-white text-sm">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 text-stone-950 text-sm">
                 <CheckCircle2 className="w-4 h-4" />
                 Perros y gatos
               </div>
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 text-white text-sm">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 text-stone-950 text-sm">
                 <Heart className="w-4 h-4" />
-                Sin límite de edad
+                Condiciones según modalidad
               </div>
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 text-white text-sm">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 text-stone-950 text-sm">
                 <Shield className="w-4 h-4" />
                 DGSFP verificado
               </div>
             </div>
             
-            <p className="text-lg text-amber-200/70 mt-8">
+            <p className="text-lg text-stone-950 mt-8">
               DGSFP: C012479234434D
             </p>
           </div>
@@ -446,15 +439,15 @@ export default function MascotasPage() {
         <GoogleReviewsWidget title="Opiniones de clientes sobre seguro de mascotas" />
 
         {/* GARANTÍAS PREMIUM */}
-        <GarantiasSection brandColor="#f59e0b" />
+        <GarantiasSection brandColor="#92400e" />
 
         {/* INFO LEGAL — Enlace al blog */}
         <section className="py-12 bg-white">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl text-center">
             <p className="text-lg text-stone-600">
-              Más información sobre la normativa vigente:{' '}
-              <Link href="/blog/seguro-perros-madrid-ley-bienestar-2026" className="text-amber-600 font-semibold hover:text-amber-700 underline">
-                Ley de Bienestar Animal 2026: qué necesita tu perro en Madrid
+              Más información sobre la normativa:{' '}
+              <Link href="/blog/seguro-perros-madrid-ley-bienestar-2026" className="text-amber-900 font-semibold hover:text-amber-950 !underline">
+                Guía sobre el seguro de responsabilidad civil para perros en Madrid
               </Link>
             </p>
           </div>
@@ -465,28 +458,7 @@ export default function MascotasPage() {
           brandColor="amber"
           title="¿Tienes dudas sobre el seguro de mascotas?"
           subtitle="Preguntas frecuentes"
-          items={[
-            { 
-              q: "¿Qué cubre el seguro?", 
-              a: "Cubre veterinario, cirugías, hospitalización, medicación y responsabilidad civil obligatoria para perros. También incluye eutanasia y gestión de restos si es necesario." 
-            },
-            { 
-              q: "¿Hay límite de edad?", 
-              a: "No. Aceptamos perros y gatos de cualquier edad, incluso mayores. Las primas se ajustan a la edad, pero nunca te dejamos sin cobertura por ser senior." 
-            },
-            { 
-              q: "¿Incluye la vacunación?", 
-              a: "El plan básico cubre consultas y urgencias. Para vacunación anual, algunos planes incluyen un chequeo gratuito al año. Te lo explicamos al cotizar." 
-            },
-            { 
-              q: "¿Puedo ir a cualquier veterinario?", 
-              a: "Tenemos red de clínicas concertadas en Madrid. Si tu veterinario habitual está en la red, perfecto. Si no, te ayudamos a encontrar el centro más cercano." 
-            },
-            { 
-              q: "¿Cubre la RC obligatoria?", 
-              a: "Sí, desde 2023 es obligatoria para perros potencialmente peligrosos, pero recomendable para todos. Cubre daños a terceros con hasta 150.000€ de indemnización." 
-            },
-          ]}
+          items={questions}
         />
 
       </main>
