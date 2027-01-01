@@ -158,7 +158,7 @@ export function ProductDecisionGrid({ product, locale }: { product: Product; loc
             );
           })}
          </div>
-        <RevealLight delay={0.4}>
+        <RevealLight duration={0.3}>
           <div className="mt-6 rounded-[26px] border border-[var(--border)] bg-white px-6 py-5 text-sm leading-7 text-[var(--muted)] md:text-base">
             {product.disclaimer}
           </div>
