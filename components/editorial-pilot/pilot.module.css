@@ -782,6 +782,9 @@
   font-weight: 650;
   line-height: 1.55;
 }
+.article [data-budget] a.studyInsurance {
+  margin-bottom: 14px;
+}
 .article a.studyInsurance:hover {
   background: #dceee8;
   color: #113d35;
