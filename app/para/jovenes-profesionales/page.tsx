@@ -389,7 +389,7 @@ export default function JovenesPage() {
             <h2 className="text-[44px] sm:text-[52px] font-bold text-white leading-tight mb-6">
               Decidí rápido.
               <br />
-              <span className="text-violet-200">Decidí bien.</span>
+              <span className="text-white">Decidí bien.</span>
             </h2>
 
             <p className="text-xl text-violet-100 mb-12 max-w-2xl mx-auto">
@@ -407,7 +407,7 @@ export default function JovenesPage() {
             </WhatsAppButton>
 
             {/* Minimal badges */}
-            <div className="flex flex-wrap justify-center gap-6 mt-12 text-violet-200">
+            <div className="flex flex-wrap justify-center gap-6 mt-12 text-white">
               <span className="flex items-center gap-2">
                 <CheckCircle2 className="w-5 h-5" />
                 Sin permanencia
@@ -418,7 +418,7 @@ export default function JovenesPage() {
               </span>
             </div>
 
-            <p className="text-lg text-violet-300/70 mt-10">
+            <p className="text-lg text-white mt-10">
               DGSFP: C012479234434D
             </p>
           </div>

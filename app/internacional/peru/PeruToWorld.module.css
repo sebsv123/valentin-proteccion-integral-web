@@ -29,7 +29,7 @@
 
 .eyebrow {
   margin: 0 0 1.1rem;
-  color: #2c817b;
+  color: #1d6964;
   font: 700 12px/1.4 var(--font-body), sans-serif;
   letter-spacing: 0.2em;
 }
@@ -75,7 +75,7 @@
 .groupLabel {
   display: block;
   margin-bottom: 0.9rem;
-  color: #2c817b;
+  color: #1d6964;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -114,7 +114,7 @@
 
 .routeNote {
   min-width: 0;
-  color: #5c7481;
+  color: #486170;
   font-size: 0.86rem;
   line-height: 1.5;
 }

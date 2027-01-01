@@ -49,7 +49,7 @@
 .eyebrow,
 .destinationsLabel {
   margin: 0;
-  color: #a9674a;
+  color: #8f5036;
   font-family: var(--font-sans), sans-serif;
   font-size: 11px;
   font-weight: 700;
@@ -71,7 +71,7 @@
 }
 
 .title em {
-  color: #a9674a;
+  color: #8f5036;
   font-style: normal;
 }
 
@@ -197,7 +197,7 @@
   width: 16px;
   height: 16px;
   margin-bottom: 2px;
-  color: #a9674a;
+  color: #8f5036;
 }
 
 .destination strong {
@@ -243,7 +243,7 @@
   flex: 0 0 auto;
   width: 20px;
   height: 20px;
-  color: #a9674a;
+  color: #8f5036;
 }
 
 .capability strong,

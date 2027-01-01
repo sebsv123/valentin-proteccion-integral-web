@@ -17,7 +17,6 @@ export function VpiBrandLockup({ href, size = 'header', priority = false, tone =
   return (
     <Link
       href={href}
-      aria-label="Valentín Protección Integral"
       data-brand-lockup={size}
       className={`inline-flex ${isHeader ? '' : 'w-fit max-w-full '}shrink-0 items-center gap-2 rounded-md ${ink} focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current sm:gap-2.5`}
     >

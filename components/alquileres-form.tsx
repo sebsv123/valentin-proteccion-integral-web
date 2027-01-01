@@ -173,12 +173,12 @@ export default function AlquileresForm() {
   };
 
   const inputCls =
-    "w-full rounded-[8px] border border-slate-200 bg-white px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:border-[var(--green)] focus:outline-none focus:ring-2 focus:ring-[var(--green)]/20";
+    "w-full rounded-[8px] border border-slate-200 bg-white px-4 py-3 text-slate-900 placeholder:text-slate-600 focus:border-[var(--green)] focus:outline-none focus:ring-2 focus:ring-[var(--green)]/20";
   const labelCls = "mb-1.5 block text-sm font-semibold text-slate-700";
   const errCls = "mt-1.5 text-sm text-red-600";
-  const optional = <span className="font-normal text-slate-400">(opcional)</span>;
+  const optional = <span className="font-normal text-slate-600">(opcional)</span>;
 
-  const groupLabelCls = "text-xs font-bold uppercase tracking-[0.14em] text-[var(--green)]";
+  const groupLabelCls = "text-xs font-bold uppercase tracking-[0.14em] text-[#256638]";
 
   return (
     <div className="border border-[var(--blue-deep)]/10 bg-[#FFFDF8] p-6 sm:p-8">

@@ -61,7 +61,7 @@
   align-self: start;
 }
 .chapterHead > span {
-  color: #3178bf;
+  color: #24568a;
   font:
     400 4.6rem/0.86 var(--font-editorial),
     serif;
@@ -69,17 +69,17 @@
 }
 .chapterHead p {
   margin: 0.15rem 0 0.55rem;
-  color: #2eaaa0;
+  color: #136b64;
   font:
     700 14px/1.35 var(--font-body),
     sans-serif;
   letter-spacing: 0.13em;
 }
 .chapter02 .chapterHead p {
-  color: #b46d29;
+  color: #8f5018;
 }
 .chapter03 .chapterHead p {
-  color: #287a91;
+  color: #215d70;
 }
 .chapterHead h3 {
   max-width: 530px;
@@ -120,17 +120,17 @@
 .incident > svg {
   width: 27px;
   height: 27px;
-  color: #2eaaa0;
+  color: #136b64;
   stroke-width: 1.7;
 }
 .chapter02 .incident:first-child > svg {
   color: #d58a3c;
 }
 .chapter02 .incident:nth-child(2) > svg {
-  color: #3178bf;
+  color: #24568a;
 }
 .chapter03 .incident > svg {
-  color: #287a91;
+  color: #215d70;
 }
 .incident h4 {
   margin: 0;

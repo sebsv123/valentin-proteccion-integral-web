@@ -64,9 +64,8 @@ export function AdeslasAgentLink({ location, variant = "card", title = "También
       className={
         variant === "button"
           ? "btn-ghost inline-flex items-center justify-center gap-2"
-          : `inline-flex items-center justify-center gap-2 rounded-xl bg-[var(--orange)] px-5 py-3 font-semibold text-white transition hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${variant === "preview" ? "w-full focus-visible:outline-white sm:w-auto" : "focus-visible:outline-[var(--blue-deep)]"}`
+          : `inline-flex items-center justify-center gap-2 rounded-xl bg-[var(--orange)] px-5 py-3 font-semibold text-[var(--blue-deep)] transition hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${variant === "preview" ? "w-full focus-visible:outline-white sm:w-auto" : "focus-visible:outline-[var(--blue-deep)]"}`
       }
-      aria-label={isEnglish ? 'Open the official SegurCaixa Adeslas agent directory to contact Rosa Valentín' : 'Abrir buscador oficial de agentes de SegurCaixa Adeslas para contactar con Rosa Valentín'}
     >
       {linkLabel}
       <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -108,7 +107,7 @@ export function AdeslasAgentLink({ location, variant = "card", title = "También
           <div role="img" aria-label={isEnglish ? 'Informational preview of the official agent directory, showing Rosa Isabel Valentín González in Boadilla del Monte' : 'Vista previa informativa del buscador oficial de agentes, con Rosa Isabel Valentín González en Boadilla del Monte'} className="rounded-[24px] border border-white/15 bg-[#F5F7FA] p-3 text-[#0B2745] shadow-2xl sm:p-4">
             <div className="flex items-center gap-2 rounded-t-[17px] bg-white px-3 py-2.5">
               <span className="h-2.5 w-2.5 rounded-full bg-[#D97757]" /><span className="h-2.5 w-2.5 rounded-full bg-[#D8B66A]" /><span className="h-2.5 w-2.5 rounded-full bg-[#6EA59B]" />
-              <span className="ml-2 min-w-0 flex-1 truncate rounded-full bg-slate-100 px-3 py-1.5 text-[11px] text-slate-500">segurcaixaadeslas.es/agentes</span>
+              <span className="ml-2 min-w-0 flex-1 truncate rounded-full bg-slate-100 px-3 py-1.5 text-[11px] text-slate-600">segurcaixaadeslas.es/agentes</span>
             </div>
             <div className="relative overflow-hidden rounded-b-[17px] border-t border-slate-100 bg-[linear-gradient(150deg,#ffffff,#eef3f8)] p-4 sm:p-6">
               <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#55718E]">{isEnglish ? 'Destination preview' : 'Vista previa del destino'}</p>
@@ -175,7 +174,6 @@ export function AdeslasAgentLink({ location, variant = "card", title = "También
   return (
     <aside
       className={`rounded-[24px] border border-[#C8A45D]/40 bg-[linear-gradient(135deg,rgba(0,34,68,0.04),rgba(15,94,156,0.07))] ${variant === "compact" ? "p-5" : "p-6"}`}
-      aria-label={isEnglish ? 'Official SegurCaixa Adeslas channel' : 'Canal oficial de SegurCaixa Adeslas'}
     >
       <div className="flex items-start gap-4">
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[var(--blue-deep)] text-[#E2C078]">

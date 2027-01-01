@@ -57,7 +57,7 @@ export default function DentalPage() {
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-6xl relative z-10">
             <div className="text-center max-w-3xl mx-auto">
               {/* Badge */}
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#d4fae8] text-[#0fa76e] text-sm mb-8">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#d4fae8] text-[#066449] text-sm mb-8">
                 <Sparkles className="w-4 h-4" />
                 sonrisas protegidas · DGSFP
               </div>
@@ -66,7 +66,7 @@ export default function DentalPage() {
               <h1 className="text-[48px] sm:text-[56px] lg:text-[64px] font-semibold text-[#0d0d0d] leading-[1.15] tracking-[-1.28px] mb-6">
                 Seguro Dental
                 <br />
-                <span className="text-[#18E299]">Madrid</span>
+                <span className="text-[#077255]">Madrid</span>
               </h1>
               
               {/* Subhead */}
@@ -80,7 +80,7 @@ export default function DentalPage() {
               <div className="flex flex-wrap justify-center gap-4 mb-12">
                 <a 
                   href={wCotiza}
-                  className="group inline-flex items-center gap-2 bg-[#18E299] hover:bg-[#0fa76e] text-white px-8 py-4 rounded-full text-lg font-medium transition-all hover:scale-105 shadow-[rgba(0,0,0,0.06)_0px_1px_2px]"
+                  className="group inline-flex items-center gap-2 bg-[#087967] hover:bg-[#0fa76e] text-white px-8 py-4 rounded-full text-lg font-medium transition-all hover:scale-105 shadow-[rgba(0,0,0,0.06)_0px_1px_2px]"
                 >
                   <WhatsAppIcon className="w-5 h-5" />
                   Cotizar por WhatsApp
@@ -96,15 +96,15 @@ export default function DentalPage() {
               {/* Trust pills */}
               <div className="flex flex-wrap justify-center gap-6 text-sm text-[#666666] mb-8">
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#18E299]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#077255]" />
                   Orientación personalizada
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#18E299]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#077255]" />
                   Particulares y familias
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#18E299]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#077255]" />
                   Sin pedir datos sensibles
                 </span>
               </div>
@@ -139,7 +139,7 @@ export default function DentalPage() {
               ].map((item, i) => (
                 <div key={i} className="bg-white rounded-3xl p-8 border border-[rgba(0,0,0,0.05)] hover:border-[#18E299]/30 transition-all">
                   <div className="w-14 h-14 rounded-2xl bg-[#d4fae8] flex items-center justify-center mb-6">
-                    <item.icon className="w-7 h-7 text-[#18E299]" />
+                    <item.icon className="w-7 h-7 text-[#077255]" />
                   </div>
                   <h3 className="text-[20px] font-semibold text-[#0d0d0d] tracking-[-0.2px] mb-3">{item.title}</h3>
                   <p className="text-base text-[#666666] leading-[1.50]">{item.desc}</p>
@@ -167,10 +167,10 @@ export default function DentalPage() {
               ].map((item, i) => (
                 <div key={i} className="bg-white rounded-2xl p-6 border border-[rgba(0,0,0,0.05)] hover:border-[#18E299]/20 transition-all">
                   <div className="w-10 h-10 rounded-xl bg-[#d4fae8] flex items-center justify-center mb-4">
-                    <item.icon className="w-5 h-5 text-[#18E299]" />
+                    <item.icon className="w-5 h-5 text-[#077255]" />
                   </div>
                   <h3 className="text-[16px] font-medium text-[#0d0d0d] mb-1">{item.title}</h3>
-                  <p className="text-sm text-[#888888]">{item.desc}</p>
+                  <p className="text-sm text-[#606060]">{item.desc}</p>
                 </div>
               ))}
             </div>
@@ -191,7 +191,7 @@ export default function DentalPage() {
                 />
               </div>
               <div>
-                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#d4fae8] text-[#0fa76e] text-sm mb-6">
+                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#d4fae8] text-[#066449] text-sm mb-6">
                   <Sparkles className="w-4 h-4" />
                   Especialista dental
                 </div>
@@ -203,7 +203,7 @@ export default function DentalPage() {
                   Te explico cada cobertura sin tecnicismos.
                 </p>
                 <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#f5f5f5] text-[#0d0d0d] text-sm border border-[rgba(0,0,0,0.05)]">
-                  <CheckCircle2 className="w-4 h-4 text-[#18E299]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#077255]" />
                   DGSFP: C012479234434D
                 </div>
               </div>
@@ -225,7 +225,7 @@ export default function DentalPage() {
                 { num: "3", title: "Tarjeta", desc: "Tarjeta dental según modalidad y condiciones de la póliza." },
               ].map((step, i) => (
                 <div key={i} className="text-center">
-                  <div className="w-14 h-14 rounded-full bg-[#18E299] text-white flex items-center justify-center text-xl font-semibold mx-auto mb-4">
+                  <div className="w-14 h-14 rounded-full bg-[#087967] text-white flex items-center justify-center text-xl font-semibold mx-auto mb-4">
                     {step.num}
                   </div>
                   <h3 className="text-[20px] font-semibold text-[#0d0d0d] tracking-[-0.2px] mb-2">{step.title}</h3>
@@ -248,7 +248,7 @@ export default function DentalPage() {
             
             <a 
               href={wCotiza}
-              className="group inline-flex items-center gap-2 bg-[#18E299] hover:bg-[#0fa76e] text-white px-10 py-5 rounded-full text-lg font-medium transition-all hover:scale-105 shadow-[rgba(0,0,0,0.06)_0px_1px_2px]"
+              className="group inline-flex items-center gap-2 bg-[#087967] hover:bg-[#0fa76e] text-white px-10 py-5 rounded-full text-lg font-medium transition-all hover:scale-105 shadow-[rgba(0,0,0,0.06)_0px_1px_2px]"
             >
               <WhatsAppIcon className="w-5 h-5" />
               💬 Cotizar por WhatsApp
@@ -265,13 +265,13 @@ export default function DentalPage() {
                 "DGSFP verificado",
               ].map((item, i) => (
                 <div key={i} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white text-[#0d0d0d] text-sm border border-[rgba(0,0,0,0.05)]">
-                  <CheckCircle2 className="w-4 h-4 text-[#18E299]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#077255]" />
                   {item}
                 </div>
               ))}
             </div>
             
-            <p className="text-sm text-[#888888] mt-8">
+            <p className="text-sm text-[#606060] mt-8">
               DGSFP: C012479234434D
             </p>
           </div>
@@ -281,7 +281,7 @@ export default function DentalPage() {
         <GoogleReviewsWidget title="Opiniones de clientes sobre seguro dental" />
 
         {/* GARANTÍAS PREMIUM */}
-        <GarantiasSection brandColor="#18E299" />
+        <GarantiasSection brandColor="#077255" />
 
       </main>
       <Footer />

@@ -2,6 +2,8 @@
   --orange: #b85d00;
 }
 
+.page :global(.btn-primary) { color: white; }
+
 .page :global(.btn-whatsapp) {
   background: #117a6e;
 }

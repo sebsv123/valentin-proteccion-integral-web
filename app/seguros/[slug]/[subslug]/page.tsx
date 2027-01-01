@@ -76,7 +76,7 @@ export async function ProductSubpagePageView({ parent, subpage: originalSubpage,
       />
       <SchemaFAQ locale={locale} faqs={subpage.faqs.map(f => ({ question: f.q, answer: f.a }))} />
       <Header />
-      <main className={isSeniorEs ? 'overflow-x-clip [&_.btn-primary]:!bg-[var(--blue-deep)] [&_.btn-whatsapp]:!bg-emerald-800' : 'overflow-x-clip'}>
+      <main className={isSeniorEs ? 'overflow-x-clip [&_.btn-primary]:!bg-[var(--blue-deep)] [&_.btn-whatsapp]:!bg-emerald-800 [&_.btn-whatsapp]:!text-white' : 'overflow-x-clip'}>
         <div className="container-shell pt-6 md:pt-8">
           <Breadcrumbs items={[{ label: locale === 'en' ? 'Home' : 'Inicio', href: locale === 'en' ? '/en' : '/' }, { label: locale === 'en' ? 'Insurance' : 'Seguros', href: locale === 'en' ? '/en/insurance' : '/seguros' }, { label: product.label, href: locale === 'en' ? localizedProductPath(product.slug, 'en') : `/seguros/${product.slug}` }, { label: subpage.label }]} />
         </div>

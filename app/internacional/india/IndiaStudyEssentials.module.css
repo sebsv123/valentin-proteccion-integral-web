@@ -35,7 +35,7 @@
 
 .eyebrow {
   margin: 0 0 1.1rem;
-  color: #2c817b;
+  color: #1d6964;
   font: 700 12px/1.4 var(--font-body), sans-serif;
   letter-spacing: 0.2em;
 }
@@ -51,7 +51,7 @@
 }
 
 .title em {
-  color: #187d6f;
+  color: #126557;
   font-style: normal;
 }
 
@@ -115,7 +115,7 @@
 }
 
 .chapterNumber {
-  color: #187d6f;
+  color: #126557;
   font: 700 14px/1 var(--font-body), sans-serif;
   letter-spacing: 0.06em;
 }
@@ -144,7 +144,7 @@
 .subLabel {
   display: block;
   margin-bottom: 0.6rem;
-  color: #187d6f;
+  color: #126557;
   font-size: 12.5px;
   font-weight: 800;
   letter-spacing: 0.1em;
@@ -279,7 +279,7 @@
   width: 30px;
   height: 30px;
   margin-bottom: 0.6rem;
-  color: #187d6f;
+  color: #126557;
 }
 
 .lifeIcon svg {
@@ -291,7 +291,7 @@
 .lifeLabel {
   display: block;
   margin-bottom: 0.4rem;
-  color: #187d6f;
+  color: #126557;
   font-size: 12.5px;
   font-weight: 800;
   letter-spacing: 0.1em;

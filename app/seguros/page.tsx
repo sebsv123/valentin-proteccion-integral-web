@@ -90,7 +90,7 @@ export function InsuranceHubPageView({ locale = 'es' }: { locale?: 'es' | 'en' }
               const children = getSubpagesForProduct(product.slug);
               const localizedProduct = en ? productEnglish[product.slug] : undefined;
               return (
-                 <RevealLight key={product.slug} delay={idx * 0.1}>
+                 <RevealLight key={product.slug} duration={0.3} delay={Math.min(idx, 5) * 0.03}>
                   <article className="glass-card-premium group overflow-hidden h-full flex flex-col">
                     <div className="relative h-64 overflow-hidden">
                       <Image 

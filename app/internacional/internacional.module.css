@@ -3,11 +3,11 @@
 .hubHero { padding: 3rem 0 7rem; background: linear-gradient(135deg, #fbfaf6 0%, #f2f5f1 100%); }
 .heroGrid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(420px, 1.1fr); align-items: center; gap: clamp(3rem, 8vw, 9rem); }
 .heroCopy { max-width: 650px; padding: 2rem 0; }
-.eyebrow { margin: 0 0 1.35rem; color: #2c817b; font-family: var(--font-body), sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .2em; line-height: 1.4; }
+.eyebrow { margin: 0 0 1.35rem; color: #1d6964; font-family: var(--font-body), sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .2em; line-height: 1.4; }
 .heroCopy h1, .sectionIntro h2, .growingSection h2, .destinationCopy h3 { margin: 0; color: #07365d; font-family: var(--font-heading), serif; font-weight: 700; letter-spacing: -.045em; line-height: .99; }
 .heroCopy h1 { font-size: clamp(3.1rem, 5.3vw, 6rem); }
 .heroCopy h1 em, .destinationCopy h3 em { color: #2d7e96; font-style: normal; }
-.lead { max-width: 520px; margin: 2rem 0 2.2rem; color: #60717c; font-size: clamp(1.05rem, 1.35vw, 1.28rem); line-height: 1.8; }
+.lead { max-width: 520px; margin: 2rem 0 2.2rem; color: #4b606c; font-size: clamp(1.05rem, 1.35vw, 1.28rem); line-height: 1.8; }
 .textCta, .destinationCta { display: inline-flex; align-items: center; gap: .6rem; color: #07365d; font-size: .9rem; font-weight: 700; }
 .textCta svg, .destinationCta svg { width: 18px; transition: transform .2s ease; }
 .textCta:hover svg, .destinationFeature:hover .destinationCta svg { transform: translateX(4px); }
@@ -34,10 +34,10 @@
 .flagMarkIndia::after { display: block; width: 5px; height: 5px; margin: 11px auto 0; border: 1px solid #000080; border-radius: 50%; content: ''; }
 .flagMarkPeru { background: linear-gradient(to right, #d91023 0 33.333%, #fff 33.333% 66.666%, #d91023 66.666% 100%); }
 .destinationCopy h3 { font-size: clamp(2.7rem, 4.4vw, 5rem); }
-.destinationCopy p { max-width: 500px; margin: 2rem 0 2.5rem; color: #60717c; font-size: 1rem; line-height: 1.9; }
+.destinationCopy p { max-width: 500px; margin: 2rem 0 2.5rem; color: #4b606c; font-size: 1rem; line-height: 1.9; }
 .growingSection { padding: 9rem 0 11rem; background: #07365d; color: white; text-align: center; }
 .growingSection .eyebrow { color: #8dd3c9; }
-.growingIcon { width: 42px; height: 42px; margin: 0 auto 2rem; color: #f28c28; stroke-width: 1; }
+.growingIcon { width: 42px; height: 42px; margin: 0 auto 2rem; color: #ffb666; stroke-width: 1; }
 .growingSection h2 { max-width: 900px; margin: 0 auto; color: #fff; font-size: clamp(2.5rem, 4.4vw, 5rem); }
 .upcomingInner { width: min(100%, 1180px); margin: 0 auto; padding: 0 1rem; text-align: left; }
 .upcomingInner > .eyebrow { color: #8dd3c9; text-align: center; }
@@ -45,7 +45,7 @@
 .upcomingLead { max-width: 660px; margin: 2rem auto 0; color: rgba(255,255,255,.78); font-size: 1rem; line-height: 1.8; text-align: center; }
 .upcomingList { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 2rem; margin-top: 5rem; border-top: 1px solid rgba(141,211,201,.42); }
 .upcomingDestination { display: grid; grid-template-columns: 2.2rem 1fr; gap: .7rem; align-items: baseline; min-width: 0; padding: 1.45rem 0 1.6rem; border-bottom: 1px solid rgba(141,211,201,.28); }
-.upcomingDestination span { color: #f28c28; font-size: .68rem; font-weight: 800; letter-spacing: .12em; }
+.upcomingDestination span { color: #ffb666; font-size: .68rem; font-weight: 800; letter-spacing: .12em; }
 .upcomingDestination strong { color: #fff; font-family: var(--font-heading), serif; font-size: clamp(1.35rem, 2vw, 2rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.05; }
 @media (max-width: 900px) {
   .hubHero { padding: 2rem 0 5rem; }

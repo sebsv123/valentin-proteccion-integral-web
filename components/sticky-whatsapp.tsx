@@ -89,7 +89,7 @@ export function StickyWhatsApp({ mobileVariant = 'bar', mobileAvoidSelector }: S
           href={desktopHref}
           data-wa-location="sticky-desktop" target="_blank" rel="noopener noreferrer"
           aria-label={isEnglish ? 'Contact us on WhatsApp' : 'Contactar por WhatsApp'}
-          className="group flex items-center gap-3 bg-[#128C7E] hover:bg-[#0e6b60] text-white pl-4 pr-6 py-3 rounded-full shadow-2xl font-semibold transition-all duration-300 hover:scale-105"
+          className="group flex items-center gap-3 bg-[#087967] hover:bg-[#0e6b60] text-white pl-4 pr-6 py-3 rounded-full shadow-2xl font-semibold transition-all duration-300 hover:scale-105"
           style={{ boxShadow: '0 4px 24px 0 rgba(18,140,126,0.45)' }}
         >
           {/* Icono con anillo pulse */}
@@ -106,15 +106,15 @@ export function StickyWhatsApp({ mobileVariant = 'bar', mobileAvoidSelector }: S
       {/* Móvil: barra sticky fija en la parte inferior */}
       <div 
         suppressHydrationWarning={true} 
+        inert={hideMobile}
         data-sticky-whatsapp="true"
-        className={`${hideMobile ? 'pointer-events-none translate-y-4 opacity-0' : 'translate-y-0 opacity-100'} fixed z-50 max-w-[100dvw] transition duration-200 md:hidden ${mobileVariant === 'floating' || compactMobile ? 'bottom-[max(0.75rem,env(safe-area-inset-bottom))] right-3' : 'bottom-0 left-0 right-0 bg-[#25D366]'}`}
+        className={`${hideMobile ? 'pointer-events-none translate-y-4 opacity-0' : 'translate-y-0 opacity-100'} fixed z-50 max-w-[100dvw] transition duration-200 md:hidden ${mobileVariant === 'floating' || compactMobile ? 'bottom-[max(0.75rem,env(safe-area-inset-bottom))] right-3' : 'bottom-0 left-0 right-0 bg-[#087967]'}`}
       >
         <a
           href={mobileHref}
           data-wa-location="sticky-mobile" target="_blank" rel="noopener noreferrer"
-          aria-label={isEnglish ? 'Contact us on WhatsApp' : 'Contactar por WhatsApp'}
           title={isEnglish ? 'Contact us on WhatsApp' : 'Contactar por WhatsApp'}
-          className={`flex items-center justify-center gap-2 text-white text-sm font-semibold ${mobileVariant === 'floating' || compactMobile ? 'min-h-12 w-12 rounded-full bg-[#128C7E] px-3 shadow-[0_12px_30px_rgba(18,140,126,0.35)]' : 'w-full bg-[#25D366] px-4 py-3'}`}
+          className={`flex items-center justify-center gap-2 text-white text-sm font-semibold ${mobileVariant === 'floating' || compactMobile ? 'min-h-12 w-12 rounded-full bg-[#087967] px-3 shadow-[0_12px_30px_rgba(18,140,126,0.35)]' : 'w-full bg-[#087967] px-4 py-3'}`}
         >
           <WhatsAppIcon className="h-5 w-5 flex-none" />
           <span className={mobileVariant === 'floating' || compactMobile ? 'sr-only' : ''}>{mobileVariant === 'floating' ? 'WhatsApp' : (isEnglish ? 'Message us on WhatsApp' : 'Escríbenos por WhatsApp')}</span>

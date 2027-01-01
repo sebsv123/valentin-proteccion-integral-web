@@ -105,7 +105,7 @@ export default function ComoTeAyudamosPage() {
                   </div>
                   <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                     <Link href="/contacto" className="btn-primary">Solicitar orientación</Link>
-                    <a href={buildWhatsAppHref('Hola, quiero orientación sobre un seguro y información sobre seguros para mi situación.')} className="btn-whatsapp" aria-label="Consulta gratuita sin compromiso por WhatsApp"><WhatsAppIcon className="h-4 w-4" /> Hablar por WhatsApp</a>
+                    <a href={buildWhatsAppHref('Hola, quiero orientación sobre un seguro y información sobre seguros para mi situación.')} className="btn-whatsapp"><WhatsAppIcon className="h-4 w-4" /> Hablar por WhatsApp</a>
                   </div>
                 </div>
                 <div className="relative min-h-[360px]">
@@ -227,7 +227,7 @@ export default function ComoTeAyudamosPage() {
                   <div className="mt-6">
                     <WhatsAppLink
                       href="https://wa.me/34603448765?text=Hola%2C+quiero+una+consulta+gratuita+sobre+seguros"
-                      className="btn-whatsapp" aria-label="Consulta gratuita sin compromiso por WhatsApp"
+                      className="btn-whatsapp"
                       target="_blank"
                       rel="noopener noreferrer"
                     >

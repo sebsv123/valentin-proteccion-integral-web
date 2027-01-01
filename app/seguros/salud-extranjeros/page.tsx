@@ -115,12 +115,12 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
       <header className="fixed top-10 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl flex items-center justify-between h-16">
           <a href={en ? '/en' : '/'} className="min-w-0 truncate font-bold text-slate-900 text-sm tracking-tight sm:text-lg">
-            Valentín <span className="text-emerald-600">Protección Integral</span>
+            Valentín <span className="text-emerald-800">Protección Integral</span>
           </a>
           <div className="flex shrink-0 items-center gap-1">
             <a
               href={en ? '/seguros/salud-extranjeros' : '/en/insurance/health/foreigners'}
-              aria-label={en ? 'Ver la página en español' : 'View the page in English'}
+              aria-label={en ? 'ES · Ver la página en español' : 'EN · View the page in English'}
               className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg px-2 text-xs font-bold text-slate-700 transition-colors hover:bg-slate-100"
             >
               {en ? 'ES' : 'EN'}
@@ -129,7 +129,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
               href={wVisado}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-emerald-600 px-3 text-sm font-bold text-white transition-all hover:bg-emerald-700"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-emerald-800 px-3 text-sm font-bold text-white transition-all hover:bg-emerald-700"
             >
               <WhatsAppIcon className="h-4 w-4" />
               <span className="hidden sm:inline">{en ? 'Quote ' : 'Presupuesto '}</span>WhatsApp
@@ -203,7 +203,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
                       href={wVisado}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white px-10 py-5 rounded-2xl text-xl font-black transition-all shadow-xl shadow-emerald-500/20 w-full"
+                      className="inline-flex items-center justify-center gap-3 bg-emerald-800 hover:bg-emerald-700 text-white px-10 py-5 rounded-2xl text-xl font-black transition-all shadow-xl shadow-emerald-500/20 w-full"
                     >
                       <WhatsAppIcon className="w-6 h-6" />
                       {c.cta}
@@ -235,7 +235,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
 
               {/* Tarjeta tipo "Documento Oficial" (Imagen Real con Efecto Premium) */}
               <div className="hidden lg:block relative group perspective-1000">
-                <div className="absolute inset-0 bg-emerald-600/10 rounded-[40px] blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+                <div className="absolute inset-0 bg-emerald-800/10 rounded-[40px] blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
                 <div className="relative transform rotate-2 group-hover:rotate-0 transition-all duration-700 hover:scale-[1.02]">
                   <div className="relative">
                     <div className="relative bg-white p-2 rounded-[32px] shadow-[0_32px_64px_-16px_rgba(0,0,0,0.3)] border border-white/40 overflow-hidden">
@@ -338,14 +338,14 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
           <div className="container mx-auto px-4 max-w-5xl">
             <div className="text-center mb-10">
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">{c.profilesTitle}</h2>
-              <p className="text-slate-500 mt-3 max-w-xl mx-auto">{c.profilesIntro}</p>
+              <p className="text-slate-600 mt-3 max-w-xl mx-auto">{c.profilesIntro}</p>
             </div>
             <div className="grid sm:grid-cols-3 gap-6">
               {c.profiles.map((perfil, i) => (
                 <div key={i} className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow text-center">
                   <div className="text-4xl mb-4">{['🎓', '🏠', '💼'][i]}</div>
                   <h3 className="font-bold text-slate-900 text-lg mb-2">{perfil.title}</h3>
-                  <p className="text-slate-500 text-sm leading-relaxed">{perfil.desc}</p>
+                  <p className="text-slate-600 text-sm leading-relaxed">{perfil.desc}</p>
                 </div>
               ))}
             </div>
@@ -365,7 +365,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
               {c.guarantees.map((t, i) => (
                 <div key={i} className="bg-white p-12 rounded-[40px] shadow-sm border border-slate-100 hover:shadow-xl transition-all text-center group">
                   <div className="mb-8 w-24 h-24 rounded-3xl bg-slate-50 flex items-center justify-center mx-auto group-hover:bg-emerald-50 group-hover:scale-110 transition-all">
-                    {[Shield, Heart, FileText][i] && (() => { const Icon = [Shield, Heart, FileText][i]; return <Icon className="w-10 h-10 text-emerald-600" />; })()}
+                    {[Shield, Heart, FileText][i] && (() => { const Icon = [Shield, Heart, FileText][i]; return <Icon className="w-10 h-10 text-emerald-800" />; })()}
                   </div>
                   <p className="text-2xl font-bold text-slate-800 leading-tight">
                     {t}
@@ -392,11 +392,11 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
                     {i + 1}
                   </div>
                   <div className="relative z-10">
-                    <div className="w-20 h-20 rounded-full bg-emerald-600 text-white flex items-center justify-center text-3xl font-black mx-auto mb-6 shadow-xl shadow-emerald-600/20">
+                    <div className="w-20 h-20 rounded-full bg-emerald-800 text-white flex items-center justify-center text-3xl font-black mx-auto mb-6 shadow-xl shadow-emerald-600/20">
                       {i + 1}
                     </div>
                     <h3 className="text-2xl font-bold mb-3">{paso.t}</h3>
-                    <p className="text-slate-500 font-bold">{paso.d}</p>
+                    <p className="text-slate-600 font-bold">{paso.d}</p>
                   </div>
                 </div>
               ))}
@@ -407,7 +407,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
                 href={wVisado}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white px-10 py-5 rounded-2xl text-xl font-black transition-all shadow-xl shadow-emerald-600/20"
+                className="inline-flex items-center gap-3 bg-emerald-800 hover:bg-emerald-700 text-white px-10 py-5 rounded-2xl text-xl font-black transition-all shadow-xl shadow-emerald-600/20"
               >
                 <WhatsAppIcon className="w-6 h-6" />
                 {c.processCta}
@@ -443,7 +443,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
               href={buildWhatsAppHref(en ? "I want you to check whether my insurance is valid for immigration" : "Quiero que verifiquéis si mi seguro es válido para extranjería")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700
+              className="inline-flex items-center gap-2 bg-emerald-800 hover:bg-emerald-700
               text-white px-8 py-4 rounded-xl font-black transition-all shadow-lg"
             >
               <WhatsAppIcon className="w-5 h-5" />
@@ -456,14 +456,14 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
           <div className="container mx-auto px-4 max-w-5xl">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900">{c.statsTitle}</h2>
-              <p className="text-slate-500 mt-3">{c.statsIntro}</p>
+              <p className="text-slate-600 mt-3">{c.statsIntro}</p>
             </div>
             <div className="grid sm:grid-cols-3 gap-8 text-center">
               {c.stats.map((stat, i) => (
                   <div key={i} className="bg-slate-50 rounded-[32px] p-10 border border-slate-100">
                     <div className="text-4xl mb-3">{['✅', '⚡', '🛡️'][i]}</div>
                     <p className="text-5xl font-black text-slate-900 mb-2">{stat.num}</p>
-                    <p className="text-slate-500 font-bold text-sm">{stat.label}</p>
+                    <p className="text-slate-600 font-bold text-sm">{stat.label}</p>
                   </div>
               ))}
             </div>
@@ -476,7 +476,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">
               {c.urgencyTitle}
             </h2>
-            <p className="text-slate-500 mb-10">
+            <p className="text-slate-600 mb-10">
               {c.urgencyIntro}
             </p>
             <div className="grid sm:grid-cols-2 gap-6">
@@ -490,7 +490,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
               >
                 <span className="text-4xl">🚨</span>
                   <span className="text-lg font-extrabold text-red-700">{c.urgent.title}</span>
-                  <span className="text-sm text-slate-500 font-medium">{c.urgent.desc}</span>
+                  <span className="text-sm text-slate-600 font-medium">{c.urgent.desc}</span>
                 <span className="inline-flex items-center gap-2 mt-2 bg-red-600 text-white
                 px-5 py-2 rounded-xl text-sm font-black group-hover:bg-red-700 transition-all">
                   <WhatsAppIcon className="w-4 h-4" />
@@ -508,8 +508,8 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
               >
                 <span className="text-4xl">📅</span>
                   <span className="text-lg font-extrabold text-emerald-700">{c.planned.title}</span>
-                  <span className="text-sm text-slate-500 font-medium">{c.planned.desc}</span>
-                <span className="inline-flex items-center gap-2 mt-2 bg-emerald-600 text-white
+                  <span className="text-sm text-slate-600 font-medium">{c.planned.desc}</span>
+                <span className="inline-flex items-center gap-2 mt-2 bg-emerald-800 text-white
                 px-5 py-2 rounded-xl text-sm font-black group-hover:bg-emerald-700 transition-all">
                   <WhatsAppIcon className="w-4 h-4" />
                   {c.write}
@@ -595,7 +595,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
                 />
               </div>
               <div>
-                <p className="text-emerald-600 font-black uppercase tracking-widest text-sm mb-4">{c.identityKicker}</p>
+                <p className="text-emerald-800 font-black uppercase tracking-widest text-sm mb-4">{c.identityKicker}</p>
                 <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 mb-8 leading-tight">
                   {c.identityTitle}
                 </h2>
@@ -638,7 +638,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
               href={wVisado}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white px-10 py-5 rounded-2xl text-xl font-black transition-all shadow-2xl shadow-emerald-600/20"
+              className="inline-flex items-center gap-3 bg-emerald-800 hover:bg-emerald-700 text-white px-10 py-5 rounded-2xl text-xl font-black transition-all shadow-2xl shadow-emerald-600/20"
             >
               <WhatsAppIcon className="w-6 h-6" />
               {c.finalCta}
@@ -658,7 +658,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
 
       </main>
 
-      <footer className="bg-slate-950 text-slate-500 py-12 border-t border-slate-900">
+      <footer className="bg-slate-950 text-slate-300 py-12 border-t border-slate-900">
         <div className="container mx-auto px-4 text-center">
           <p className="font-bold text-white mb-4">Valentín Protección Integral</p>
           <p className="text-sm">© 2026 · {en ? 'Officially registered insurance guidance' : 'Orientación de seguros con registro oficial'} · NIF 79234434D · Boadilla del Monte, Madrid</p>
@@ -678,7 +678,7 @@ export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 
           href={wVisado}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center justify-center gap-3 bg-emerald-600 text-white py-4 rounded-xl font-black shadow-lg"
+          className="flex items-center justify-center gap-3 bg-emerald-800 text-white py-4 rounded-xl font-black shadow-lg"
         >
           <WhatsAppIcon className="w-5 h-5" />
           {c.cta.replace(' ahora', '')}
