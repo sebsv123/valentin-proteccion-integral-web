@@ -37,7 +37,7 @@
 .destinationCopy p { max-width: 500px; margin: 2rem 0 2.5rem; color: #4b606c; font-size: 1rem; line-height: 1.9; }
 .growingSection { padding: 9rem 0 11rem; background: #07365d; color: white; text-align: center; }
 .growingSection .eyebrow { color: #8dd3c9; }
-.growingIcon { width: 42px; height: 42px; margin: 0 auto 2rem; color: #9f5009; stroke-width: 1; }
+.growingIcon { width: 42px; height: 42px; margin: 0 auto 2rem; color: #ffb666; stroke-width: 1; }
 .growingSection h2 { max-width: 900px; margin: 0 auto; color: #fff; font-size: clamp(2.5rem, 4.4vw, 5rem); }
 .upcomingInner { width: min(100%, 1180px); margin: 0 auto; padding: 0 1rem; text-align: left; }
 .upcomingInner > .eyebrow { color: #8dd3c9; text-align: center; }
@@ -45,7 +45,7 @@
 .upcomingLead { max-width: 660px; margin: 2rem auto 0; color: rgba(255,255,255,.78); font-size: 1rem; line-height: 1.8; text-align: center; }
 .upcomingList { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 2rem; margin-top: 5rem; border-top: 1px solid rgba(141,211,201,.42); }
 .upcomingDestination { display: grid; grid-template-columns: 2.2rem 1fr; gap: .7rem; align-items: baseline; min-width: 0; padding: 1.45rem 0 1.6rem; border-bottom: 1px solid rgba(141,211,201,.28); }
-.upcomingDestination span { color: #9f5009; font-size: .68rem; font-weight: 800; letter-spacing: .12em; }
+.upcomingDestination span { color: #ffb666; font-size: .68rem; font-weight: 800; letter-spacing: .12em; }
 .upcomingDestination strong { color: #fff; font-family: var(--font-heading), serif; font-size: clamp(1.35rem, 2vw, 2rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.05; }
 @media (max-width: 900px) {
   .hubHero { padding: 2rem 0 5rem; }

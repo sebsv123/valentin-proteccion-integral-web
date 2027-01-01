@@ -137,7 +137,7 @@ export function CookieBanner() {
       <div
         className={`
           fixed right-4 left-4 md:left-auto md:w-[420px] z-[100]
-          animate-in slide-in-from-bottom-4 fade-in duration-500 overflow-y-auto
+          cookie-notice-enter overflow-y-auto
         `}
         style={{
           bottom: 'calc(1rem + var(--cookie-visual-viewport-bottom-gap, 0px) + env(safe-area-inset-bottom))',

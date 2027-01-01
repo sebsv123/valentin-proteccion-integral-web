@@ -461,6 +461,8 @@ img { max-width: 100%; height: auto; }
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    transition-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
@@ -474,4 +476,18 @@ img { max-width: 100%; height: auto; }
     opacity: 1;
     transform: none;
   }
+}
+
+/* Keep controls opaque and legible throughout the entrance. */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes cookie-notice-enter {
+    from { transform: translateY(1rem); }
+    to { transform: translateY(0); }
+  }
+  .cookie-notice-enter { animation: cookie-notice-enter 240ms ease-out; }
+}
+
+/* Allow for the sticky header and contact bar without changing fragment offsets. */
+:is(a, button, input, summary, select, textarea, [tabindex]):focus-visible {
+  scroll-margin-block: 9rem 4rem;
 }
