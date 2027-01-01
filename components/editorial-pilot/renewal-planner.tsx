@@ -1,4 +1,6 @@
 'use client';
+import { ReferralLink } from '@/components/extranjeros/blueprint-referral';
+import { getForeignersIntakePath } from '@/lib/foreigners-intake';
 import { useToolCycle } from './use-tool-cycle';
 import { useRef, useState } from 'react';
 import {
@@ -229,6 +231,15 @@ export function RenewalPlanner({ locale }: { locale: PilotLocale }) {
               ? 'Two generic preparation events only. No official or contractual deadlines, names or answers. Nothing is synchronised automatically.'
               : 'Solo dos eventos genéricos de preparación. Sin plazos oficiales/contractuales, nombres o respuestas. No se sincroniza nada automáticamente.'}
           </p>
+          <div className={styles.actions}>
+            <ReferralLink
+              prefetch={false}
+              className="font-bold underline"
+              href={getForeignersIntakePath(locale, 'renewal-family')}
+            >
+              {en ? 'Review my cover for renewal' : 'Revisar mi seguro para la renovación'}
+            </ReferralLink>
+          </div>
         </>
       )}
     </section>

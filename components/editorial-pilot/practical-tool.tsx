@@ -172,7 +172,11 @@ export function PracticalTool({
                   )
                 }
               >
-                {result.searching ? copy.contactStudy : copy.contactInsurance}
+                {id === 'senior'
+                  ? locale === 'en'
+                    ? 'Discuss my options on WhatsApp'
+                    : 'Consultar mis opciones por WhatsApp'
+                  : result.searching ? copy.contactStudy : copy.contactInsurance}
               </a>
               <button type="button" onClick={copyResult}>
                 {copy.copy}
