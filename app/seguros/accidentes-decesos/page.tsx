@@ -7,7 +7,7 @@ import { StickyWhatsApp } from "@/components/sticky-whatsapp";
 import { buildWhatsAppHref } from "@/lib/products";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { WhatsAppIcon } from "@/components/ui/whatsapp-icon";
-import GuaranteeBadge from "@/components/GuaranteeBadge";
+import Link from "next/link";
 import GarantiasSection from "@/components/GarantiasSection";
 import GoogleReviewsWidget from "@/components/GoogleReviewsWidget";
 import { Sparkles, CheckCircle2, Clock, Shield, Heart, AlertTriangle, Users, Umbrella, Activity, Award, TrendingUp, Phone, Package } from "lucide-react";
@@ -15,7 +15,7 @@ import { Sparkles, CheckCircle2, Clock, Shield, Heart, AlertTriangle, Users, Umb
 export const metadata: Metadata = {
   title: "Seguro de Accidentes y Decesos en Madrid | Valentín",
   description: "Seguro de accidentes y decesos en Madrid, con capitales, garantías y condiciones según la modalidad.",
-  keywords: ["pack accidentes decesos Madrid","seguro accidentes decesos combinado","proteccion completa familia Madrid"],
+  keywords: ["accidentes y decesos Madrid", "seguro de accidentes", "servicio funerario"],
   alternates: { canonical: "https://valentinproteccionintegral.com/seguros/accidentes-decesos" },
   openGraph: {
     images: [corporateSocialImage],
@@ -41,7 +41,7 @@ const serviceSchema = {
 export const dynamic = "force-static";
 
 export default function AccidentesDecesosPage() {
-  const wCotiza = buildWhatsAppHref("Hola, quiero información sobre el pack accidentes + decesos en Madrid.");
+  const wCotiza = buildWhatsAppHref("Hola, quisiera revisar las coberturas de accidentes y decesos y saber qué opciones hay para ambas necesidades.");
 
   return (
     <>
@@ -56,7 +56,7 @@ export default function AccidentesDecesosPage() {
           <div className="absolute inset-0">
             <Image
               src="https://images.pexels.com/photos/7642200/pexels-photo-7642200.jpeg?auto=compress&cs=tinysrgb&w=1600"
-              alt="Familia protegida en casa Madrid - Seguro accidentes y decesos"
+              alt="Familia en casa"
               fill
               className="object-cover opacity-30"
               priority
@@ -72,21 +72,18 @@ export default function AccidentesDecesosPage() {
               <div>
                 {/* Guarantee Badge */}
                 <div className="mb-8">
-                  <GuaranteeBadge type="accidentes-decesos" />
+                  <span className="font-semibold text-amber-300">Dos necesidades de protección</span>
                 </div>
                 
                 {/* H1 potente */}
-                <h1 className="text-[56px] sm:text-[64px] lg:text-[72px] font-bold text-white leading-[0.95] tracking-tight mb-6">
-                  Seguro Accidentes y Decesos Madrid:
-                  <br />
-                  <span className="text-amber-400">Pack Familiar Completo</span>
+                <h1 className="text-[42px] sm:text-[56px] lg:text-[64px] font-bold text-white leading-[0.95] tracking-tight mb-6">
+                  Seguro de accidentes y decesos en Madrid
                 </h1>
                 
                 {/* Subheadline clara */}
                 <p className="text-xl sm:text-2xl text-white/80 leading-relaxed mb-10 max-w-lg">
-                  Opciones de protección para ti y tu familia, según modalidad.
-                  <br />
-                  <span className="text-white/60">Hoy y mañana, siempre cubiertos.</span>
+                  ¿Buscas una indemnización por accidente y también quieres prever el sepelio?
+                  Revisa qué activa cada garantía, quién recibe la prestación y qué capital se aplica.
                 </p>
                 
                 {/* CTAs con alto contraste */}
@@ -95,13 +92,13 @@ export default function AccidentesDecesosPage() {
                     href={wCotiza}
                     className="group inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 px-8 py-4 rounded-xl text-lg font-semibold transition-all shadow-lg shadow-amber-500/20 hover:shadow-xl hover:shadow-amber-500/30 hover:-translate-y-0.5"
                   >
-                    Cotizar Pack
+                    Pedir orientación
                   </a>
                   <a 
                     href="#pack"
                     className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm text-white px-8 py-4 rounded-xl text-lg font-medium border border-white/20 hover:bg-white/20 transition-all"
                   >
-                    Ver coberturas
+                    Comparar coberturas
                   </a>
                 </div>
                 
@@ -109,7 +106,7 @@ export default function AccidentesDecesosPage() {
                 <div className="flex flex-wrap gap-3">
                   <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 text-white/80 text-sm border border-white/10">
                     <CheckCircle2 className="w-4 h-4 text-amber-400" />
-                    Un solo precio
+                    Capitales y límites
                   </span>
                   <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 text-white/80 text-sm border border-white/10">
                     <Clock className="w-4 h-4 text-amber-400" />
@@ -127,7 +124,7 @@ export default function AccidentesDecesosPage() {
                 <div className="relative rounded-2xl overflow-hidden shadow-2xl shadow-amber-500/20 border border-white/10">
                   <Image
                     src="https://images.pexels.com/photos/4609037/pexels-photo-4609037.jpeg?auto=compress&cs=tinysrgb&w=800"
-                    alt="Familia feliz protegida - Pack seguro accidentes y decesos Madrid"
+                    alt="Familia reunida"
                     width={600}
                     height={500}
                     className="w-full h-auto object-cover"
@@ -140,19 +137,25 @@ export default function AccidentesDecesosPage() {
         </section>
 
         {/* BLOQUE DEL PACK — Explicación clara */}
-        <section id="pack" className="py-24 bg-white">
+        <section id="pack" tabIndex={-1} className="scroll-mt-24 py-24 bg-white">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
             <div className="text-center mb-16">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-50 border border-amber-100 text-amber-700 text-sm mb-6">
                 <Package className="w-4 h-4" />
-                Una solución combinada
+                Dos coberturas distintas
               </div>
               <h2 className="text-[40px] sm:text-[48px] font-bold text-slate-900 leading-tight mb-4">
-                Un pack, doble protección
+                ¿Qué diferencia hay entre accidentes y decesos?
               </h2>
               <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-                No tienes que elegir entre protegerte a ti o cuidar de tu familia. 
-                Este pack reúne dos necesidades distintas; conviene revisar sus capitales y condiciones por separado.
+                Por ejemplo, si una caída causa una invalidez sin fallecimiento, revisa la garantía de invalidez por accidente.
+                Si la persona fallece por enfermedad, consulta el seguro de decesos. La garantía de muerte por accidente
+                exige una causa accidental cubierta.
+              </p>
+              <p className="mt-4 text-sm text-slate-700">
+                Ley de Contrato de Seguro, artículos{' '}
+                <a className="underline" href="https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#aciento">100 sobre accidentes</a> y{' '}
+                <a className="underline" href="https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#acientoseisbis">106 bis sobre decesos</a>.
               </p>
             </div>
             
@@ -164,15 +167,15 @@ export default function AccidentesDecesosPage() {
                 </div>
                 <h3 className="text-2xl font-bold text-slate-900 mb-3">Accidentes</h3>
                 <p className="text-slate-600 leading-relaxed mb-6">
-                  Cubre el imprevisto de hoy. Desde una caída en casa hasta un accidente de tráfico. 
-                  Invalidez, gastos médicos u hospitalización pueden formar parte de la modalidad contratada.
+                  Si una lesión se debe a un accidente cubierto, la prestación depende de sus consecuencias
+                  y de las garantías contratadas. Comprueba en la póliza los siguientes puntos.
                 </p>
                 <ul className="space-y-3">
                   {[
-                    "Muerte por accidente según modalidad",
-                    "Invalidez permanente según modalidad",
-                    "Gastos médicos según modalidad",
-                    "Hospitalización según modalidad"
+                    "Beneficiarios en caso de fallecimiento accidental",
+                    "Grados de invalidez cubiertos",
+                    "Gastos sanitarios expresamente cubiertos",
+                    "Condiciones de hospitalización, si se incluye"
                   ].map((item, i) => (
                     <li key={i} className="flex items-center gap-3 text-slate-700">
                       <CheckCircle2 className="w-5 h-5 text-amber-500 flex-shrink-0" />
@@ -189,15 +192,15 @@ export default function AccidentesDecesosPage() {
                 </div>
                 <h3 className="text-2xl font-bold text-slate-900 mb-3">Decesos</h3>
                 <p className="text-slate-600 leading-relaxed mb-6">
-                  Protege a tu familia del mañana. El servicio funerario, el capital y la asistencia dependen
-                  de la modalidad contratada.
+                  Ante el fallecimiento de la persona asegurada, la aseguradora presta los servicios funerarios
+                  pactados dentro de los límites del contrato. Revisa estos aspectos.
                 </p>
                 <ul className="space-y-3">
                   {[
-                    "Capital según modalidad",
-                    "Servicio funerario según modalidad",
+                    "Capital para el sepelio",
+                    "Servicios funerarios pactados",
                     "Repatriación cuando esté incluida",
-                    "Gestión del trámite según garantías"
+                    "Trámites incluidos y teléfono de asistencia"
                   ].map((item, i) => (
                     <li key={i} className="flex items-center gap-3 text-slate-700">
                       <CheckCircle2 className="w-5 h-5 text-slate-500 flex-shrink-0" />
@@ -219,19 +222,19 @@ export default function AccidentesDecesosPage() {
                 Activación según póliza
               </div>
               <h2 className="text-[40px] sm:text-[48px] font-bold text-slate-900 leading-tight mb-4">
-                Accidentes
+                Cómo valorar la protección por accidente
               </h2>
               <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-                Porque el imprevisto no avisa. Estés donde estés, estás cubierto.
+                Pregunta qué actividades y desplazamientos cubre la póliza y qué exclusiones se aplican.
               </p>
             </div>
             
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div className="grid min-[520px]:grid-cols-2 lg:grid-cols-4 gap-6">
               {[
-                { icon: Activity, title: "Fallecimiento", desc: "Capital según modalidad" },
-                { icon: Shield, title: "Invalidez", desc: "Según modalidad" },
-                { icon: Umbrella, title: "Gastos médicos", desc: "Según modalidad" },
-                { icon: Clock, title: "Hospital", desc: "Según modalidad" },
+                { icon: Activity, title: "Fallecimiento", desc: "¿Qué capital recibirían los beneficiarios si la muerte se debe a un accidente cubierto?" },
+                { icon: Shield, title: "Invalidez", desc: "¿Qué baremo determina la indemnización por una lesión permanente?" },
+                { icon: Umbrella, title: "Gastos médicos", desc: "¿Se incluye asistencia sanitaria por accidente y con qué límites?" },
+                { icon: Clock, title: "Hospitalización", desc: "Si existe una indemnización por ingreso, ¿desde qué día se aplica?" },
               ].map((item, i) => (
                 <div key={i} className="bg-white rounded-xl p-6 border border-slate-100 text-center">
                   <div className="w-12 h-12 rounded-lg bg-amber-50 flex items-center justify-center mb-4 mx-auto">
@@ -254,19 +257,21 @@ export default function AccidentesDecesosPage() {
                 Tranquilidad familiar
               </div>
               <h2 className="text-[40px] sm:text-[48px] font-bold text-slate-900 leading-tight mb-4">
-                Decesos
+                Si ya tienes un seguro de decesos
               </h2>
               <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-                Porque tu familia merece estar protegida. Previsión y tranquilidad.
+                Antes de añadir otra cobertura, comprueba qué servicios tienes contratados y si ya figura alguna
+                garantía por accidente. Si solo buscas organizar el sepelio, consulta el{' '}
+                <Link href="/seguros/decesos" className="font-semibold text-slate-900 underline">seguro de decesos en Madrid</Link>.
               </p>
             </div>
             
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div className="grid min-[520px]:grid-cols-2 lg:grid-cols-4 gap-6">
               {[
-                { icon: Users, title: "Capital", desc: "Según modalidad" },
-                { icon: Heart, title: "Funeral", desc: "Según modalidad" },
-                { icon: Umbrella, title: "Repatriación", desc: "Si está incluida" },
-                { icon: CheckCircle2, title: "Gestión", desc: "Trámite completo" },
+                { icon: Users, title: "Capital", desc: "¿Está actualizado para tu localidad?" },
+                { icon: Heart, title: "Funeral", desc: "¿Qué servicios están incluidos en el sepelio?" },
+                { icon: Umbrella, title: "Repatriación", desc: "¿Está incluida para el destino que necesitas?" },
+                { icon: CheckCircle2, title: "Asistencia", desc: "¿A quién debe llamar la familia en caso de fallecimiento?" },
               ].map((item, i) => (
                 <div key={i} className="bg-slate-50 rounded-xl p-6 border border-slate-100 text-center">
                   <div className="w-12 h-12 rounded-lg bg-white flex items-center justify-center mb-4 mx-auto shadow-sm">
@@ -310,9 +315,9 @@ export default function AccidentesDecesosPage() {
                 </h2>
                 
                 <p className="text-lg text-slate-600 leading-relaxed mb-6">
-                  Te ayudamos a encontrar el pack que mejor se adapta a ti. 
-                  Explicamos cada cobertura con claridad, sin tecnicismos, 
-                  para que tomes la mejor decisión para ti y tu familia.
+                  En VPI te ayudamos a distinguir el capital por fallecimiento accidental del capital destinado
+                  al sepelio. Si te interesan ambas protecciones, confirma si la propuesta las reúne en un contrato
+                  o si necesitas pólizas separadas.
                 </p>
                 
                 <div className="space-y-4 mb-8">
@@ -320,7 +325,7 @@ export default function AccidentesDecesosPage() {
                     <div className="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center">
                       <CheckCircle2 className="w-5 h-5 text-amber-600" />
                     </div>
-                    <span className="text-slate-700">+10 años de experiencia</span>
+                    <span className="text-slate-700">Revisión de garantías</span>
                   </div>
                   <div className="flex items-center gap-3">
                     <div className="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center">
@@ -332,7 +337,7 @@ export default function AccidentesDecesosPage() {
                     <div className="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center">
                       <TrendingUp className="w-5 h-5 text-amber-600" />
                     </div>
-                    <span className="text-slate-700">Familias protegidas</span>
+                    <span className="text-slate-700">Orientación para familias</span>
                   </div>
                 </div>
                 
@@ -351,22 +356,20 @@ export default function AccidentesDecesosPage() {
           
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-4xl relative z-10 text-center">
             <h2 className="text-[40px] sm:text-[48px] font-bold text-slate-900 leading-tight mb-6">
-              Protección adecuada,
-              <br />
-              <span className="text-amber-500">un solo paso</span>
+              ¿Necesitas ambas coberturas?
             </h2>
             
             <p className="text-xl text-slate-600 mb-10 max-w-2xl mx-auto">
-              Un WhatsApp y te orientamos sobre las modalidades disponibles.
+              Podemos ayudarte a revisar qué cubre cada propuesta y qué protecciones ya tienes.
               <br />
-              Revisa el pack y sus condiciones para tu situación.
+              No envíes documentos personales ni información médica por WhatsApp.
             </p>
             
             <a 
               href={wCotiza}
               className="group inline-flex items-center gap-3 bg-amber-500 hover:bg-amber-600 text-white px-10 py-5 rounded-xl text-xl font-semibold transition-all shadow-xl shadow-amber-500/20 hover:shadow-2xl hover:shadow-amber-500/30 hover:-translate-y-1"
             >
-              Cotizar Pack Ahora
+              Consultar ambas coberturas
             </a>
             
             {/* Badges finales */}
@@ -392,7 +395,7 @@ export default function AccidentesDecesosPage() {
         </section>
 
         {/* RESEÑAS GOOGLE */}
-        <GoogleReviewsWidget title="Opiniones de clientes sobre seguro accidentes y decesos" />
+        <GoogleReviewsWidget title="Opiniones de clientes de VPI" />
 
         {/* GARANTÍAS PREMIUM */}
         <GarantiasSection brandColor="#f59e0b" />
