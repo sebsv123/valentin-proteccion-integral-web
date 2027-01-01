@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from 'framer-motion';
-import { useEffect, useState } from 'react';
+import { useReviewRotation } from './review-rotation';
 import { trackForeignersPartner } from '@/lib/foreigners-partner-analytics';
 import type { GoogleReview } from '@/lib/google-reviews';
 
@@ -75,18 +75,8 @@ export function GoogleReviewsCarousel({
   allReviewsUrl,
   locale = 'es',
 }: GoogleReviewsCarouselProps) {
-  const [activeIndex, setActiveIndex] = useState(0);
   const count = reviews.length;
-
-  useEffect(() => {
-    if (count === 0) return undefined;
-
-    const interval = window.setInterval(() => {
-      setActiveIndex((current) => (current + 1) % count);
-    }, 5500);
-
-    return () => window.clearInterval(interval);
-  }, [count]);
+  const { index: activeIndex, select: setActiveIndex, control, reduced } = useReviewRotation(count, locale);
 
   if (count === 0) return null;
 
@@ -119,10 +109,11 @@ export function GoogleReviewsCarousel({
         >
           {locale === 'en' ? 'View all on Google →' : 'Ver todas en Google →'}
         </a>
+        {control}
       </div>
 
       <div className="hidden grid-cols-3 gap-6 md:grid">
-        <AnimatePresence mode="wait">
+        <AnimatePresence initial={false} mode="wait">
           {visibleReviews.map((review, index) => (
             <motion.div
               key={`${activeIndex}-${index}`}
@@ -130,7 +121,7 @@ export function GoogleReviewsCarousel({
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -16 }}
-              transition={{ duration: 0.4, delay: 0.08 * index }}
+              transition={reduced ? { duration: 0 } : { duration: 0.4, delay: 0.08 * index }}
             >
               <ReviewCard review={review} />
             </motion.div>
@@ -139,13 +130,13 @@ export function GoogleReviewsCarousel({
       </div>
 
       <div className="md:hidden">
-        <AnimatePresence mode="wait">
+        <AnimatePresence initial={false} mode="wait">
           <motion.div
             key={activeIndex}
             initial={{ opacity: 0, x: 40 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: -40 }}
-            transition={{ duration: 0.35 }}
+            transition={reduced ? { duration: 0 } : { duration: 0.35 }}
           >
             <ReviewCard review={reviews[activeIndex]} />
           </motion.div>
@@ -163,15 +154,16 @@ export function GoogleReviewsCarousel({
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
           </svg>
         </button>
-        <div className="flex items-center gap-2">
+        <div className="flex min-w-0 flex-wrap items-center justify-center gap-1">
           {reviews.map((review, index) => (
             <button
               key={`${review.author_name}-${index}`}
               type="button"
+              aria-current={activeIndex === index ? "true" : undefined}
               onClick={() => setActiveIndex(index)}
               aria-label={locale === 'en' ? `View review ${index + 1}` : `Ver reseña ${index + 1}`}
               className={`h-6 w-6 border-8 border-transparent bg-clip-padding origin-center rounded-full transition-all duration-300 ${
-                index === activeIndex ? 'ring-1 ring-blue-600 bg-blue-600' : 'bg-gray-300 opacity-60 hover:opacity-80'
+                index === activeIndex ? 'ring-1 ring-blue-600 bg-blue-600' : 'bg-slate-500 hover:bg-slate-700'
               }`}
             />
           ))}

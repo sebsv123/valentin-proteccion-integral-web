@@ -15,7 +15,7 @@ try {
     return local && req.method() === 'GET' ? route.continue() : route.abort();
   });
   const paths = [
-    '/seguros', '/en/insurance', '/contacto', '/en/contact', '/seguros/decesos',
+    '/opiniones', '/en/reviews', '/seguros', '/en/insurance', '/contacto', '/en/contact', '/seguros/decesos',
     '/en/insurance/pet-insurance', '/seguros/mascotas', '/en/business/health-insurance',
     '/empresas/salud', '/internacional', '/en/international/india',
     '/visados/seguro-medico/requisitos-consulares', '/en/visa-health-insurance/consulate-requirements',
@@ -32,6 +32,17 @@ try {
     assert.deepEqual(violations, [], path + ' ' + JSON.stringify(violations));
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 390, path);
     assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).scrollBehavior), 'auto', path);
+    if (path === '/opiniones' || path === '/en/reviews') {
+      const en = path === '/en/reviews';
+      const play = page.getByRole('button', { name: en ? 'Play reviews' : 'Reproducir reseñas', exact: true }).first();
+      await play.focus();
+      await play.press('Enter');
+      const pause = page.getByRole('button', { name: en ? 'Pause reviews' : 'Pausar reseñas', exact: true }).first();
+      await pause.press('Space');
+      assert(await play.isVisible());
+      await page.getByRole('button', { name: en ? 'Next review' : 'Siguiente reseña', exact: true }).first().press('Enter');
+      assert(await play.isVisible());
+    }
     if (path === '/seguros/mascotas') {
       const link = page.locator('a[href="#atencion-veterinaria"]');
       await link.focus();

@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useReviewRotation } from './review-rotation'
 import { motion, AnimatePresence } from 'framer-motion'
 
 interface Review {
@@ -37,14 +37,8 @@ function Stars({ rating }: { rating: number }) {
 }
 
 export default function ReviewsCarousel({ reviews, rating, user_ratings_total, locale = 'es' }: Props) {
-  const [current, setCurrent] = useState(0)
-  const total = reviews.length
-
-  useEffect(() => {
-    if (total === 0) return
-    const timer = setInterval(() => setCurrent(prev => (prev + 1) % total), 5500)
-    return () => clearInterval(timer)
-  }, [total])
+  const total = reviews.length;
+  const { index: current, select: setCurrent, control, reduced } = useReviewRotation(total, locale);
 
   if (total === 0) return null
 
@@ -75,18 +69,19 @@ export default function ReviewsCarousel({ reviews, rating, user_ratings_total, l
         >
           {locale === 'en' ? 'See all on Google →' : 'Ver todas en Google →'}
         </a>
+        {control}
       </div>
 
       {/* Desktop: 3 tarjetas */}
       <div className="hidden md:grid grid-cols-3 gap-6">
-        <AnimatePresence mode="wait">
+        <AnimatePresence initial={false} mode="wait">
           {visibleDesktop.map((review, i) => (
             <motion.div
               key={`${current}-${i}`}
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -16 }}
-              transition={{ duration: 0.4, delay: i * 0.08 }}
+              transition={reduced ? { duration: 0 } : { duration: 0.4, delay: i * 0.08 }}
               className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 flex flex-col"
             >
               <Stars rating={review.rating} />
@@ -120,13 +115,13 @@ export default function ReviewsCarousel({ reviews, rating, user_ratings_total, l
 
       {/* Móvil: 1 tarjeta */}
       <div className="md:hidden">
-        <AnimatePresence mode="wait">
+        <AnimatePresence initial={false} mode="wait">
           <motion.div
             key={current}
             initial={{ opacity: 0, x: 40 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: -40 }}
-            transition={{ duration: 0.35 }}
+            transition={reduced ? { duration: 0 } : { duration: 0.35 }}
             className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100"
           >
             <Stars rating={reviews[current].rating} />
@@ -168,16 +163,17 @@ export default function ReviewsCarousel({ reviews, rating, user_ratings_total, l
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
           </svg>
         </button>
-        <div className="flex gap-2 items-center">
+        <div className="flex min-w-0 flex-wrap items-center justify-center gap-1">
           {reviews.map((_, i) => (
             <button
               key={i}
+              aria-current={current === i ? "true" : undefined}
               onClick={() => setCurrent(i)}
               aria-label={`${locale === 'en' ? 'View review' : 'Ver reseña'} ${i + 1}`}
               className={`h-6 w-6 border-8 border-transparent bg-clip-padding rounded-full transition-all duration-300 origin-center ${
                 i === current
                   ? 'bg-blue-600 ring-1 ring-blue-600'
-                  : 'bg-gray-300 opacity-60 hover:opacity-80'
+                  : 'bg-slate-500 hover:bg-slate-700'
               }`}
             />
           ))}
