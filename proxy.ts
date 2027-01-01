@@ -24,6 +24,8 @@ const internalEnglishPaths = new Set([
   '/en/para/jovenes-profesionales',
   '/en/para/seniors',
   '/en/extranjeros/alquileres',
+  '/en/seguros/accidentes',
+  '/en/seguros/accidentes/pyme-autonomos',
 ]);
 
 export default function proxy(request: NextRequest) {

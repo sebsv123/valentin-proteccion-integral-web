@@ -1,4 +1,5 @@
 "use client";
+import { ProductContactLink } from '@/components/product-contact-link';
 import { referralPartnerName } from '@/lib/blueprint-referral';
 
 import Link from 'next/link';
@@ -56,7 +57,7 @@ export function FAQAccordion({ items, contextualLinks = false, locale = 'es', pr
                 {contextualLinks ? (
                   <div className="mt-5 flex flex-wrap gap-3">
                     <a href={whatsAppHref(locale === 'en' ? `Hello, I have a question about: ${item.q}` : `Hola, tengo una duda sobre: ${item.q}`)} className="btn-whatsapp !px-4 !py-3 text-sm"><WhatsAppIcon className="h-4 w-4" /> {locale === 'en' ? 'Chat on WhatsApp' : 'Hablar por WhatsApp'}</a>
-                    <Link href={referralHref(locale === 'en' ? '/en/contact' : '/contacto')} className="btn-ghost !px-4 !py-3 text-sm">{copy.ask}</Link>
+                    <ProductContactLink href={referralHref(locale === 'en' ? '/en/contact' : '/contacto')} className="btn-ghost !px-4 !py-3 text-sm">{copy.ask}</ProductContactLink>
                     <Link href={referralHref(locale === 'en' ? '/en/insurance/health' : '/seguros/salud')} className="btn-ghost !px-4 !py-3 text-sm">{copy.productLinks[0]}</Link>
                     
                     <Link href={referralHref(locale === 'en' ? '/en/insurance/pet-insurance' : '/seguros/mascotas')} className="btn-ghost !px-4 !py-3 text-sm">{copy.productLinks[1]}</Link>

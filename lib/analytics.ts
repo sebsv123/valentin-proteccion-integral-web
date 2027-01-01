@@ -1,5 +1,5 @@
 import { analyticsAllowed } from './consent.ts';
-import { publicFields, sendHit } from './measurement.ts';
+import { businessHealthContext, publicFields, sendHit } from './measurement.ts';
 /**
  * Consent-aware local instrumentation and GA4 events
  */
@@ -92,4 +92,16 @@ export function trackB2BEvent(eventName: string, params?: Record<string, unknown
     area: 'b2b',
     ...params,
   });
+}
+
+// The submitted milestone is a funnel step. Only submitLead records a lead.
+export function trackHealthProposal(stage: 'started' | 'validation' | 'delivery' | 'submitted') {
+  const context = businessHealthContext();
+  if (!context) return false;
+  if (stage === 'validation' || stage === 'delivery') {
+    trackB2BEvent('b2b_proposal_error', { ...context, action: stage });
+  } else {
+    trackB2BEvent(stage === 'started' ? 'b2b_proposal_started' : 'b2b_proposal_submitted', context);
+  }
+  return true;
 }

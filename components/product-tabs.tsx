@@ -2,11 +2,9 @@
 
 import { useState } from 'react';
 import { Check, ChevronRight, FileText, HelpCircle, Layers3, LifeBuoy, Lightbulb, Scale } from 'lucide-react';
-import { productCompare } from '@/lib/product-comparison';
+import type { ProductCompareConfig } from '@/lib/product-comparison';
 import { buildWhatsAppHref } from '@/lib/products';
 import { WhatsAppIcon } from './ui/whatsapp-icon';
-import { translateProductText } from '@/lib/product-locales';
-import { useLocale } from 'next-intl';
 
 const icons = {
   modalidades: Layers3,
@@ -42,15 +40,18 @@ const tagColors: Record<string, string> = {
   'Viajeros frecuentes': 'bg-[rgba(76,175,80,0.1)] text-[#2E7D32]',
 };
 
-export function ProductTabs({ slug, locale }: { slug: string; locale?: 'es'|'en' }) {
-  const config = productCompare[slug];
-  const en = locale ? locale === 'en' : useLocale() === 'en';
+export function ProductTabs({ slug, locale, config, whatsappMessage }: {
+  slug: string;
+  locale: 'es' | 'en';
+  config: ProductCompareConfig;
+  whatsappMessage: string;
+}) {
+  const en = locale === 'en';
   const [active, setActive] = useState(config?.tabs[0]?.id ?? '');
 
   if (!config) return null;
 
   const current = config.tabs.find((tab) => tab.id === active) ?? config.tabs[0];
-  const tx = (value: string) => en ? translateProductText(value) : value;
   const hasTable = current.columns && current.rows;
   const hasCards = current.cards && current.cards.length > 0;
   const hasAdvice = current.advice && current.advice.length > 0;
@@ -73,7 +74,7 @@ export function ProductTabs({ slug, locale }: { slug: string; locale?: 'es'|'en'
                   className={`inline-flex items-center gap-2 rounded-full border px-5 py-3 text-sm font-semibold tracking-wide transition-all duration-200 md:text-base ${selected ? 'border-[var(--blue)] bg-[var(--blue)] text-white shadow-lg scale-[1.02]' : 'border-[var(--border)] bg-white text-[var(--blue-deep)] hover:border-[var(--blue)] hover:text-[var(--blue)] hover:shadow-md'}`}
                 >
                   <Icon className="h-4 w-4" />
-                  {tx(tab.label)}
+                  {tab.label}
                 </button>
               );
             })}
@@ -83,34 +84,40 @@ export function ProductTabs({ slug, locale }: { slug: string; locale?: 'es'|'en'
           <div className="mt-6">
             {/* Intro */}
             {current.intro && (
-            <p className="mb-6 text-base leading-8 text-[var(--muted)] max-w-3xl">{current.intro && tx(current.intro)}</p>
+            <p className="mb-6 text-base leading-8 text-[var(--muted)] max-w-3xl">{current.intro}</p>
             )}
 
             {/* Table View */}
             {hasTable && (
               <div className="overflow-hidden rounded-[22px] border border-[var(--border)] bg-white">
-                <div className="overflow-x-auto">
+                {en && <p className="px-5 py-3 text-sm md:hidden">Scroll across to see all three options.</p>}
+                <div
+                  className="overflow-x-auto"
+                  role="region"
+                  tabIndex={0}
+                  aria-label={en ? 'Compare cover by feature' : 'Comparar coberturas por característica'}
+                >
                   <table className="min-w-full border-collapse text-left">
                     <thead>
                       <tr className="bg-[var(--blue-deep)] text-white">
                         <th className="px-5 py-4 font-heading text-sm font-semibold uppercase tracking-wider md:text-base">{en ? 'Feature' : 'Característica'}</th>
                         {current.columns!.map((col) => (
-                          <th key={col} className="px-5 py-4 font-heading text-sm font-semibold uppercase tracking-wider md:text-base text-center">{tx(col)}</th>
+                          <th key={col} className="px-5 py-4 font-heading text-sm font-semibold uppercase tracking-wider md:text-base text-center">{col}</th>
                         ))}
                       </tr>
                     </thead>
                     <tbody>
                       {current.rows!.map((row, idx) => (
                         <tr key={row.label} className={`transition-colors hover:bg-[rgba(15,94,156,0.04)] ${idx % 2 === 0 ? 'bg-white' : 'bg-[var(--bg)]'}`}>
-                          <td className="px-5 py-4 text-sm font-semibold text-[var(--text)] md:text-base border-r border-[var(--border)]">{tx(row.label)}</td>
+                          <td className="px-5 py-4 text-sm font-semibold text-[var(--text)] md:text-base border-r border-[var(--border)]">{row.label}</td>
                           {row.values.map((value, valueIdx) => (
                             <td key={`${row.label}-${valueIdx}`} className="px-5 py-4 text-sm text-center md:text-base">
-                              {value === 'Sí' ? (
+                              {value === (en ? 'Yes' : 'Sí') ? (
                                 <span className="inline-flex items-center gap-1.5 font-semibold text-[#2E7D32]"><Check className="h-4 w-4" /> {en ? 'Yes' : 'Sí'}</span>
-                              ) : value === 'No' ? (
+                              ) : value === 'No' && !en ? (
                                 <span className="text-[var(--muted)] font-medium">—</span>
                               ) : (
-                                <span className="text-[var(--muted)] font-medium">{typeof value === 'string' ? tx(value) : value}</span>
+                                <span className="text-[var(--muted)] font-medium">{value}</span>
                               )}
                             </td>
                           ))}
@@ -139,10 +146,10 @@ export function ProductTabs({ slug, locale }: { slug: string; locale?: 'es'|'en'
                   return (
                   <div key={card.title} className={`group rounded-[22px] border p-6 shadow-sm transition-all duration-300 hover:shadow-lg hover:border-[var(--blue)]/20 hover:-translate-y-0.5 ${cardClass}`}>
                     {card.tag && (
-                      <span className={`inline-block rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-widest mb-4 ${tagColors[card.tag] || 'bg-[var(--bg)] text-[var(--blue-deep)]'}`}>{tx(card.tag)}</span>
+                      <span className={`inline-block rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-widest mb-4 ${tagColors[card.tag] || 'bg-[var(--bg)] text-[var(--blue-deep)]'}`}>{card.tag}</span>
                     )}
-                    <h3 className="font-heading text-xl font-bold text-[var(--blue-deep)] leading-tight">{tx(card.title)}</h3>
-                    <p className="mt-3 text-sm leading-7 text-[var(--muted)]">{tx(card.desc)}</p>
+                    <h3 className="font-heading text-xl font-bold text-[var(--blue-deep)] leading-tight">{card.title}</h3>
+                    <p className="mt-3 text-sm leading-7 text-[var(--muted)]">{card.desc}</p>
                   </div>
                   );
                 })}
@@ -157,8 +164,8 @@ export function ProductTabs({ slug, locale }: { slug: string; locale?: 'es'|'en'
                     <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-[var(--blue-deep)] text-sm font-bold text-white shadow-md">
                       {String(idx + 1).padStart(2, '0')}
                     </div>
-                    <h3 className="font-heading text-lg font-bold text-[var(--blue-deep)] leading-tight">{tx(item.title)}</h3>
-                    <p className="mt-3 text-sm leading-7 text-[var(--muted)]">{tx(item.desc)}</p>
+                    <h3 className="font-heading text-lg font-bold text-[var(--blue-deep)] leading-tight">{item.title}</h3>
+                    <p className="mt-3 text-sm leading-7 text-[var(--muted)]">{item.desc}</p>
                   </div>
                 ))}
               </div>
@@ -170,7 +177,7 @@ export function ProductTabs({ slug, locale }: { slug: string; locale?: 'es'|'en'
                 {current.bullets.map((bullet) => (
                   <div key={bullet} className="flex items-start gap-3 rounded-[20px] border border-[var(--border)] bg-white px-5 py-5 shadow-sm">
                     <ChevronRight className="h-5 w-5 shrink-0 text-[var(--blue)] mt-0.5" />
-                    <p className="text-sm leading-7 text-[var(--text)] md:text-base">{tx(bullet)}</p>
+                    <p className="text-sm leading-7 text-[var(--text)] md:text-base">{bullet}</p>
                   </div>
                 ))}
               </div>
@@ -178,7 +185,7 @@ export function ProductTabs({ slug, locale }: { slug: string; locale?: 'es'|'en'
 
             {/* Contextual CTA */}
             <div className="mt-8 flex flex-col gap-3 sm:flex-row items-start">
-              <a href={buildWhatsAppHref(en ? `Hello, I would like guidance about ${slug} insurance (${current.label}).` : `Hola, quiero orientación sobre seguro de ${slug} (${current.label}).`)} className="btn-whatsapp">
+              <a href={buildWhatsAppHref(en ? whatsappMessage : `Hola, quiero orientación sobre seguro de ${slug} (${current.label}).`)} className="btn-whatsapp">
                 <WhatsAppIcon className="h-4 w-4" /> {en ? 'Ask on WhatsApp' : 'Resolver por WhatsApp'}
               </a>
             </div>

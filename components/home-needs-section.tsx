@@ -1,3 +1,4 @@
+import { contactHref } from '@/lib/contact-product';
 import Link from 'next/link';
 import Image from 'next/image';
 import styles from './home-needs-section.module.css';
@@ -10,7 +11,7 @@ const needs = [
   { label: 'Vivir o estudiar en España', labelEn: 'Moving to or studying in Spain', href: '/extranjeros', hrefEn: '/en/foreigners' },
   { label: 'Cuidar mi salud', labelEn: 'Take care of my health', href: '/seguros/salud', hrefEn: '/en/insurance/health' },
   { label: 'Proteger a mi familia', labelEn: 'Protect my family', href: '/para/familias', hrefEn: '/en/for/families' },
-  { label: 'Vida o hipoteca', labelEn: 'Life or mortgage', href: '/contacto', hrefEn: '/en/contact' },
+  { label: 'Vida o hipoteca', labelEn: 'Life or mortgage', href: contactHref('es', 'vida'), hrefEn: contactHref('en', 'vida') },
   { label: 'Proteger mi negocio', labelEn: 'Protect my business', href: '/empresas', hrefEn: '/en/business' },
   { label: 'Tengo otra necesidad', labelEn: 'I have another need', href: '/contacto', hrefEn: '/en/contact' },
 ] as const;

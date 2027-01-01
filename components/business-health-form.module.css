@@ -1,0 +1,6 @@
+.formCard[data-health-form="en"]{grid-area:auto;--ink:#12344a;--blue:#144fba;--teal:#17645c;--paper:#fffdf8;--muted:#496272;--line:#ccd9df;--apricot:#f6d4b7}
+.formCard [hidden]{display:none!important}
+.formCard :is(input,textarea,select,button,[tabindex]){scroll-margin-block:110px}
+.formCard :is(input,textarea,select,button,[tabindex],summary):focus-visible{outline:3px solid #087dbb;outline-offset:4px}
+.formCard textarea[aria-invalid=true]{border-color:#aa3427}
+@media(max-width:700px){.formCard[data-health-form] :is(input:not([type=checkbox]),select,textarea){font-size:16px!important}}

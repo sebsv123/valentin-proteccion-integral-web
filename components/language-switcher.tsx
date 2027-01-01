@@ -1,5 +1,7 @@
 'use client';
 
+import { useContactSelection } from './contact-selection';
+import { contactHref } from '@/lib/contact-product';
 import { pilotLanguageTarget } from '@/lib/editorial-pilot/registry';
 import { useBlueprintPartner } from '@/components/extranjeros/blueprint-referral';
 import { withBlueprintReferral } from '@/lib/blueprint-referral';
@@ -63,6 +65,7 @@ export function LanguageSwitcher({ tone = 'dark', appearance = 'pill' }: { tone?
   // next-intl exposes a locale-independent pathname. Use it consistently for
   // hard loads and client navigation so route-pair mapping cannot fall back to
   // the language home page.
+  const selection = useContactSelection();
   const effectivePathname = toInternalPath(pathname);
   if (effectivePathname === '/herramientas') return <a className={controlClassName} href={withBlueprintReferral(locale === 'es' ? '/en/tools' : '/herramientas', partner)}>{locale === 'es' ? 'EN' : 'ES'}</a>;
   const localeUnavailable = (unavailableLocalePathnames[locale] as readonly string[]).includes(effectivePathname);
@@ -110,7 +113,9 @@ export function LanguageSwitcher({ tone = 'dark', appearance = 'pill' }: { tone?
     : ({ '/para/autonomos': '/autonomos', '/contacto': '/contacto', '/extranjeros': '/extranjeros', '/extranjeros/alquileres': '/extranjeros/alquileres', '/seguros': '/seguros', '/seguros/salud': '/seguros/salud', '/seguros/salud-extranjeros': '/seguros/salud-extranjeros', '/internacional': '/internacional', '/internacional/peru': '/internacional/peru', '/internacional/australia': '/internacional/australia', '/internacional/india': '/internacional/india', '/internacional/corea-del-sur': '/internacional/corea-del-sur', '/como-te-ayudamos': '/como-te-ayudamos', '/sobre-nosotros': '/sobre-nosotros', '/opiniones': '/opiniones', '/aviso-legal': '/aviso-legal', '/privacidad': '/privacidad', '/cookies': '/cookies', '/empresas': '/empresas', '/empresas/salud': '/empresas/salud', '/empresas/ciberseguridad': '/empresas/ciberseguridad', '/para/familias': '/para/familias', '/para/jovenes-profesionales': '/para/jovenes-profesionales', '/para/seniors': '/para/seniors', ...Object.fromEntries(Object.keys(productPathnames).map((path) => [path, path])) } as Record<string, string>)[effectivePathname] ?? '/';
   return (
     <a
-      href={withBlueprintReferral(targetHref, partner)}
+      href={selection && effectivePathname === '/contacto'
+        ? withBlueprintReferral(contactHref(targetLocale, selection.product), selection.partner)
+        : withBlueprintReferral(targetHref, partner)}
       aria-label={`${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`}
       className={controlClassName}
     >
