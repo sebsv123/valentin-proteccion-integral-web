@@ -167,8 +167,23 @@ export function connectGoogle(frame: HTMLIFrameElement) {
   script.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
   doc.head.appendChild(script);
 }
+// The business health funnel and its single confirmed lead use the same
+// public route context. Never derive analytics fields from form values.
+export function businessHealthContext() {
+  if (!analyticsAllowed()) return;
+  const url = new URL(window.location.href);
+  const language = url.pathname === '/empresas/salud' ? 'es'
+    : url.pathname === '/en/business/health-insurance' ? 'en' : undefined;
+  if (!language) return;
+  const partners = url.searchParams.getAll('partner');
+  const partner = getBlueprintPartner(partners.length === 1 ? partners[0] : undefined);
+  return { page: 'business-health', language, product_slug: 'salud-empresas', partner };
+}
 export function confirmedLead(product: string) {
-  sendHit('generate_lead', {product_slug: product, lead_type: 'form'});
+  sendHit('generate_lead', {
+    product_slug: product, lead_type: 'form',
+    ...(product === 'salud-empresas' ? businessHealthContext() : {}),
+  });
   if (marketingAllowed()) {
     try { window.fbq?.('track','Lead'); } catch { /* Vendor unavailable. */ }
   }
