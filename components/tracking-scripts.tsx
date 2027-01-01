@@ -1,13 +1,14 @@
 "use client";
 
 import { useEffect, useState } from 'react';
+import { useEditorialRoutes } from './editorial-routes';
 import { usePathname } from 'next/navigation';
 import { connectMarketing, marketingClick } from '@/lib/marketing';
 import { Analytics } from '@vercel/analytics/react';
 import { analyticsAllowed, changed, type Choice, marketingAllowed, readChoice } from '@/lib/consent';
 import { acquisition, clearAcquisition, connectGoogle, setPublishedEntries, intakeDestination, publicPath, sendHit } from '@/lib/measurement';
 
-type TrackingScriptsProps = { entries: [string, string][]; metaPixelId?: string };
+type TrackingScriptsProps = { metaPixelId?: string };
 
 function handleLink(event: MouseEvent) {
   const anchor = event.target instanceof Element ? event.target.closest('a') : null;
@@ -29,7 +30,8 @@ function handleLink(event: MouseEvent) {
   }
 }
 
-export function TrackingScripts({ entries, metaPixelId }: TrackingScriptsProps) {
+export function TrackingScripts({ metaPixelId }: TrackingScriptsProps) {
+  const entries = useEditorialRoutes();
   const [consent, setConsent] = useState<Choice | null>(null);
   const pathname = usePathname();
   const analytics = analyticsAllowed(consent);
