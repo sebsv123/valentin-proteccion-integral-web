@@ -1,6 +1,8 @@
+import { CookieAwareMap } from '@/components/cookie-aware-map';
+import { siteConfig } from '@/lib/site-config';
 import { localInsuranceService } from '@/lib/agency-schema';
 import { corporateSocialImage } from '@/lib/social-image';
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Header } from '@/components/header';
@@ -69,7 +71,7 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
                 <h1 className='text-[40px] sm:text-[48px] lg:text-[52px] font-bold text-black leading-[1.23] mb-4'>
                   Seguros en {zonaName}:
                   <br />
-                  <span className='text-[#4b4b4b]'>Tu Agente Registrado DGSFP</span>
+                  <span className='text-[#4b4b4b]'>Orientación personalizada</span>
                 </h1>
 
                 {/* Subhead */}
@@ -87,7 +89,7 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
                     WhatsApp {zonaName}
                   </WhatsAppButton>
                   <a
-                    href='tel:603448765'
+                    href={`tel:${siteConfig.contact.phoneHref}`}
                     className='inline-flex items-center gap-2 bg-white text-black px-6 py-3 rounded-full text-base font-medium border border-[#efefef] hover:bg-[#e2e2e2] transition-colors'
                   >
                     <Phone className='w-5 h-5' />
@@ -99,11 +101,11 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
                 <div className='flex flex-wrap gap-3'>
                   <span className='inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#efefef] text-black text-sm'>
                     <CheckCircle2 className='w-4 h-4' />
-
+                    Atención por teléfono
                   </span>
                   <span className='inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#efefef] text-black text-sm'>
                     <Heart className='w-4 h-4' />
-                    Conocemos la zona
+                    Atención por WhatsApp
                   </span>
                 </div>
               </div>
@@ -112,7 +114,7 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
               <div className='relative'>
                 <div className='relative rounded-xl overflow-hidden shadow-[rgba(0,0,0,0.12)_0px_4px_16px_0px]'>
                   <Image
-                    src='/images/zonas/madrid.webp'
+                    src={zona === 'las-rozas' ? '/images/zonas/las-rozas.webp' : '/images/zonas/madrid.webp'}
                     alt={`Seguros en ${zonaName}`}
                     width={600}
                     height={450}
@@ -137,7 +139,7 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
           <div className='container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl'>
             <p className='text-sm uppercase tracking-wider text-[#afafaf] mb-4'>{zonaName.toUpperCase()}, MADRID</p>
             <p className='text-lg text-[#afafaf] mb-12 max-w-2xl'>
-              Asesoramiento con registro oficial para familias y autónomos de {zonaName}. Más de 10 años protegiendo lo que más importa.
+              Atendemos a familias y autónomos de {zonaName} desde Boadilla del Monte. Puedes consultar las condiciones de tu póliza por teléfono o WhatsApp.
             </p>
 
             <div className='grid md:grid-cols-3 gap-6'>
@@ -163,11 +165,11 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
           <div className='container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl'>
             <h2 className='text-[36px] font-bold text-black leading-[1.22] text-center mb-12'>Populares en {zonaName}</h2>
 
-            <div className='grid grid-cols-2 md:grid-cols-4 gap-4'>
+            <div className='grid sm:grid-cols-2 md:grid-cols-4 gap-4'>
               {[
                 { icon: Stethoscope, title: 'Salud privada', desc: 'Coberturas y tiempos según modalidad.' },
                 { icon: Home, title: 'Vida familiar', desc: 'Protege tu patrimonio.' },
-                { icon: Dog, title: 'Mascotas', desc: 'La ley obliga. Te lo gestionamos.' },
+                { icon: Dog, title: 'Mascotas', desc: 'Asistencia veterinaria y responsabilidad civil según póliza.' },
                 { icon: Heart, title: 'Dental', desc: 'Revisiones y tratamientos según modalidad.' },
               ].map((item, i) => (
                 <div key={i} className='rounded-xl p-5 shadow-[rgba(0,0,0,0.12)_0px_4px_16px_0px] hover:shadow-[rgba(0,0,0,0.16)_0px_4px_20px_0px] transition-shadow'>
@@ -189,7 +191,7 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
               <div className='relative rounded-xl overflow-hidden shadow-[rgba(0,0,0,0.12)_0px_4px_16px_0px]'>
                 <Image
                   src='/images/rosa_y_sebastian.jpeg'
-                  alt={`Rosa Valentín · Asesora en ${zonaName}`}
+                  alt='Rosa y Sebastián Valentín, cofundadores de VPI'
                   width={500}
                   height={500}
                   className='w-full h-auto object-cover object-[center_20%]'
@@ -204,21 +206,21 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
                 </div>
                 <h2 className='text-[36px] font-bold text-black leading-[1.22] mb-4'>Rosa Valentín</h2>
                 <p className='text-lg text-[#4b4b4b] mb-6'>
-                  Tu agente de seguros en {zonaName}. Conozco las necesidades de las familias de la zona porque las asesoro cada día.
+                  {siteConfig.coFounders[0].insurerRelationship}. Puedes consultar las condiciones y exclusiones de cada modalidad antes de contratar.
                 </p>
                 <div className='space-y-3 mb-8'>
                   <div className='flex items-center gap-3 text-[#4b4b4b]'>
                     <MapPin className='w-5 h-5 text-black' />
-                    <span>{zonaName}, Madrid</span>
+                    <span>Zona atendida desde Boadilla del Monte, Madrid</span>
                   </div>
                   <div className='flex items-center gap-3 text-[#4b4b4b]'>
                     <Phone className='w-5 h-5 text-black' />
                     <span>603 44 87 65</span>
                   </div>
                 </div>
-                <div className='inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black text-white text-sm'>
+                <div className='inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-black text-white text-sm break-words'>
                   <CheckCircle2 className='w-4 h-4' />
-                  DGSFP: C012479234434D
+                  Rosa Valentín · DGSFP {siteConfig.coFounders[0].dgsfpCode}
                 </div>
               </div>
             </div>
@@ -234,7 +236,7 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
               {[
                 { num: '1', title: 'WhatsApp', desc: `Escribe "${zonaName}" y tu necesidad. Te respondemos en nuestro horario de atención.` },
                 { num: '2', title: 'Propuesta', desc: 'Te asesoramos y te recomendamos la cobertura más adecuada para tu caso.' },
-                { num: '3', title: 'Contratación', desc: 'Online o presencial en nuestra oficina de Boadilla del Monte.' },
+                { num: '3', title: 'Contratación', desc: 'Te indicamos los pasos y la documentación de la modalidad elegida.' },
               ].map((step, i) => (
                 <div key={i} className='text-center'>
                   <div className='w-12 h-12 rounded-full bg-black text-white flex items-center justify-center text-lg font-bold mx-auto mb-4'>{step.num}</div>
@@ -252,7 +254,7 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
             <div className='grid lg:grid-cols-2 gap-12 items-center'>
               {/* Left: CTA */}
               <div className='text-center lg:text-left'>
-                <h2 className='text-[36px] sm:text-[48px] font-bold leading-[1.22] mb-4'>Tu asesor de seguros en {zonaName}</h2>
+                <h2 className='text-[36px] sm:text-[48px] font-bold leading-[1.22] mb-4'>Consulta tus opciones de seguro en {zonaName}</h2>
                 <p className='text-xl text-[#afafaf] mb-8'>Con registro oficial en la DGSFP. Te explicamos las condiciones de cada póliza.</p>
                 <WhatsAppButton
                   href={wCotiza}
@@ -264,7 +266,7 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
 
                 {/* Badges */}
                 <div className='flex flex-wrap justify-center lg:justify-start gap-3 mt-8'>
-                  {['Sin copagos', 'Agente registrado DGSFP', 'DGSFP verificado'].map((item, i) => (
+                  {['Condiciones de contratación', 'Revisión de coberturas'].map((item, i) => (
                     <div key={i} className='inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 text-white text-sm'>
                       <CheckCircle2 className='w-4 h-4' />
                       {item}
@@ -272,31 +274,25 @@ export default async function ZonaPage({ params }: { params: Promise<{ zona: str
                   ))}
                 </div>
 
-                <p className='text-sm text-[#afafaf] mt-8'>DGSFP: C012479234434D</p>
+                <p className='text-sm text-[#afafaf] mt-8'>Rosa Valentín · DGSFP {siteConfig.coFounders[0].dgsfpCode}</p>
               </div>
 
-              {/* Right: Google Maps embed */}
-              <div className='relative rounded-xl overflow-hidden shadow-[rgba(0,0,0,0.16)_0px_4px_20px_0px] h-[350px]'>
-                <iframe
-                  src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.1234567890123!2d-3.7038!3d40.4168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4228f123456789%3A0xabcdef1234567890!2sMadrid%20Centro!5e0!3m2!1ses!2ses!4v1234567890123'
-                  width='100%'
-                  height='100%'
-                  style={{ border: 0 }}
-                  allowFullScreen
-                  loading='lazy'
-                  referrerPolicy='no-referrer-when-downgrade'
-                  title={`Ubicación ${zonaName}`}
-                />
+              <div className="rounded-xl bg-white p-3 text-slate-900">
+                <p className="mb-3 text-center text-sm font-semibold">Municipio de referencia de VPI · Boadilla del Monte</p>
+                <CookieAwareMap />
+                <Link href="/zonas" className="mt-3 block text-center font-semibold text-sky-900 !underline underline-offset-4">
+                  Consultar todas las zonas atendidas
+                </Link>
               </div>
             </div>
           </div>
         </section>
 
         {/* RESEÑAS GOOGLE */}
-        <GoogleReviewsWidget title={`Opiniones de clientes en ${zonaName}`} />
+        <GoogleReviewsWidget title={`Opiniones sobre VPI`} />
 
         {/* GARANTÍAS PREMIUM */}
-        <GarantiasSection brandColor='#10b981' />
+        <GarantiasSection brandColor='#065f46' />
       </main>
       <Footer />
       <StickyWhatsApp />
