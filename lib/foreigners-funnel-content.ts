@@ -75,7 +75,7 @@ const es: ForeignersFunnelCopy = {
   selectorDescription: 'Elige el punto de partida más parecido a tu caso. Te llevaremos al intake en español y, cuando corresponda, a la información detallada.',
   situations: [
     { key: 'studies', title: 'Estudios en España', description: 'Para visado de estudios, formación o estancias académicas.', image: '/images/extranjeros/situations/estudios.png', primaryLabel: 'Empezar', evidenceLabel: 'Ver guía del visado', evidenceHref: '/visados/seguro-medico/estudios' },
-    { key: 'residence', title: 'Residencia en España', description: 'Para residencia o larga estancia cuando el trámite requiere seguro privado.', image: '/images/extranjeros/situations/residencia.png', primaryLabel: 'Empezar', evidenceLabel: 'Ver guía de residencia', evidenceHref: '/visados/seguro-medico/residencia-no-lucrativa' },
+    { key: 'residence', title: 'Residencia en España', description: 'Para residencia o larga estancia cuando el trámite requiere seguro privado.', image: '/images/extranjeros/situations/residencia.png', primaryLabel: 'Empezar', evidenceLabel: 'Ver guía de residencia no lucrativa', evidenceHref: '/visados/seguro-medico/residencia-no-lucrativa' },
     { key: 'renewal-family', title: 'Renovación / Familia', description: 'Para renovaciones, modificaciones o llegada de familiares.', image: '/images/extranjeros/situations/renovacion-familia.png', primaryLabel: 'Empezar', evidenceLabel: 'Revisar requisitos', evidenceHref: '/visados/seguro-medico' },
   ],
   quickAnswerEyebrow: 'RESPUESTA RÁPIDA',
@@ -142,7 +142,7 @@ const en: ForeignersFunnelCopy = {
   selectorDescription: 'Choose the starting point closest to your case. We will take you to the English intake and, where useful, to the detailed guidance.',
   situations: [
     { key: 'studies', title: 'Study in Spain', description: 'For study visas, training or academic stays.', image: '/images/extranjeros/situations/estudios.png', primaryLabel: 'Start', evidenceLabel: 'View the student visa guide', evidenceHref: '/en/visa-health-insurance/student-visa' },
-    { key: 'residence', title: 'Residence in Spain', description: 'For residence or long-stay processes where private insurance is required.', image: '/images/extranjeros/situations/residencia.png', primaryLabel: 'Start', evidenceLabel: 'View the residence guide', evidenceHref: '/en/visa-health-insurance/non-lucrative-residence' },
+    { key: 'residence', title: 'Residence in Spain', description: 'For residence or long-stay processes where private insurance is required.', image: '/images/extranjeros/situations/residencia.png', primaryLabel: 'Start', evidenceLabel: 'View the non-lucrative residence guide', evidenceHref: '/en/visa-health-insurance/non-lucrative-residence' },
     { key: 'renewal-family', title: 'Renewal / Family', description: 'For renewals, modifications or family arrivals.', image: '/images/extranjeros/situations/renovacion-familia.png', primaryLabel: 'Start', evidenceLabel: 'Review the requirements', evidenceHref: '/en/visa-health-insurance' },
   ],
   quickAnswerEyebrow: 'QUICK ANSWER',
