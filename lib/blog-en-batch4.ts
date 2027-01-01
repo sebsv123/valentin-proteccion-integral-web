@@ -170,7 +170,7 @@ export const blogEnglishBatch4: Record<string, EnglishContent> = {
     {
       "heading": "What a review can tell you",
       "content": [
-        "A review describes an individual experience, not a policy audit. Check its date, product, context and whether it explains a particular process. A positive or negative rating cannot establish whether your circumstances would be covered."
+        "Check the date, product and circumstances behind a customer review. Then compare the claim with your policy wording."
       ]
     },
     {

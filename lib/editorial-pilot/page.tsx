@@ -256,7 +256,7 @@ export async function renderPilot(
               </div>
             ) : <p>{p.quick}</p>}
           </div>
-          {isSixthArticle(id) && <SixthContact id={id} locale={locale} />}
+          {isSixthArticle(id) && id !== "nomad" && <SixthContact id={id} locale={locale} />}
           {id === 'passport' && <FourthContact id={id} locale={locale} />}
           <div className={styles.reading}>
             <aside className={styles.sidebar}>
@@ -318,6 +318,9 @@ export async function renderPilot(
                   {section.paragraphs.map((text) => (
                     <p key={text}>{text}</p>
                   ))}
+                  {id === 'switch' && !en && section.id === 'fechas' && (
+                    <p><a href="#herramienta">Preparar mi calendario de cambio de seguro</a></p>
+                  )}
                   {section.sources.length > 0 && (
                     <p className={styles.sourceRefs}>
                       {en ? 'Evidence' : 'Fuentes'}:{' '}
@@ -634,7 +637,7 @@ export async function renderPilot(
                     >
                       {id === 'copays'
                         ? en
-                          ? 'Discuss my health insurance quotes'
+                          ? 'Explore health insurance options'
                           : 'Consultar mis presupuestos de salud'
                         : id === 'life'
                           ? en

@@ -3,7 +3,7 @@
     "switch": {
       "es": {
         "category": "Salud · continuidad",
-        "title": "¿Cómo cambiar de seguro médico sin perder antigüedad? Carencias y continuidad.",
+        "title": "Cambiar de seguro médico. Qué antigüedad y carencias revisar",
         "subtitle": "Prepara el cambio de compañía con fechas, documentos y confirmación de cobertura. Planificador y checklist para comparar una propuesta alternativa.",
         "metaTitle": "Cambiar seguro médico: carencias y antigüedad | VPI",
         "metaDescription": "Prepara el cambio de compañía con fechas, documentos y confirmación de cobertura. Planificador y checklist para comparar una propuesta alternativa.",
@@ -991,8 +991,8 @@
             "a": "No. Sus recordatorios de preparación son orientativos, sin plazos administrativos inferidos ni ajuste de festivos."
           }
         ],
-        "closingTitle": "Convierte las comprobaciones en un siguiente paso",
-        "closing": "Podemos ayudarte a concretar la necesidad sanitaria y estudiar opciones por los canales adecuados. El acceso comercial de teletrabajo existente sigue siendo el destino para tu consulta de seguro.",
+        "closingTitle": "Qué documento te pide el organismo que tramita tu solicitud",
+        "closing": "Comprueba qué fechas, territorio y prestaciones deben figurar en el certificado. Pide a la aseguradora que confirme el texto antes de presentar la solicitud.",
         "tools": [
           {
             "id": "nomad-planner",
@@ -1198,8 +1198,8 @@
             "a": "No. It provides planning reminders only, without inferred administrative deadlines or holiday adjustments."
           }
         ],
-        "closingTitle": "Turn the checks into a practical next step",
-        "closing": "VPI can help define the healthcare need and explore appropriate channels. Use the existing remote-worker insurance page for your commercial enquiry.",
+        "closingTitle": "What do you need to show with your application?",
+        "closing": "Check the dates, territory and benefits the certificate must show. Ask the insurer to confirm the wording before you apply.",
         "tools": [
           {
             "id": "nomad-planner",
