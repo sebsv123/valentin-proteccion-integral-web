@@ -76,6 +76,8 @@ test('single load, no auto page view, SPA paths and queue',()=>{
   assert.equal(scripts.length,1);assert.ok(scripts[0].src.endsWith(measurementId));
   assert.equal(frame.contentWindow.dataLayer.find(c=>c[0]==='config')[2].send_page_view,false);
   assert.deepEqual(names(),['page_view','page_view']);
+  const context = frame.contentWindow.dataLayer.filter(args=>args[0]==='set');
+  assert.deepEqual(context.map(args=>args[1].page_location),[site+'/en/blog/sample',site+'/contacto']);
   assert.equal(hits()[0][2].campaign_source,'source');
   assert.equal(hits()[1][2].page_referrer,site+'/en/blog/sample');
   assert.equal(hits()[0][2].page_referrer,'https://example.org');

@@ -75,11 +75,14 @@ export function TrackingScripts({ metaPixelId }: TrackingScriptsProps) {
     <>
       {live && analytics && (
         <>
-          <iframe title="VPI Analytics" hidden aria-hidden="true" tabIndex={-1}
+          {/* A zero-sized viewport triggers a synthetic 90% scroll in GA4. */}
+          <iframe title="VPI Analytics" aria-hidden="true" tabIndex={-1}
+            style={{position:'fixed',visibility:'hidden',pointerEvents:'none',width:1,height:1,border:0}}
             src="/vpi-measurement.html" referrerPolicy="no-referrer"
             onLoad={event => connectGoogle(event.currentTarget)} />
           <Analytics beforeSend={event => {
-            if (!analyticsAllowed()) return null;
+            // Insights may append the original referrer independently of beforeSend.
+            if (!analyticsAllowed() || /[?#]/.test(document.referrer)) return null;
             const url = new URL(event.url, window.location.origin);
             return { ...event, url: url.origin + publicPath(url.pathname) };
           }} />

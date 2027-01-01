@@ -121,7 +121,12 @@ export function connectGoogle(frame: HTMLIFrameElement) {
   gtag('js', new Date());
   gtag('config',measurementId,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});
   dispatch = hit => {
-    if (analyticsAllowed()) gtag('event',hit.name,{...hit.fields,send_to:measurementId});
+    if (!analyticsAllowed()) return;
+    if (hit.name === 'page_view') {
+      const {page_location, page_title, page_referrer} = hit.fields;
+      gtag('set', {page_location, page_title, page_referrer});
+    }
+    gtag('event',hit.name,{...hit.fields,send_to:measurementId});
   };
   queued.forEach(dispatch);
   queued = [];
