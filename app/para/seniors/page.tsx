@@ -1,482 +1,196 @@
-import { corporateSocialImage } from '@/lib/social-image';
-import type { Metadata } from "next";
-import Image from "next/image";
-import { Header } from "@/components/header";
-import { Footer } from "@/components/footer";
-import { StickyWhatsApp } from "@/components/sticky-whatsapp";
-import { buildWhatsAppHref } from "@/lib/products";
-import BreadcrumbSchema from "@/components/BreadcrumbSchema";
-import { WhatsAppButton } from "@/components/whatsapp-button";
-import GuaranteeBadge from "@/components/GuaranteeBadge";
-import GarantiasSection from "@/components/GarantiasSection";
-import GoogleReviewsWidget from "@/components/GoogleReviewsWidget";
-import { Sparkles, CheckCircle2, Phone, Heart, Home, HandHeart, Shield, Award, TrendingUp } from "lucide-react";
+import type { Metadata } from 'next';
+import Image from 'next/image';
+import Link from 'next/link';
+import { ArrowRight, Heart, HandHeart, Phone } from 'lucide-react';
+import { Header } from '@/components/header';
+import { Footer } from '@/components/footer';
+import { StickyWhatsApp } from '@/components/sticky-whatsapp';
+import { WhatsAppButton } from '@/components/whatsapp-button';
 import { WhatsAppLink } from '@/components/whatsapp-link';
+import { buildWhatsAppHref } from '@/lib/products';
+import { siteConfig } from '@/lib/site-config';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
+import FaqSchema from '@/components/FaqSchema';
+import GoogleReviewsWidget from '@/components/GoogleReviewsWidget';
+
+const title = 'Seguros para personas mayores en Madrid | Salud y decesos';
+const description = '¿Buscas atención médica o quieres prever los gastos del funeral? Revisa por separado el seguro de salud, el de decesos y la asistencia en casa.';
+const canonical = 'https://valentinproteccionintegral.com/para/seniors';
+const photo = '/images/products/salud-senior.webp';
+const alt = 'Dos personas mayores caminando con bastones';
+const image = { url: new URL(photo, canonical).href, alt, width: 640, height: 640 };
 
 export const metadata: Metadata = {
-  title: "Seguros para Mayores de 70 en Madrid — Sin Letra Pequeña | VPI",
-  description:
-    "Seguros de salud, decesos y vida para mayores de 55 y 70 años en Madrid. Asesoría clara, cercana y sin presión. Nos adaptamos a tu situación real. Consulta gratis.",
-  keywords: [
-    "seguros mayores 70 años Madrid",
-    "seguros seniors Madrid",
-    "seguro salud mayores Madrid",
-    "seguro decesos mayores Madrid",
-    "seguro vida mayores 65 Madrid",
-    "seguro salud sin edad límite Madrid",
-  ],
-  authors: [{ name: "Rosa Valentín" }],
-  publisher: "Valentín Protección Integral",
+  title,
+  description,
+  authors: [{ name: siteConfig.legalOwner.displayName }],
+  publisher: siteConfig.brand.name,
   openGraph: {
-    images: [corporateSocialImage],
-    title: "Seguros para Mayores de 70 en Madrid — Sin Letra Pequeña | VPI",
-    description:
-      "Seguros de salud, decesos y vida para mayores en Madrid. Sin edad límite artificial. Asesoría real y cercana. Consulta gratis por WhatsApp.",
-    url: "https://valentinproteccionintegral.com/para/seniors",
-    siteName: "Valentín Protección Integral",
-    locale: "es_ES",
-    type: "website",
+    title,
+    description,
+    url: canonical,
+    siteName: siteConfig.brand.name,
+    locale: 'es_ES',
+    type: 'website',
+    images: [image],
   },
-  twitter: {
-    images: [corporateSocialImage],
-    card: "summary_large_image",
-    title: "Seguros para Mayores de 70 en Madrid",
-    description:
-      "Salud, decesos y vida para mayores en Madrid. Sin letra pequeña, sin presión. Consulta gratis con Rosa Valentín.",
-  },
+  twitter: { card: 'summary_large_image', title, description, images: [image] },
   alternates: {
-    canonical: "https://valentinproteccionintegral.com/para/seniors", languages: { es: 'https://valentinproteccionintegral.com/para/seniors', en: 'https://valentinproteccionintegral.com/en/for/seniors', 'x-default': 'https://valentinproteccionintegral.com/para/seniors' },
+    canonical,
+    languages: { es: canonical, en: 'https://valentinproteccionintegral.com/en/for/seniors', 'x-default': canonical },
   },
 };
 
 const serviceSchema = {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Seguros para Mayores Madrid - Valentín Protección Integral",
-  "provider": { "@id": "https://valentinproteccionintegral.com/#organization" },
-  "areaServed": ["Madrid", "Boadilla del Monte", "Majadahonda", "Pozuelo de Alarcón", "Las Rozas"],
-  "description": "Seguros para mayores Madrid. Decesos, salud, asistencia domicilio. Atención personalizada.",
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Orientación sobre seguros para personas mayores en Madrid',
+  provider: { '@id': 'https://valentinproteccionintegral.com/#organization' },
+  areaServed: ['Madrid', 'Boadilla del Monte', 'Majadahonda', 'Pozuelo de Alarcón', 'Las Rozas'],
+  description,
 };
 
-export const dynamic = "force-static";
+const options = [
+  {
+    icon: Heart,
+    short: 'Ver salud',
+    title: 'Quiero acceder a atención médica',
+    copy: 'Comprueba si tus médicos y centros están en el cuadro de la modalidad. Compara los copagos y pregunta si incluye pruebas, cirugía u hospitalización.',
+    href: '/seguros/salud/senior',
+    action: 'Revisar el seguro de salud para mayores',
+  },
+  {
+    icon: HandHeart,
+    short: 'Ver decesos',
+    title: 'Quiero prever los gastos del funeral',
+    copy: 'Compara el capital asegurado con los servicios funerarios previstos en tu localidad. Revisa cómo se paga la prima y si incluye traslado o repatriación.',
+    href: '/seguros/decesos',
+    action: 'Revisar el seguro de decesos',
+  },
+];
+
+const faqs = [
+  {
+    q: '¿Puedo consultar opciones para un familiar?',
+    a: 'Sí. Para empezar basta con indicar qué necesitas resolver. Evita enviar informes médicos, documentos de identidad o datos de otra persona por WhatsApp.',
+  },
+  {
+    q: '¿Qué pasa si ya tengo un seguro?',
+    a: 'Comprueba primero qué servicios tienes contratados. Si quieres cambiar, revisa el vencimiento y el plazo de aviso de tu póliza actual. Confirma la aceptación, las exclusiones y la fecha de inicio de la nueva antes de tomar una decisión.',
+  },
+  {
+    q: '¿La asistencia en casa incluye cuidados personales?',
+    a: 'Una visita médica, la ayuda doméstica y los cuidados personales son servicios distintos. Comprueba qué tareas recoge la póliza, quién las presta, durante cuánto tiempo y si requieren autorización.',
+  },
+  {
+    q: '¿El seguro de decesos paga cualquier gasto del funeral?',
+    a: 'La aseguradora presta los servicios pactados dentro de los límites del contrato. Revisa el capital y pide un desglose de las partidas incluidas y de los extras que podrían quedar a cargo de la familia.',
+  },
+];
+
+export const dynamic = 'force-static';
 
 export default function SeniorsPage() {
-  const wCotiza = buildWhatsAppHref("Hola, me gustaría consultar las opciones de seguro para personas mayores.");
-
+  const wCotiza = buildWhatsAppHref('Hola, me gustaría recibir orientación sobre seguros para personas mayores.');
+  const { contact } = siteConfig;
   return (
     <>
-      <BreadcrumbSchema items={[{name:"Inicio",url:"/"},{name:"Para",url:"/para"},{name:"Mayores",url:"/para/seniors"}]} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(serviceSchema)}} />
+      <BreadcrumbSchema items={[{ name: 'Inicio', url: '/' }, { name: 'Mayores', url: '/para/seniors' }]} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <FaqSchema faqs={faqs} locale="es" />
       <Header />
-      <main className="min-h-screen bg-white">
-
-        {/* HERO — Tranquilo, claro, sin oscuros */}
-        <section className="pt-20 pb-16 bg-stone-50">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-6xl">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
-              {/* Left: Content */}
-              <div>
-                {/* Guarantee Badge */}
-                <div className="mb-8">
-                  <GuaranteeBadge type="senior" />
-                </div>
-
-                {/* H1 grande y claro */}
-                <h1 className="text-[48px] sm:text-[56px] font-bold text-stone-800 leading-[1.05] mb-6">
-                  Seguros para Mayores Madrid:
-                  <br />
-                  <span className="text-emerald-700">Decesos, Salud y Asistencia</span>
-                </h1>
-
-                {/* Subheadline muy legible */}
-                <p className="text-2xl text-stone-600 leading-relaxed mb-8">
-                  Decesos, salud y asistencia en casa.
-                  <br />
-                  Todo explicado con claridad.
-                </p>
-
-                {/* Teléfono grande y visible */}
-                <div className="flex flex-col sm:flex-row gap-4 mb-8">
-                  <a
-                    href="tel:603448765"
-                    className="inline-flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-5 rounded-xl text-xl font-semibold transition-all shadow-lg"
-                  >
-                    <Phone className="w-6 h-6" />
-                    📞 603 44 87 65
-                  </a>
-                  <WhatsAppButton
-                    href={wCotiza}
-                    location="seniors-hero"
-                    className="group inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-700 text-white px-8 py-4 rounded-xl text-lg font-semibold transition-all shadow-lg shadow-teal-600/25 hover:shadow-xl hover:-translate-y-0.5"
-                  >
-                    Proteger mi salud
-                  </WhatsAppButton>
-                </div>
-
-                {/* Info simple */}
-                <p className="text-lg text-stone-500">
-                  Atención personalizada. Sin prisa.
-                </p>
+      <main className="bg-white">
+        <section className="bg-stone-50 pt-12 pb-12">
+          <div className="container-shell grid items-center gap-8 lg:grid-cols-2">
+            <div>
+              <p className="kicker">Orientación para familias</p>
+              <h1 className="mt-4 text-4xl font-bold leading-tight text-stone-800 sm:text-5xl">
+                Seguros para personas mayores en Madrid
+              </h1>
+              <p className="mt-5 text-xl leading-relaxed text-stone-700">
+                ¿Buscas atención médica o quieres dejar previsto el funeral? Puedes consultar las opciones para ti o para un familiar.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-4">
+                {options.map(option => (
+                  <Link key={option.href} href={option.href} className="btn-secondary">
+                    {option.short}
+                    <ArrowRight aria-hidden="true" className="h-5 w-5" />
+                  </Link>
+                ))}
               </div>
-
-              {/* Right: Imagen serena */}
-              <div className="relative">
-                <div className="relative rounded-2xl overflow-hidden shadow-lg border border-stone-100">
-                  <Image
-                    src="/images/products/salud-senior.webp"
-                    alt="Atención médica personalizada para mayores"
-                    width={600}
-                    height={450}
-                    className="w-full h-auto object-cover object-[center_20%]"
-                    priority
-                  />
-                </div>
+              <div className="mt-6 flex flex-wrap items-center gap-5">
+                <a href={`tel:${contact.phoneHref}`} className="inline-flex items-center gap-2 text-lg font-semibold text-emerald-800 underline">
+                  <Phone aria-hidden="true" className="h-5 w-5" /> {contact.phone}
+                </a>
+                <WhatsAppButton href={wCotiza} location="seniors-hero" className="btn-whatsapp !bg-emerald-800">
+                  Consultar por WhatsApp
+                </WhatsAppButton>
               </div>
             </div>
+            <Image src={photo} alt={alt} width={640} height={640} priority className="h-auto w-full rounded-2xl object-cover shadow-lg" />
           </div>
         </section>
 
-        {/* NECESIDADES — Tres cosas simples */}
-        <section className="py-20 bg-white">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
-            <div className="text-center mb-14">
-              <h2 className="text-[40px] sm:text-[48px] font-bold text-stone-800 mb-4">
-                Tres cosas importantes
-              </h2>
-              <p className="text-xl text-stone-500">
-                Lo que necesitas ahora
-              </p>
-            </div>
+        <section className="container-shell py-14" aria-labelledby="senior-options">
+          <h2 id="senior-options" className="section-title">Qué comprobar en cada seguro</h2>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            {options.map(option => (
+              <article key={option.href} className="flex flex-col items-start rounded-2xl bg-stone-50 p-7">
+                <option.icon aria-hidden="true" className="h-9 w-9 text-emerald-700" />
+                <h3 className="mt-4 text-2xl font-bold text-stone-800">{option.title}</h3>
+                <p className="my-4 flex-1 text-lg leading-relaxed text-stone-700">{option.copy}</p>
+                <Link href={option.href} className="text-lg font-semibold text-emerald-800 underline">{option.action}</Link>
+              </article>
+            ))}
+          </div>
+          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-stone-700">
+            Si lo que quieres es dejar dinero a tus beneficiarios, revisa el <Link href="/blog/tipos-de-seguros-de-vida" className="font-semibold underline">seguro de vida</Link>.
+            Comprueba qué capital se pagaría y en qué supuestos.
+          </p>
+        </section>
 
-            <div className="grid md:grid-cols-3 gap-8">
-              {[
-                {
-                  icon: HandHeart,
-                  title: "Decesos",
-                  desc: "Para que tu familia no se preocupe por nada. Gastos cubiertos y gestión completa."
-                },
-                {
-                  icon: Heart,
-                  title: "Salud",
-                  desc: "Médico y servicios según la modalidad, la red disponible y las condiciones de la póliza. Atención en casa si la opción lo contempla."
-                },
-                {
-                  icon: Home,
-                  title: "Asistencia",
-                  desc: "Ayuda en tu hogar cuando la necesites. 24 horas, los 365 días del año."
-                },
-              ].map((item, i) => (
-                <div key={i} className="bg-stone-50 rounded-2xl p-8">
-                  <div className="w-16 h-16 rounded-full bg-white flex items-center justify-center mb-6 shadow-sm">
-                    <item.icon className="w-8 h-8 text-emerald-600" />
-                  </div>
-                  <h3 className="text-2xl font-bold text-stone-800 mb-3">{item.title}</h3>
-                  <p className="text-lg text-stone-600 leading-relaxed">{item.desc}</p>
+        <section className="bg-stone-50 py-14" aria-labelledby="senior-questions">
+          <div className="container-shell">
+            <h2 id="senior-questions" className="section-title">Preguntas antes de decidir</h2>
+            <div className="mt-8 grid gap-5 md:grid-cols-2">
+              {faqs.map(item => (
+                <div key={item.q} className="rounded-xl border border-stone-200 bg-white p-6">
+                  <h3 className="mb-2 text-xl font-bold text-stone-800">{item.q}</h3>
+                  <p className="text-lg leading-relaxed text-stone-700">{item.a}</p>
                 </div>
               ))}
             </div>
-          </div>
-        </section>
-
-        {/* COBERTURAS — Lista clara */}
-        <section className="py-20 bg-stone-50">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
-            <div className="text-center mb-14">
-              <h2 className="text-[40px] sm:text-[48px] font-bold text-stone-800 mb-4">
-                Todo lo que incluye
-              </h2>
-              <p className="text-xl text-stone-500">
-                Sin letra pequeña
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-6">
-              {[
-                "Gastos de funeral cubiertos al 100%",
-                "Capital para tu familia (hasta 50.000€)",
-                "Médico especialista según modalidad y disponibilidad",
-                "Atención en tu domicilio",
-                "Traslado al hospital si es necesario",
-                "Gestión de todos los trámites",
-              ].map((item, i) => (
-                <div key={i} className="flex items-center gap-4 bg-white rounded-xl p-6">
-                  <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center flex-shrink-0">
-                    <CheckCircle2 className="w-5 h-5 text-emerald-600" />
-                  </div>
-                  <p className="text-lg text-stone-700">{item}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-
-        {/* MAYORES DE 70 */}
-        <section className="py-20 bg-stone-50">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
-            <div className="text-center mb-14">
-              <h2 className="text-[36px] sm:text-[42px] font-bold text-stone-800 leading-tight mb-4">
-                ¿Puedo contratar un seguro de salud con más de 70 años en Madrid?
-              </h2>
-            </div>
-
-            <div className="max-w-3xl mx-auto space-y-6">
-              <p className="text-lg text-stone-600 leading-relaxed">
-                Esta es una de las preguntas que más escuchamos en Valentín Protección Integral. Muchas personas creen que al cumplir 70 años ya no pueden contratar un seguro de salud privado, pero la realidad es más matizada. Sí, es cierto que algunas opciones del mercado ponen límites de edad para nuevas contrataciones, pero existen alternativas específicas para personas mayores de 70 años que ofrecen coberturas adaptadas a esta etapa de la vida.
-              </p>
-              <p className="text-lg text-stone-600 leading-relaxed">
-                En nuestro día a día trabajamos con personas mayores de 70 años que buscan un seguro de salud con una modalidad y un cuadro médico que encajen con sus necesidades, un seguro de decesos que deje todo ordenado para su familia, o un seguro de vida que proteja a los suyos. Estudiamos cada caso de forma personalizada porque no es lo mismo una persona de 72 años con buena salud que otra de 78 con patologías previas. No aplicamos recetas genéricas: escuchamos tu situación real y buscamos la opción que mejor se adapta a ti, con transparencia y sin prisas.
-              </p>
-              <p className="text-lg text-stone-600 leading-relaxed">
-                Las opciones para mayores de 70 años en Madrid incluyen seguros de salud con acceso a especialistas, pruebas diagnósticas y hospitalización; seguros de decesos con gestión completa del sepelio desde el primer día y sin carencias; y seguros de vida con capitales adaptados a las necesidades familiares. En todos los casos, te explicamos las condiciones con claridad, sin letra pequeña y sin presión comercial. Si tienes más de 70 años y quieres saber qué opciones reales hay para ti, escríbenos por WhatsApp al{' '}
-                <WhatsAppLink href="https://wa.me/34603448765" target="_blank" rel="noopener noreferrer" className="text-emerald-600 font-semibold hover:text-emerald-700 underline">603 44 87 65</WhatsAppLink>.
-                Te respondemos con toda la paciencia del mundo.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* EQUIPO — Confianza humana */}
-        <section className="py-20 bg-white">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
-              <div className="relative">
-                <div className="relative rounded-2xl overflow-hidden shadow-lg border border-stone-100">
-                  <Image
-                    src="/images/rosa_y_sebastian.jpeg"
-                    alt="Rosa y Sebastián - Te acompañamos"
-                    width={500}
-                    height={500}
-                    className="w-full h-auto object-cover object-[center_20%]"
-                    priority
-                    style={{ aspectRatio: '1/1' }}
-                  />
-                </div>
-              </div>
-
-              <div>
-                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 text-emerald-700 text-base mb-8">
-                  <HandHeart className="w-4 h-4" />
-                  Te acompañamos
-                </div>
-
-                <h2 className="text-[40px] sm:text-[48px] font-bold text-stone-800 leading-tight mb-6">
-                  Rosa y Sebastián
-                </h2>
-
-                <p className="text-xl text-stone-600 leading-relaxed mb-8">
-                  Llevamos más de 10 años ayudando a mayores de Madrid.
-                  Sabemos que lo más importante es la confianza y el trato humano.
-                </p>
-
-                <div className="space-y-4 mb-8">
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center">
-                      <CheckCircle2 className="w-5 h-5 text-emerald-600" />
-                    </div>
-                    <span className="text-lg text-stone-700">+500 mayores acompañados</span>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center">
-                      <Shield className="w-5 h-5 text-emerald-600" />
-                    </div>
-                    <span className="text-lg text-stone-700">DGSFP: C012479234434D</span>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center">
-                      <Award className="w-5 h-5 text-emerald-600" />
-                    </div>
-                    <span className="text-lg text-stone-700">Disponibles para ti</span>
-                  </div>
-                </div>
-
-                <p className="text-lg text-stone-500">
-                  <span className="font-semibold text-stone-800">NIF:</span> 79234434D
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* PROCESO — Muy simple */}
-        <section className="py-20 bg-stone-50">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
-            <div className="text-center mb-14">
-              <h2 className="text-[40px] sm:text-[48px] font-bold text-stone-800 mb-4">
-                Cómo funciona
-              </h2>
-              <p className="text-xl text-stone-500">
-                Tres pasos sencillos
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-3 gap-8">
-              {[
-                {
-                  num: "1",
-                  title: "Nos llamas",
-                  desc: "Explicamos todo por teléfono. Sin prisa, con paciencia."
-                },
-                {
-                  num: "2",
-                  title: "Te asesoramos",
-                  desc: "Te proponemos lo que mejor se adapta a ti. Sin compromiso."
-                },
-                {
-                  num: "3",
-                  title: "Estás cubierto",
-                  desc: "Nosotros nos ocupamos de todo. Tú tranquilo."
-                },
-              ].map((step, i) => (
-                <div key={i} className="text-center">
-                  <div className="w-20 h-20 rounded-full bg-emerald-600 text-white flex items-center justify-center text-3xl font-bold mx-auto mb-6">
-                    {step.num}
-                  </div>
-                  <h3 className="text-2xl font-bold text-stone-800 mb-3">{step.title}</h3>
-                  <p className="text-lg text-stone-600 leading-relaxed">{step.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* FAQ - Seniors */}
-        <section className="py-20 bg-stone-50">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-4xl">
-            <div className="text-center mb-14">
-              <h2 className="text-[32px] sm:text-[40px] font-bold text-stone-800 leading-tight mb-4">
-                Preguntas frecuentes
-              </h2>
-              <p className="text-lg text-stone-600">
-                Resolvemos tus dudas con claridad
-              </p>
-            </div>
-
-            <div className="space-y-4">
-              {[
-                {
-                  q: "¿Es obligatorio el seguro de decesos?",
-                  a: "No es obligatorio, pero sí muy recomendable. Un funeral puede costar más de 6.000€. Con el seguro, tu familia no paga nada y nosotros gestionamos todo."
-                },
-                {
-                  q: "¿El seguro de salud para mayores tiene carencias?",
-                  a: "Depende del plan: las carencias varían según la modalidad. Te explicamos cada cobertura con tranquilidad para que elijas lo que mejor se adapte a ti."
-                },
-                {
-                  q: "¿Puedo contratar seguro si tengo más de 70 años?",
-                  a: "Sí, tenemos opciones para todas las edades. Incluso algunas pólizas admiten alta hasta los 80 años. Lo revisamos caso por caso sin compromiso."
-                },
-                {
-                  q: "¿Qué es la asistencia en domicilio?",
-                  a: "Incluye ayuda para tareas del hogar, cuidados personales y aviso a familiares si es necesario. Para que puedas seguir viviendo en tu casa con seguridad."
-                },
-              ].map((item, i) => (
-                <div key={i} className="bg-white rounded-xl p-6 border border-stone-200 shadow-sm">
-                  <h3 className="text-lg font-bold text-stone-800 mb-2">{item.q}</h3>
-                  <p className="text-stone-600 leading-relaxed">{item.a}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "¿Es obligatorio el seguro de decesos?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No es obligatorio, pero sí muy recomendable. Un funeral puede costar más de 6.000€. Con el seguro, tu familia no paga nada y nosotros gestionamos todo."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "¿El seguro de salud para mayores tiene carencias?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Depende del plan: las carencias varían según la modalidad. Te explicamos cada cobertura con tranquilidad para que elijas lo que mejor se adapte a ti."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "¿Puedo contratar seguro si tengo más de 70 años?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sí, tenemos opciones para todas las edades. Incluso algunas pólizas admiten alta hasta los 80 años. Lo revisamos caso por caso sin compromiso."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "¿Qué es la asistencia en domicilio?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Incluye ayuda para tareas del hogar, cuidados personales y aviso a familiares si es necesario. Para que puedas seguir viviendo en tu casa con seguridad."
-                  }
-                }
-              ]
-            })
-          }}
-        />
-
-        {/* CTA FINAL — Tranquila, sin presión */}
-        <section className="py-24 bg-emerald-600">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-4xl text-center">
-            <h2 className="text-[44px] sm:text-[52px] font-bold text-white leading-tight mb-6">
-              Tranquilidad para ti
-              <br />
-              y tu familia
-            </h2>
-
-            <p className="text-2xl text-emerald-100 mb-10">
-              Una llamada. Sin compromiso. Con toda la paciencia del mundo.
-            </p>
-
-            <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <WhatsAppButton
-                href={wCotiza}
-                location="seniors-cta-final"
-                className="group inline-flex items-center gap-3 bg-white text-teal-600 px-10 py-5 rounded-xl text-xl font-semibold transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1"
-              >
-                Hablar con Rosa
-              </WhatsAppButton>
-              <a
-                href="tel:603448765"
-                className="inline-flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white px-10 py-5 rounded-xl text-xl font-semibold transition-all shadow-lg"
-              >
-                <Phone className="w-6 h-6" />
-                📞 603 44 87 65
-              </a>
-            </div>
-
-            <div className="flex flex-wrap justify-center gap-6 mt-10 text-emerald-100">
-              <span className="flex items-center gap-2 text-lg">
-                <CheckCircle2 className="w-5 h-5" />
-                Sin permanencia
-              </span>
-              <span className="flex items-center gap-2 text-lg">
-                <Shield className="w-5 h-5" />
-                DGSFP verificado
-              </span>
-            </div>
-
-            <p className="text-lg text-emerald-200/70 mt-8">
-              DGSFP: C012479234434D
+            <p className="mt-5 text-stone-700">
+              Consulta el alcance del servicio funerario en el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#acientoseisbis" className="underline">artículo 106 bis de la Ley de Contrato de Seguro</a>.
             </p>
           </div>
         </section>
 
-        {/* RESEÑAS GOOGLE */}
-        <GoogleReviewsWidget title="Opiniones de clientes senior" />
-
-        {/* GARANTÍAS PREMIUM */}
-        <GarantiasSection brandColor="#10b981" />
-
+        <section className="container-shell grid items-center gap-10 py-14 lg:grid-cols-2">
+          <Image src="/images/rosa_y_sebastian.jpeg" alt="Rosa Valentín y Sebastián Sifontes Valentín" width={896} height={1195} className="w-full rounded-2xl object-cover" />
+          <div>
+            <h2 className="section-title">Consulta con Rosa y Sebastián</h2>
+            <p className="mt-4 text-lg leading-relaxed text-stone-700">
+              Cuéntanos qué quieres resolver. Te explicaremos qué opciones podemos ofrecerte y qué condiciones conviene comprobar en la propuesta.
+            </p>
+            <ul className="my-6 space-y-3 text-stone-700">
+              {siteConfig.coFounders.map(person => (
+                <li key={person.dgsfpCode}>
+                  <strong>{person.displayName}</strong> · {person.insurerRelationship} · DGSFP {person.dgsfpCode}
+                </li>
+              ))}
+            </ul>
+            <div className="flex flex-wrap gap-4">
+              <WhatsAppButton href={wCotiza} location="seniors-cta-final" className="btn-whatsapp !bg-emerald-800">Hablar con Rosa</WhatsAppButton>
+              <a href={`tel:${contact.phoneHref}`} className="btn-secondary">Llamar al {contact.phone}</a>
+            </div>
+            <p className="mt-5 text-stone-700">
+              También puedes <WhatsAppLink href={contact.whatsappHref} target="_blank" rel="noopener noreferrer" className="underline">escribirnos sin mensaje previo</WhatsAppLink> o
+              {' '}consultar las <Link href="/garantias" className="underline">garantías de atención de VPI</Link>.
+            </p>
+          </div>
+        </section>
+        <GoogleReviewsWidget title="Opiniones de clientes de VPI" />
       </main>
       <Footer />
       <StickyWhatsApp />
