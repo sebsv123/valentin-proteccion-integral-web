@@ -166,7 +166,7 @@ export function PracticalTool({
                 rel="noopener noreferrer"
                 onClick={() =>
                   trackPilotEvent(
-                    result.searching ? 'contact_training' : 'contact_insurance',
+                    id === 'study' ? 'contact_training' : 'contact_insurance',
                     id,
                     locale,
                   )

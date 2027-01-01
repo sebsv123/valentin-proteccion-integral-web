@@ -148,12 +148,11 @@ export function recommendBatch(
         : 'If the previous policy has ended, request assessment of a new policy and its dates rather than automatic continuation. Identify the uncovered interval and admission terms.';
   const origin =
     locale === 'es'
-      ? `Origen editorial: guía VPI de ${id === 'senior' ? 'salud para extranjeros mayores de 70' : 'protección de vivienda en España'}`
-      : `Editorial source: VPI ${id === 'senior' ? 'health insurance after 70' : 'protecting your property in Spain'} guide`;
-  const message =
-    locale === 'es'
-      ? `Hola, he utilizado vuestro orientador. ${selected.join('. ')}. Me gustaría recibir asesoramiento. ${origin}.`
-      : `Hello, I used your planning tool. ${selected.join('. ')}. I would like personalised guidance. ${origin}.`;
+      ? `Origen editorial: guía VPI de ${id === 'senior' ? 'salud para personas mayores en España' : 'protección de vivienda en España'}`
+      : `Editorial source: VPI ${id === 'senior' ? 'health cover for older residents in Spain' : 'protecting your property in Spain'} guide`;
+  const message = locale === 'es'
+    ? `Hola, me gustaría recibir asesoramiento. ${origin}.`
+    : `Hello, I would like guidance. ${origin}.`;
   return {
     selected,
     steps: next,

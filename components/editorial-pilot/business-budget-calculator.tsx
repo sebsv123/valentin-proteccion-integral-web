@@ -1,4 +1,5 @@
 'use client';
+import { useToolCycle } from './use-tool-cycle';
 import { useRef, useState } from 'react';
 import {
   calculateBusinessBudget,
@@ -29,6 +30,7 @@ const labels = {
   },
 };
 export function BusinessBudgetCalculator({ locale }: { locale: PilotLocale }) {
+  const cycle = useToolCycle('corporate', locale);
   const en = locale === 'en';
   const [inputs, setInputs] = useState<BusinessInputs>({});
   const [feedback, setFeedback] = useState('');
@@ -128,7 +130,9 @@ export function BusinessBudgetCalculator({ locale }: { locale: PilotLocale }) {
               aria-describedby="business-budget-help"
               aria-invalid={Boolean(inputs[key] && errors.includes(key))}
               onChange={(e) => {
-                setInputs({ ...inputs, [key]: e.target.value });
+                const next = { ...inputs, [key]: e.target.value };
+                cycle.live(Boolean(calculateBusinessBudget(next).result));
+                setInputs(next);
                 setFeedback('');
               }}
             />
@@ -206,6 +210,7 @@ export function BusinessBudgetCalculator({ locale }: { locale: PilotLocale }) {
         className={styles.textButton}
         type="button"
         onClick={() => {
+          cycle.reset();
           setInputs({});
           setFeedback('');
         }}

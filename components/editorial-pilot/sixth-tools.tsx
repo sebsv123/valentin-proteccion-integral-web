@@ -1,7 +1,7 @@
 "use client";
+import { useToolCycle } from './use-tool-cycle';
 import { useRef, useState } from "react";
 import { DecisionActions, decisionMoney } from "./decision-fields";
-import { trackPilotEvent } from "@/lib/editorial-pilot/analytics";
 import {
   sixthFields,
   incomeFields,
@@ -33,7 +33,7 @@ export function SixthTool({
   locale: SixthLocale;
 }) {
   const en = locale === "en",
-    started = useRef(false),
+    cycle = useToolCycle(id, locale),
     target = useRef<HTMLDivElement>(null);
   const [input, setInput] = useState<SixthValues>(() => emptySixth(id)),
     [submitted, setSubmitted] = useState(false),
@@ -57,10 +57,6 @@ export function SixthTool({
         timeZone: "UTC",
       }).format(new Date(raw + "T12:00:00Z"));
   function change(key: string, value: string) {
-    if (!started.current) {
-      trackPilotEvent("tool_start", id, locale);
-      started.current = true;
-    }
     setInput((x) => ({ ...x, [key]: value }));
     setSubmitted(false);
     setExample(false);
@@ -134,6 +130,7 @@ export function SixthTool({
           : "Sin registro, datos identificativos o información médica. Las respuestas permanecen en este navegador y no se transmiten automáticamente. El resultado orienta una consulta, no decide admisión ni elegibilidad."}
       </p>
       <form
+        onChangeCapture={cycle.edit}
         noValidate
         onSubmit={(e) => {
           e.preventDefault();
@@ -144,7 +141,7 @@ export function SixthTool({
               document.getElementById("sixth-" + errors[0])?.focus(),
             );
           } else {
-            trackPilotEvent("tool_complete", id, locale);
+            cycle.complete();
             requestAnimationFrame(() => target.current?.focus());
           }
         }}
@@ -181,6 +178,7 @@ export function SixthTool({
           <button
             type="button"
             onClick={() => {
+              cycle.reset();
               setInput(emptySixth(id));
               setSubmitted(false);
               setExample(false);
@@ -193,6 +191,7 @@ export function SixthTool({
             <button
               type="button"
               onClick={() => {
+                cycle.edit();
                 setInput({ ...incomeExample });
                 setSubmitted(false);
                 setAdvanced(true);

@@ -2,11 +2,16 @@ import { test, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { analyticsAllowed, marketingAllowed, choice, readChoice } from '../lib/consent.ts';
-import { acquisition, clearAcquisition, connectGoogle, leadContext, measurementId, sendHit } from '../lib/measurement.ts';
+import { setPublishedEntries, intakeDestination, acquisition, clearAcquisition, connectGoogle, leadContext, measurementId, sendHit } from '../lib/measurement.ts';
 import { submitLead } from '../lib/submit-lead.ts';
 import { trackEvent } from '../lib/analytics.ts';
 import { trackForeignersPartner } from '../lib/extranjeros/foreigners-partner-analytics.ts';
 
+import read from './editorial-heritage/load-catalogue.cjs';
+import fs from 'node:fs';
+
+const inventory = () => read('lib/editorial-inventory.ts').editorialInventory();
+const published = inventory();
 const site = 'https://valentinproteccionintegral.com';
 let store, frame, scripts, pixels, posts;
 function consent(s) { store.set('cookie-consent', s); }
@@ -33,6 +38,7 @@ beforeEach(() => {
     createElement:()=>({}), head:{appendChild:s=>scripts.push(s)},
   }};
   clearAcquisition();
+  setPublishedEntries(published);
   response();
 });
 
@@ -143,4 +149,148 @@ test('Ads destinations only for consented WhatsApp clicks, without link data', a
   consent('rejected');
   marketingClick();
   assert.equal(hits().length, 2);
+});
+
+test('only published guides supply editorial identifiers in both languages', async () => {
+  const {default: read} = await import('./editorial-heritage/load-catalogue.cjs');
+  const catalogue = read('lib/blog-catalog.ts').blogCatalog;
+  const entries = Object.fromEntries(inventory());
+  const published = {};
+  for (const item of catalogue) {
+    for (const locale of ['es','en']) {
+      if (!item.slug[locale]) continue;
+      const path = (locale === 'en' ? '/en' : '') + '/blog/' + item.slug[locale];
+      published[path] = item.id.replace(/^blog-(pilot-)?/, '');
+    }
+  }
+  assert.deepEqual(entries, published);
+  assert.equal(new Set(Object.values(entries)).size, catalogue.length);
+  consent('analytics');
+  for (const [path,id] of Object.entries(entries)) {
+    clearAcquisition();
+    frame = {...frame, contentWindow:{}};
+    scripts = [];
+    window.location = new URL(site+path+'?customer=PRIVATE');
+    connectGoogle(frame);
+    sendHit('page_view');
+    assert.equal(hits()[0][2].article_id,id);
+    assert.equal(hits()[0][2].origin_article,id);
+    assert.doesNotMatch(JSON.stringify(hits()), /PRIVATE/);
+  }
+});
+test('study click, external intake and confirmed delivery remain separate', async () => {
+  consent('analytics');
+  window.location = new URL(site+'/blog/que-estudiar-en-espana-extranjeros?name=PRIVATE');
+  connectGoogle(frame);
+  sendHit('page_view');
+  trackEvent('editorial_study_insurance_click',{article_id:'study',placement:'budget',answer:'PRIVATE'});
+  window.location = new URL(site+'/visados/seguro-medico/estudios');
+  sendHit('page_view');
+  sendHit('intake_click',{placement:'student_quote'});
+  sendHit('whatsapp_click',{placement:'student_whatsapp'});
+  assert.deepEqual(names(),['page_view','editorial_study_insurance_click','page_view','intake_click','whatsapp_click']);
+  assert.equal(hits()[1][2].placement,'budget');
+  assert.equal(hits()[3][2].article_id,undefined);
+  assert.equal(hits()[3][2].placement,'student_quote');
+  response(502,{success:false});await submitLead('salud',{});
+  response();await submitLead('salud',{});
+  assert.equal(names().filter(n=>n==='generate_lead').length,1);
+  assert.ok(hits().every(h=>h[2].origin_article==='study'));
+  assert.doesNotMatch(JSON.stringify(hits()),/PRIVATE/);
+});
+test('later article views do not become the entry article and callers cannot forge it',()=>{
+  consent('analytics');connectGoogle(frame);
+  window.location=new URL(site+'/blog/unknown');
+  sendHit('page_view',{origin_article:'forged'});
+  window.location=new URL(site+'/en/blog/studying-spain-from-latin-america');
+  sendHit('page_view');
+  assert.equal(hits()[1][2].article_id,'latam');
+  assert.ok(hits().every(h=>!('origin_article' in h[2])));
+  consent('rejected'); clearAcquisition();
+  trackEvent('editorial_study_insurance_click',{placement:'intro'});
+  assert.equal(hits().length,2);
+  assert.equal(store.has('vpi.acquisition.v1'),false);
+});
+test('study metadata matches the catalogue and its original page title is protected',()=>{
+  for (const [name,id] of [['','study'],['fourth-','latam']]) {
+    const readJSON = file => JSON.parse(readFileSync('lib/editorial-pilot/'+name+file+'.json','utf8'));
+    const articles = readJSON('articles').articles[id];
+    const cards = readJSON('catalog-content')[id];
+    for(const locale of ['es','en']) {
+      assert.equal(articles[locale].metaTitle,cards[locale].metaTitle);
+      assert.equal(articles[locale].metaDescription,cards[locale].metaDescription);
+    }
+    if(id==='study') assert.equal(articles.es.metaTitle,'Qué estudiar en España siendo extranjero en 2027 | VPI');
+    else assert.match(articles.es.metaDescription,/planificador mensual/);
+  }
+});
+
+for (const mode of ['blocked', 'quota']) {
+  for (const home of [true, false]) {
+    test(`first consented entry survives ${mode} storage from ${home ? 'home' : 'guide'} until withdrawal`, () => {
+      const fail = () => { throw new DOMException(mode, mode === 'blocked' ? 'SecurityError' : 'QuotaExceededError'); };
+      if (mode === 'blocked') Object.defineProperty(window, 'sessionStorage', { get: fail });
+      else window.sessionStorage = { ...window.sessionStorage, setItem: fail };
+      consent('analytics');
+      connectGoogle(frame);
+      const guide = '/blog/que-estudiar-en-espana-extranjeros';
+      const paths = [...(home ? ['/'] : []), guide, '/visados/seguro-medico/estudios'];
+      for (const path of paths) {
+        window.location = new URL(site + path);
+        sendHit('page_view');
+        assert.equal(acquisition().entry, paths[0]);
+        assert.equal(hits().at(-1)[2].origin_article, home ? undefined : 'study');
+      }
+      consent('rejected');
+      clearAcquisition();
+      assert.deepEqual(acquisition(), {});
+      consent('analytics');
+      assert.equal(acquisition().entry, paths.at(-1));
+    });
+  }
+}
+
+test('published paths follow independent fourth and sixth rollbacks', (t) => {
+  const original = fs.readFileSync;
+  let withdrawn;
+  t.mock.method(fs, 'readFileSync', (file, ...args) => {
+    const data = original(file, ...args);
+    if (!withdrawn || !String(file).endsWith('/' + withdrawn + '-release.json')) return data;
+    return JSON.stringify({...JSON.parse(data), status: 'draft'});
+  });
+  const all = new Map(inventory());
+  assert.equal(all.size, 113);
+  for (const [batch, size] of [['fourth',103], ['sixth',101]]) {
+    const {articles} = JSON.parse(original('lib/editorial-pilot/' + batch + '-release.json', 'utf8'));
+    withdrawn = batch;
+    const map = new Map(inventory());
+    assert.equal(map.size, size);
+    assert.deepEqual(map, new Map([...all].filter(([,id]) => !articles.includes(id))));
+  }
+});
+
+test('intake destinations mirror routing with one validated public partner', () => {
+  for (const [path, direct] of [['/start','forms_es'], ['/start/estudios','forms_es'], ['/en/start','forms_en'], ['/en/start/studies','forms_en']]) {
+    for (const [query, expected] of [['',direct], ['partner=blueprint','blueprint'], ['partner=gottalovespain','internal_contact'],
+      ['partner=PRIVATE',direct], ['partner=blueprint&partner=gottalovespain',direct]]) {
+      assert.equal(intakeDestination(new URL(site + path + '?' + query + '&name=PRIVATE')), expected);
+    }
+  }
+  for (const url of [site + '/start/studies', site + '/en/start/estudios', site + '/start/constructor', 'https://example.org/start']) {
+    assert.equal(intakeDestination(new URL(url)), undefined);
+  }
+});
+
+test('localized route payloads preserve all bilingual pairs and exclude foreign-only articles', () => {
+  const {routesForLocale} = read('lib/editorial-inventory.ts');
+  const es = new Map(routesForLocale('es'));
+  const en = new Map(routesForLocale('en'));
+  assert.deepEqual(new Map([...es, ...en]), new Map(published));
+  for (const [path, id] of published) {
+    const local = path.startsWith('/en/') ? en : es;
+    const foreign = local === en ? es : en;
+    assert.equal(local.get(path), id);
+    const translated = published.some(([other, key]) => other !== path && key === id);
+    assert.equal(foreign.has(path), translated);
+  }
 });

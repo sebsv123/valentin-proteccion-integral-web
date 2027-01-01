@@ -1,3 +1,4 @@
+import { StudyInsuranceLink } from './study-insurance-link';
 import { isPilotPublished } from '@/lib/editorial-pilot/release';
 import { getPilotArticle } from '@/lib/editorial-pilot/content';
 import { ReferralLink } from '@/components/extranjeros/blueprint-referral';
@@ -81,14 +82,6 @@ export function FourthRelated({
         pilotPath('insurance', locale),
         en ? 'Health insurance before moving' : 'Seguro antes de mudarte',
       ],
-      [
-        en
-          ? '/en/visa-health-insurance/student-visa'
-          : '/visados/seguro-medico/estudios',
-        en
-          ? 'Study insurance requirements'
-          : 'Requisitos del seguro para estudios',
-      ],
     ],
   };
   return (
@@ -98,6 +91,11 @@ export function FourthRelated({
           {label} →
         </ReferralLink>
       ))}
+      {id === 'latam' && (
+        <StudyInsuranceLink article="latam" placement="related" locale={locale}>
+          {en ? 'Study insurance requirements' : 'Requisitos del seguro para estudios'} →
+        </StudyInsuranceLink>
+      )}
     </>
   );
 }

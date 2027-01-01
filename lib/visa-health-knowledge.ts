@@ -1,7 +1,7 @@
 import { site } from '@/lib/products';
 
 export type VisaKnowledgePageKey = 'hub' | 'student' | 'nonLucrative' | 'digitalNomad' | 'tracker';
-export type OfficialSource = { label: string; url: string; scope: string };
+export type OfficialSource = { label: string; url: string; scope: string; scopeEs: string };
 
 export type VisaKnowledgePage = {
   path: { es: string; en: string };
@@ -68,18 +68,18 @@ export const visaKnowledgePages: Record<VisaKnowledgePageKey, VisaKnowledgePage>
       en: 'Consular offices may add documentary and date conditions to the published insurance requirements. The tracker summarises linked consular-district sources; it does not replace the page of the office handling your application.',
     },
     sources: [
-      { label: 'Real Decreto 1155/2024 — BOE', url: law, scope: 'Estudios, residencia no lucrativa y procedimientos generales; arts. 34–39, 52–55 and 61–64.' },
-      { label: 'Ley 14/2013 — BOE', url: teleworkLaw, scope: 'International telework authorisation; arts. 74 quater and 74 quinquies.' },
-      { label: 'UGE — Autorizaciones y requisitos', url: uge, scope: 'Official route and supporting information for international teleworkers.' },
-      { label: 'UGE — Documentación de titulares', url: ugeEvidence, scope: 'Evidence guidance including the insurance/Social Security coverage route.' },
+      { label: 'Real Decreto 1155/2024 — BOE', url: law, scopeEs: 'Estudios, residencia no lucrativa y procedimientos generales. Artículos 34 a 39, 52 a 55 y 61 a 64.', scope: 'Study, non-lucrative residence and general procedures. Articles 34–39, 52–55 and 61–64.' },
+      { label: 'Ley 14/2013 — BOE', url: teleworkLaw, scopeEs: 'Autorización de teletrabajo internacional. Artículos 74 quater y 74 quinquies.', scope: 'International telework authorisation; arts. 74 quater and 74 quinquies.' },
+      { label: 'UGE — Autorizaciones y requisitos', url: uge, scopeEs: 'Trámites e información oficial para teletrabajadores internacionales.', scope: 'Official route and supporting information for international teleworkers.' },
+      { label: 'UGE — Documentación de titulares', url: ugeEvidence, scopeEs: 'Documentación sobre el seguro y la cobertura de la Seguridad Social.', scope: 'Evidence guidance including the insurance/Social Security coverage route.' },
     ],
   },
   student: {
     path: { es: `${hubES}/estudios`, en: `${hubEN}/student-visa` },
     title: { es: 'Seguro médico para visado de estudios en España', en: 'Health insurance for a Spanish student visa' },
     description: {
-      es: 'Qué establece la norma estatal sobre seguro médico para estancias de estudios y qué debes verificar en tu consulado.',
-      en: 'What Spain’s national rule says about health insurance for long-stay studies and what to check with your consulate.',
+      es: '¿Ya tienes la admisión? Revisa fechas, certificado y requisitos de tu consulado. Pide una propuesta de seguro para estudiar en España.',
+      en: 'Have your admission letter? Check course dates, proof of cover and your consulate’s requirements. Request a health insurance quote for studying in Spain.',
     },
     answer: {
       es: 'Para una estancia de larga duración por estudios, el artículo 35 del Real Decreto 1155/2024 exige un seguro de enfermedad contratado con una entidad aseguradora autorizada para operar en España, con prestaciones similares a la cartera básica común del Sistema Nacional de Salud y válido para la estancia prevista. La lista consular puede precisar copagos, fechas, certificado y justificante de pago; esos detalles no deben generalizarse entre países.',
@@ -106,10 +106,10 @@ export const visaKnowledgePages: Record<VisaKnowledgePageKey, VisaKnowledgePage>
       en: 'Bogotá, Ottawa and Mexico publish their own detail on copayments, deductibles, limits or duration. Check the consular district where you legally reside; do not copy another office’s requirement.',
     },
     sources: [
-      { label: 'Real Decreto 1155/2024 — BOE, arts. 34–36', url: law, scope: 'National student-visa and long-stay study requirements.' },
-      { label: 'Consulado de España en Bogotá — estudios', url: 'https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visados+Nacionales+-+Visado+de+estudios', scope: 'Colombian consular instructions; source may vary by jurisdiction.' },
-      { label: 'Embajada de España en Ottawa — estudios', url: 'https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+estudios', scope: 'Ottawa district checklist and its stated insurance details.' },
-      { label: 'Consulado de España en México — estudios', url: 'https://www.exteriores.gob.es/Consulados/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+estudios', scope: 'Mexico consular checklist; district and current page matter.' },
+      { label: 'Real Decreto 1155/2024 — BOE, arts. 34–36', url: law, scopeEs: 'Requisitos generales para el visado y la estancia de larga duración por estudios.', scope: 'National student-visa and long-stay study requirements.' },
+      { label: 'Consulado de España en Bogotá — estudios', url: 'https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visados+Nacionales+-+Visado+de+estudios', scopeEs: 'Instrucciones del consulado en Bogotá. Comprueba qué oficina te corresponde.', scope: 'Colombian consular instructions; source may vary by jurisdiction.' },
+      { label: 'Embajada de España en Ottawa — estudios', url: 'https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+estudios', scopeEs: 'Lista de documentos de la demarcación de Ottawa y detalles sobre el seguro.', scope: 'Ottawa district checklist and its stated insurance details.' },
+      { label: 'Consulado de España en México — estudios', url: 'https://www.exteriores.gob.es/Consulados/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+estudios', scopeEs: 'Requisitos de la oficina en México. Comprueba la demarcación y la versión vigente.', scope: 'Mexico consular checklist; district and current page matter.' },
     ],
   },
   nonLucrative: {
@@ -144,11 +144,11 @@ export const visaKnowledgePages: Record<VisaKnowledgePageKey, VisaKnowledgePage>
       en: 'The tracker links official jurisdiction examples. The United States, Mexico and Canada have multiple offices; use the one covering your legal residence.',
     },
     sources: [
-      { label: 'Real Decreto 1155/2024 — BOE, arts. 61–64', url: law, scope: 'National requirement, one-year initial authorisation and renewal.' },
-      { label: 'Consulado de España en Houston — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/houston/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Estados+Unidos&scd=155&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scope: 'Local United States consular checklist.' },
-      { label: 'Embajada de España en Ottawa — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scope: 'Ottawa district requirements and policy-period language.' },
-      { label: 'Consulado de España en México — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scope: 'Mexico City district checklist; confirms local insurance-document requirements.' },
-      { label: 'Consulado de España en Buenos Aires — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scope: 'Local Argentine consular requirements.' },
+      { label: 'Real Decreto 1155/2024 — BOE, arts. 61–64', url: law, scopeEs: 'Requisito estatal, autorización inicial de un año y renovación.', scope: 'National requirement, one-year initial authorisation and renewal.' },
+      { label: 'Consulado de España en Houston — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/houston/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Estados+Unidos&scd=155&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Documentos que solicita la oficina de Houston.', scope: 'Local United States consular checklist.' },
+      { label: 'Embajada de España en Ottawa — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Embajadas/ottawa/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Canad%C3%A1&scd=219&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Requisitos de la demarcación de Ottawa y periodo de cobertura.', scope: 'Ottawa district requirements and policy-period language.' },
+      { label: 'Consulado de España en México — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/mexico/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=M%C3%A9xico&scd=195&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Documentación del seguro que solicita la oficina de Ciudad de México.', scope: 'Mexico City district checklist; confirms local insurance-document requirements.' },
+      { label: 'Consulado de España en Buenos Aires — residencia no lucrativa', url: 'https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Argentina&scd=40&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa', scopeEs: 'Requisitos de la oficina de Buenos Aires.', scope: 'Local Argentine consular requirements.' },
     ],
   },
   digitalNomad: {
@@ -183,11 +183,11 @@ export const visaKnowledgePages: Record<VisaKnowledgePageKey, VisaKnowledgePage>
       en: 'Official pages for the United States, Colombia, Peru, Canada and Argentina include route-specific instructions; the tracker links the pages reviewed. For Mexico, this MVP links UGE and flags the country-specific consular checklist for follow-up.',
     },
     sources: [
-      { label: 'Ley 14/2013 — BOE, arts. 74 quater y quinquies', url: teleworkLaw, scope: 'Statutory visa and residence route, duration and renewal framework.' },
-      { label: 'UGE — Autorizaciones y requisitos', url: uge, scope: 'Official unit responsible for Law 14/2013 authorisations.' },
-      { label: 'UGE — Documentación de titulares', url: ugeEvidence, scope: 'Official supporting-document route for Social Security/health coverage.' },
-      { label: 'Consulado de España en Bogotá — teletrabajo', url: 'https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29', scope: 'Example of country-specific filing and insurance/coverage evidence.' },
-      { label: 'Consulado de España en Lima — teletrabajo', url: 'https://www.exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29', scope: 'Peru-specific consular requirements.' },
+      { label: 'Ley 14/2013 — BOE, arts. 74 quater y quinquies', url: teleworkLaw, scopeEs: 'Marco legal del visado, la residencia, su duración y la renovación.', scope: 'Statutory visa and residence route, duration and renewal framework.' },
+      { label: 'UGE — Autorizaciones y requisitos', url: uge, scopeEs: 'Unidad que tramita las autorizaciones de la Ley 14/2013.', scope: 'Official unit responsible for Law 14/2013 authorisations.' },
+      { label: 'UGE — Documentación de titulares', url: ugeEvidence, scopeEs: 'Documentos sobre la Seguridad Social y la cobertura sanitaria.', scope: 'Official supporting-document route for Social Security/health coverage.' },
+      { label: 'Consulado de España en Bogotá — teletrabajo', url: 'https://www.exteriores.gob.es/Consulados/bogota/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Colombia&scd=31&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29', scopeEs: 'Ejemplo de presentación de documentos y acreditación de la cobertura en Bogotá.', scope: 'Example of country-specific filing and insurance/coverage evidence.' },
+      { label: 'Consulado de España en Lima — teletrabajo', url: 'https://www.exteriores.gob.es/Consulados/lima/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Per%C3%BA&scd=174&scs=Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29', scopeEs: 'Requisitos de la oficina consular en Lima.', scope: 'Peru-specific consular requirements.' },
     ],
   },
   tracker: {
@@ -222,9 +222,9 @@ export const visaKnowledgePages: Record<VisaKnowledgePageKey, VisaKnowledgePage>
       en: 'The United States, Mexico and Canada examples refer to offices with specific consular districts. If you live elsewhere, use the office responsible for your residence. The Mexico study row links the Mexico City district; national UGE guidance for telework does not replace a consular checklist.',
     },
     sources: [
-      { label: 'Real Decreto 1155/2024 — BOE', url: law, scope: 'National provisions for study and non-lucrative residence.' },
-      { label: 'Ley 14/2013 — BOE', url: teleworkLaw, scope: 'International telework visa and residence provisions.' },
-      { label: 'UGE — Autorizaciones y requisitos', url: uge, scope: 'Official international telework authorisation information.' },
+      { label: 'Real Decreto 1155/2024 — BOE', url: law, scopeEs: 'Normas estatales sobre estudios y residencia no lucrativa.', scope: 'National provisions for study and non-lucrative residence.' },
+      { label: 'Ley 14/2013 — BOE', url: teleworkLaw, scopeEs: 'Disposiciones sobre visado y residencia para teletrabajo internacional.', scope: 'International telework visa and residence provisions.' },
+      { label: 'UGE — Autorizaciones y requisitos', url: uge, scopeEs: 'Información oficial sobre la autorización de teletrabajo internacional.', scope: 'Official international telework authorisation information.' },
     ],
   },
 };

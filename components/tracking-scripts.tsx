@@ -1,37 +1,45 @@
 "use client";
 
 import { useEffect, useState } from 'react';
+import { useEditorialRoutes } from './editorial-routes';
 import { usePathname } from 'next/navigation';
 import { connectMarketing, marketingClick } from '@/lib/marketing';
 import { Analytics } from '@vercel/analytics/react';
 import { analyticsAllowed, changed, type Choice, marketingAllowed, readChoice } from '@/lib/consent';
-import { acquisition, clearAcquisition, connectGoogle, publicPath, sendHit } from '@/lib/measurement';
+import { acquisition, clearAcquisition, connectGoogle, setPublishedEntries, intakeDestination, publicPath, sendHit } from '@/lib/measurement';
 
 type TrackingScriptsProps = { metaPixelId?: string };
 
 function handleLink(event: MouseEvent) {
   const anchor = event.target instanceof Element ? event.target.closest('a') : null;
   if (!anchor) return;
+  const placement = anchor.dataset.vpiPlacement;
+  const student = placement === 'student_whatsapp' || placement === 'student_quote'
+    ? { placement } : {};
   if (['wa.me','api.whatsapp.com','web.whatsapp.com'].includes(anchor.hostname) ||
       anchor.protocol === 'whatsapp:') {
     if (anchor.hostname === 'wa.me') marketingClick();
-    sendHit('whatsapp_click', {location: anchor.dataset.waLocation || 'link'});
+    sendHit('whatsapp_click', {location: anchor.dataset.waLocation || 'link', ...student});
   } else if (anchor.protocol === 'mailto:') {
     sendHit('email_click');
   } else if (anchor.protocol === 'tel:') {
     sendHit('phone_click');
   } else if (anchor.origin === window.location.origin && /^\/(en\/)?start(\/|$)/.test(anchor.pathname)) {
-    sendHit('intake_click');
+    const destination = intakeDestination(new URL(anchor.href));
+    if (destination) sendHit('intake_click', { ...student, destination });
   }
 }
 
 export function TrackingScripts({ metaPixelId }: TrackingScriptsProps) {
+  const entries = useEditorialRoutes();
   const [consent, setConsent] = useState<Choice | null>(null);
   const pathname = usePathname();
   const analytics = analyticsAllowed(consent);
   const marketing = marketingAllowed(consent);
   const live = typeof window !== 'undefined' &&
     ['valentinproteccionintegral.com','www.valentinproteccionintegral.com'].includes(window.location.hostname);
+
+  useEffect(() => { setPublishedEntries(entries); }, [entries]);
 
   useEffect(() => {
     let previous: Choice | null = null;

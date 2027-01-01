@@ -1,3 +1,4 @@
+import { StudyInsuranceLink } from '@/components/editorial-pilot/study-insurance-link';
 import { referralPartnerName } from '@/lib/blueprint-referral';
 import { editorialPhotograph } from '@/lib/editorial-photography';
 import { SixthTool } from '@/components/editorial-pilot/sixth-tools';
@@ -65,6 +66,10 @@ import {
 import { pilotPreviewEnabled } from './preview';
 import styles from '@/components/editorial-pilot/pilot.module.css';
 const domain = 'https://valentinproteccionintegral.com';
+const fifthTableSections = {
+  mortgage: 'comparar', return: 'poliza', job: 'opciones',
+  international: 'modalidades', single: 'conceptos', landlord: 'intereses',
+} as const;
 const decisionIds = ['copays', 'life', 'renewal'];
 export type PilotRouteProps = {
   params: Promise<{ locale?: string }>;
@@ -130,6 +135,7 @@ export async function renderPilot(
   const partner = getBlueprintPartner((await props.searchParams).partner),
     p = getPilotArticle(id, locale),
     en = locale === 'en';
+  const studyRequirements = en ? 'Health insurance requirements for study applications' : 'Requisitos del seguro para estudios';
   const sources = pilotSources.filter((source) =>
     p.sections.some((section) => section.sources.includes(source.id)),
   );
@@ -236,7 +242,12 @@ export async function renderPilot(
             <span className={styles.eyebrow}>
               {en ? 'The useful starting point' : 'Por dónde empezar'}
             </span>
-            <p>{p.quick}</p>
+            {id === 'study' || id === 'latam' ? (
+              <div>
+                <p>{p.quick}</p>
+                <StudyInsuranceLink article={id} placement="intro" locale={locale} />
+              </div>
+            ) : <p>{p.quick}</p>}
           </div>
           {isSixthArticle(id) && <SixthContact id={id} locale={locale} />}
           {id === 'passport' && <FourthContact id={id} locale={locale} />}
@@ -255,7 +266,9 @@ export async function renderPilot(
                   <li>
                     <a
                       href={
-                        isSixthArticle(id) ? '#sixth-tool' : isFourthArticle(id)
+                        isSixthArticle(id) ? '#sixth-tool'
+                          : isFifthArticle(id) ? '#fifth-tool'
+                          : isFourthArticle(id)
                           ? '#fourth-tool'
                           : decisionIds.includes(id)
                             ? '#decision-tool'
@@ -346,7 +359,8 @@ export async function renderPilot(
                       <FourthContact id={id} locale={locale} />
                     </>
                   )}
-                  {(((isSixthArticle(id) || isFourthArticle(id)) && section.id === 'comparar') ||
+                  {((isFifthArticle(id) && section.id === fifthTableSections[id]) ||
+                    ((isSixthArticle(id) || isFourthArticle(id)) && section.id === 'comparar') ||
                     (id === 'study' && index === 0) ||
                     (id === 'insurance' && section.id === 'viaje-o-salud') ||
                     ([
@@ -676,7 +690,7 @@ export async function renderPilot(
                 <h3>
                   {en ? 'Keep preparing' : 'Sigue preparando tu decisión'}
                 </h3>
-                {isSixthArticle(id) ? <SixthRelated id={id} locale={locale}/> : isFifthArticle(id) ? <><Link href={pilotPath(id==='mortgage'?'life':id==='single'?'funeral':id==='landlord'?'property':'insurance',locale)}>{en?'Explore the related practical guide':'Consultar la guía práctica relacionada'} →</Link><FifthContact id={id} locale={locale}/></> : isFourthArticle(id) ? (
+                {isSixthArticle(id) ? <SixthRelated id={id} locale={locale}/> : isFifthArticle(id) ? <Link href={pilotPath(id==='mortgage'?'life':id==='single'?'funeral':id==='landlord'?'property':'insurance',locale)}>{en?'Explore the related practical guide':'Consultar la guía práctica relacionada'} →</Link> : isFourthArticle(id) ? (
                   <FourthRelated id={id} locale={locale} />
                 ) : id === 'life' ? (
                   <>
@@ -721,18 +735,15 @@ export async function renderPilot(
                       }{' '}
                       →
                     </Link>
-                    <Link
-                      href={
-                        en
-                          ? '/en/visa-health-insurance/student-visa'
-                          : '/visados/seguro-medico/estudios'
-                      }
-                    >
-                      {en
-                        ? 'Health insurance requirements for study applications'
-                        : 'Requisitos del seguro para estudios'}{' '}
-                      →
-                    </Link>
+                    {id === 'study' ? (
+                      <StudyInsuranceLink article="study" placement="related" locale={locale}>
+                        {studyRequirements} →
+                      </StudyInsuranceLink>
+                    ) : (
+                      <Link href={en ? '/en/visa-health-insurance/student-visa' : '/visados/seguro-medico/estudios'}>
+                        {studyRequirements} →
+                      </Link>
+                    )}
                     <Link
                       href={
                         en

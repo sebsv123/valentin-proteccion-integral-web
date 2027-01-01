@@ -39,6 +39,17 @@ try {
     try { await fetch(base + '/robots.txt'); break; } catch { assert(attempt < 100, log); await delay(200); }
   }
   for (const userAgent of ['WhatsApp/2.24.0', 'Mozilla/5.0 VPI-social-regression']) {
+    const funeral = await fetch(base + '/seguros/decesos', {redirect: 'manual', headers: {'user-agent': userAgent}});
+    assert.equal(funeral.status, 200);
+    const markup = await funeral.text();
+    const search = readForeignersMetadata(markup);
+    assert.equal(search.titles.length, 1);
+    assert.equal(search.descriptions.length, 1);
+    assert.doesNotMatch(markup, /Gestión Completa Incluida/i);
+    for (const prefix of ['og', 'twitter']) {
+      assert.deepEqual(meta(markup, prefix + ':title'), search.titles, userAgent);
+      assert.deepEqual(meta(markup, prefix + ':description'), search.descriptions, userAgent);
+    }
     for (const path of [...corporate, '/extranjeros?partner=blueprint', '/en/foreigners?partner=blueprint', ...Object.keys(editorial)]) {
       const response = await fetch(base + path, { redirect: 'manual', headers: { 'user-agent': userAgent }, signal: AbortSignal.timeout(15000) });
       assert.equal(response.status, 200, path);

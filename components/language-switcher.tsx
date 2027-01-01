@@ -6,7 +6,7 @@ import { withBlueprintReferral } from '@/lib/blueprint-referral';
 import { useLocale, useTranslations } from 'next-intl';
 import { usePathname } from '@/i18n/navigation';
 import { productPathnames, unavailableLocalePathnames } from '@/lib/product-locales';
-import { getBlogPostBySlug } from '@/lib/blog-catalog';
+import { useEditorialRoutes } from './editorial-routes';
 import type { BlogLocale } from '@/lib/blog-catalog';
 
 const supportedPathnames = new Set(['/herramientas', '/', '/blog', '/autonomos', '/contacto', '/extranjeros', '/extranjeros/alquileres', '/seguros', '/seguros/salud', '/seguros/salud-extranjeros', '/internacional', '/internacional/peru', '/internacional/australia', '/internacional/india', '/internacional/corea-del-sur', '/como-te-ayudamos', '/sobre-nosotros', '/opiniones', '/aviso-legal', '/privacidad', '/cookies', '/empresas', '/empresas/salud', '/empresas/ciberseguridad', '/para/autonomos', '/para/familias', '/para/jovenes-profesionales', '/para/seniors', ...Object.keys(productPathnames)]);
@@ -46,6 +46,7 @@ function toInternalPath(pathname: string) {
 }
 
 export function LanguageSwitcher({ tone = 'dark', appearance = 'pill' }: { tone?: 'dark' | 'light'; appearance?: 'pill' | 'plain' }) {
+  const entries = useEditorialRoutes();
   const partner = useBlueprintPartner();
   const locale = useLocale() as BlogLocale;
   const pathname = usePathname();
@@ -65,9 +66,12 @@ export function LanguageSwitcher({ tone = 'dark', appearance = 'pill' }: { tone?
   const effectivePathname = toInternalPath(pathname);
   if (effectivePathname === '/herramientas') return <a className={controlClassName} href={withBlueprintReferral(locale === 'es' ? '/en/tools' : '/herramientas', partner)}>{locale === 'es' ? 'EN' : 'ES'}</a>;
   const localeUnavailable = (unavailableLocalePathnames[locale] as readonly string[]).includes(effectivePathname);
-  const blogSlug = effectivePathname.startsWith('/blog/') ? effectivePathname.slice('/blog/'.length) : undefined;
-  const blogPost = blogSlug ? getBlogPostBySlug(locale, blogSlug) : undefined;
-  const blogEquivalent = effectivePathname === '/blog' || Boolean(blogPost?.slug.en);
+  const currentPath = locale === 'en' ? '/en' + effectivePathname : effectivePathname;
+  const articleId = effectivePathname.startsWith('/blog/')
+    ? entries.find(([path]) => path === currentPath)?.[1] : undefined;
+  const alternate = articleId
+    ? entries.find(([path, id]) => id === articleId && path !== currentPath)?.[0] : undefined;
+  const blogEquivalent = effectivePathname === '/blog' || Boolean(alternate);
   const visaPath = effectivePathname.startsWith('/visa-health-insurance') || effectivePathname.startsWith('/visados/seguro-medico');
   const visaPairs = [['/visados/seguro-medico', '/en/visa-health-insurance'], ['/visados/seguro-medico/estudios', '/en/visa-health-insurance/student-visa'], ['/visados/seguro-medico/residencia-no-lucrativa', '/en/visa-health-insurance/non-lucrative-residence'], ['/visados/seguro-medico/teletrabajo-internacional', '/en/visa-health-insurance/digital-nomad'], ['/visados/seguro-medico/requisitos-consulares', '/en/visa-health-insurance/consulate-requirements']];
   const visaPair = partner ? visaPairs.find((pair) => pair.includes(pathname) || pair.includes(`/en${effectivePathname}`)) : undefined;
@@ -85,9 +89,8 @@ export function LanguageSwitcher({ tone = 'dark', appearance = 'pill' }: { tone?
   if (effectivePathname === '/blog') {
     return <a href={targetLocale === 'en' ? '/en/blog' : '/blog'} aria-label={`${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`} className={controlClassName}><span className={languageText(locale === 'es')}>ES</span><span className={appearance === 'plain' ? activeText : mutedText}>/</span><span className={languageText(locale === 'en')}>EN</span></a>;
   }
-  if (blogPost?.slug.en) {
-    const targetHref = targetLocale === 'en' ? `/en/blog/${blogPost.slug.en}` : `/blog/${blogPost.slug.es}`;
-    return <a href={withBlueprintReferral(targetHref, partner)} aria-label={`${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`} className={controlClassName}><span className={languageText(locale === 'es')}>ES</span><span className={appearance === 'plain' ? activeText : mutedText}>/</span><span className={languageText(locale === 'en')}>EN</span></a>;
+  if (alternate) {
+    return <a href={withBlueprintReferral(alternate, partner)} aria-label={`${t('language')}: ${targetLocale === 'en' ? t('english') : t('spanish')}`} className={controlClassName}><span className={languageText(locale === 'es')}>ES</span><span className={appearance === 'plain' ? activeText : mutedText}>/</span><span className={languageText(locale === 'en')}>EN</span></a>;
   }
   if (effectivePathname === '/') {
     return (

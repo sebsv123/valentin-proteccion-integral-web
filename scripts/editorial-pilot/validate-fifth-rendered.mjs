@@ -1,3 +1,4 @@
+import { checkArticleLinks } from './check-article-links.mjs';
 import { editorialPhotograph } from '../../lib/editorial-photography.ts';
 /** Protected local review + isolated fifth activation and rebuilt rollback. No remote writes. */
 import assert from "node:assert/strict";
@@ -224,6 +225,7 @@ async function check(base, active, { preview = false, rollback = false } = {}) {
 try {
   running = await start(root, true);
   await check(running.base, Boolean(fifthPublicationDate()));
+  await checkArticleLinks(running.base);
   await running.close();
   if (!fifthPublicationDate()) {
     running = await start(root, false);

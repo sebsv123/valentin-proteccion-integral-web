@@ -14,10 +14,14 @@ import GoogleReviewsWidget from "@/components/GoogleReviewsWidget";
 import { Sparkles, CheckCircle2, Clock, Shield, Heart, Users, Umbrella, FileCheck, Award, TrendingUp, Phone, HandHeart } from "lucide-react";
 import { AnswerFirstSection } from "@/components/answer-first-section";
 
-export const metadata: Metadata = {
-  title: "Seguro de Decesos en Madrid — Gestión Completa Incluida | VPI",
+const searchCopy = {
+  title: "Seguro de decesos en Madrid y gestión del sepelio | VPI",
   description:
-    "Cuando ocurre lo peor, tu familia solo tiene que llamarnos. Seguro de decesos en Madrid con gestión del sepelio según las coberturas de la póliza. Consulta carencias y condiciones. Consulta gratuita.",
+    "Consulta qué gestiones del sepelio puede cubrir un seguro de decesos en Madrid y revisa con VPI las carencias y condiciones de cada póliza.",
+};
+
+export const metadata: Metadata = {
+  ...searchCopy,
   keywords: [
     "seguro decesos Madrid",
     "seguro gastos sepelio Madrid",
@@ -29,9 +33,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Rosa Valentín" }],
   publisher: "Valentín Protección Integral",
   openGraph: {
-    title: "Seguro de Decesos en Madrid — Gestión Completa Incluida",
-    description:
-      "Cuando ocurre lo peor, tu familia solo tiene que llamarnos. Gestión del sepelio según las coberturas de la póliza. Consulta carencias y condiciones.",
+    ...searchCopy,
     url: "https://valentinproteccionintegral.com/seguros/decesos",
     siteName: "Valentín Protección Integral",
     locale: "es_ES",
@@ -39,9 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Seguro de Decesos en Madrid — Gestión Completa Incluida",
-    description:
-      "Cuando ocurre lo peor, tu familia solo tiene que llamarnos. Consulta carencias y condiciones según la modalidad. Consulta gratuita.",
+    ...searchCopy,
   },
   alternates: {
     canonical: "https://valentinproteccionintegral.com/seguros/decesos",

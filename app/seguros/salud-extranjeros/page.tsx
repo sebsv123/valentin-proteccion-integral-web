@@ -19,7 +19,7 @@ const FAQChat = dynamicImport(() => import("@/components/faq-chat").then(m => m.
 
 export const metadata: Metadata = {
   title: "Seguro médico para visado y residencia en España | VPI",
-  description: "Seguro médico para visado de estudios, residencia y estancias de larga duración en España, cuando el procedimiento lo requiere. Revisamos los requisitos aplicables; la decisión final corresponde a la administración o al consulado.",
+  description: "Revisa el seguro médico si tu visado de estudios, residencia o larga estancia en España lo exige. La decisión corresponde al consulado o autoridad competente.",
   keywords: ["seguro médico para visado de estudios en España", "seguro médico para residencia en España", "seguro médico para estancia de larga duración"],
   alternates: { canonical: "https://valentinproteccionintegral.com/seguros/salud-extranjeros", languages: { es: "https://valentinproteccionintegral.com/seguros/salud-extranjeros", en: "https://valentinproteccionintegral.com/en/insurance/health/foreigners", 'x-default': "https://valentinproteccionintegral.com/seguros/salud-extranjeros" } },
   openGraph: {

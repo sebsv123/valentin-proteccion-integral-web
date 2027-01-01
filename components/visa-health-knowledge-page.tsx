@@ -34,7 +34,7 @@ export function getVisaKnowledgeMetadata(key: VisaKnowledgePageKey, locale: 'es'
   const title = page.title[locale];
   const description = page.description[locale];
   return {
-    title: `${title} | Valentín Protección Integral`,
+    title: `${title} | VPI`,
     description,
     alternates: { canonical, languages: { es, en, 'x-default': es } },
     robots: { index: true, follow: true },
@@ -138,13 +138,21 @@ function VisaPageBody({ page, locale, pageKey, partner }: { page: VisaKnowledgeP
           </header>
 
           <div className="mt-6 flex flex-wrap gap-3" aria-label={en ? 'Enquiry options' : 'Opciones de consulta'}>
-            <Link href={quoteHref} className="inline-flex min-h-11 items-center justify-center rounded-xl bg-[var(--blue-deep)] px-6 py-3 font-semibold text-white transition-colors hover:bg-[var(--blue)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--blue)]">
+            <Link href={quoteHref} data-vpi-placement={pageKey === 'student' ? 'student_quote' : undefined} className="inline-flex min-h-11 items-center justify-center rounded-xl bg-[var(--blue-deep)] px-6 py-3 font-semibold text-white transition-colors hover:bg-[var(--blue)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--blue)]">
               {en ? 'Request a quote' : 'Solicitar una propuesta'}
             </Link>
-            <a href={whatsAppHref} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center rounded-xl border border-[var(--blue)] px-6 py-3 font-semibold text-[var(--blue-deep)] transition-colors hover:bg-blue-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--blue)]">
+            <a href={whatsAppHref} data-vpi-placement={pageKey === 'student' ? 'student_whatsapp' : undefined} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center rounded-xl border border-[var(--blue)] px-6 py-3 font-semibold text-[var(--blue-deep)] transition-colors hover:bg-blue-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--blue)]">
               {en ? 'Ask on WhatsApp' : 'Consultar por WhatsApp'}
             </a>
           </div>
+
+          {pageKey === 'student' && (
+            <p className="mt-3 text-sm text-slate-700">
+              {en
+                ? 'Have your course dates and the name of the consulate handling your application handy.'
+                : 'Ten a mano las fechas del curso y el nombre del consulado donde presentarás la solicitud.'}
+            </p>
+          )}
 
           {pageKey === 'tracker' ? <Tracker locale={locale} /> : (
             <div className="mt-10 grid gap-5 md:grid-cols-2">
@@ -193,7 +201,7 @@ function VisaPageBody({ page, locale, pageKey, partner }: { page: VisaKnowledgeP
 
           <section className="mt-8 rounded-2xl border border-slate-200 p-5" aria-labelledby="official-sources">
             <h2 id="official-sources" className="text-xl font-bold text-[var(--blue-deep)]">{en ? 'Official sources' : 'Fuentes oficiales'}</h2>
-            <ul className="mt-3 space-y-3">{page.sources.map((source) => <li key={source.url} className="leading-relaxed"><a className="font-semibold text-[var(--blue)] underline underline-offset-4" href={source.url} target="_blank" rel="noreferrer">{source.label}</a><span className="block text-sm text-slate-600">{source.scope}</span></li>)}</ul>
+            <ul className="mt-3 space-y-3">{page.sources.map((source) => <li key={source.url} className="leading-relaxed"><a className="font-semibold text-[var(--blue)] underline underline-offset-4" href={source.url} target="_blank" rel="noreferrer">{source.label}</a><span className="block text-sm text-slate-600">{en ? source.scope : source.scopeEs}</span></li>)}</ul>
           </section>
 
           <section className="mt-8 rounded-2xl bg-slate-50 p-5" aria-labelledby="vpi-interpretation">

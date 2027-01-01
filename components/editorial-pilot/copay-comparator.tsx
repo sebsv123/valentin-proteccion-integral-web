@@ -1,4 +1,5 @@
 'use client';
+import { useToolCycle } from './use-tool-cycle';
 import { useRef, useState } from 'react';
 import {
   acts,
@@ -109,6 +110,7 @@ function CostGraph({
   );
 }
 export function CopayComparator({ locale }: { locale: PilotLocale }) {
+  const cycle = useToolCycle('copays', locale);
   const en = locale === 'en';
   const [input, setInput] = useState<CopayInputs>(emptyCopayInputs);
   const [submitted, setSubmitted] = useState(false);
@@ -151,8 +153,10 @@ export function CopayComparator({ locale }: { locale: PilotLocale }) {
         </p>
       </noscript>
       <form
+        onChangeCapture={cycle.edit}
         onSubmit={(e) => {
           e.preventDefault();
+          if (parsed.result) cycle.complete();
           setSubmitted(true);
         }}
       >
@@ -333,10 +337,10 @@ export function CopayComparator({ locale }: { locale: PilotLocale }) {
           <button type="submit">
             {en ? 'Compare costs' : 'Comparar costes'}
           </button>
-          <button type="button" onClick={() => change(emptyCopayInputs())}>
+          <button type="button" onClick={() => { cycle.reset(); change(emptyCopayInputs()); }}>
             {en ? 'Reset' : 'Reiniciar'}
           </button>
-          <button type="button" onClick={() => change(exampleCopays())}>
+          <button type="button" onClick={() => { cycle.edit(); change(exampleCopays()); }}>
             {en ? 'Load hypothetical example' : 'Cargar ejemplo hipotético'}
           </button>
         </div>

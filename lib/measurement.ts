@@ -1,6 +1,26 @@
+import { getBlueprintPartner } from './blueprint-referral.ts';
+import { getForeignersSituationFromSlug } from './foreigners-intake.ts';
 import { analyticsAllowed, marketingAllowed } from './consent.ts';
 
 export const measurementId = 'G-81183J2G17';
+// Map public, published article paths only. Never copy a URL slug from user input.
+let articles = new Map<string, string>();
+export function setPublishedEntries(entries: [string, string][]) {
+  articles = new Map(entries);
+}
+
+export function intakeDestination(url: URL) {
+  const match = /^\/(en\/)?start(?:\/([^/]+))?\/?$/.exec(url.pathname);
+  if (!match || url.origin !== window.location.origin) return;
+  const locale = match[1] ? 'en' : 'es';
+  if (match[2] && typeof getForeignersSituationFromSlug(locale, match[2]) !== 'string') return;
+  const values = url.searchParams.getAll('partner');
+  const partner = getBlueprintPartner(values.length === 1 ? values[0] : undefined);
+  if (partner === 'gottalovespain') return 'internal_contact';
+  if (partner === 'blueprint') return 'blueprint';
+  return locale === 'en' ? 'forms_en' : 'forms_es';
+}
+
 const storageKey = 'vpi.acquisition.v1';
 const campaign = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'] as const;
 const token = /^(?!.*\d{7})[a-z][a-z0-9_-]{0,63}$/i;
@@ -10,6 +30,7 @@ type Hit = { name: string; fields: Record<string, unknown> };
 let queued: Hit[] = [];
 let dispatch: ((hit: Hit) => void) | undefined;
 let lastPage = '';
+let firstEntry: Fields | undefined;
 
 export function publicPath(path: string) {
   return route.test(path) && !path.includes('//') ? path : '/';
@@ -28,6 +49,7 @@ function origin(raw: string) {
   } catch { return ''; }
 }
 export function clearAcquisition() {
+  firstEntry = undefined;
   for (const key of [storageKey, 'valentin_utm', 'valentin_conversion_fired']) {
     try { window.sessionStorage.removeItem(key); } catch { /* Storage disabled. */ }
   }
@@ -37,20 +59,23 @@ export function clearAcquisition() {
 }
 export function acquisition(): Fields {
   if (!analyticsAllowed()) return {};
+  if (firstEntry) return { ...firstEntry };
   try {
     const data = JSON.parse(window.sessionStorage.getItem(storageKey) || 'null');
     if (typeof data?.entry === 'string' && publicPath(data.entry) === data.entry) {
-      return {entry: data.entry, referral: origin(data.referral), ...cleanCampaign(data)};
+      firstEntry = {entry: data.entry, referral: origin(data.referral), ...cleanCampaign(data)};
+      return { ...firstEntry };
     }
-  } catch { /* Use this page when storage is unavailable. */ }
+  } catch { /* Keep the first consented entry in memory for client navigation. */ }
   const url = new URL(window.location.href);
   const fields: Fields = {
     entry: publicPath(url.pathname),
     referral: origin(document.referrer),
     ...cleanCampaign(Object.fromEntries(url.searchParams)),
   };
+  firstEntry = fields;
   try { window.sessionStorage.setItem(storageKey, JSON.stringify(fields)); } catch { /* Optional. */ }
-  return fields;
+  return { ...firstEntry };
 }
 export function leadContext() {
   const { entry, referral, ...utm } = acquisition();
@@ -86,8 +111,14 @@ export function sendHit(name: string, extra: Record<string, unknown> = {}) {
     const path = publicPath(window.location.pathname);
     const location = window.location.origin + path;
     const source = acquisition();
+    // First consented entry in this tab, not the last guide read or a sale.
+    const entryId = articles.get(source.entry);
+    const currentId = articles.get(path);
     const fields: Record<string, unknown> = {
-      ...publicFields(extra), page_location: location, page_title: path,
+      ...publicFields(extra),
+      ...(currentId ? { article_id: currentId } : {}),
+      ...(entryId ? { origin_article: entryId } : {}),
+      page_location: location, page_title: path,
       page_referrer: lastPage && lastPage !== location ? lastPage : source.referral || '',
     };
     if (name === 'page_view') {

@@ -59,6 +59,7 @@ export function ProductTabs({ slug, locale }: { slug: string; locale?: 'es'|'en'
     <section className="section-pad pt-0">
       <div className="container-shell">
         <div className="soft-card overflow-hidden p-6 md:p-8 lg:p-10">
+          <h2 className="sr-only">{en ? 'Compare cover options' : 'Compara las opciones de cobertura'}</h2>
           {/* Tabs */}
           <div className="flex flex-wrap gap-3 border-b border-[var(--border)] pb-5">
             {config.tabs.map((tab) => {
@@ -67,6 +68,7 @@ export function ProductTabs({ slug, locale }: { slug: string; locale?: 'es'|'en'
               return (
                 <button
                   key={tab.id}
+                  aria-pressed={selected}
                   onClick={() => setActive(tab.id)}
                   className={`inline-flex items-center gap-2 rounded-full border px-5 py-3 text-sm font-semibold tracking-wide transition-all duration-200 md:text-base ${selected ? 'border-[var(--blue)] bg-[var(--blue)] text-white shadow-lg scale-[1.02]' : 'border-[var(--border)] bg-white text-[var(--blue-deep)] hover:border-[var(--blue)] hover:text-[var(--blue)] hover:shadow-md'}`}
                 >
