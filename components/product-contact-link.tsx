@@ -29,7 +29,8 @@ function ReferredContact({ href, ...props }: Props & { href: string }) {
 
 export function ProductContactLink({ href, ...props }: Props) {
   const selection = useContactSelection();
-  const product = selection?.product ?? productFromPath(usePathname());
+  const path = usePathname();
+  const product = selection?.product ?? productFromPath(path);
   const contextPartner = useBlueprintPartner();
   const partner = selection?.partner ?? contextPartner;
   if (!product || (href !== '/contacto' && href !== '/en/contact')) {
