@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     "seguro gastos sepelio Madrid",
     "seguro fallecimiento Madrid",
     "protección familiar decesos",
-    "seguro decesos sin carencia Madrid",
+    "capital de sepelio Madrid",
     "seguro entierro Madrid",
   ],
   authors: [{ name: "Rosa Valentín" }],
@@ -84,7 +84,7 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      "name": "¿Hay que hacerse médicos?",
+      "name": "¿Tengo que rellenar un cuestionario de salud?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "La contratación y cualquier cuestionario o requisito de salud dependen del producto y de la aceptación de la aseguradora. Te explicamos las condiciones antes de contratar."
@@ -112,7 +112,7 @@ const faqSchema = {
 export const dynamic = "force-static";
 
 export default function DecesosPage() {
-  const wCotiza = buildWhatsAppHref("Hola, quiero información sobre seguro de decesos para dejar todo resuelto para mi familia.");
+  const wCotiza = buildWhatsAppHref("Hola, me gustaría consultar el servicio funerario, el capital y las modalidades del seguro de decesos.");
 
   return (
     <>
@@ -138,12 +138,12 @@ export default function DecesosPage() {
                 
                 {/* H1 claro */}
                 <h1 className="text-[48px] sm:text-[56px] lg:text-[64px] font-bold text-slate-900 leading-[0.95] tracking-tight mb-6">
-                  Tu familia solo tiene que llamarnos una vez.
+                  Seguro de decesos en Madrid
                 </h1>
                 
                 {/* Subheadline emocional */}
                 <p className="text-2xl text-slate-600 leading-relaxed mb-10 max-w-lg">
-                  Gestionamos los trámites y acompañamos a tu familia para que todo quede resuelto cuando más importa.
+                  ¿Qué servicio funerario quieres prever y qué capital necesitas? Te ayudamos a revisar los servicios incluidos, la forma de pago y la asistencia que podría recibir tu familia.
                 </p>
                 
                 {/* CTAs */}
@@ -160,7 +160,7 @@ export default function DecesosPage() {
                     className="inline-flex items-center gap-2 bg-white text-slate-700 px-8 py-4 rounded-xl text-lg font-medium border border-slate-200 hover:border-indigo-300 hover:bg-indigo-50/30 transition-all"
                   >
                     <Phone className="w-5 h-5" />
-                    📞 603 44 87 65
+                    603 44 87 65
                   </a>
                 </div>
                 
@@ -172,7 +172,7 @@ export default function DecesosPage() {
                   </span>
                   <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 text-slate-600 text-sm">
                     <HandHeart className="w-4 h-4 text-indigo-500" />
-                    Gestión completa
+                    Trámites según contrato
                   </span>
                 </div>
               </div>
@@ -198,24 +198,32 @@ export default function DecesosPage() {
         <AnswerFirstSection
           eyebrow="Respuesta rápida"
           title="Qué cubre un seguro de decesos"
-          answer="Puede cubrir el servicio funerario y la gestión asociada, pero el capital, el traslado, la repatriación, la asistencia y las carencias dependen del producto y de la póliza contratada."
-          facts={['El capital de sepelio es un límite de la prestación, no una promesa universal de “todo incluido”.', 'Traslado y asistencia en viaje pueden tener carencias y garantías específicas.', 'La edad, residencia, salud y capital influyen en la aceptación y el precio.', 'AFP y Prima Única son productos distintos y deben revisarse por separado.']}
-          links={[{ label: 'Ver accidentes y decesos', href: '/seguros/accidentes-decesos' }, { label: 'Ver opciones para mayores', href: '/para/seniors' }]}
+          answer="La aseguradora presta los servicios funerarios pactados cuando fallece la persona asegurada, dentro de los límites del contrato. Revisa qué incluye el servicio en tu localidad y qué gastos quedarían a cargo de la familia."
+          facts={[
+            'Pide el desglose del sepelio y comprueba si incluye el velatorio, la inhumación o la incineración que prefieres.',
+            'Compara el coste previsto con la suma asegurada y pregunta cómo se actualiza el capital.',
+            'Comprueba desde qué fecha empieza cada garantía y si se aplica alguna carencia.',
+            'Si necesitas repatriación, confirma por escrito si está incluida, a qué destino y con qué límites.',
+          ]}
+          links={[
+            { label: 'Revisar un presupuesto funerario', href: '/blog/cuanto-cuesta-funeral-espana' },
+            { label: 'Comparar accidentes y decesos', href: '/seguros/accidentes-decesos' },
+            { label: 'Ver opciones para mayores', href: '/para/seniors' },
+          ]}
         />
 
         {/* MENSAJE PRINCIPAL — Qué resuelve */}
         <section className="py-20 bg-white">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-4xl text-center">
             <h2 className="text-[32px] sm:text-[40px] font-bold text-slate-900 leading-tight mb-6">
-              En un momento difícil, tu familia merece tranquilidad
+              ¿Qué ocurre si el servicio cuesta menos que el capital asegurado?
             </h2>
             <p className="text-xl text-slate-600 leading-relaxed max-w-3xl mx-auto">
-              El seguro de decesos puede cubrir el servicio funerario y la repatriación según la póliza
-              si es necesario. Tu familia no tendrá que preocuparse por el dinero 
-              ni por los trámites en el peor momento. Si buscas cobertura específica para personas mayores, consulta nuestra sección de{' '}
-              <Link href="/para/seniors" className="text-indigo-600 font-semibold hover:text-indigo-700 underline">
-                Seguros de decesos para mayores en Madrid
-              </Link>.
+              Si la aseguradora presta el servicio y su coste es inferior a la suma asegurada, la diferencia corresponde
+              al tomador del seguro o, en su defecto, a los herederos. Pide el detalle de los gastos para comprobarlo.{' '}
+              <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#acientoseisbis" className="text-indigo-700 !underline underline-offset-4">
+                Artículo 106 bis de la Ley de Contrato de Seguro
+              </a>.
             </p>
           </div>
         </section>
@@ -225,7 +233,7 @@ export default function DecesosPage() {
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
             <div className="text-center mb-16">
               <h2 className="text-[36px] sm:text-[40px] font-bold text-slate-900 leading-tight mb-4">
-                Lo que resolvemos por ti
+                Cómo comparar las modalidades de pago
               </h2>
             </div>
             
@@ -233,23 +241,23 @@ export default function DecesosPage() {
               {[
                 { 
                   icon: Umbrella, 
-                  title: "Gastos cubiertos", 
-                  desc: "Sepelio, traslado y velatorio según el capital y las coberturas contratadas."
+                  title: "Prima periódica",
+                  desc: "Pregunta cada cuánto pagarías y cómo puede cambiar el importe de los próximos recibos."
                 },
                 { 
                   icon: HandHeart, 
-                  title: "Apoyo real", 
-                  desc: "Estamos con tu familia desde el primer minuto. Solo tienen que llamarnos una vez."
+                  title: "Prima única",
+                  desc: "Si prefieres un pago inicial, confirma qué servicio cubre y si podrían exigirse aportaciones adicionales."
                 },
                 { 
                   icon: Shield, 
-                  title: "Tranquilidad económica", 
-                  desc: "Los gastos de funeral pueden ser elevados. Con nosotros, eso no es un problema."
+                  title: "Capital equivalente",
+                  desc: "Para comparar dos propuestas, utiliza la misma localidad, el mismo capital y servicios equivalentes."
                 },
                 { 
                   icon: FileCheck, 
-                  title: "Gestión completa", 
-                  desc: "Nos ocupamos de todos los trámites. Papeleo, llamadas, gestiones. Todo."
+                  title: "Coste total",
+                  desc: "Compara los pagos durante el mismo periodo. Distingue los importes garantizados de las estimaciones."
                 },
               ].map((item, i) => (
                 <div key={i} className="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
@@ -269,21 +277,21 @@ export default function DecesosPage() {
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
             <div className="text-center mb-16">
               <h2 className="text-[36px] sm:text-[40px] font-bold text-slate-900 leading-tight mb-4">
-                Coberturas según modalidad
+                Si ya tienes seguro, ¿a quién debes llamar?
               </h2>
               <p className="text-lg text-slate-600">
-                Todo lo que incluye tu seguro de decesos
+                Ante un fallecimiento, llama al teléfono de asistencia de tu aseguradora que figura en la póliza. Antes de encargar servicios, pregunta qué puede organizar y qué documentación necesita.
               </p>
             </div>
             
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
+            <div className="grid min-[520px]:grid-cols-2 md:grid-cols-3 gap-6">
               {[
-                { icon: Heart, title: "Gastos de sepelio", desc: "Según capital contratado" },
-                { icon: Umbrella, title: "Repatriación", desc: "Según modalidad" },
-                { icon: Users, title: "Traslado funerario", desc: "Según cobertura" },
-                { icon: FileCheck, title: "Gestoría", desc: "Trámites cubiertos" },
-                { icon: Shield, title: "Protección familiar", desc: "Coberturas según modalidad" },
-                { icon: Clock, title: "Servicio y asistencia", desc: "Según garantías contratadas" },
+                { icon: Heart, title: "Sepelio", desc: "¿Qué servicios puede organizar la aseguradora en tu localidad?" },
+                { icon: Umbrella, title: "Repatriación", desc: "Si está incluida, ¿quién coordina el traslado internacional?" },
+                { icon: Users, title: "Traslado funerario", desc: "¿Qué trayectos dentro de España están previstos?" },
+                { icon: FileCheck, title: "Trámites", desc: "¿Qué gestiones realiza la aseguradora y cuáles corresponden a la familia?" },
+                { icon: Shield, title: "Prestador", desc: "¿Qué funerarias puedes elegir según el contrato?" },
+                { icon: Clock, title: "Asistencia", desc: "¿Cómo se solicita ayuda si el fallecimiento ocurre durante un viaje?" },
               ].map((item, i) => (
                 <div key={i} className="bg-slate-50 rounded-xl p-6 border border-slate-100">
                   <div className="w-12 h-12 rounded-lg bg-white flex items-center justify-center mb-4 shadow-sm">
@@ -327,9 +335,11 @@ export default function DecesosPage() {
                 </h2>
                 
                 <p className="text-lg text-slate-600 leading-relaxed mb-6">
-                  Sabemos lo difícil que es perder a alguien. Por eso estamos aquí: 
-                  para que tu familia no tenga que preocuparse por nada más que por despedirse 
-                  con tranquilidad. Nosotros nos ocupamos de todo lo demás.
+                  Como agente exclusivo de seguros, VPI te ayuda a entender el presupuesto y las condiciones.
+                  La aseguradora coordina los servicios contratados. Si estás valorando pagar de una vez, puedes{' '}
+                  <Link href="/blog/seguro-decesos-prima-unica" className="text-indigo-700 !underline underline-offset-4">
+                    comparar dos propuestas de prima única
+                  </Link>.
                 </p>
                 
                 <div className="space-y-4 mb-8">
@@ -337,7 +347,7 @@ export default function DecesosPage() {
                     <div className="w-10 h-10 rounded-full bg-indigo-100 flex items-center justify-center">
                       <CheckCircle2 className="w-5 h-5 text-indigo-600" />
                     </div>
-                    <span className="text-slate-700">+500 familias acompañadas</span>
+                    <span className="text-slate-700">Orientación para familias</span>
                   </div>
                   <div className="flex items-center gap-3">
                     <div className="w-10 h-10 rounded-full bg-indigo-100 flex items-center justify-center">
@@ -366,10 +376,10 @@ export default function DecesosPage() {
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-5xl">
             <div className="text-center mb-16">
               <h2 className="text-[36px] sm:text-[40px] font-bold text-slate-900 leading-tight mb-4">
-                Nuestra promesa
+                Cómo te ayudamos en VPI
               </h2>
               <p className="text-lg text-slate-600">
-                Por qué puedes confiar en nosotros
+                Revisamos contigo las condiciones de la propuesta antes de contratar.
               </p>
             </div>
             
@@ -378,17 +388,17 @@ export default function DecesosPage() {
                 { 
                   icon: Award, 
                   title: "Honestidad", 
-                  desc: "Te explicamos todo con claridad. Sin letra pequeña, sin sorpresas."
+                  desc: "Identificamos las exclusiones y los límites que pueden afectar al servicio."
                 },
                 { 
                   icon: Users, 
                   title: "Transparencia", 
-                  desc: "Sabes exactamente qué cubre tu seguro y cuánto cuesta. Siempre."
+                  desc: "Distinguimos el precio de la prima del capital disponible para el sepelio."
                 },
                 { 
                   icon: HandHeart, 
                   title: "Acompañamiento humano", 
-                  desc: "No eres un número. Estamos contigo y con tu familia en cada paso."
+                  desc: "Te indicamos dónde encontrar el teléfono de asistencia para compartirlo con tu familia."
                 },
               ].map((item, i) => (
                 <div key={i} className="text-center">
@@ -410,13 +420,13 @@ export default function DecesosPage() {
           
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 max-w-4xl relative z-10 text-center">
             <h2 className="text-[40px] sm:text-[48px] font-bold text-slate-900 leading-tight mb-6">
-              Deja la tranquilidad resuelta
+              ¿Quieres revisar una propuesta de decesos?
             </h2>
             
             <p className="text-xl text-slate-600 mb-10 max-w-2xl mx-auto">
-              Un WhatsApp y te orientamos, sin compromiso.
+              Indícanos la localidad del sepelio y los servicios que quieres comparar.
               <br />
-              Tu familia lo agradecerá.
+              No envíes documentos personales ni información médica por WhatsApp.
             </p>
             
             <WhatsAppButton 
@@ -435,7 +445,7 @@ export default function DecesosPage() {
               </div>
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 text-slate-600 text-sm shadow-sm">
                 <HandHeart className="w-4 h-4 text-indigo-500" />
-                Gestión completa
+                Trámites según contrato
               </div>
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 text-slate-600 text-sm shadow-sm">
                 <Shield className="w-4 h-4 text-indigo-500" />
@@ -443,14 +453,14 @@ export default function DecesosPage() {
               </div>
             </div>
             
-            <p className="text-sm text-slate-400 mt-8">
+            <p className="text-sm text-slate-600 mt-8">
               DGSFP: C012479234434D
             </p>
           </div>
         </section>
 
         {/* RESEÑAS GOOGLE */}
-        <GoogleReviewsWidget title="Opiniones de clientes sobre seguro de decesos" />
+        <GoogleReviewsWidget title="Opiniones de clientes de VPI" />
 
         {/* GARANTÍAS PREMIUM */}
         <GarantiasSection brandColor="#6366f1" />
@@ -470,7 +480,7 @@ export default function DecesosPage() {
               a: "El precio depende de la edad, el capital, la modalidad y las coberturas contratadas. Te facilitamos un presupuesto sujeto a las condiciones de la aseguradora."
             },
             { 
-              q: "¿Hay que hacerse médicos?", 
+              q: "¿Tengo que rellenar un cuestionario de salud?",
               a: "La contratación y cualquier cuestionario o requisito de salud dependen del producto y de la aceptación de la aseguradora. Te explicamos las condiciones antes de contratar."
             },
             { 

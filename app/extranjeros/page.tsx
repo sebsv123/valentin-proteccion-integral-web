@@ -181,6 +181,13 @@ export async function ExtranjerosPageView({ locale = 'es', partner }: { locale?:
                 </article>
               ))}
             </div>
+            <Link
+              href={en ? '/en/visa-health-insurance/digital-nomad' : '/visados/seguro-medico/teletrabajo-internacional'}
+              className="mt-6 inline-flex min-h-11 items-center gap-2 font-semibold text-[var(--blue)] underline underline-offset-4"
+            >
+              {en ? 'Working remotely from Spain? Check the insurance requirements for digital nomads' : '¿Vas a teletrabajar desde España? Consulta los requisitos de seguro para teletrabajo internacional'}
+              <ArrowRight aria-hidden="true" className="h-4 w-4 shrink-0" />
+            </Link>
           </div>
         </section>
 

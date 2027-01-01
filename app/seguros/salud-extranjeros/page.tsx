@@ -1,3 +1,5 @@
+import { contactHref } from '@/lib/contact-product';
+import { getBlueprintPartner, withBlueprintReferral, type BlueprintPartner } from '@/lib/blueprint-referral';
 import type { Metadata } from "next";
 import { EmailContact } from '@/components/email-contact';
 import Image from "next/image";
@@ -82,9 +84,9 @@ const faqSchema = {
   ]
 };
 
-export const dynamic = "force-static";
 
-export function SaludExtranjerosPageView({ locale = 'es' }: { locale?: 'es' | 'en' } = {}) {
+
+export function SaludExtranjerosPageView({ locale = 'es', partner }: { locale?: 'es' | 'en'; partner?: BlueprintPartner } = {}) {
   const en = locale === 'en';
   const c = healthForeignersContent[locale];
   const wVisado = buildWhatsAppHref(en ? "Hello, I am interested in health insurance for a study visa or a residence or long-stay process where it is required. I would like guidance on the right option for my situation and how to arrange it." : "Hola, me interesa un seguro médico para visado de estudios o para un procedimiento de residencia o larga estancia que lo requiera. Me gustaría recibir orientación sobre la opción adecuada para mi situación y cómo contratarla.");
@@ -210,6 +212,12 @@ export function SaludExtranjerosPageView({ locale = 'es' }: { locale?: 'es' | 'e
                       <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                       {c.response}
                     </p>
+                    <Link
+                      href={withBlueprintReferral(contactHref(locale, 'salud'), partner)}
+                      className="mt-3 flex min-h-11 items-center justify-center font-semibold text-white underline underline-offset-4"
+                    >
+                      {en ? 'Ask about health cover using the contact form' : 'Consultar el seguro de salud por formulario'}
+                    </Link>
                   </div>
 
                   <div className="flex items-center gap-4">
@@ -473,7 +481,7 @@ export function SaludExtranjerosPageView({ locale = 'es' }: { locale?: 'es' | 'e
             </p>
             <div className="grid sm:grid-cols-2 gap-6">
               <a
-                href={buildWhatsAppHref(en ? "I have an urgent immigration appointment in less than 7 days and need insurance now" : "Tengo cita de extranjería URGENTE en menos de 7 días, necesito el seguro ya")}
+                href={buildWhatsAppHref(en ? "Could you advise me on health insurance for a time-sensitive application?" : "¿Podríais orientarme sobre el seguro médico para un trámite urgente?")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex flex-col items-center gap-3 bg-red-50 border-2 border-red-200
@@ -491,7 +499,7 @@ export function SaludExtranjerosPageView({ locale = 'es' }: { locale?: 'es' | 'e
               </a>
 
               <a
-                href={buildWhatsAppHref(en ? "I have an immigration appointment coming up and would like to prepare my insurance in advance" : "Tengo cita de extranjería próximamente, quiero preparar el seguro con tiempo")}
+                href={buildWhatsAppHref(en ? "I would like to review health insurance options before an immigration appointment" : "Me gustaría revisar las opciones de seguro médico antes de una cita de extranjería")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex flex-col items-center gap-3 bg-emerald-50 border-2 border-emerald-200
@@ -680,4 +688,8 @@ export function SaludExtranjerosPageView({ locale = 'es' }: { locale?: 'es' | 'e
   );
 }
 
-export default function SaludExtranjerosPage() { return <SaludExtranjerosPageView locale="es" />; }
+export default async function SaludExtranjerosPage({ searchParams }: {
+  searchParams: Promise<{ partner?: string | string[] }>;
+}) {
+  return <SaludExtranjerosPageView locale="es" partner={getBlueprintPartner((await searchParams).partner)} />;
+}

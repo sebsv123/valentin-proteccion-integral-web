@@ -14,8 +14,8 @@ const modalities = [
   },
   {
     eyebrow: 'SENIOR',
-    title: 'Cobertura adaptada a partir de los 55 años',
-    copy: 'Alternativas cuya cobertura y condiciones dependen de la edad y el perfil.',
+    title: 'Seguro de salud para mayores',
+    copy: 'Revisa la edad de contratación, las condiciones de permanencia y el cuadro médico.',
     action: 'Consultar opciones senior',
     href: '/seguros/salud/senior',
   },
@@ -32,7 +32,7 @@ export function HealthModalitiesSection() {
   const en = useLocale() === 'en';
   const visibleModalities = en ? modalities.map((item, index) => ({ ...item, ...([
     { eyebrow: 'OUTPATIENT', href: '/en/contact', title: 'Medical access without hospitalisation', copy: 'Consultations, specialists and diagnostic tests without hospitalisation.', action: 'View outpatient option' },
-    { eyebrow: 'SENIOR', href: '/en/insurance/health-insurance/senior', title: 'Cover adapted from age 55', copy: 'Cover and conditions depend on age and personal profile.', action: 'Ask about senior options' },
+    { eyebrow: 'SENIOR', href: '/en/insurance/health-insurance/senior', title: 'Health insurance for older adults', copy: 'Check entry age, renewal terms and the provider network.', action: 'Ask about senior options' },
     { eyebrow: 'REIMBURSEMENT', href: '/en/insurance/health-insurance/reimbursement', title: 'More freedom to choose your doctor', copy: 'Combine the provider network with eligible external professionals and recover part of the bill, depending on the policy.', action: 'Understand reimbursement' },
   ][index]) })) : modalities;
   return (
