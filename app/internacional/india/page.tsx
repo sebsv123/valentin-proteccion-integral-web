@@ -58,7 +58,7 @@ export function IndiaPageView({ content: c, locale }: { content: IndiaContent; l
     url: locale === 'en' ? `${baseUrl}/en/international/india` : `${baseUrl}/internacional/india`,
     description: c.metadata.description,
     about: { '@type': 'Country', name: 'India' },
-    provider: { '@type': 'Organization', name: 'Valentín Protección Integral', url: baseUrl },
+    provider: { '@type': 'Organization', '@id': 'https://valentinproteccionintegral.com/#organization', name: 'Valentín Protección Integral', url: baseUrl },
   };
 
   return (

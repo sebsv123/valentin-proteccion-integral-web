@@ -20,7 +20,7 @@ export function PeruPageView({ content, locale }: { content: PeruContent; locale
   const jsonLd = {
     '@context': 'https://schema.org', '@type': 'WebPage', inLanguage: locale, name: content.metadata.jsonName, url,
     description: content.metadata.description, about: { '@type': 'Country', name: locale === 'en' ? 'Peru' : 'Perú' },
-    provider: { '@type': 'Organization', name: 'Valentín Protección Integral', url: 'https://valentinproteccionintegral.com' },
+    provider: { '@type': 'Organization', '@id': 'https://valentinproteccionintegral.com/#organization', name: 'Valentín Protección Integral', url: 'https://valentinproteccionintegral.com' },
     breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: content.breadcrumbs.home, item: 'https://valentinproteccionintegral.com' }, { '@type': 'ListItem', position: 2, name: content.breadcrumbs.international, item: locale === 'en' ? 'https://valentinproteccionintegral.com/en/international' : 'https://valentinproteccionintegral.com/internacional' }, { '@type': 'ListItem', position: 3, name: content.breadcrumbs.peru, item: url }] },
   };
   const whatsappHref = buildWhatsAppHref(content.cta.whatsappMessage);

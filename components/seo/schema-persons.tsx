@@ -10,7 +10,7 @@ export default function SchemaPersons({ locale = 'es' }: { locale?: string }) {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'LocalBusiness',
+        '@type': 'InsuranceAgency',
         '@id': brandId,
         name: 'Valentín Protección Integral',
         description: isEnglish

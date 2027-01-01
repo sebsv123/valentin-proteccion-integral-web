@@ -1,3 +1,4 @@
+import { localInsuranceService } from '@/lib/agency-schema';
 import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -24,30 +25,12 @@ export const metadata: Metadata = {
   },
 };
 
-const serviceSchema = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Valentín Protección Integral - Seguros Pozuelo de Alarcón",
-  "telephone": "+34603448765",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Pozuelo de Alarcón",
-    "addressRegion": "Madrid",
-    "addressCountry": "ES"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 40.4350,
-    "longitude": -3.8142
-  },
-  "areaServed": ["Pozuelo de Alarcón", "Somosaguas", "La Finca", "Prado del Rey", "Madrid"],
-  "description": "Orientación de seguros con registro oficial en Pozuelo de Alarcón. Salud, vida, dental, mascotas, decesos y seguros para autónomos.",
-};
+const serviceSchema = localInsuranceService('Pozuelo de Alarcón');
 
 export const dynamic = "force-static";
 
 export default function PozueloPage() {
-  const wCotiza = buildWhatsAppHref("Hola, soy de Pozuelo de Alarcón y necesito información sobre seguros.");
+  const wCotiza = buildWhatsAppHref("Hola, me gustaría consultar las opciones de seguros en Pozuelo de Alarcón.");
 
   const seguros = [
     { nombre: "Salud", desc: "Médicos y hospitales según modalidad, cuadro médico y condiciones." },

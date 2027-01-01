@@ -33,28 +33,6 @@ export const metadata: Metadata = {
   },
 };
 
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Valentín Protección Integral",
-  "url": "https://valentinproteccionintegral.com",
-  "telephone": "+34603448765",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "C. de los Reyes Católicos, 1",
-    "addressLocality": "Boadilla del Monte",
-    "addressRegion": "Madrid",
-    "addressCountry": "ES"
-  },
-  "areaServed": ["Boadilla del Monte", "Madrid", "Majadahonda", "Pozuelo de Alarcón"],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": googleReviewsSummary.rating,
-    "reviewCount": googleReviewsSummary.user_ratings_total,
-    "bestRating": "5",
-    "worstRating": "1"
-  }
-};
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -110,13 +88,6 @@ export function SaludExtranjerosPageView({ locale = 'es' }: { locale?: 'es' | 'e
   const en = locale === 'en';
   const c = healthForeignersContent[locale];
   const wVisado = buildWhatsAppHref(en ? "Hello, I am interested in health insurance for a study visa or a residence or long-stay process where it is required. I would like guidance on the right option for my situation and how to arrange it." : "Hola, me interesa un seguro médico para visado de estudios o para un procedimiento de residencia o larga estancia que lo requiera. Me gustaría recibir orientación sobre la opción adecuada para mi situación y cómo contratarla.");
-  const localizedSchemas = en ? {
-    ...localBusinessSchema,
-    inLanguage: 'en',
-    url: 'https://valentinproteccionintegral.com/en/insurance/health/foreigners',
-    name: 'Valentín Protección Integral',
-    description: 'Personal health insurance advice in fluent English and Spanish from exclusive insurance agents, with cover reviewed for the specific visa or residence procedure.',
-  } : { ...localBusinessSchema, inLanguage: 'es' };
   const localizedService = en ? { ...serviceSchema, inLanguage: 'en', provider: { '@id': 'https://valentinproteccionintegral.com/#organization' }, name: 'Health-insurance guidance for visas and residence in Spain - Valentín Protección Integral', description: 'Exclusive insurance agents provide personal advice in fluent English and Spanish, reviewing available cover and payment options for the applicant’s procedure. Eligibility and policy conditions apply; the insurer issues the policy and certificate.' } : { ...serviceSchema, inLanguage: 'es' };
   const localizedFaq = { ...faqSchema, inLanguage: locale, mainEntity: c.faqs.map((item) => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })) };
 
@@ -125,7 +96,6 @@ export function SaludExtranjerosPageView({ locale = 'es' }: { locale?: 'es' | 'e
     <>
       <link rel="preload" href="https://images.pexels.com/photos/3760067/pexels-photo-3760067.jpeg?auto=compress&cs=tinysrgb&w=900" as="image" fetchPriority="high" />
       <BreadcrumbSchema items={[{name: en ? 'Home' : 'Inicio',url: en ? '/en' : '/'},{name: en ? 'Insurance' : 'Seguros',url: en ? '/en/insurance' : '/seguros'},{name: en ? 'Health insurance for foreigners' : 'Salud Extranjeros',url: en ? '/en/insurance/health/foreigners' : '/seguros/salud-extranjeros'}]} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(localizedSchemas)}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(localizedFaq)}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(localizedService)}} />
 

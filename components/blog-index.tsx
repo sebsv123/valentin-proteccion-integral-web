@@ -46,7 +46,7 @@ export function BlogIndex({
         ? p.image
         : "https://valentinproteccionintegral.com" + p.image,
       author: p.organizationalAuthor
-        ? { "@type": "Organization", name: "Valentín Protección Integral" }
+        ? { "@type": "Organization", '@id': 'https://valentinproteccionintegral.com/#organization', name: "Valentín Protección Integral" }
         : { "@type": "Person", name: "Rosa Valentín" },
     })),
   };

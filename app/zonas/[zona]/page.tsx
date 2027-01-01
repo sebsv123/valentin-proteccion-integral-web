@@ -1,3 +1,4 @@
+import { localInsuranceService } from '@/lib/agency-schema';
 import { corporateSocialImage } from '@/lib/social-image';
 ﻿import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -43,22 +44,9 @@ export const dynamic = 'force-static';
 export default async function ZonaPage({ params }: { params: Promise<{ zona: string }> }) {
   const { zona } = await params;
   const zonaName = capitalizeZona(zona);
-  const wCotiza = buildWhatsAppHref(`Hola, soy de ${zonaName} y necesito información sobre seguros.`);
+  const wCotiza = buildWhatsAppHref(`Hola, me gustaría consultar las opciones de seguros en ${zonaName}.`);
 
-  // Schema LocalBusiness dinámico
-  const serviceSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
-    name: `Valentín Protección Integral - Seguros ${zonaName}`,
-    telephone: '+34603448765',
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: zonaName,
-      addressRegion: 'Madrid',
-      addressCountry: 'ES',
-    },
-    description: `Agente de seguros registrado DGSFP en ${zonaName}. Salud, vida, dental, mascotas.`,
-  };
+  const serviceSchema = localInsuranceService(zonaName);
 
   return (
     <>

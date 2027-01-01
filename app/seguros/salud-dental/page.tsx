@@ -29,35 +29,12 @@ export const metadata: Metadata = {
   },
 };
 
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Valentín Protección Integral",
-  "url": "https://valentinproteccionintegral.com",
-  "telephone": "+34603448765",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "C. de los Reyes Católicos, 1",
-    "addressLocality": "Boadilla del Monte",
-    "addressRegion": "Madrid",
-    "addressCountry": "ES"
-  },
-  "areaServed": ["Boadilla del Monte", "Madrid", "Majadahonda", "Pozuelo de Alarcón"],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "60",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
-};
 
 const serviceSchema = {
   "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
-  "medicalSpecialty": "Dentistry",
+  "@type": "Service",
   "name": "Seguro Dental Madrid - Valentín Protección Integral",
-  "provider": localBusinessSchema,
+  "provider": { "@id": "https://valentinproteccionintegral.com/#organization" },
   "areaServed": ["Madrid", "Boadilla del Monte", "Majadahonda", "Pozuelo de Alarcón", "Las Rozas"],
   "description": "Seguro dental Madrid sin carencias. Implantes, ortodoncia, checkups."
 };
@@ -117,7 +94,6 @@ export default function SaludDentalPage() {
   return (
     <>
       <BreadcrumbSchema items={[{name:"Inicio",url:"/"},{name:"Seguros",url:"/seguros"},{name:"Dental",url:"/seguros/salud-dental"}]} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(localBusinessSchema)}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(serviceSchema)}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqSchema)}} />
       <Header />

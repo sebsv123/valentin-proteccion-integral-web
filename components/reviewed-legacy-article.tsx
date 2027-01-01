@@ -37,7 +37,7 @@ export function ReviewedLegacyArticle({
     inLanguage: "es",
     image: new URL(editorialSocialImage(slug, 'es', corporateSocialImage.url), url).href,
     author: {
-      "@type": "Organization",
+      "@type": "Organization", '@id': 'https://valentinproteccionintegral.com/#organization',
       name: "Valentín Protección Integral",
       url: "https://valentinproteccionintegral.com",
     },

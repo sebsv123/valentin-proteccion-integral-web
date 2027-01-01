@@ -53,7 +53,7 @@ export function KoreaPageView({ locale }: { locale: KoreaLocale }) {
     url: locale === 'en' ? `${baseUrl}/en/international/south-korea` : `${baseUrl}/internacional/corea-del-sur`,
     description: getKoreaMetadata(locale).description,
     about: { '@type': 'Country', name: locale === 'en' ? 'South Korea' : 'Corea del Sur' },
-    provider: { '@type': 'Organization', name: 'Valentín Protección Integral', url: baseUrl },
+    provider: { '@type': 'Organization', '@id': 'https://valentinproteccionintegral.com/#organization', name: 'Valentín Protección Integral', url: baseUrl },
     mainEntity: {
       '@type': 'FAQPage',
       mainEntity: (locale === 'en' ? koreaFaq : faqItems).map(([question, answer]) => ({ '@type': 'Question', name: locale === 'en' ? question : question, acceptedAnswer: { '@type': 'Answer', text: answer } })),

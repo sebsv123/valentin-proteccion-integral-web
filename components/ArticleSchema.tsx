@@ -32,7 +32,7 @@ export default function ArticleSchema({
       "url": authorUrl
     },
     "publisher": {
-      "@type": "Organization",
+      "@type": "Organization", '@id': 'https://valentinproteccionintegral.com/#organization',
       "name": "Valentín Protección Integral",
       "url": "https://valentinproteccionintegral.com",
       "logo": {

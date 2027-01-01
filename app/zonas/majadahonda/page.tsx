@@ -1,3 +1,4 @@
+import { localInsuranceService } from '@/lib/agency-schema';
 import { corporateSocialImage } from '@/lib/social-image';
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -24,30 +25,12 @@ export const metadata: Metadata = {
   },
 };
 
-const serviceSchema = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Valentín Protección Integral - Seguros Majadahonda",
-  "telephone": "+34603448765",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Majadahonda",
-    "addressRegion": "Madrid",
-    "addressCountry": "ES"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 40.4731,
-    "longitude": -3.8729
-  },
-  "areaServed": ["Majadahonda", "Boadilla del Monte", "Pozuelo de Alarcón", "Las Rozas", "Madrid"],
-  "description": "Orientación de seguros con registro oficial en Majadahonda. Salud, vida, dental, mascotas, decesos y seguros para autónomos.",
-};
+const serviceSchema = localInsuranceService('Majadahonda');
 
 export const dynamic = "force-static";
 
 export default function MajadahondaPage() {
-  const wCotiza = buildWhatsAppHref("Hola, soy de Majadahonda y necesito información sobre seguros.");
+  const wCotiza = buildWhatsAppHref("Hola, me gustaría consultar las opciones de seguros en Majadahonda.");
 
   const seguros = [
     { nombre: "Salud", desc: "Médicos y hospitales según modalidad, cuadro médico y condiciones." },

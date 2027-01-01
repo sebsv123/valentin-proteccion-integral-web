@@ -2,7 +2,6 @@ import { corporateSocialImage } from '@/lib/social-image';
 import { BlueprintReferralProvider } from '@/components/extranjeros/blueprint-referral';
 import { getBlueprintPartner, blueprintWhatsAppMessage, type BlueprintPartner } from '@/lib/blueprint-referral';
 import { EmailContact } from '@/components/email-contact';
-import { siteConfig } from '@/lib/site-config';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { Header } from '@/components/header';
@@ -51,39 +50,6 @@ export function ContactoPageView({ locale = 'es', partner }: { locale?: 'es' | '
           { name: copy.home, item: en ? `${site.domain}/en` : site.domain, position: 1 },
           { name: copy.crumb, item: en ? `${site.domain}/en/contact` : `${site.domain}/contacto`, position: 2 }
         ]}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LocalBusiness",
-            "inLanguage": locale,
-            "name": "Valentín Protección Integral",
-            "description": en ? "Personal insurance guidance in Boadilla del Monte, Madrid, with official registration. Health, life, dental, pet, accident and travel insurance." : "Asesoramiento personalizado en seguros en Boadilla del Monte, Madrid, con registro oficial. Salud, vida, dental, mascotas, accidentes y viaje.",
-            "url": en ? "https://valentinproteccionintegral.com/en/contact" : "https://valentinproteccionintegral.com/contacto",
-            "telephone": "+34603448765",
-            "email": siteConfig.contact.email,
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "Boadilla del Monte",
-              "addressLocality": "Boadilla del Monte",
-              "addressRegion": "Madrid",
-              "postalCode": "28660",
-              "addressCountry": "ES"
-            },
-            "geo": {
-              "@type": "GeoCoordinates",
-              "latitude": 40.4072,
-              "longitude": -3.8747
-            },
-            "openingHoursSpecification": [
-              { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" }
-            ],
-            "sameAs": ["https://www.instagram.com/segurosvalentin/"],
-            "priceRange": "Consulta gratuita"
-          })
-        }}
       />
       <Header variant="solid" />
       <main id="contacto-main" aria-labelledby="contact-h1" className="section-pad pt-6 md:pt-10">

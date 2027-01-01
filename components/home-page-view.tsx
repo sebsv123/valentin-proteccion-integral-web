@@ -77,7 +77,7 @@ export async function HomePageView({ locale = 'es' }: { content?: unknown; local
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'LocalBusiness',
+            '@type': 'InsuranceAgency',
             name: 'Valentín Protección Integral',
             '@id': 'https://valentinproteccionintegral.com/#organization',
             description: locale === 'en'
@@ -87,27 +87,6 @@ export async function HomePageView({ locale = 'es' }: { content?: unknown; local
               { '@type': 'Person', '@id': 'https://valentinproteccionintegral.com/sobre-nosotros#rosa-valentin', name: 'Rosa Isabel Valentín González' },
               { '@type': 'Person', '@id': 'https://valentinproteccionintegral.com/sobre-nosotros#sebastian-valentin', name: 'Sebastián Sifontes Valentín' },
             ],
-            url: locale === 'en' ? 'https://valentinproteccionintegral.com/en' : 'https://valentinproteccionintegral.com',
-            inLanguage: locale,
-            logo: 'https://valentinproteccionintegral.com/brand/vpi/logo-horizontal.png',
-            sameAs: ['https://www.instagram.com/segurosvalentin/'],
-            telephone: '+34-603-44-87-65',
-            address: {
-              '@type': 'PostalAddress',
-              streetAddress: 'C. de los Reyes Católicos, 1',
-              addressLocality: 'Boadilla del Monte',
-              postalCode: '28660',
-              addressRegion: 'Madrid',
-              addressCountry: 'ES',
-            },
-            areaServed: { '@type': 'City', name: 'Madrid' },
-            priceRange: '€€',
-            openingHoursSpecification: [{
-              '@type': 'OpeningHoursSpecification',
-              dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-              opens: '09:00',
-              closes: '19:00',
-            }],
             ...(aggregateRating ? { aggregateRating } : {}),
             hasOfferCatalog: {
               '@type': 'OfferCatalog',

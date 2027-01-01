@@ -145,7 +145,7 @@ const webPageSchema = {
   description:
     "Servicio de orientación en vivienda y alquiler en Madrid para estudiantes, profesionales y familias internacionales.",
   isPartOf: { "@type": "WebSite", name: siteConfig.brand.name, url: siteConfig.brand.domain },
-  about: { "@type": "Organization", name: siteConfig.brand.name },
+  about: { "@type": "Organization", '@id': 'https://valentinproteccionintegral.com/#organization', name: siteConfig.brand.name },
 };
 
 export default function AlquileresPage() {

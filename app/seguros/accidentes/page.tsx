@@ -28,27 +28,12 @@ export const metadata: Metadata = {
   },
 };
 
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Valentín Protección Integral",
-  "url": "https://valentinproteccionintegral.com",
-  "telephone": "+34603448765",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "C. de los Reyes Católicos, 1",
-    "addressLocality": "Boadilla del Monte",
-    "addressRegion": "Madrid",
-    "addressCountry": "ES"
-  },
-  "areaServed": ["Boadilla del Monte", "Madrid", "Majadahonda", "Pozuelo de Alarcón"],
-};
 
 const serviceSchema = {
   "@context": "https://schema.org",
-  "@type": "InsuranceAgency",
+  "@type": "Service",
   "name": "Seguro Accidentes Deportes Madrid - Valentín Protección Integral",
-  "provider": localBusinessSchema,
+  "provider": { "@id": "https://valentinproteccionintegral.com/#organization" },
   "areaServed": ["Madrid", "Sierra de Madrid", "Boadilla del Monte", "Majadahonda", "Pozuelo de Alarcón"],
   "description": "Seguro accidentes deportivos Madrid. Esquí, moto, BTT, running, gym. Cobertura inmediata."
 };
@@ -61,7 +46,6 @@ export default function AccidentesPage() {
   return (
     <>
       <BreadcrumbSchema items={[{name:"Inicio",url:"/"},{name:"Seguros",url:"/seguros"},{name:"Accidentes",url:"/seguros/accidentes"}]} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(localBusinessSchema)}} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(serviceSchema)}} />
       <Header />
       <main className="min-h-screen bg-[#07080a] text-[#f9f9f9]">
