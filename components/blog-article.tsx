@@ -9,11 +9,36 @@ import { ReferralLink as Link, useBlueprintPartner } from '@/components/extranje
 import { ArrowLeft, ArrowRight, Calendar, CheckCircle, Clock, FileText, ChevronRight } from 'lucide-react';
 import type { ReactNode } from 'react';
 import type { BlogPost } from '@/lib/blog';
+import { pilotPath, pilotRegistry, type PilotId } from '@/lib/editorial-pilot/registry';
+import { isPilotPublished } from '@/lib/editorial-pilot/release';
 import type { BlogLocale } from '@/lib/blog-catalog';
 import { buildWhatsAppHref } from '@/lib/products';
 import { FAQAccordion } from '@/components/faq-accordion';
 import RevealLight from '@/components/ui/reveal-light';
 import { WhatsAppIcon } from '@/components/ui/whatsapp-icon';
+
+function ArticleLinks({ links, locale }: {
+  links: BlogPost['sections'][number]['links'];
+  locale: BlogLocale;
+}) {
+  const available = links?.filter(({ href }) => {
+    const path = href.split('#')[0];
+    const pilot = (Object.keys(pilotRegistry) as PilotId[]).find(id => pilotPath(id, locale) === path);
+    return !pilot || isPilotPublished(pilot);
+  });
+  if (!available?.length) return null;
+  return (
+    <ul className="my-5 flex flex-wrap gap-4 font-semibold text-[var(--blue-deep)]">
+      {available.map(({ href, label }) => (
+        <li key={href}>
+          {href.startsWith('#')
+            ? <a href={href} className="underline underline-offset-4">{label}</a>
+            : <Link href={href} className="underline underline-offset-4">{label}</Link>}
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { post: BlogPost; locale?: BlogLocale; relatedPosts?: Pick<BlogPost, 'slug'|'title'|'excerpt'>[]; resources?: ReactNode }) {
   const partner = useBlueprintPartner();
@@ -62,6 +87,11 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
           <p className="my-6 max-w-3xl text-lg leading-relaxed text-[var(--blue-deep)]">{post.excerpt}</p>
         </div>
       )}
+      {post.sections[0]?.openingLinks && (
+        <div className="container-shell">
+          <ArticleLinks links={post.sections[0].openingLinks} locale={locale} />
+        </div>
+      )}
       <EditorialDiscoveryLinks slug={post.slug} locale={locale} />
       {/* Content */}
       <section aria-label={locale === 'en' ? 'Article content' : 'Contenido del artículo'} className="section-pad pt-0">
@@ -71,12 +101,13 @@ export function BlogArticle({ post, locale = 'es', relatedPosts, resources }: { 
             <div className="space-y-8">
               {post.sections.map((section, idx) => (
                 <RevealLight key={section.heading} delay={idx * 0.03}>
-                  <div className="glass-card-premium p-8 md:p-12 hover:translate-y-0">
+                  <div id={section.anchor} className="glass-card-premium p-8 md:p-12 hover:translate-y-0" style={section.anchor ? { scrollMarginTop: '8rem' } : undefined}>
                     <h2 className="font-heading text-3xl font-extrabold text-[var(--blue-deep)] md:text-4xl leading-tight">{section.heading}</h2>
                     <div className="mt-7 space-y-6">
                       {section.content.map((paragraph, pIdx) => (
                         <p key={pIdx} className="text-lg leading-relaxed text-[var(--muted)] md:text-xl font-medium opacity-90">{paragraph}</p>
                       ))}
+                      {section.links && <ArticleLinks links={section.links} locale={locale} />}
                       {section.source && (
                         <a className="inline-block underline" href={section.source.href}>
                           {section.source.label}

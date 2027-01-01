@@ -9,7 +9,9 @@ import {
   legacyResourceTargets,
 } from "./legacy-editorial-relations";
 export function getIntentRelatedPosts(id: string, locale: BlogLocale) {
-  const preferred = [
+  const preferred = id === "blog-policy-cover-details" && locale === "en"
+    ? ["blog-insurance-reviews", "blog-insurance-agent-benefits"]
+    : [
     ...(legacyResourceTargets[id] ?? []).map((id) => "blog-pilot-" + id),
     ...(legacyCuratedRelated[id] ?? []),
   ];

@@ -18,7 +18,15 @@ export type BlogPost = {
   category: string;             // ← NUEVO: categoría para filtrado
   metaTitle: string;
   metaDescription: string;
-  sections: { heading: string; content: string[]; showExcerpt?: boolean; source?: { href: string; label: string } }[];
+  sections: {
+    heading: string;
+    content: string[];
+    showExcerpt?: boolean;
+    source?: { href: string; label: string };
+    anchor?: string;
+    openingLinks?: { href: string; label: string }[];
+    links?: { href: string; label: string }[];
+  }[];
   tips: string[];
   faqs?: FaqItem[];             // ← NUEVO: FAQ del artículo
   reviewCount?: number;         // ← NUEVO: total de reseñas en Google (para schema)
@@ -105,13 +113,19 @@ const originalBlogPosts: BlogPost[] = [
   "excerpt": "Las opiniones online, la OCU y los comparadores tienen límites reales que nadie te cuenta porque a todos les interesa que sigas usándolos. Aquí está la verdad sin filtros.",
   "image": "/images/editorial-reviewed/legacy-v1/insurance-reviews.webp",
   "imageAlt": "Ilustración: lectura crítica de opiniones y condiciones de una póliza.",
-  "metaTitle": "¿Son fiables las opiniones de seguros? 2026 | Valentín",
-  "metaDescription": "Antes de elegir seguro, lee esto. Desvelamos la verdad sobre las reseñas de Google, rankings de la OCU y los límites de los comparadores online.",
+  "metaTitle": "Cómo interpretar las opiniones sobre seguros | VPI",
+  "metaDescription": "Revisa la fecha, la póliza y el caso que describe cada reseña. Contrasta las opiniones y los rankings con las garantías y exclusiones de tu contrato.",
   "sections": [
     {
       "heading": "Qué puede aportar una opinión",
       "content": [
-        "Una reseña es una experiencia individual, no una auditoría del contrato. Revisa su fecha, producto, contexto y si explica una gestión concreta. Una valoración positiva o negativa no permite saber si tu situación quedaría cubierta."
+        "Antes de fiarte de una reseña, comprueba cuándo se escribió, a qué póliza se refiere y qué ocurrió. Si alguien cuenta que le denegaron una prueba, busca en tu contrato si requiere autorización y qué límites se aplican."
+      ],
+      "links": [
+        {
+          "href": "/blog/donde-consultar-que-incluye-mi-poliza",
+          "label": "Revisar las garantías y cláusulas de mi póliza"
+        }
       ]
     },
     {
@@ -162,17 +176,25 @@ const originalBlogPosts: BlogPost[] = [
   "slug": "fiarse-opiniones-para-elegir-seguro"
 },
   {
-  "title": "¿Puedo incluir en la póliza médica a más personas? Guía completa 2026",
-  "excerpt": "Sí puedes, pero no a cualquiera ni en cualquier momento. Te explicamos quién puede entrar, cómo hacerlo, qué pasa con el precio y qué ocurre cuando hay que retirar a alguien.",
+  "title": "Cómo añadir o dar de baja a una persona en tu seguro médico",
+  "excerpt": "¿A quién quieres incorporar y desde cuándo? Consulta qué requisitos debe cumplir, cuándo empezaría su cobertura y cómo cambiaría la prima.",
   "image": "/images/editorial-reviewed/legacy-v1/add-people-health-policy.webp",
   "imageAlt": "Ilustración: incorporación de personas a una póliza y coordinación de fechas.",
-  "metaTitle": "Añadir personas al seguro médico · Quién puede entrar y cómo 2026",
-  "metaDescription": "¿Quieres incluir a tu pareja, hijos o padres en tu póliza médica? Te explicamos los requisitos, plazos, cambios en el precio y cómo gestionar las bajas.",
+  "metaTitle": "Añadir o dar de baja a un asegurado en tu póliza médica",
+  "metaDescription": "¿A quién quieres incorporar y desde cuándo? Consulta qué requisitos debe cumplir, cuándo empezaría su cobertura y cómo cambiaría la prima.",
   "sections": [
     {
-      "heading": "Tomador y personas aseguradas",
+      "heading": "Alta, baja o cambio de asegurado",
       "content": [
-        "El tomador celebra el contrato; la persona asegurada recibe la cobertura. La Ley de Contrato de Seguro distingue sus posiciones. No debe resumirse como que el tomador «manda» y el asegurado carece de derechos. Una modificación requiere el procedimiento y condiciones aplicables."
+        "Con un alta solicitas que otra persona quede cubierta. Con una baja pides que deje de estarlo. Si quieres sustituir a un asegurado, confirma por separado la fecha de salida y la aceptación de quien entra. Cambiar al tomador es otro trámite.",
+        "Para un recién nacido, distingue la primera atención tras el parto de su incorporación a la póliza."
+      ],
+      "showExcerpt": true,
+      "links": [
+        {
+          "href": "/blog/seguros-salud-cubren-recien-nacidos",
+          "label": "Comprobar la asistencia y el alta de un recién nacido"
+        }
       ]
     },
     {
@@ -370,6 +392,16 @@ const originalBlogPosts: BlogPost[] = [
       "content": [
         "Un seguro médico nacional presta los servicios que indique su póliza en una red y territorio determinados. Puede incorporar asistencia en viaje limitada. Un seguro de viaje organiza garantías para un desplazamiento; una póliza internacional de larga duración responde a otra necesidad. No se intercambian solo porque todas mencionen atención médica.",
         "Define destino, duración, motivo del viaje y actividades antes de comparar. Comprueba desde dónde puede contratarse y si el viaje ya iniciado, una estancia prolongada o trabajar en destino requieren una modalidad diferente. No hay un precio diario ni un capital recomendado universal acreditado en esta guía."
+      ],
+      "openingLinks": [
+        {
+          "href": "#asistencia",
+          "label": "Necesito asistencia durante el viaje"
+        },
+        {
+          "href": "#comparar",
+          "label": "Quiero comparar coberturas"
+        }
       ]
     },
     {
@@ -384,14 +416,22 @@ const originalBlogPosts: BlogPost[] = [
       "content": [
         "En asistencia médica, revisa urgencia o enfermedad cubierta, capital, sublímites, franquicia, exclusiones, centros y autorizaciones. Un límite alto no elimina restricciones. Para condiciones previas, viajes deportivos, embarazo o actividades profesionales, pide confirmación de las cláusulas aplicables, sin asumir aceptación.",
         "Traslado sanitario, repatriación, regreso anticipado, equipaje y cancelación son garantías distintas. La cancelación puede cubrir únicamente causas enumeradas, con requisitos de contratación y justificantes. Tampoco se presupone que cualquier infección o incidencia esté incluida."
+      ],
+      "anchor": "comparar",
+      "links": [
+        {
+          "href": "/seguros/viaje",
+          "label": "Ver opciones de seguro de viaje temporal"
+        }
       ]
     },
     {
       "heading": "Si necesitas asistencia durante el viaje",
       "content": [
-        "Conserva número de póliza y contacto de asistencia accesibles sin conexión. Ante una urgencia real, utiliza los servicios de emergencia locales; cuando sea posible, contacta con la central de asistencia antes de organizar prestaciones por tu cuenta para conocer el procedimiento.",
+        "Ante una urgencia, llama a los servicios de emergencia locales sin retrasar la atención. En cuanto sea posible, busca el teléfono de asistencia de tu aseguradora en la póliza, la tarjeta o la aplicación. Llama a esa central, indica dónde estás y sigue su protocolo para elegir centro y confirmar si necesitas autorización.",
         "Guarda informes, facturas, comprobantes de pago y comunicaciones. Comprueba si existe pago directo o debes adelantar importes y solicitar reembolso. El seguro puede exigir centros o autorizaciones para determinadas prestaciones, sin que eso justifique retrasar una emergencia."
-      ]
+      ],
+      "anchor": "asistencia"
     },
     {
       "heading": "Antes de pagar",
@@ -494,17 +534,24 @@ const originalBlogPosts: BlogPost[] = [
   "slug": "seguro-de-vida-riesgo-que-es"
 },
   {
-  "title": "¿Qué tipos de seguros de vida existen? Guía honesta 2026",
-  "excerpt": "Temporal, vida entera, hipotecario, ahorro, invalidez... Todos los tipos de seguro de vida explicados sin marcas ni jerga, con lo que nadie te suele contar antes de contratar.",
+  "title": "Tipos de seguros de vida según lo que quieras proteger",
+  "excerpt": "¿Quieres proteger a tu familia, cubrir una hipoteca o ahorrar? Decide quién necesitaría el dinero, cuánto y durante cuánto tiempo.",
   "image": "/images/editorial-reviewed/legacy-v1/life-insurance-types.webp",
   "imageAlt": "Ilustración: distintas finalidades de los seguros de vida: protección y ahorro.",
-  "metaTitle": "Tipos de seguros de vida en España · Cuál elegir en 2026",
-  "metaDescription": "Temporal, ahorro, vida entera, hipotecario... Te explicamos todos los tipos de seguro de vida para que elijas el que realmente necesitas hoy.",
+  "metaTitle": "Tipos de seguros de vida | Familia, hipoteca y ahorro",
+  "metaDescription": "¿Quieres proteger a tu familia, cubrir una hipoteca o ahorrar? Decide quién necesitaría el dinero, cuánto y durante cuánto tiempo.",
   "sections": [
     {
-      "heading": "Todo lo que necesitas saber antes de contratar",
+      "heading": "Si tu familia depende de tus ingresos",
       "content": [
-        "Los seguros de vida pueden perseguir protección ante hechos cubiertos, ahorro o ambas finalidades. No todos cubren incapacidad ni ofrecen las mismas garantías. Empieza por el objetivo y compara sus condiciones."
+        "Calcula qué gastos seguirían pendientes si fallecieras. Resta los ingresos y ahorros disponibles para cubrirlos. Si también te preocupa una incapacidad, comprueba qué supuestos contempla esa garantía por separado."
+      ],
+      "showExcerpt": true,
+      "links": [
+        {
+          "href": "/blog/calcular-capital-seguro-vida",
+          "label": "Calcular el capital que necesitaría mi familia"
+        }
       ]
     },
     {
@@ -517,12 +564,24 @@ const originalBlogPosts: BlogPost[] = [
       "heading": "Seguro vinculado al préstamo",
       "content": [
         "Comprueba capital, beneficiarios, prima anual o única y condiciones del préstamo. No hay un porcentaje acreditado que demuestre que todos los seguros bancarios sean más caros. La Ley 5/2019, artículo 17.3, exige aceptar alternativas equivalentes en los supuestos de su ámbito: revisa finalidad y régimen temporal antes de decidir qué ocurre con una bonificación. Una prima única no produce por sí sola derecho automático a un extorno determinado."
+      ],
+      "links": [
+        {
+          "href": "/blog/cambiar-seguro-vida-banco-hipoteca",
+          "label": "Comparar el seguro de vida de mi hipoteca con otra oferta"
+        }
       ]
     },
     {
       "heading": "Ahorro y previsión: requisitos propios",
       "content": [
         "PIAS, PPA, SIALP y seguros vinculados a inversiones no son equivalentes. Revisa garantía, riesgo de pérdida, costes, liquidez y requisitos fiscales del producto. No se atribuye exención, mayor seguridad o rentabilidad a toda una categoría sin comprobar su documentación y circunstancias."
+      ],
+      "links": [
+        {
+          "href": "/blog/seguro-ahorro-jubilacion-madrid",
+          "label": "Revisar garantías, costes y rescate del seguro de ahorro"
+        }
       ]
     },
     {
@@ -636,6 +695,7 @@ const originalBlogPosts: BlogPost[] = [
   "sections": [
     {
       "heading": "Qué aporta una póliza privada y qué no demuestra",
+      "links": [{"href": "#cuadro-medico", "label": "Quiero comprobar si mi centro de Madrid entra en esta modalidad"}],
       "content": [
         "Puede dar acceso a los servicios privados contratados, dentro de una red o un sistema de reembolso. No sustituye automáticamente derechos sanitarios públicos ni acredita por sí sola requisitos migratorios. Tampoco se promete evitar toda espera: la disponibilidad depende del centro, especialidad y servicio.",
         "Empieza por tres decisiones: si buscas consultas o también hospitalización, qué médicos o centros necesitas y qué gasto fijo y variable puedes asumir. Una modalidad ambulatoria no se convierte en hospitalaria por anunciar acceso a especialistas."
@@ -643,6 +703,7 @@ const originalBlogPosts: BlogPost[] = [
     },
     {
       "heading": "Comprueba la red en tu zona de Madrid",
+      "anchor": "cuadro-medico",
       "content": [
         "Consulta el cuadro de la modalidad concreta, no una lista genérica de la aseguradora. Anota sede, dirección, médico, especialidad y servicios que necesitas. Confirma urgencias y hospitalización por separado y qué prestaciones requieren autorización.",
         "Si tu médico no pertenece a la red, una modalidad de reembolso solo ayuda cuando el servicio es elegible y se cumplen porcentajes, franquicias, sublímites y documentación. No significa devolución de cualquier factura ni libre elección sin condiciones."
@@ -650,6 +711,7 @@ const originalBlogPosts: BlogPost[] = [
     },
     {
       "heading": "Prima, copagos y presupuesto sostenible",
+      "links": [{"href": "/blog/cuanto-cuesta-seguro-salud-madrid#ejemplo-anual", "label": "Ver un ejemplo de coste anual con y sin copagos"}],
       "content": [
         "Pide una oferta vigente y compara coste anual con los mismos servicios. Separa prima, copagos de actos cubiertos y gastos fuera de cobertura. Revisa si un tope es individual y qué conceptos computan; no atribuyas el límite de un producto a todos los seguros.",
         "No hay tarifas universales acreditadas para Madrid, familias o seniors en esta guía. La edad de entrada y permanencia, las prestaciones y el precio dependen del producto; consulta la guía específica para mayores sin dar por garantizada admisión a una edad."
@@ -1191,6 +1253,7 @@ const originalBlogPosts: BlogPost[] = [
   "sections": [
     {
       "heading": "Un rango genérico no es tu presupuesto",
+      "links": [{"href": "/blog/seguro-medico-privado-madrid#cuadro-medico", "label": "Comprobar centros y especialidades antes de comparar precios"}],
       "content": [
         "Solicita una oferta vigente para las personas, modalidad, territorio y fechas concretos. Edad de entrada, personas aseguradas, hospitalización, copagos y condiciones de aceptación pueden afectar a la oferta. Lee una campaña junto con su duración y condiciones posteriores. No se publican horquillas como precios reales de Madrid ni una aseguradora universalmente más barata."
       ]
@@ -1204,8 +1267,10 @@ const originalBlogPosts: BlogPost[] = [
     },
     {
       "heading": "Ejemplo hipotético reproducible",
+      "anchor": "ejemplo-anual",
       "content": [
         "Dos ofertas inventadas, con prestaciones supuestamente equivalentes: A cuesta 50 € al mes más 180 € de copagos estimados; B, 70 € al mes sin copagos para los actos comparados. A suma 50 × 12 + 180 = 780 €; B suma 70 × 12 = 840 €. La diferencia estimada es 60 €, no un ahorro garantizado.",
+        "Con 240 € de copagos anuales en A, las dos ofertas costarían lo mismo. Es la diferencia entre las primas de todo el año (20 € al mes × 12).",
         "Si A tuviese 300 € de copagos, sumaría 900 € y el orden cambiaría. No son tarifas de VPI ni de una aseguradora. Usa el comparador con tus ofertas, comprobando límites y coberturas antes de elegir por coste."
       ]
     },
@@ -1278,8 +1343,10 @@ const originalBlogPosts: BlogPost[] = [
       ]
     },
     {
-      "heading": "Compara coste y continuidad",
+      "heading": "¿Cuánto pagaría en cada visita?",
       "content": [
+        "Anota la prima del seguro una sola vez para el periodo que comparas. Después, prepara una fila por visita con la fase del tratamiento, el acto dental previsto, qué incluye la póliza y el importe que pagarías en clínica.",
+        "Por ejemplo, si el presupuesto de ortodoncia incluye el estudio, la colocación y los ajustes, pide el calendario de pagos. Marca qué actos ya están incluidos en cada cuota para no volver a sumarlos. Comprueba por separado los retenedores y el mantenimiento.",
         "Suma prima y tratamientos previstos sin contar dos veces una partida ya incluida. Compara el mismo plan clínico. No se publican descuentos universales ni tarifas históricas como actuales.",
         "Comprueba clínica, profesional, citas, carencias si existen y qué ocurre si cambias de clínica o cancelas durante un tratamiento. La financiación dental puede ser otro contrato: separa coste del seguro, tratamiento y financiación."
       ]
@@ -1318,26 +1385,37 @@ const originalBlogPosts: BlogPost[] = [
   "slug": "seguro-dental-familias-madrid"
 },
   {
-  "title": "Mejor seguro de salud para autónomos en Madrid: Guía fiscal y médica 2026",
-  "excerpt": "¿Eres autónomo en Madrid? Aprovecha las ventajas fiscales y elige el seguro médico que de verdad te proteja ante bajas laborales e imprevistos.",
+  "title": "Seguro de salud para autónomos en Madrid",
+  "excerpt": "¿Buscas atención médica o proteger tus ingresos si no puedes trabajar? El seguro de salud y la indemnización por baja cubren necesidades distintas.",
   "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-madrid.webp",
   "imageAlt": "Ilustración: organización de la cobertura médica para una persona autónoma.",
-  "metaTitle": "Seguro Salud Autónomos Madrid 2026 · Guía Fiscal y Precios",
-  "metaDescription": "Buscas seguro de salud para autónomos en Madrid? Revisa qué coberturas pueden encajar y cómo comprobar, de forma condicional, el tratamiento fiscal de la prima.",
+  "metaTitle": "Seguro de salud para autónomos en Madrid | VPI",
+  "metaDescription": "¿Buscas atención médica o proteger tus ingresos si no puedes trabajar? El seguro de salud y la indemnización por baja cubren necesidades distintas.",
   "sections": [
     {
-      "heading": "Salud y protección de ingresos son decisiones diferentes",
+      "heading": "Comprueba dónde podrías recibir atención",
       "content": [
-        "Como autónomo, revisa asistencia médica, red, carencias, autorizaciones y coste por uso. Si quieres cubrir una pérdida de ingresos por baja, pregunta por una garantía o producto específico: un seguro médico de asistencia no implica una indemnización diaria."
+        "Elige un centro y una especialidad que usarías en Madrid. Confirma que están en el cuadro médico de la modalidad que te ofrecen. Revisa copagos, carencias y autorizaciones. Si necesitas ingresos durante una baja, consulta las condiciones de la cobertura por incapacidad temporal."
+      ],
+      "showExcerpt": true,
+      "links": [
+        {
+          "href": "/blog/proteger-ingresos-autonomo-incapacidad-temporal",
+          "label": "Calcular qué ingresos me faltarían durante una baja"
+        }
       ]
     },
     {
-      "heading": "Ventajas fiscales en Madrid: Deducciones reales en el IRPF",
+      "heading": "Qué revisar con tu asesor fiscal si tributas en estimación directa",
       "content": [
         "En el marco de la estimación directa, el artículo 30.2.5.ª.a) de la Ley del IRPF puede contemplar como gasto deducible las primas de enfermedad pagadas por el contribuyente para su propia cobertura, la de su cónyuge y la de sus hijos menores de 25 años que convivan con él. El límite es de 500 € por persona y de 1.500 € por persona con discapacidad cuando corresponda, sujeto a requisitos y circunstancias. No es una devolución automática ni una reducción euro por euro del impuesto a pagar.",
         "Un ejemplo ayuda a entender el mecanismo: si una prima elegible anual es de 420 €, el gasto deducible no puede superar lo efectivamente pagado; si es de 700 €, el límite legal puede restringir la cantidad considerada bajo esta regla. El efecto fiscal final depende de la situación del contribuyente y no se puede convertir en una cifra universal de ahorro o devolución.",
         "La documentación, quién paga la prima y la forma de registrar el gasto deben comprobarse con la AEAT o con un asesor fiscal. VPI puede ayudarte a entender la documentación del seguro, pero no aplica la regla, no presenta la declaración y no presta asesoramiento fiscal individual."
-      ]
+      ],
+      "source": {
+        "href": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a30",
+        "label": "Ley del IRPF, artículo 30.2.5.ª a)"
+      }
     },
     {
       "heading": "Incapacidad temporal y continuidad",
@@ -1354,11 +1432,9 @@ const originalBlogPosts: BlogPost[] = [
       ]
     },
     {
-      "heading": "Conclusión: Su negocio prospera si usted está sano",
+      "heading": "Qué pedir antes de decidir",
       "content": [
-        "En el competitivo ecosistema empresarial de Madrid, la salud merece una decisión propia. Un seguro puede ayudar a organizar el acceso a la atención prevista, pero las coberturas, la disponibilidad y las autorizaciones dependen de la modalidad y de la póliza.",
-        "Si busca revisar sus seguros actuales o contratar su primera póliza como autónomo, en nuestra asesoría de seguros en Madrid podemos ayudarle a ordenar el uso previsto, el cuadro médico y las condiciones que conviene comprobar. Si también quiere valorar el tratamiento fiscal, le indicamos la fuente oficial y la documentación que debe revisar con su asesor.",
-        "Le invitamos a solicitar una revisión de salud para autónomos. Podemos ordenar el uso previsto, el cuadro médico y las condiciones de las opciones disponibles antes de que decida. Estamos a su lado en Madrid, Boadilla y toda la zona noroeste."
+        "Pide un presupuesto con la prima anual, la red de centros y los gastos por uso. En VPI podemos explicarte las condiciones de los seguros que tramitamos. Consulta el efecto fiscal en tu caso con tu asesor."
       ]
     }
   ],
@@ -1457,14 +1533,22 @@ const originalBlogPosts: BlogPost[] = [
       "content": [
         "No existe un capital único ni una póliza obligatoria idéntica para todas las empresas de Madrid. Identifica actividad, ámbito funcional y territorial, personas afectadas y convenio aplicable. Consulta su publicación oficial, modificaciones y vigencia; un código de actividad por sí solo no resuelve todas las dudas de encuadramiento.",
         "El Estatuto de los Trabajadores regula la fuerza vinculante de los convenios y su registro y publicación. REGCON, BOE y, cuando corresponda, BOCM permiten localizar textos. Si el ámbito plantea dudas, coordina la identificación con tu asesoría laboral antes de solicitar una póliza."
+      ],
+      "openingLinks": [
+        {
+          "href": "#ficha-convenio",
+          "label": "Revisar el seguro de convenio de mi empresa"
+        }
       ]
     },
     {
       "heading": "Convierte la cláusula en una ficha de contratación",
       "content": [
         "Transcribe el artículo y registra cada contingencia: fallecimiento, grado de incapacidad definido, accidente laboral, no laboral o enfermedad cuando proceda. Anota capital por supuesto, personas incluidas, periodo, exclusiones o exigencias y cómo se actualizan las obligaciones. No sustituyas esos datos por una cifra supuestamente habitual.",
+        "Completa una fila por contingencia. Convenio y artículo ___ · Vigencia ___ · Supuesto cubierto ___ · Grupo profesional y número de personas ___ · Capital exigido ___ · Capital asegurado ___ · Diferencia por revisar ___.",
         "Ejemplo hipotético, no capital de un convenio real: si una obligación identificada exigiese 50.000 € para un supuesto y una póliza solo ofreciese 30.000 €, quedarían 20.000 € de diferencia para revisar. Tener un certificado no elimina esa diferencia ni acredita por sí solo cumplimiento."
-      ]
+      ],
+      "anchor": "ficha-convenio"
     },
     {
       "heading": "Tres coberturas que no se sustituyen",
@@ -1483,7 +1567,7 @@ const originalBlogPosts: BlogPost[] = [
     {
       "heading": "Qué pedir y qué conservar",
       "content": [
-        "Prepara texto del convenio y modificaciones, actividad, centros, número de personas y garantías existentes. Entrega datos personales solo cuando sean necesarios y por un canal adecuado; no publiques documentación de trabajadores.",
+        "Para una primera consulta, indica solo la actividad, el convenio, la provincia, el número de personas por grupo y los capitales que quieres revisar. Evita enviar nombres, documentos de identidad, nóminas o datos médicos.",
         "Pide una correspondencia escrita entre obligación y garantía, capitales, colectivo y fechas. No se publican rangos universales de sanciones, indemnizaciones o primas: las consecuencias dependen del incumplimiento y marco aplicable. VPI puede estudiar una propuesta dentro de sus canales, sin emitir una certificación jurídica automática."
       ]
     }
@@ -1514,18 +1598,19 @@ const originalBlogPosts: BlogPost[] = [
   "slug": "seguro-accidentes-convenio-madrid"
 },
   {
-  "title": "Seguros de ahorro y jubilación en Madrid: Cómo asegurar tu futuro 2026",
-  "excerpt": "¿Preocupado por la jubilación en Madrid? Análisis de los mejores planes de ahorro, PIAS y seguros de vida-ahorro frente a la volatilidad del mercado en 2026.",
+  "title": "Seguro de ahorro para la jubilación en Madrid. Qué comprobar sobre garantías, costes y rescate",
+  "excerpt": "¿Qué importe tendrías garantizado al vencimiento y cuánto recuperarías si necesitas el dinero antes? Pide ambas cifras por escrito y comprueba los gastos.",
   "image": "/images/editorial-reviewed/legacy-v1/retirement-savings-madrid.webp",
   "imageAlt": "Ilustración: planificación gradual del ahorro y horizonte de jubilación.",
-  "metaTitle": "Seguro Ahorro Jubilación Madrid · Tu Futuro Seguro 2026",
-  "metaDescription": "Buscas seguridad para tu jubilación en Madrid? Análisis de PIAS, seguros de ahorro y planes de pensiones 2026. Asesoramiento financiero experto en Boadilla.",
+  "metaTitle": "Seguro de ahorro en Madrid | Garantías, costes y rescate",
+  "metaDescription": "¿Qué importe tendrías garantizado al vencimiento y cuánto recuperarías si necesitas el dinero antes? Pide ambas cifras por escrito y comprueba los gastos.",
   "sections": [
     {
       "heading": "Define el objetivo antes de elegir un producto",
       "content": [
         "Planificar la jubilación exige separar ingresos previstos, gastos, horizonte y recursos disponibles. No se garantiza que un seguro de ahorro supere la inflación o a otros productos. Compara riesgos, costes, liquidez y condiciones, además de cualquier proyección."
-      ]
+      ],
+      "showExcerpt": true
     },
     {
       "heading": "Riesgo, ahorro y previsión no son equivalentes",
@@ -1534,10 +1619,15 @@ const originalBlogPosts: BlogPost[] = [
       ]
     },
     {
-      "heading": "Qué significa una garantía",
+      "heading": "Cuánto podrías recuperar antes del vencimiento",
       "content": [
-        "Localiza quién garantiza, importe, plazo y condiciones. Distingue valor de rescate y prestación al vencimiento, y revisa penalizaciones y costes. En un seguro donde el tomador asume el riesgo de inversión puede haber pérdidas; una simulación no es una rentabilidad prometida."
-      ]
+        "Comprueba si la póliza permite el rescate y en qué fechas. Si lo permite, solicita los valores previstos para varios años y pregunta qué gastos se han descontado. Compara esas cifras con lo aportado hasta cada fecha.",
+        "Identifica quién garantiza cada importe y bajo qué condiciones. Si asumes el riesgo de inversión, puedes tener pérdidas. Una proyección no garantiza un rendimiento."
+      ],
+      "source": {
+        "href": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#anoventaycuatro",
+        "label": "Ley de Contrato de Seguro, artículos 94 a 98 sobre rescate y excepciones"
+      }
     },
     {
       "heading": "Fiscalidad y beneficiarios",
@@ -1573,13 +1663,24 @@ const originalBlogPosts: BlogPost[] = [
   "slug": "seguro-ahorro-jubilacion-madrid"
 },
   {
-  "title": "Seguro médico para autónomos en Madrid: cobertura y alcance fiscal",
-  "excerpt": "Si eres autónomo en Madrid, tu seguro médico privado puede ser deducible en el IRPF. Te explicamos cuánto, cómo y qué tipo de cobertura te conviene según tu situación.",
+  "title": "Seguro médico de autónomos en Madrid. Qué gasto puedes deducir en el IRPF",
+  "excerpt": "En estimación directa, comprueba qué parte de la prima de enfermedad puedes deducir como gasto. Dos ejemplos con 420 € y 700 € al año.",
   "image": "/images/editorial-reviewed/legacy-v1/self-employed-health-tax.webp",
   "imageAlt": "Ilustración: separación de gasto sanitario y condiciones de deducción fiscal.",
-  "metaTitle": "Seguro médico para autónomos en Madrid: cobertura y fiscalidad",
-  "metaDescription": "Revisa la cobertura de salud para autónomos y el alcance fiscal de las primas según la estimación directa, la normativa y tus circunstancias.",
+  "metaTitle": "Seguro médico de autónomos e IRPF en Madrid | VPI",
+  "metaDescription": "En estimación directa, comprueba qué parte de la prima de enfermedad puedes deducir como gasto. Dos ejemplos con 420 € y 700 € al año.",
   "sections": [
+    {
+      "heading": "Cómo calcular el gasto deducible de una prima de enfermedad",
+      "content": [
+        "Supón que tributas en estimación directa y cumples los requisitos para deducir tu propia prima. Con el límite ordinario de 500 € por persona, si pagaste 420 € en el año, el gasto deducible sería de 420 €. Si pagaste 700 €, serían 500 € y quedarían 200 € fuera de este límite.",
+        "Este gasto reduce el rendimiento de la actividad. No significa que Hacienda te devuelva 420 € o 500 €. Para una persona con discapacidad, el límite de esta regla asciende a 1.500 €. Comprueba con la AEAT o tu asesoría qué supuesto corresponde al ejercicio que declaras."
+      ],
+      "source": {
+        "href": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a30",
+        "label": "Ley del IRPF, artículo 30.2.5.ª a)"
+      }
+    },
     {
       "heading": "Cobertura y tratamiento fiscal son decisiones distintas",
       "content": [
@@ -1610,13 +1711,12 @@ const originalBlogPosts: BlogPost[] = [
       "content": [
         "Elige según servicios, red, aceptación y coste anual. Compara prima y copagos con coberturas equivalentes; una edad o frecuencia de uso no demuestra por sí sola cuál es más barato.",
         "Comprueba hospitalización, autorizaciones, exclusiones y carencias. Las necesidades preventivas y los chequeos deben valorarse con profesionales sanitarios; no se prescribe un programa por una edad genérica ni se garantiza evitar una baja."
-      ]
-    },
-    {
-      "heading": "Cómo entender el límite sin convertirlo en una promesa",
-      "content": [
-        "Si una prima elegible anual es de 420 €, el gasto deducible no puede superar lo efectivamente pagado. Si es de 700 €, el límite legal puede restringir la cantidad considerada bajo esta regla. El resultado fiscal depende de la situación del contribuyente y no puede calcularse como un ahorro universal.",
-        "La disponibilidad de especialistas, telemedicina, autorizaciones y tiempos depende de la modalidad y de la póliza. Compruébalo antes de elegir por precio o por una promesa general."
+      ],
+      "links": [
+        {
+          "href": "/blog/mejor-seguro-salud-autonomos-madrid",
+          "label": "Cómo elegir cobertura médica si trabajas por cuenta propia en Madrid"
+        }
       ]
     },
     {

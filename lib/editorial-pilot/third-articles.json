@@ -20,9 +20,9 @@
     },
     {
       "id": "third-momento",
-      "url": "https://colectivos.asisa.es/seguro-momento",
-      "es": "ASISA · catálogo oficial Momento",
-      "en": "ASISA · official Momento catalogue"
+      "url": "https://www.asisa.es/preguntas-frecuentes/seguros-asisa/asisa-salud/historicos/asisa-momento",
+      "es": "ASISA · equivalencia actual de Momento",
+      "en": "ASISA · current equivalent of Momento (in Spanish)"
     },
     {
       "id": "third-billing",
@@ -107,7 +107,7 @@
         "metaDescription": "Compara dos ofertas con un simulador local: primas, actos, topes individuales, escenarios y puntos de equilibrio. Ejemplos y checklist gratuita.",
         "imageAlt": "Calculadora y cuaderno sobre una mesa de trabajo para organizar un presupuesto",
         "imageCredit": "Cht Gsml / Unsplash. Fotografía ilustrativa; no representa clientes de VPI.",
-        "quick": "Suma la prima anual y los copagos previstos de cada oferta, aplicando el límite solo donde corresponda. Después compara la protección: un menor coste no compensa una prestación necesaria que no está cubierta.",
+        "quick": "Suma la prima anual y los copagos previstos de cada oferta, aplicando el límite solo donde corresponda. Después compara la protección: un menor coste no compensa una prestación necesaria que no está cubierta. En el modo sencillo, introduce 0 en los copagos de cada oferta si ninguna los tiene. Solo comparas los presupuestos que tú aportas.",
         "note": "Fuentes consultadas el 8 de diciembre de 2026. Condiciones de cada producto y procedimiento sujetas a comprobación.",
         "sections": [
           {
@@ -141,7 +141,7 @@
             "title": "Un tope de 300 € no limita cualquier gasto sanitario",
             "paragraphs": [
               "La nota informativa de ASISA Completa ++ de 2026 fija 300 € por asegurado y anualidad para sus copagos médicos. La tabla incluye primaria, urgencias, pruebas, tratamientos y sesiones. El dental opcional utiliza franquicias de un cuadro separado: no las contamos dentro de ese límite médico.",
-              "El catálogo oficial de ASISA Momento también publica un tope de 300 € por persona y año. Es una denominación documental distinta: confirma con Sebastián qué modalidad está disponible por su canal y qué condiciones tiene tu oferta. No trasladamos ese tope a toda ASISA ni suponemos que productos con nombres parecidos son idénticos.",
+              "Si tu póliza se llama ASISA Momento, ASISA señala Completa ++ como su equivalente actual. Comprueba en tus condiciones particulares qué copagos y límites se aplican. La equivalencia comercial por sí sola no acredita que coincidan las condiciones de ambos contratos.",
               "En Adeslas Plena Vital, la nota de 2026 identifica el máximo de 300 € por asegurado y anualidad, proporcional si el alta abarca una fracción de anualidad. Esa precisión cambia el cálculo del primer periodo. Confirma la anualidad, partidas elegibles, importe restante y tratamiento de franquicias; una anualidad de póliza no tiene por qué coincidir con enero–diciembre."
             ],
             "sources": [
@@ -265,7 +265,13 @@
           }
         ],
         "closingTitle": "Pon los dos presupuestos en contexto",
-        "closing": "Podemos ayudarte a revisar importes, límites y coberturas por los canales de VPI: Sebastián para ASISA y Rosa para Adeslas. Consulta antes de contratar si una diferencia de coste responde a una protección distinta."
+        "closing": "Podemos ayudarte a revisar importes, límites y coberturas por los canales de VPI: Sebastián para ASISA y Rosa para Adeslas. Consulta antes de contratar si una diferencia de coste responde a una protección distinta.",
+        "quickLinks": [
+          {
+            "href": "#copays-mode",
+            "label": "¿Tienes dos ofertas sin copagos? Compara el coste anual"
+          }
+        ]
       },
       "en": {
         "category": "HEALTH INSURANCE DECISIONS",
@@ -309,7 +315,7 @@
             "title": "A €300 cap does not limit every healthcare expense",
             "paragraphs": [
               "The 2026 ASISA Completa ++ information note sets a €300 medical copayment limit per insured person and policy year. Its schedule covers primary care, emergencies, tests, treatments and sessions. Optional dental cover has a separate schedule of charges paid to providers; we do not treat these as capped medical copayments.",
-              "ASISA’s official Momento catalogue also publishes a €300 limit per person per year. This is a separate documented product name: ask Sebastián which option is available through his channel and which terms apply to your quote. The cap does not extend to every ASISA policy, and similar names do not prove identical cover.",
+              "If your policy is called ASISA Momento, ASISA lists Completa ++ as its current equivalent. Check your own policy schedule for the copayments and limits that apply. The two contracts may have different terms.",
               "The 2026 Adeslas Plena Vital note sets a €300 maximum per insured person and policy year, proportionate to a part-year enrolment. That detail matters in the first period. Check eligible charges, the policy-year dates and any reduced allowance. A policy year need not run from January to December."
             ],
             "sources": [
@@ -464,11 +470,18 @@
             "paragraphs": [
               "Si quieres liquidar una hipoteca con el capital, incluye su saldo pendiente en deudas y retira su cuota del déficit mensual futuro. Dejar ambos importes completos contaría dos veces la misma necesidad. Las cuotas de otros préstamos que cancelarías requieren el mismo ajuste.",
               "Una póliza vinculada al préstamo puede pagar al banco conforme a su designación o cesión. Ese importe no es automáticamente dinero para la manutención familiar. La calculadora lo aplica como máximo a la deuda que quieres cancelar; un exceso no se descuenta de los gastos del hogar sin verificar que estará disponible.",
-              "No introduzcas la misma póliza en capital libre y vinculado. Si el contrato reconoce un remanente libre, documenta qué parte corresponde a deuda y qué parte a beneficiarios. Revisa saldo y capital vigentes, no solo el importe original del préstamo."
+              "No introduzcas la misma póliza en capital libre y vinculado. Si el contrato reconoce un remanente libre, documenta qué parte corresponde a deuda y qué parte a beneficiarios. Revisa saldo y capital vigentes, no solo el importe original del préstamo.",
+              "Compara el saldo pendiente de la hipoteca con el capital asegurado a esa misma fecha. Lee la cláusula de beneficiarios para saber quién recibiría el pago y cuánto quedaría para los gastos de tu familia."
             ],
             "sources": [
               "third-lcs",
               "third-mortgage"
+            ],
+            "links": [
+              {
+                "href": "/blog/cambiar-seguro-vida-banco-hipoteca",
+                "label": "Revisar el capital y la bonificación de mi seguro de vida vinculado a la hipoteca"
+              }
             ]
           },
           {
@@ -617,7 +630,13 @@
           }
         ],
         "closingTitle": "Convierte el cálculo en una revisión de protección",
-        "closing": "Podemos ayudarte a ordenar capitales, beneficiarios y garantías antes de solicitar una oferta de vida. No necesitamos que envíes estos resultados económicos automáticamente: tú decides qué compartir."
+        "closing": "Podemos ayudarte a ordenar capitales, beneficiarios y garantías antes de solicitar una oferta de vida. No necesitamos que envíes estos resultados económicos automáticamente: tú decides qué compartir.",
+        "quickLinks": [
+          {
+            "href": "#decision-tool",
+            "label": "Calcular cuánto dinero le faltaría a mi familia"
+          }
+        ]
       },
       "en": {
         "category": "FAMILY PROTECTION",
@@ -638,7 +657,13 @@
               "Include unpaid work that might need replacing, such as childcare or care for a dependant. Do not assume a survivor’s pension or other benefit without checking entitlement, amount and timing. The calculator assumes no public benefits.",
               "Choose a time horizon for a reason: completing an educational stage, replacing income or reorganising the household. Five, ten and fifteen years produce different needs. This model uses constant euros, with no assumed inflation or investment returns."
             ],
-            "sources": []
+            "sources": [],
+            "links": [
+              {
+                "href": "/en/blog/life-insurance-cover-guide",
+                "label": "How term life insurance works and how long you may need it"
+              }
+            ]
           },
           {
             "id": "comparar",
@@ -670,6 +695,7 @@
             "id": "calculadora",
             "title": "Calculate the gap across different time horizons",
             "paragraphs": [
+              "Renting or paying a mortgage? Choose which costs your family would still need to cover. If the policy would repay the mortgage in full, leave the same repayments out of the ongoing household budget.",
               "Enter your own amounts. If you intend to clear debt, confirm that you have removed its repayments from the shortfall. Blank optional fields count as zero; the shortfall and horizon must be entered explicitly, even when zero.",
               "The breakdown distinguishes income replacement from one-off needs. Try another horizon without automatically changing debts or savings: time changes the accumulated shortfall, but does not turn the same resource into several contributions.",
               "A zero gap means the resources entered meet the needs entered under those assumptions. It does not establish that the money is accessible, that an insurance claim will be paid or that existing cover is adequate. The estimate is not a binding recommendation of an insured amount."

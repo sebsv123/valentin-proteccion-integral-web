@@ -34,6 +34,7 @@ export function SixthRelated({
       ))}
       {agreement && agreementSlug && (
         <Link href={(locale === "en" ? "/en/blog/" : "/blog/") + agreementSlug}>
+          {locale === "en" && "If you employ staff, check whether an agreement applies. "}
           {agreement.content[locale]?.title} →
         </Link>
       )}

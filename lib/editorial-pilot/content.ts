@@ -32,11 +32,13 @@ export type PilotArticle = {
   imageAlt: string;
   imageCredit: string;
   quick: string;
+  quickLinks?: { href: string; label: string }[];
   note: string;
   sections: {
     id: string;
     title: string;
     paragraphs: string[];
+    links?: { href: string; label: string }[];
     sources: string[];
   }[];
   tableTitle?: string;

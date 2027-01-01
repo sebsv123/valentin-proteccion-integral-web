@@ -11,11 +11,16 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
   "imageAlt": "Illustration: financial protection for a household through term life insurance.",
   "sections": [
     {
-      "heading": "What it covers, what it excludes and when to take it out",
+      "heading": "How long would my family need this cover?",
       "content": [
-        "Term life insurance is one of the most widely purchased products in Spain and, at the same time, one of the least understood. Most people know that it “pays if something happens to me”, but few have read their policy carefully.",
-        "This article explains what it is, how it works and—just as importantly—what it does not cover, so that your decision is informed rather than a leap into the unknown.",
-        "A term life policy pays the agreed benefit when the insured event occurs during cover, subject to its terms and exclusions. Do not assume every disability is included."
+        "Term life insurance pays the agreed benefit if the insured person dies during the period covered, subject to the policy terms and exclusions. Check separately whether disability is covered.",
+        "Suppose your family would need help paying rent for the next ten years. Estimate the shortfall for those ten years and check whether your proposed policy lasts that long or needs renewing along the way."
+      ],
+      "links": [
+        {
+          "href": "/en/blog/calculate-life-insurance-cover-spain#decision-tool",
+          "label": "Estimate the life cover your family would need"
+        }
       ]
     },
     {
@@ -61,20 +66,27 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
   ]
 },
   'tipos-de-seguros-de-vida': {
-  "title": "What types of life insurance are there? An honest guide for 2026",
-  "excerpt": "Term, whole life, mortgage, savings, disability… Every type of life insurance explained without brands or jargon, including what nobody usually tells you before you buy.",
-  "metaTitle": "Types of life insurance in Spain · Which one to choose in 2026",
-  "metaDescription": "Term, savings, whole life and mortgage insurance explained clearly so you can choose the life cover you actually need today.",
+  "title": "Types of life insurance in Spain for families, mortgages and savings",
+  "excerpt": "Are you protecting your family, covering a mortgage or saving for later? Start with who needs the money, how much they need and when.",
+  "metaTitle": "Types of life insurance in Spain | Family, mortgage, savings",
+  "metaDescription": "Are you protecting your family, covering a mortgage or saving for later? Start with who needs the money, how much they need and when.",
   "imageAlt": "Illustration: different purposes of life insurance: protection and savings.",
   "sections": [
     {
-      "heading": "Everything you need to know before taking out a policy",
+      "heading": "If your family relies on your income",
       "content": [
-        "Life policies can provide protection against insured events, savings or both. Disability and other benefits differ. Start with your goal and compare the terms."
+        "Estimate the bills your household would still have to pay if you died. Subtract other income and savings available for those costs. Check disability benefits separately if you also need protection while you are alive."
+      ],
+      "showExcerpt": true,
+      "links": [
+        {
+          "href": "/en/blog/calculate-life-insurance-cover-spain",
+          "label": "Estimate the cover my family might need"
+        }
       ]
     },
     {
-      "heading": "Risk life insurance: protection when things go wrong",
+      "heading": "How long does life cover last?",
       "content": [
         "Term cover lasts for the agreed period. For whole-life cover, check the contract’s duration and benefit. Disability and dependency have their own definitions, acceptance rules, limits and exclusions. A particular age does not automatically make one product suitable, and payment depends on an insured event."
       ]
@@ -83,12 +95,24 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
       "heading": "Insurance linked to a loan",
       "content": [
         "Check the sum insured, beneficiaries, annual or single premium and loan terms. No established percentage proves that all bank policies cost more. Article 17.3 of Law 5/2019 requires equivalent alternatives to be accepted in the cases within its scope: check the purpose and transitional rules before deciding how a discount is treated. A single premium does not by itself establish an automatic refund."
+      ],
+      "links": [
+        {
+          "href": "/en/blog/switch-mortgage-life-insurance-bank-spain",
+          "label": "Compare two mortgage life insurance offers"
+        }
       ]
     },
     {
       "heading": "Savings and pension arrangements have their own rules",
       "content": [
         "PIAS, PPA, SIALP and investment-linked insurance are not equivalent. Check guarantees, loss risk, costs, access to money and tax requirements. Tax exemption, greater security or higher returns cannot be assumed for an entire category without checking the documents and circumstances."
+      ],
+      "links": [
+        {
+          "href": "/en/blog/retirement-savings-insurance-madrid",
+          "label": "Check guarantees, fees and early access to savings"
+        }
       ]
     },
     {
@@ -116,18 +140,17 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
 },
   'seguro-vida-esencial-familia': {
   "title": "Life insurance and family protection: examples and practical decisions",
-  "excerpt": "Hypothetical examples to identify debts, income needs and financial dependants, while keeping death and disability cover separate.",
+  "excerpt": "Which bills would your family still need to pay if you died? Estimate the gap after other income and savings, then check disability cover separately.",
   "metaTitle": "Life insurance and family protection: examples and practical decisions | VPI",
-  "metaDescription": "Hypothetical examples to identify debts, income needs and financial dependants, while keeping death and disability cover separate.",
+  "metaDescription": "Which bills would your family still need to pay if you died? Estimate the gap after other income and savings, then check disability cover separately.",
   "imageAlt": "Illustration: financial needs and protection for a family household.",
   "sections": [
     {
-      "heading": "What is life insurance really for?",
+      "heading": "What would change if you could no longer work?",
       "content": [
-        "Life insurance is not an abstract product. It is a practical tool for protecting your family’s financial stability if you can no longer generate an income.",
-        "Depending on the type of policy, it may cover death, permanent disability or other forms of incapacity.",
-        "The question is not “Do I need life insurance?” but “What would happen financially to my family if I were not here tomorrow?”"
-      ]
+        "A death benefit can provide money to the named beneficiaries if you die while covered. If you survive but cannot work, check whether a separate disability benefit applies, how the policy defines disability and who receives the payment."
+      ],
+      "showExcerpt": true
     },
     {
       "heading": "Hypothetical example: a mortgage and lost income",
@@ -139,6 +162,12 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
       "heading": "Hypothetical example: a family renting its home",
       "content": [
         "One person contributes most of the income of a household without a mortgage. Its needs depend on the monthly shortfall, the chosen support period, education, other costs and resources available. No fixed salary multiple suits every household."
+      ],
+      "links": [
+        {
+          "href": "/en/blog/calculate-life-insurance-cover-spain",
+          "label": "Estimate how much life cover my family might need"
+        }
       ]
     },
     {
@@ -190,17 +219,18 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
   ]
 },
   'seguro-ahorro-jubilacion-madrid': {
-  "title": "Retirement savings and insurance in Madrid: how to secure your future in 2026",
-  "excerpt": "Worried about retirement in Madrid? An analysis of savings plans, PIAS and savings-linked life insurance in the face of market volatility in 2026.",
-  "metaTitle": "Retirement savings insurance in Madrid · Secure your future 2026",
-  "metaDescription": "Looking for retirement security in Madrid? An analysis of PIAS, savings insurance and pension plans for 2026, with guidance in Boadilla del Monte.",
+  "title": "How much could you get back from retirement savings insurance in Madrid?",
+  "excerpt": "Before you commit, check when you can access your savings, which amounts are guaranteed, what fees apply and who bears the investment risk.",
+  "metaTitle": "Retirement savings insurance in Madrid | Costs and access",
+  "metaDescription": "Before you commit, check when you can access your savings, which amounts are guaranteed, what fees apply and who bears the investment risk.",
   "imageAlt": "Illustration: gradual savings planning and a retirement horizon.",
   "sections": [
     {
       "heading": "Define the goal before choosing a product",
       "content": [
         "Retirement planning means separating expected income, spending, time horizon and available resources. Insurance savings are not guaranteed to outperform inflation or other products. Compare risks, costs, access to money and terms as well as projections."
-      ]
+      ],
+      "showExcerpt": true
     },
     {
       "heading": "Protection, savings and pension products differ",
@@ -209,10 +239,15 @@ export const blogEnglishBatch5: Record<string, EnglishContent> = {
       ]
     },
     {
-      "heading": "Read the guarantee precisely",
+      "heading": "What is guaranteed at maturity, and what could I get back if I leave early?",
       "content": [
-        "Identify who provides it, the amount, date and conditions. Distinguish surrender value from maturity benefits and check penalties and charges. Where the policyholder bears investment risk, losses are possible. A projection is not a promised return."
-      ]
+        "Check whether you can surrender the policy early. If you can, ask for surrender values at different dates, net of any charges. Compare each figure with what you would have paid in by then.",
+        "Check who guarantees the maturity benefit and on what terms. You can lose money if you bear the investment risk. A projection does not guarantee a return."
+      ],
+      "source": {
+        "href": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#anoventaycuatro",
+        "label": "Insurance Contract Act, Articles 94–98 on surrender rights and exceptions (in Spanish)"
+      }
     },
     {
       "heading": "Tax and beneficiaries",

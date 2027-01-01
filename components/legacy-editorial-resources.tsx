@@ -15,7 +15,11 @@ export function LegacyEditorialResources({
 }) {
   const legacyReviewDate = legacyReviewDateFor(id);
   const en = locale === "en",
-    paths = (legacyResourceTargets[id] ?? []).map((p) => pilotPath(p, locale));
+    // The English term guide links to the calculator next to its example.
+    // The general policy guide needs no immigration renewal planner.
+    paths = en && (id === "blog-term-life-insurance" || id === "blog-policy-cover-details")
+      ? []
+      : (legacyResourceTargets[id] ?? []).map((p) => pilotPath(p, locale));
   const tools = publishedTools(locale)
       .filter((t) => paths.includes(t.article))
       .slice(0, 2),
@@ -42,7 +46,9 @@ export function LegacyEditorialResources({
                   className="text-[var(--blue)] underline"
                   href={t.href}
                 >
-                  {t.name} →
+                  {!en && id === "blog-health-insurance-cost-madrid" && t.article === pilotPath("copays", "es")
+                    ? "Repetir el cálculo con mis dos ofertas"
+                    : t.name} →
                 </ReferralLink>
                 <p className="mt-1 text-sm leading-6">{t.description}</p>
               </li>

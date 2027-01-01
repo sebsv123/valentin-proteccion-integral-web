@@ -59,6 +59,7 @@ import { getPilotArticle, pilotSources } from './content';
 import {
   pilotPath,
   pilotAsset,
+  pilotRegistry,
   pilotReviewedFor,
   type PilotId,
   type PilotLocale,
@@ -254,9 +255,18 @@ export async function renderPilot(
                   {en ? 'What to have ready for a quote' : 'Qué preparar antes de pedir un presupuesto'}
                 </a>
               </div>
+            ) : p.quickLinks?.length ? (
+              <div>
+                <p>{p.quick}</p>
+                <ul className="mt-4 space-y-3">
+                  {p.quickLinks.map(({ href, label }) => (
+                    <li key={href}><a className="font-bold underline" href={href}>{label}</a></li>
+                  ))}
+                </ul>
+              </div>
             ) : <p>{p.quick}</p>}
           </div>
-          {isSixthArticle(id) && <SixthContact id={id} locale={locale} />}
+          {isSixthArticle(id) && id !== "nomad" && <SixthContact id={id} locale={locale} />}
           {id === 'passport' && <FourthContact id={id} locale={locale} />}
           <div className={styles.reading}>
             <aside className={styles.sidebar}>
@@ -317,6 +327,30 @@ export async function renderPilot(
                   <h2>{section.title}</h2>
                   {section.paragraphs.map((text) => (
                     <p key={text}>{text}</p>
+                  ))}
+                  {id === 'switch' && !en && section.id === 'fechas' && (
+                    <p><a href="#herramienta">Preparar mi calendario de cambio de seguro</a></p>
+                  )}
+                  {en && id === 'funeral' && section.id === 'modalidades' && isPilotPublished('single') && (
+                    <p>
+                      <Link href={pilotPath('single', locale)}>
+                        Compare single-premium funeral insurance with regular payments
+                      </Link>
+                    </p>
+                  )}
+                  {section.links?.filter(({ href }) => {
+                    const target = (Object.keys(pilotRegistry) as PilotId[]).find(
+                      (key) => pilotPath(key, locale) === href,
+                    );
+                    return !target || isPilotPublished(target);
+                  }).map(({ href, label }) => (
+                    <p key={href}>
+                      {href.startsWith('#') ? (
+                        <a className="font-bold underline" href={href}>{label}</a>
+                      ) : (
+                        <Link className="font-bold underline" href={href}>{label}</Link>
+                      )}
+                    </p>
                   ))}
                   {id === 'job' && section.id === 'familia' && (
                     <p>
@@ -655,7 +689,7 @@ export async function renderPilot(
                     >
                       {id === 'copays'
                         ? en
-                          ? 'Discuss my health insurance quotes'
+                          ? 'Explore health insurance options'
                           : 'Consultar mis presupuestos de salud'
                         : id === 'life'
                           ? en
@@ -734,18 +768,11 @@ export async function renderPilot(
                         : 'Tipos de seguros de vida: riesgo, ahorro y finalidad'}{' '}
                       →
                     </Link>
-                    <Link
-                      href={
-                        en
-                          ? '/en/blog/life-insurance-cover-guide'
-                          : '/blog/seguro-de-vida-riesgo-que-es'
-                      }
-                    >
-                      {en
-                        ? 'Understanding term life insurance'
-                        : 'Qué es un seguro de vida riesgo'}{' '}
-                      →
-                    </Link>
+                    {!en && (
+                      <Link href="/blog/seguro-de-vida-riesgo-que-es">
+                        Qué es un seguro de vida riesgo →
+                      </Link>
+                    )}
                   </>
                 ) : (
                   <>

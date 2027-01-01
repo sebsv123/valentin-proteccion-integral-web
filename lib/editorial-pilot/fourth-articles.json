@@ -835,7 +835,17 @@
           }
         ],
         "closingTitle": "Consulta el siguiente paso con VPI",
-        "closing": "Podemos ayudarte a preparar una consulta individual o colectiva y a contrastar sus garantías con la actividad real del club. La disciplina, el contacto, la competición y el territorio deben quedar confirmados antes de contratar."
+        "closing": "Podemos ayudarte a preparar una consulta individual o colectiva y a contrastar sus garantías con la actividad real del club. La disciplina, el contacto, la competición y el territorio deben quedar confirmados antes de contratar.",
+        "quickLinks": [
+          {
+            "href": "#licencias",
+            "label": "¿Qué cubre mi licencia?"
+          },
+          {
+            "href": "#capas",
+            "label": "¿Qué debe revisar mi club?"
+          }
+        ]
       },
       "en": {
         "category": "SPORT AND PROTECTION",
@@ -1225,7 +1235,13 @@
           }
         ],
         "closingTitle": "Consulta el siguiente paso con VPI",
-        "closing": "Podemos ayudarte a revisar modalidad, servicio y garantías, incluidas las posibilidades de prima única cuando procedan. Para solicitar orientación no tienes que enviar los importes de tu estimación ni datos familiares por los enlaces de esta guía."
+        "closing": "Podemos ayudarte a revisar modalidad, servicio y garantías, incluidas las posibilidades de prima única cuando procedan. Para solicitar orientación no tienes que enviar los importes de tu estimación ni datos familiares por los enlaces de esta guía.",
+        "quickLinks": [
+          {
+            "href": "#fourth-tool",
+            "label": "Revisar un presupuesto funerario sin duplicar partidas"
+          }
+        ]
       },
       "en": {
         "category": "FAMILY PLANNING",
@@ -1435,10 +1451,17 @@
             "title": "Primero identifica qué situación cubre el contrato",
             "paragraphs": [
               "El Código Penal diferencia la entrada o permanencia contra la voluntad del morador en una morada, artículo 202, de la ocupación sin autorización de un inmueble que no constituye morada, artículo 245. La calificación depende de los hechos, no solo de que el inmueble sea primera o segunda residencia.",
+              "¿Entró alguien sin permiso, dejó de pagar un inquilino o hay una disputa al terminar el contrato? Anota cómo empezó el uso de la vivienda y qué se reclama ahora. Revisa por separado la recuperación del inmueble, el cobro de las rentas y la defensa jurídica.",
               "Un arrendatario que deja de pagar o permanece tras un conflicto contractual no equivale automáticamente a una ocupación sin título inicial. El condicionado ASISA Hogar Propietario revisado excluye de esta garantía las ocupaciones con título previo, aunque haya expirado. La protección de alquiler debe estudiarse separadamente.",
               "Ante una situación real, utiliza los canales policiales y judiciales y conserva la documentación. No intentes recuperar la vivienda mediante coacciones, entrada forzada o cortes de suministros. No existe en esta guía una promesa de desalojo automático ni una regla universal de cuarenta y ocho horas."
             ],
-            "sources": ["f4-criminal-law", "f4-home-contract"]
+            "sources": ["f4-criminal-law", "f4-home-contract"],
+            "links": [
+              {
+                "href": "/blog/seguro-vivienda-alquilada-propietarios",
+                "label": "Revisar el seguro de una vivienda que alquilo"
+              }
+            ]
           },
           {
             "id": "comparar",

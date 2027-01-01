@@ -3,7 +3,7 @@
     "switch": {
       "es": {
         "category": "Salud · continuidad",
-        "title": "¿Cómo cambiar de seguro médico sin perder antigüedad? Carencias y continuidad.",
+        "title": "Cambiar de seguro médico. Qué antigüedad y carencias revisar",
         "subtitle": "Prepara el cambio de compañía con fechas, documentos y confirmación de cobertura. Planificador y checklist para comparar una propuesta alternativa.",
         "metaTitle": "Cambiar seguro médico: carencias y antigüedad | VPI",
         "metaDescription": "Prepara el cambio de compañía con fechas, documentos y confirmación de cobertura. Planificador y checklist para comparar una propuesta alternativa.",
@@ -595,6 +595,12 @@
               "documents"
             ]
           }
+        ],
+        "quickLinks": [
+          {
+            "href": "#sixth-tool",
+            "label": "Preparar mis preguntas sin compartir datos médicos"
+          }
         ]
       },
       "en": {
@@ -991,8 +997,8 @@
             "a": "No. Sus recordatorios de preparación son orientativos, sin plazos administrativos inferidos ni ajuste de festivos."
           }
         ],
-        "closingTitle": "Convierte las comprobaciones en un siguiente paso",
-        "closing": "Podemos ayudarte a concretar la necesidad sanitaria y estudiar opciones por los canales adecuados. El acceso comercial de teletrabajo existente sigue siendo el destino para tu consulta de seguro.",
+        "closingTitle": "Qué documento te pide el organismo que tramita tu solicitud",
+        "closing": "Comprueba qué fechas, territorio y prestaciones deben figurar en el certificado. Pide a la aseguradora que confirme el texto antes de presentar la solicitud.",
         "tools": [
           {
             "id": "nomad-planner",
@@ -1198,8 +1204,8 @@
             "a": "No. It provides planning reminders only, without inferred administrative deadlines or holiday adjustments."
           }
         ],
-        "closingTitle": "Turn the checks into a practical next step",
-        "closing": "VPI can help define the healthcare need and explore appropriate channels. Use the existing remote-worker insurance page for your commercial enquiry.",
+        "closingTitle": "What do you need to show with your application?",
+        "closing": "Check the dates, territory and benefits the certificate must show. Ask the insurer to confirm the wording before you apply.",
         "tools": [
           {
             "id": "nomad-planner",
@@ -2261,18 +2267,26 @@
             "id": "mapa",
             "title": "Start with losses the business would otherwise bear",
             "paragraphs": [
+              "If you work alone, start with the costs you would still face if you could not trade and the damage a client might claim for. In the risk map, choose “No” under “Employees” if you have none.",
               "Consider third-party harm, damage to assets, interruption and protection of people. One event can affect several areas without one guarantee covering them all. A leak could damage stock, harm a neighbour and temporarily close the business.",
               "Record who owns each asset, who performs the service and which contract governs the relationship. A landlord’s insurance does not automatically replace cover for the tenant’s stock or business liability. A building-community policy has a separate scope.",
               "The tool uses broad categories rather than a company name, tax number, employee or client details, or turnover. It prepares a review agenda, not a risk certificate or an assessment of adequate insured amounts."
             ],
             "sources": [
               "six-lcs"
+            ],
+            "links": [
+              {
+                "href": "#sixth-tool",
+                "label": "Build my risk map as a sole operator"
+              }
             ]
           },
           {
             "id": "obligaciones",
             "title": "Four sources of requirements need different evidence",
             "paragraphs": [
+              "If you employ staff, check which collective agreement applies and whether it specifies accident benefits. In the risk map, choose “Yes” under “Employees” to include these checks.",
               "Legislation may require cover for a specific activity or legal form. Article 11 of Law 2/2007, for example, requires liability insurance for professional partnerships within that law. This does not make every service business the same legal case.",
               "A collective agreement may require benefits for particular employees and events. Identify the applicable agreement by activity, territory, personal scope and validity, then check the relevant clause and amendments. There is no single accident sum insured for every small business.",
               "A client, landlord or lender may require cover by contract. That is different from a general legal obligation. Other risks are insured voluntarily. Keep the source behind each requirement instead of accepting “it is always needed” as the explanation."
@@ -2280,6 +2294,12 @@
             "sources": [
               "six-professional",
               "six-et"
+            ],
+            "links": [
+              {
+                "href": "#sixth-tool",
+                "label": "Build my risk map as an employer"
+              }
             ]
           },
           {
@@ -2468,6 +2488,16 @@
               "liability",
               "risk map"
             ]
+          }
+        ],
+        "quickLinks": [
+          {
+            "href": "#mapa",
+            "label": "I work alone"
+          },
+          {
+            "href": "#obligaciones",
+            "label": "I employ staff"
           }
         ]
       }

@@ -1318,9 +1318,16 @@
             "title": "Una comparación numérica que no necesita predecir la vida",
             "paragraphs": [
               "Ejemplo hipotético: 5.000 € de prima única frente a 360 € anuales constantes, sin complementos. A diez años los desembolsos serían 5.000 y 3.600 €; a quince, 5.000 y 5.400 €. El primer cierre anual que supera 5.000 € sería el año 14. Esto solo compara pagos: no estima cuándo ocurrirá un fallecimiento ni equipara capitales o servicios.",
-              "Si introduces aumentos, son hipótesis elegidas, no previsiones de inflación funeraria o tarifa de una aseguradora. La herramienta mantiene constantes los complementos anuales introducidos. Si tu oferta los cobra solo durante algunos años o por un periodo inicial conjunto, calcula el escenario aplicable con el mediador; no conviertas la simplificación del modelo en condición contractual."
+              "Si introduces aumentos, son hipótesis elegidas, no previsiones de inflación funeraria o tarifa de una aseguradora. La herramienta mantiene constantes los complementos anuales introducidos. Si tu oferta los cobra solo durante algunos años o por un periodo inicial conjunto, calcula el escenario aplicable con el mediador; no conviertas la simplificación del modelo en condición contractual.",
+              "Antes de elegir por importe, comprueba si ambas ofertas incluyen los mismos servicios en tu localidad y cómo se actualiza el capital."
             ],
-            "sources": []
+            "sources": [],
+            "links": [
+              {
+                "href": "#fifth-tool",
+                "label": "Comparar los pagos de mis dos ofertas"
+              }
+            ]
           },
           {
             "id": "herramienta",
