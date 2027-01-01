@@ -9,8 +9,7 @@ const funeral = '/seguros/decesos';
 const unsupported = /(?:más de |hasta (?:los )?|a partir de (?:los )?)(?:50|55|65|80) años|(?:\+65|50\.000\s*€|6\.000\s*€|sin carencias|sin permanencia|todas las edades|gestión completa|tu familia no paga nada|gastos de funeral cubiertos al 100%)/i;
 
 test('Senior health separates admission and renewal without fixed age promises', () => {
-  const { getProductSubpage } = read('lib/products.ts');
-  const copy = getProductSubpage('salud', 'senior');
+  const { seniorHealthEs: copy } = read('lib/senior-health-es.ts');
   assert.match(copy.summary, /edad de contratación/);
   assert.match(copy.summary, /permanencia y renovación/);
   assert.match(copy.faqs.map(f => f.a).join(' '), /autorización/);
